@@ -1,1 +1,14 @@
-{}
+{
+  "DM-Cleasing::MARA_QAS": {
+    "target": {
+      "object": "MARA",
+      "schema": "SLT_REPLICACION"
+    }
+  },
+  "DM-Cleasing::BNKA_QAS": {
+    "target": {
+      "object": "BNKA",
+      "schema": "SLT_REPLICACION"
+    }
+  }
+}
