@@ -10,5 +10,11 @@
       "object": "BNKA",
       "schema": "SLT_REPLICACION"
     }
+  },
+  "DM-Cleasing::CRCA_QAS": {
+    "target": {
+      "object": "CRCA",
+      "schema": "SLT_REPLICACION"
+    }
   }
 }
