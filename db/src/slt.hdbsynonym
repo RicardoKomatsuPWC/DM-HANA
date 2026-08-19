@@ -706,5 +706,35 @@
       "object": "VBEP",
       "schema": "SLT_REPLICACION"
     }
+  },
+  "DM-Cleasing::MBEW_QAS": {
+    "target": {
+      "object": "MBEW",
+      "schema": "SLT_REPLICACION"
+    }
+  },
+  "DM-Cleasing::FAGLFLEXT_QAS": {
+    "target": {
+      "object": "FAGLFLEXT",
+      "schema": "SLT_REPLICACION"
+    }
+  },
+  "DM-Cleasing::BSIK_QAS": {
+    "target": {
+      "object": "BSIK",
+      "schema": "SLT_REPLICACION"
+    }
+  },
+  "DM-Cleasing::BSID_QAS": {
+    "target": {
+      "object": "BSID",
+      "schema": "SLT_REPLICACION"
+    }
+  },
+  "DM-Cleasing::BSIS_QAS": {
+    "target": {
+      "object": "BSIS",
+      "schema": "SLT_REPLICACION"
+    }
   }
 }
