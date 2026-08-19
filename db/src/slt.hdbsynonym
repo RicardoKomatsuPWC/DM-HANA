@@ -16,5 +16,695 @@
       "object": "CRCA",
       "schema": "SLT_REPLICACION"
     }
+  },
+  "DM-Cleasing::CSLA_QAS": {
+    "target": {
+      "object": "CSLA",
+      "schema": "SLT_REPLICACION"
+    }
+  },
+  "DM-Cleasing::CSLT_QAS": {
+    "target": {
+      "object": "CSLT",
+      "schema": "SLT_REPLICACION"
+    }
+  },
+  "DM-Cleasing::CSKS_QAS": {
+    "target": {
+      "object": "CSKS",
+      "schema": "SLT_REPLICACION"
+    }
+  },
+  "DM-Cleasing::CSKT_QAS": {
+    "target": {
+      "object": "CSKT",
+      "schema": "SLT_REPLICACION"
+    }
+  },
+  "DM-Cleasing::ADRC_QAS": {
+    "target": {
+      "object": "ADRC",
+      "schema": "SLT_REPLICACION"
+    }
+  },
+  "DM-Cleasing::CEPC_QAS": {
+    "target": {
+      "object": "CEPC",
+      "schema": "SLT_REPLICACION"
+    }
+  },
+  "DM-Cleasing::CEPCT_QAS": {
+    "target": {
+      "object": "CEPCT",
+      "schema": "SLT_REPLICACION"
+    }
+  },
+  "DM-Cleasing::ANLA_QAS": {
+    "target": {
+      "object": "ANLA",
+      "schema": "SLT_REPLICACION"
+    }
+  },
+  "DM-Cleasing::ANLB_QAS": {
+    "target": {
+      "object": "ANLB",
+      "schema": "SLT_REPLICACION"
+    }
+  },
+  "DM-Cleasing::ANLZ_QAS": {
+    "target": {
+      "object": "ANLZ",
+      "schema": "SLT_REPLICACION"
+    }
+  },
+  "DM-Cleasing::ANLH_QAS": {
+    "target": {
+      "object": "ANLH",
+      "schema": "SLT_REPLICACION"
+    }
+  },
+  "DM-Cleasing::ANEP_QAS": {
+    "target": {
+      "object": "ANEP",
+      "schema": "SLT_REPLICACION"
+    }
+  },
+  "DM-Cleasing::ANEK_QAS": {
+    "target": {
+      "object": "ANEK",
+      "schema": "SLT_REPLICACION"
+    }
+  },
+  "DM-Cleasing::ANEA_QAS": {
+    "target": {
+      "object": "ANEA",
+      "schema": "SLT_REPLICACION"
+    }
+  },
+  "DM-Cleasing::T012_QAS": {
+    "target": {
+      "object": "T012",
+      "schema": "SLT_REPLICACION"
+    }
+  },
+  "DM-Cleasing::T012K_QAS": {
+    "target": {
+      "object": "T012K",
+      "schema": "SLT_REPLICACION"
+    }
+  },
+  "DM-Cleasing::T012D_QAS": {
+    "target": {
+      "object": "T012D",
+      "schema": "SLT_REPLICACION"
+    }
+  },
+  "DM-Cleasing::PRPS_QAS": {
+    "target": {
+      "object": "PRPS",
+      "schema": "SLT_REPLICACION"
+    }
+  },
+  "DM-Cleasing::PROJ_QAS": {
+    "target": {
+      "object": "PROJ",
+      "schema": "SLT_REPLICACION"
+    }
+  },
+  "DM-Cleasing::MAKT_QAS": {
+    "target": {
+      "object": "MAKT",
+      "schema": "SLT_REPLICACION"
+    }
+  },
+  "DM-Cleasing::CRHD_QAS": {
+    "target": {
+      "object": "CRHD",
+      "schema": "SLT_REPLICACION"
+    }
+  },
+  "DM-Cleasing::CRTX_QAS": {
+    "target": {
+      "object": "CRTX",
+      "schema": "SLT_REPLICACION"
+    }
+  },
+  "DM-Cleasing::KAKO_QAS": {
+    "target": {
+      "object": "KAKO",
+      "schema": "SLT_REPLICACION"
+    }
+  },
+  "DM-Cleasing::CRCO_QAS": {
+    "target": {
+      "object": "CRCO",
+      "schema": "SLT_REPLICACION"
+    }
+  },
+  "DM-Cleasing::MVKE_QAS": {
+    "target": {
+      "object": "MVKE",
+      "schema": "SLT_REPLICACION"
+    }
+  },
+  "DM-Cleasing::MLAN_QAS": {
+    "target": {
+      "object": "MLAN",
+      "schema": "SLT_REPLICACION"
+    }
+  },
+  "DM-Cleasing::MARM_QAS": {
+    "target": {
+      "object": "MARM",
+      "schema": "SLT_REPLICACION"
+    }
+  },
+  "DM-Cleasing::T134T_QAS": {
+    "target": {
+      "object": "T134T",
+      "schema": "SLT_REPLICACION"
+    }
+  },
+  "DM-Cleasing::LFA1_QAS": {
+    "target": {
+      "object": "LFA1",
+      "schema": "SLT_REPLICACION"
+    }
+  },
+  "DM-Cleasing::LFB1_QAS": {
+    "target": {
+      "object": "LFB1",
+      "schema": "SLT_REPLICACION"
+    }
+  },
+  "DM-Cleasing::LFBK_QAS": {
+    "target": {
+      "object": "LFBK",
+      "schema": "SLT_REPLICACION"
+    }
+  },
+  "DM-Cleasing::LFZA_QAS": {
+    "target": {
+      "object": "LFZA",
+      "schema": "SLT_REPLICACION"
+    }
+  },
+  "DM-Cleasing::WYT3_QAS": {
+    "target": {
+      "object": "WYT3",
+      "schema": "SLT_REPLICACION"
+    }
+  },
+  "DM-Cleasing::EKKO_QAS": {
+    "target": {
+      "object": "EKKO",
+      "schema": "SLT_REPLICACION"
+    }
+  },
+  "DM-Cleasing::EKKN_QAS": {
+    "target": {
+      "object": "EKKN",
+      "schema": "SLT_REPLICACION"
+    }
+  },
+  "DM-Cleasing::EKAB_QAS": {
+    "target": {
+      "object": "EKAB",
+      "schema": "SLT_REPLICACION"
+    }
+  },
+  "DM-Cleasing::EINA_QAS": {
+    "target": {
+      "object": "EINA",
+      "schema": "SLT_REPLICACION"
+    }
+  },
+  "DM-Cleasing::EINE_QAS": {
+    "target": {
+      "object": "EINE",
+      "schema": "SLT_REPLICACION"
+    }
+  },
+  "DM-Cleasing::EORD_QAS": {
+    "target": {
+      "object": "EORD",
+      "schema": "SLT_REPLICACION"
+    }
+  },
+  "DM-Cleasing::STKO_QAS": {
+    "target": {
+      "object": "STKO",
+      "schema": "SLT_REPLICACION"
+    }
+  },
+  "DM-Cleasing::STPO_QAS": {
+    "target": {
+      "object": "STPO",
+      "schema": "SLT_REPLICACION"
+    }
+  },
+  "DM-Cleasing::STAS_QAS": {
+    "target": {
+      "object": "STAS",
+      "schema": "SLT_REPLICACION"
+    }
+  },
+  "DM-Cleasing::STPU_QAS": {
+    "target": {
+      "object": "STPU",
+      "schema": "SLT_REPLICACION"
+    }
+  },
+  "DM-Cleasing::MAST_QAS": {
+    "target": {
+      "object": "MAST",
+      "schema": "SLT_REPLICACION"
+    }
+  },
+  "DM-Cleasing::MCH1_QAS": {
+    "target": {
+      "object": "MCH1",
+      "schema": "SLT_REPLICACION"
+    }
+  },
+  "DM-Cleasing::MCHB_QAS": {
+    "target": {
+      "object": "MCHB",
+      "schema": "SLT_REPLICACION"
+    }
+  },
+  "DM-Cleasing::CHVW_QAS": {
+    "target": {
+      "object": "CHVW",
+      "schema": "SLT_REPLICACION"
+    }
+  },
+  "DM-Cleasing::AUSP_QAS": {
+    "target": {
+      "object": "AUSP",
+      "schema": "SLT_REPLICACION"
+    }
+  },
+  "DM-Cleasing::KSSK_QAS": {
+    "target": {
+      "object": "KSSK",
+      "schema": "SLT_REPLICACION"
+    }
+  },
+  "DM-Cleasing::CABN_QAS": {
+    "target": {
+      "object": "CABN",
+      "schema": "SLT_REPLICACION"
+    }
+  },
+  "DM-Cleasing::CABNT_QAS": {
+    "target": {
+      "object": "CABNT",
+      "schema": "SLT_REPLICACION"
+    }
+  },
+  "DM-Cleasing::CAWN_QAS": {
+    "target": {
+      "object": "CAWN",
+      "schema": "SLT_REPLICACION"
+    }
+  },
+  "DM-Cleasing::CAWNT_QAS": {
+    "target": {
+      "object": "CAWNT",
+      "schema": "SLT_REPLICACION"
+    }
+  },
+  "DM-Cleasing::KLAH_QAS": {
+    "target": {
+      "object": "KLAH",
+      "schema": "SLT_REPLICACION"
+    }
+  },
+  "DM-Cleasing::KSML_QAS": {
+    "target": {
+      "object": "KSML",
+      "schema": "SLT_REPLICACION"
+    }
+  },
+  "DM-Cleasing::MSKA_QAS": {
+    "target": {
+      "object": "MSKA",
+      "schema": "SLT_REPLICACION"
+    }
+  },
+  "DM-Cleasing::MSPR_QAS": {
+    "target": {
+      "object": "MSPR",
+      "schema": "SLT_REPLICACION"
+    }
+  },
+  "DM-Cleasing::MKOL_QAS": {
+    "target": {
+      "object": "MKOL",
+      "schema": "SLT_REPLICACION"
+    }
+  },
+  "DM-Cleasing::MSLB_QAS": {
+    "target": {
+      "object": "MSLB",
+      "schema": "SLT_REPLICACION"
+    }
+  },
+  "DM-Cleasing::KNA1_QAS": {
+    "target": {
+      "object": "KNA1",
+      "schema": "SLT_REPLICACION"
+    }
+  },
+  "DM-Cleasing::KNB1_QAS": {
+    "target": {
+      "object": "KNB1",
+      "schema": "SLT_REPLICACION"
+    }
+  },
+  "DM-Cleasing::KNB5_QAS": {
+    "target": {
+      "object": "KNB5",
+      "schema": "SLT_REPLICACION"
+    }
+  },
+  "DM-Cleasing::KNVV_QAS": {
+    "target": {
+      "object": "KNVV",
+      "schema": "SLT_REPLICACION"
+    }
+  },
+  "DM-Cleasing::KNVP_QAS": {
+    "target": {
+      "object": "KNVP",
+      "schema": "SLT_REPLICACION"
+    }
+  },
+  "DM-Cleasing::KNVI_QAS": {
+    "target": {
+      "object": "KNVI",
+      "schema": "SLT_REPLICACION"
+    }
+  },
+  "DM-Cleasing::KNBK_QAS": {
+    "target": {
+      "object": "KNBK",
+      "schema": "SLT_REPLICACION"
+    }
+  },
+  "DM-Cleasing::KNVK_QAS": {
+    "target": {
+      "object": "KNVK",
+      "schema": "SLT_REPLICACION"
+    }
+  },
+  "DM-Cleasing::KNKA_QAS": {
+    "target": {
+      "object": "KNKA",
+      "schema": "SLT_REPLICACION"
+    }
+  },
+  "DM-Cleasing::KNKK_QAS": {
+    "target": {
+      "object": "KNKK",
+      "schema": "SLT_REPLICACION"
+    }
+  },
+  "DM-Cleasing::KNMT_QAS": {
+    "target": {
+      "object": "KNMT",
+      "schema": "SLT_REPLICACION"
+    }
+  },
+  "DM-Cleasing::KNMTK_QAS": {
+    "target": {
+      "object": "KNMTK",
+      "schema": "SLT_REPLICACION"
+    }
+  },
+  "DM-Cleasing::VBAK_QAS": {
+    "target": {
+      "object": "VBAK",
+      "schema": "SLT_REPLICACION"
+    }
+  },
+  "DM-Cleasing::KONM_QAS": {
+    "target": {
+      "object": "KONM",
+      "schema": "SLT_REPLICACION"
+    }
+  },
+  "DM-Cleasing::KONW_QAS": {
+    "target": {
+      "object": "KONW",
+      "schema": "SLT_REPLICACION"
+    }
+  },
+  "DM-Cleasing::VEDA_QAS": {
+    "target": {
+      "object": "VEDA",
+      "schema": "SLT_REPLICACION"
+    }
+  },
+  "DM-Cleasing::PLKO_QAS": {
+    "target": {
+      "object": "PLKO",
+      "schema": "SLT_REPLICACION"
+    }
+  },
+  "DM-Cleasing::PLPO_QAS": {
+    "target": {
+      "object": "PLPO",
+      "schema": "SLT_REPLICACION"
+    }
+  },
+  "DM-Cleasing::PLFL_QAS": {
+    "target": {
+      "object": "PLFL",
+      "schema": "SLT_REPLICACION"
+    }
+  },
+  "DM-Cleasing::PLMZ_QAS": {
+    "target": {
+      "object": "PLMZ",
+      "schema": "SLT_REPLICACION"
+    }
+  },
+  "DM-Cleasing::MAPL_QAS": {
+    "target": {
+      "object": "MAPL",
+      "schema": "SLT_REPLICACION"
+    }
+  },
+  "DM-Cleasing::PLAS_QAS": {
+    "target": {
+      "object": "PLAS",
+      "schema": "SLT_REPLICACION"
+    }
+  },
+  "DM-Cleasing::ILOA_QAS": {
+    "target": {
+      "object": "ILOA",
+      "schema": "SLT_REPLICACION"
+    }
+  },
+  "DM-Cleasing::MKAL_QAS": {
+    "target": {
+      "object": "MKAL",
+      "schema": "SLT_REPLICACION"
+    }
+  },
+  "DM-Cleasing::TQ80_QAS": {
+    "target": {
+      "object": "TQ80",
+      "schema": "SLT_REPLICACION"
+    }
+  },
+  "DM-Cleasing::QPGR_QAS": {
+    "target": {
+      "object": "QPGR",
+      "schema": "SLT_REPLICACION"
+    }
+  },
+  "DM-Cleasing::QPCD_QAS": {
+    "target": {
+      "object": "QPCD",
+      "schema": "SLT_REPLICACION"
+    }
+  },
+  "DM-Cleasing::IFLOT_QAS": {
+    "target": {
+      "object": "IFLOT",
+      "schema": "SLT_REPLICACION"
+    }
+  },
+  "DM-Cleasing::IFLOTX_QAS": {
+    "target": {
+      "object": "IFLOTX",
+      "schema": "SLT_REPLICACION"
+    }
+  },
+  "DM-Cleasing::EQUI_QAS": {
+    "target": {
+      "object": "EQUI",
+      "schema": "SLT_REPLICACION"
+    }
+  },
+  "DM-Cleasing::EQKT_QAS": {
+    "target": {
+      "object": "EQKT",
+      "schema": "SLT_REPLICACION"
+    }
+  },
+  "DM-Cleasing::EQUZ_QAS": {
+    "target": {
+      "object": "EQUZ",
+      "schema": "SLT_REPLICACION"
+    }
+  },
+  "DM-Cleasing::EQST_QAS": {
+    "target": {
+      "object": "EQST",
+      "schema": "SLT_REPLICACION"
+    }
+  },
+  "DM-Cleasing::PLMK_QAS": {
+    "target": {
+      "object": "PLMK",
+      "schema": "SLT_REPLICACION"
+    }
+  },
+  "DM-Cleasing::MPLA_QAS": {
+    "target": {
+      "object": "MPLA",
+      "schema": "SLT_REPLICACION"
+    }
+  },
+  "DM-Cleasing::MPOS_QAS": {
+    "target": {
+      "object": "MPOS",
+      "schema": "SLT_REPLICACION"
+    }
+  },
+  "DM-Cleasing::T351_QAS": {
+    "target": {
+      "object": "T351",
+      "schema": "SLT_REPLICACION"
+    }
+  },
+  "DM-Cleasing::T350_QAS": {
+    "target": {
+      "object": "T350",
+      "schema": "SLT_REPLICACION"
+    }
+  },
+  "DM-Cleasing::MHIS_QAS": {
+    "target": {
+      "object": "MHIS",
+      "schema": "SLT_REPLICACION"
+    }
+  },
+  "DM-Cleasing::ANLC_QAS": {
+    "target": {
+      "object": "ANLC",
+      "schema": "SLT_REPLICACION"
+    }
+  },
+  "DM-Cleasing::MARC_QAS": {
+    "target": {
+      "object": "MARC",
+      "schema": "SLT_REPLICACION"
+    }
+  },
+  "DM-Cleasing::AUFK_QAS": {
+    "target": {
+      "object": "AUFK",
+      "schema": "SLT_REPLICACION"
+    }
+  },
+  "DM-Cleasing::AFIH_QAS": {
+    "target": {
+      "object": "AFIH",
+      "schema": "SLT_REPLICACION"
+    }
+  },
+  "DM-Cleasing::QMEL_QAS": {
+    "target": {
+      "object": "QMEL",
+      "schema": "SLT_REPLICACION"
+    }
+  },
+  "DM-Cleasing::QMFE_QAS": {
+    "target": {
+      "object": "QMFE",
+      "schema": "SLT_REPLICACION"
+    }
+  },
+  "DM-Cleasing::QMMA_QAS": {
+    "target": {
+      "object": "QMMA",
+      "schema": "SLT_REPLICACION"
+    }
+  },
+  "DM-Cleasing::QMUR_QAS": {
+    "target": {
+      "object": "QMUR",
+      "schema": "SLT_REPLICACION"
+    }
+  },
+  "DM-Cleasing::QMTB_QAS": {
+    "target": {
+      "object": "QMTB",
+      "schema": "SLT_REPLICACION"
+    }
+  },
+  "DM-Cleasing::QMTT_QAS": {
+    "target": {
+      "object": "QMTT",
+      "schema": "SLT_REPLICACION"
+    }
+  },
+  "DM-Cleasing::QPMT_QAS": {
+    "target": {
+      "object": "QPMT",
+      "schema": "SLT_REPLICACION"
+    }
+  },
+  "DM-Cleasing::QPMK_QAS": {
+    "target": {
+      "object": "QPMK",
+      "schema": "SLT_REPLICACION"
+    }
+  },
+  "DM-Cleasing::QPMZ_QAS": {
+    "target": {
+      "object": "QPMZ",
+      "schema": "SLT_REPLICACION"
+    }
+  },
+  "DM-Cleasing::ANLP_QAS": {
+    "target": {
+      "object": "ANLP",
+      "schema": "SLT_REPLICACION"
+    }
+  },
+  "DM-Cleasing::MARD_QAS": {
+    "target": {
+      "object": "MARD",
+      "schema": "SLT_REPLICACION"
+    }
+  },
+  "DM-Cleasing::VBAP_QAS": {
+    "target": {
+      "object": "VBAP",
+      "schema": "SLT_REPLICACION"
+    }
+  },
+  "DM-Cleasing::VBEP_QAS": {
+    "target": {
+      "object": "VBEP",
+      "schema": "SLT_REPLICACION"
+    }
   }
 }
