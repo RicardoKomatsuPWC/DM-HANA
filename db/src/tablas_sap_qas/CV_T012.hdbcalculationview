@@ -1,0 +1,108 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Calculation:scenario xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:Calculation="http://www.sap.com/ndb/BiModelCalculation.ecore" id="DM-Cleasing.tablas_sap_qas::CV_T012" applyPrivilegeType="NONE" dataCategory="CUBE" schemaVersion="3.0" hierarchyGeneration="SQL" outputViewType="Aggregation" cacheInvalidationPeriod="NONE" enforceSqlExecution="true" application="BAS">
+<descriptions defaultDescription="CV_T012"/>
+<localVariables/>
+<variableMappings/>
+<dataSources>
+  <DataSource id="DM-Cleasing::T012_QAS">
+    <resourceUri>DM-Cleasing::T012_QAS</resourceUri>
+  </DataSource>
+</dataSources>
+<snapshotProcedures/>
+<calculationViews>
+  <calculationView xsi:type="Calculation:ProjectionView" id="Projection_1">
+    <viewAttributes>
+      <viewAttribute id="MANDT"/>
+      <viewAttribute id="BUKRS"/>
+      <viewAttribute id="HBKID"/>
+      <viewAttribute id="BANKS"/>
+      <viewAttribute id="BANKL"/>
+      <viewAttribute id="TELF1"/>
+      <viewAttribute id="STCD1"/>
+      <viewAttribute id="NAME1"/>
+      <viewAttribute id="SPRAS"/>
+      <viewAttribute id="BUPLA"/>
+      <viewAttribute id="VPAST"/>
+    </viewAttributes>
+    <calculatedViewAttributes>
+      <calculatedViewAttribute id="COUNT" datatype="BIGINT" expressionLanguage="SQL">
+        <formula>1</formula>
+      </calculatedViewAttribute>
+    </calculatedViewAttributes>
+    <input node="DM-Cleasing::T012_QAS"/>
+  </calculationView>
+</calculationViews>
+
+<logicalModel id="Projection_1">
+  <attributes>
+    <attribute id="MANDT" order="1" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Mandante"/>
+      <keyMapping columnObjectName="Projection_1" columnName="MANDT"/>
+    </attribute>
+    <attribute id="BUKRS" order="2" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Sociedad"/>
+      <keyMapping columnObjectName="Projection_1" columnName="BUKRS"/>
+    </attribute>
+    <attribute id="HBKID" order="3" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Clave breve para banco propio"/>
+      <keyMapping columnObjectName="Projection_1" columnName="HBKID"/>
+    </attribute>
+    <attribute id="BANKS" order="4" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Clave de país del banco"/>
+      <keyMapping columnObjectName="Projection_1" columnName="BANKS"/>
+    </attribute>
+    <attribute id="BANKL" order="5" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Clave de banco"/>
+      <keyMapping columnObjectName="Projection_1" columnName="BANKL"/>
+    </attribute>
+    <attribute id="TELF1" order="6" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="1º número de teléfono"/>
+      <keyMapping columnObjectName="Projection_1" columnName="TELF1"/>
+    </attribute>
+    <attribute id="STCD1" order="7" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Número de identificación fiscal 1"/>
+      <keyMapping columnObjectName="Projection_1" columnName="STCD1"/>
+    </attribute>
+    <attribute id="NAME1" order="8" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Nombre de persona de contacto"/>
+      <keyMapping columnObjectName="Projection_1" columnName="NAME1"/>
+    </attribute>
+    <attribute id="SPRAS" order="9" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Clave de idioma"/>
+      <keyMapping columnObjectName="Projection_1" columnName="SPRAS"/>
+    </attribute>
+    <attribute id="BUPLA" order="10" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Lugar comercial"/>
+      <keyMapping columnObjectName="Projection_1" columnName="BUPLA"/>
+    </attribute>
+    <attribute id="VPAST" order="11" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Se permite fecha valor en el pasado"/>
+      <keyMapping columnObjectName="Projection_1" columnName="VPAST"/>
+    </attribute>
+  </attributes>
+  <calculatedAttributes/>
+  <baseMeasures>
+    <measure id="COUNT" order="12" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="COUNT"/>
+      <measureMapping columnObjectName="Projection_1" columnName="COUNT"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+  </baseMeasures>
+  <calculatedMeasures/>
+  <restrictedMeasures/>
+  <localDimensions/>
+</logicalModel>
+<layout>
+  <shapes>
+    <shape expanded="true" modelObjectName="Output" modelObjectNameSpace="MeasureGroup">
+      <upperLeftCorner x="40" y="85"/>
+    </shape>
+    
+  
+    <shape expanded="true" modelObjectName="Projection_1" modelObjectNameSpace="CalculationView">
+      <upperLeftCorner x="80" y="194"/>
+      <rectangleSize height="30" width="199"/>
+    </shape>
+  </shapes>
+</layout>
+</Calculation:scenario>

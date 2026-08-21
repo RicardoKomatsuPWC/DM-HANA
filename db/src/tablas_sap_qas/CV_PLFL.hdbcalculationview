@@ -1,0 +1,190 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Calculation:scenario xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:Calculation="http://www.sap.com/ndb/BiModelCalculation.ecore" id="DM-Cleasing.tablas_sap_qas::CV_PLFL" applyPrivilegeType="NONE" dataCategory="CUBE" schemaVersion="3.0" hierarchyGeneration="SQL" outputViewType="Aggregation" cacheInvalidationPeriod="NONE" enforceSqlExecution="true" application="BAS">
+<descriptions defaultDescription="CV_PLFL"/>
+<localVariables/>
+<variableMappings/>
+<dataSources>
+  <DataSource id="DM-Cleasing::PLFL_QAS">
+    <resourceUri>DM-Cleasing::PLFL_QAS</resourceUri>
+  </DataSource>
+</dataSources>
+<snapshotProcedures/>
+<calculationViews>
+  <calculationView xsi:type="Calculation:ProjectionView" id="Projection_1">
+    <viewAttributes>
+      <viewAttribute id="MANDT"/>
+      <viewAttribute id="PLNTY"/>
+      <viewAttribute id="PLNNR"/>
+      <viewAttribute id="PLNAL"/>
+      <viewAttribute id="PLNFL"/>
+      <viewAttribute id="ZAEHL"/>
+      <viewAttribute id="DATUV"/>
+      <viewAttribute id="TECHV"/>
+      <viewAttribute id="AENNR"/>
+      <viewAttribute id="LOEKZ"/>
+      <viewAttribute id="PARKZ"/>
+      <viewAttribute id="ANDAT"/>
+      <viewAttribute id="ANNAM"/>
+      <viewAttribute id="AEDAT"/>
+      <viewAttribute id="AENAM"/>
+      <viewAttribute id="FLGAT"/>
+      <viewAttribute id="BEZFL"/>
+      <viewAttribute id="BKNT1"/>
+      <viewAttribute id="BKNT2"/>
+      <viewAttribute id="LTXA1"/>
+      <viewAttribute id="TXTSP"/>
+      <viewAttribute id="LOSVN"/>
+      <viewAttribute id="LOSBS"/>
+      <viewAttribute id="BSCHL1"/>
+      <viewAttribute id="BSCHL2"/>
+      <viewAttribute id="AUSCHL"/>
+      <viewAttribute id="KNOBJ"/>
+    </viewAttributes>
+    <calculatedViewAttributes>
+      <calculatedViewAttribute id="COUNT" datatype="BIGINT" expressionLanguage="SQL">
+        <formula>1</formula>
+      </calculatedViewAttribute>
+    </calculatedViewAttributes>
+    <input node="DM-Cleasing::PLFL_QAS"/>
+  </calculationView>
+</calculationViews>
+
+<logicalModel id="Projection_1">
+  <attributes>
+    <attribute id="MANDT" order="2" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Mandante"/>
+      <keyMapping columnObjectName="Projection_1" columnName="MANDT"/>
+    </attribute>
+    <attribute id="PLNTY" order="3" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Tipo de hoja de ruta"/>
+      <keyMapping columnObjectName="Projection_1" columnName="PLNTY"/>
+    </attribute>
+    <attribute id="PLNNR" order="4" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Clave de grupo hojas de ruta"/>
+      <keyMapping columnObjectName="Projection_1" columnName="PLNNR"/>
+    </attribute>
+    <attribute id="PLNAL" order="5" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Contador grupo hojas ruta"/>
+      <keyMapping columnObjectName="Projection_1" columnName="PLNAL"/>
+    </attribute>
+    <attribute id="PLNFL" order="6" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Secuencia"/>
+      <keyMapping columnObjectName="Projection_1" columnName="PLNFL"/>
+    </attribute>
+    <attribute id="ZAEHL" order="7" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Contador interno"/>
+      <keyMapping columnObjectName="Projection_1" columnName="ZAEHL"/>
+    </attribute>
+    <attribute id="DATUV" order="8" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Fecha inicio validez"/>
+      <keyMapping columnObjectName="Projection_1" columnName="DATUV"/>
+    </attribute>
+    <attribute id="TECHV" order="9" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Estado técnico desde"/>
+      <keyMapping columnObjectName="Projection_1" columnName="TECHV"/>
+    </attribute>
+    <attribute id="AENNR" order="10" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Número de modificación"/>
+      <keyMapping columnObjectName="Projection_1" columnName="AENNR"/>
+    </attribute>
+    <attribute id="LOEKZ" order="11" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Indicador de borrado"/>
+      <keyMapping columnObjectName="Projection_1" columnName="LOEKZ"/>
+    </attribute>
+    <attribute id="PARKZ" order="12" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Indicador: Modificación inactivada"/>
+      <keyMapping columnObjectName="Projection_1" columnName="PARKZ"/>
+    </attribute>
+    <attribute id="ANDAT" order="13" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Fecha de creación registro"/>
+      <keyMapping columnObjectName="Projection_1" columnName="ANDAT"/>
+    </attribute>
+    <attribute id="ANNAM" order="14" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Encargado que ha creado el registro"/>
+      <keyMapping columnObjectName="Projection_1" columnName="ANNAM"/>
+    </attribute>
+    <attribute id="AEDAT" order="15" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Fecha última modificación"/>
+      <keyMapping columnObjectName="Projection_1" columnName="AEDAT"/>
+    </attribute>
+    <attribute id="AENAM" order="16" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Nombre del responsable que ha modificado el objeto"/>
+      <keyMapping columnObjectName="Projection_1" columnName="AENAM"/>
+    </attribute>
+    <attribute id="FLGAT" order="17" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Clase de secuencia"/>
+      <keyMapping columnObjectName="Projection_1" columnName="FLGAT"/>
+    </attribute>
+    <attribute id="BEZFL" order="18" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Secuencia de referencia"/>
+      <keyMapping columnObjectName="Projection_1" columnName="BEZFL"/>
+    </attribute>
+    <attribute id="BKNT1" order="19" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Nodo de referencia de inicio de una secuencia"/>
+      <keyMapping columnObjectName="Projection_1" columnName="BKNT1"/>
+    </attribute>
+    <attribute id="BKNT2" order="20" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Nodo de referencia de fin en una secuencia"/>
+      <keyMapping columnObjectName="Projection_1" columnName="BKNT2"/>
+    </attribute>
+    <attribute id="LTXA1" order="21" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Texto breve de la secuencia"/>
+      <keyMapping columnObjectName="Projection_1" columnName="LTXA1"/>
+    </attribute>
+    <attribute id="TXTSP" order="22" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Clave de idioma"/>
+      <keyMapping columnObjectName="Projection_1" columnName="TXTSP"/>
+    </attribute>
+    <attribute id="BSCHL1" order="25" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Clave referencia para operación-desde en secuencia paralela"/>
+      <keyMapping columnObjectName="Projection_1" columnName="BSCHL1"/>
+    </attribute>
+    <attribute id="BSCHL2" order="26" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Clave referencia para operación-hasta en secuencia paralela"/>
+      <keyMapping columnObjectName="Projection_1" columnName="BSCHL2"/>
+    </attribute>
+    <attribute id="AUSCHL" order="27" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Clave de alineación programación"/>
+      <keyMapping columnObjectName="Projection_1" columnName="AUSCHL"/>
+    </attribute>
+    <attribute id="KNOBJ" order="28" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Número de objeto con módulo de relaciones asignado"/>
+      <keyMapping columnObjectName="Projection_1" columnName="KNOBJ"/>
+    </attribute>
+  </attributes>
+  <calculatedAttributes/>
+  <baseMeasures>
+    <measure id="COUNT" order="1" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="COUNT"/>
+      <measureMapping columnObjectName="Projection_1" columnName="COUNT"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+    <measure id="LOSVN" order="23" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="Tamaño lote de"/>
+      <measureMapping columnObjectName="Projection_1" columnName="LOSVN"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+    <measure id="LOSBS" order="24" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="Tamaño lote a"/>
+      <measureMapping columnObjectName="Projection_1" columnName="LOSBS"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+  </baseMeasures>
+  <calculatedMeasures/>
+  <restrictedMeasures/>
+  <localDimensions/>
+</logicalModel>
+<layout>
+  <shapes>
+    <shape expanded="true" modelObjectName="Output" modelObjectNameSpace="MeasureGroup">
+      <upperLeftCorner x="40" y="85"/>
+    </shape>
+    
+  
+    <shape expanded="true" modelObjectName="Projection_1" modelObjectNameSpace="CalculationView">
+      <upperLeftCorner x="52" y="203"/>
+      <rectangleSize height="30" width="207"/>
+    </shape>
+  </shapes>
+</layout>
+</Calculation:scenario>

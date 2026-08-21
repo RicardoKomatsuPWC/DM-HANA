@@ -736,5 +736,23 @@
       "object": "BSIS",
       "schema": "SLT_REPLICACION"
     }
+  },
+  "DM-Cleasing::QINF_QAS": {
+    "target": {
+      "object": "QINF",
+      "schema": "SLT_REPLICACION"
+    }
+  },
+  "DM-Cleasing::LFM1_QAS": {
+    "target": {
+      "object": "LFM1",
+      "schema": "SLT_REPLICACION"
+    }
+  },
+  "DM-Cleasing::MCHA_QAS": {
+    "target": {
+      "object": "MCHA",
+      "schema": "SLT_REPLICACION"
+    }
   }
 }

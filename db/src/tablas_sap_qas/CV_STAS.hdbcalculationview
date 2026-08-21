@@ -1,0 +1,158 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Calculation:scenario xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:Calculation="http://www.sap.com/ndb/BiModelCalculation.ecore" id="DM-Cleasing.tablas_sap_qas::CV_STAS" applyPrivilegeType="NONE" dataCategory="CUBE" schemaVersion="3.0" hierarchyGeneration="SQL" outputViewType="Aggregation" cacheInvalidationPeriod="NONE" enforceSqlExecution="true" application="BAS">
+<descriptions defaultDescription="CV_STAS"/>
+<localVariables/>
+<variableMappings/>
+<dataSources>
+  <DataSource id="DM-Cleasing::STAS_QAS">
+    <resourceUri>DM-Cleasing::STAS_QAS</resourceUri>
+  </DataSource>
+</dataSources>
+<snapshotProcedures/>
+<calculationViews>
+  <calculationView xsi:type="Calculation:ProjectionView" id="Projection_1">
+    <viewAttributes>
+      <viewAttribute id="MANDT"/>
+      <viewAttribute id="STLTY"/>
+      <viewAttribute id="STLNR"/>
+      <viewAttribute id="STLAL"/>
+      <viewAttribute id="STLKN"/>
+      <viewAttribute id="STASZ"/>
+      <viewAttribute id="DATUV"/>
+      <viewAttribute id="TECHV"/>
+      <viewAttribute id="AENNR"/>
+      <viewAttribute id="LKENZ"/>
+      <viewAttribute id="ANDAT"/>
+      <viewAttribute id="ANNAM"/>
+      <viewAttribute id="AEDAT"/>
+      <viewAttribute id="AENAM"/>
+      <viewAttribute id="DVDAT"/>
+      <viewAttribute id="DVNAM"/>
+      <viewAttribute id="AEHLP"/>
+      <viewAttribute id="STVKN"/>
+      <viewAttribute id="IDPOS"/>
+      <viewAttribute id="IDVAR"/>
+      <viewAttribute id="LPSRT"/>
+    </viewAttributes>
+    <calculatedViewAttributes>
+      <calculatedViewAttribute id="COUNT" datatype="BIGINT" expressionLanguage="SQL">
+        <formula>1</formula>
+      </calculatedViewAttribute>
+    </calculatedViewAttributes>
+    <input node="DM-Cleasing::STAS_QAS"/>
+  </calculationView>
+</calculationViews>
+
+<logicalModel id="Projection_1">
+  <attributes>
+    <attribute id="MANDT" order="1" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Mandante"/>
+      <keyMapping columnObjectName="Projection_1" columnName="MANDT"/>
+    </attribute>
+    <attribute id="STLTY" order="2" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Tipo de lista de materiales"/>
+      <keyMapping columnObjectName="Projection_1" columnName="STLTY"/>
+    </attribute>
+    <attribute id="STLNR" order="3" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Lista de materiales"/>
+      <keyMapping columnObjectName="Projection_1" columnName="STLNR"/>
+    </attribute>
+    <attribute id="STLAL" order="4" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Alternativa de la lista de materiales"/>
+      <keyMapping columnObjectName="Projection_1" columnName="STLAL"/>
+    </attribute>
+    <attribute id="STLKN" order="5" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Número de nodo de la posición de la lista de materiales"/>
+      <keyMapping columnObjectName="Projection_1" columnName="STLKN"/>
+    </attribute>
+    <attribute id="STASZ" order="6" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Contador interno"/>
+      <keyMapping columnObjectName="Projection_1" columnName="STASZ"/>
+    </attribute>
+    <attribute id="DATUV" order="7" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Fecha inicio validez"/>
+      <keyMapping columnObjectName="Projection_1" columnName="DATUV"/>
+    </attribute>
+    <attribute id="TECHV" order="8" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Estado técnico desde"/>
+      <keyMapping columnObjectName="Projection_1" columnName="TECHV"/>
+    </attribute>
+    <attribute id="AENNR" order="9" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Número de modificación"/>
+      <keyMapping columnObjectName="Projection_1" columnName="AENNR"/>
+    </attribute>
+    <attribute id="LKENZ" order="10" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Indicador de borrado"/>
+      <keyMapping columnObjectName="Projection_1" columnName="LKENZ"/>
+    </attribute>
+    <attribute id="ANDAT" order="11" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Fecha de creación registro"/>
+      <keyMapping columnObjectName="Projection_1" columnName="ANDAT"/>
+    </attribute>
+    <attribute id="ANNAM" order="12" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Encargado que ha creado el registro"/>
+      <keyMapping columnObjectName="Projection_1" columnName="ANNAM"/>
+    </attribute>
+    <attribute id="AEDAT" order="13" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Fecha última modificación"/>
+      <keyMapping columnObjectName="Projection_1" columnName="AEDAT"/>
+    </attribute>
+    <attribute id="AENAM" order="14" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Nombre del responsable que ha modificado el objeto"/>
+      <keyMapping columnObjectName="Projection_1" columnName="AENAM"/>
+    </attribute>
+    <attribute id="DVDAT" order="15" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Fecha del último desplazamiento de fechas"/>
+      <keyMapping columnObjectName="Projection_1" columnName="DVDAT"/>
+    </attribute>
+    <attribute id="DVNAM" order="16" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Nombre del encargado que ejecutó el desplazamiento fechas"/>
+      <keyMapping columnObjectName="Projection_1" columnName="DVNAM"/>
+    </attribute>
+    <attribute id="AEHLP" order="17" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Indicador de jerarquía desplazamiento de fecha"/>
+      <keyMapping columnObjectName="Projection_1" columnName="AEHLP"/>
+    </attribute>
+    <attribute id="STVKN" order="18" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Número de nodo heredado de la posición de lista materiales"/>
+      <keyMapping columnObjectName="Projection_1" columnName="STVKN"/>
+    </attribute>
+    <attribute id="IDPOS" order="19" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Grupo de posiciones"/>
+      <keyMapping columnObjectName="Projection_1" columnName="IDPOS"/>
+    </attribute>
+    <attribute id="IDVAR" order="20" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Variante posición"/>
+      <keyMapping columnObjectName="Projection_1" columnName="IDVAR"/>
+    </attribute>
+    <attribute id="LPSRT" order="21" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Clave de clasificación dentro de una posición lógica"/>
+      <keyMapping columnObjectName="Projection_1" columnName="LPSRT"/>
+    </attribute>
+  </attributes>
+  <calculatedAttributes/>
+  <baseMeasures>
+    <measure id="COUNT" order="22" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="COUNT"/>
+      <measureMapping columnObjectName="Projection_1" columnName="COUNT"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+  </baseMeasures>
+  <calculatedMeasures/>
+  <restrictedMeasures/>
+  <localDimensions/>
+</logicalModel>
+<layout>
+  <shapes>
+    <shape expanded="true" modelObjectName="Output" modelObjectNameSpace="MeasureGroup">
+      <upperLeftCorner x="40" y="85"/>
+    </shape>
+    
+  
+    <shape expanded="true" modelObjectName="Projection_1" modelObjectNameSpace="CalculationView">
+      <upperLeftCorner x="84" y="204"/>
+      <rectangleSize height="30" width="191"/>
+    </shape>
+  </shapes>
+</layout>
+</Calculation:scenario>

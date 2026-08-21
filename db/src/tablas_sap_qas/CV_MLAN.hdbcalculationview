@@ -1,0 +1,118 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Calculation:scenario xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:Calculation="http://www.sap.com/ndb/BiModelCalculation.ecore" id="DM-Cleasing.tablas_sap_qas::CV_MLAN" applyPrivilegeType="NONE" dataCategory="CUBE" schemaVersion="3.0" hierarchyGeneration="SQL" outputViewType="Aggregation" cacheInvalidationPeriod="NONE" enforceSqlExecution="true" application="BAS">
+<descriptions defaultDescription="CV_MLAN"/>
+<localVariables/>
+<variableMappings/>
+<dataSources>
+  <DataSource id="DM-Cleasing::MLAN_QAS">
+    <resourceUri>DM-Cleasing::MLAN_QAS</resourceUri>
+  </DataSource>
+</dataSources>
+<snapshotProcedures/>
+<calculationViews>
+  <calculationView xsi:type="Calculation:ProjectionView" id="Projection_1">
+    <viewAttributes>
+      <viewAttribute id="MANDT"/>
+      <viewAttribute id="MATNR"/>
+      <viewAttribute id="ALAND"/>
+      <viewAttribute id="TAXM1"/>
+      <viewAttribute id="TAXM2"/>
+      <viewAttribute id="TAXM3"/>
+      <viewAttribute id="TAXM4"/>
+      <viewAttribute id="TAXM5"/>
+      <viewAttribute id="TAXM6"/>
+      <viewAttribute id="TAXM7"/>
+      <viewAttribute id="TAXM8"/>
+      <viewAttribute id="TAXM9"/>
+      <viewAttribute id="TAXIM"/>
+    </viewAttributes>
+    <calculatedViewAttributes>
+      <calculatedViewAttribute id="COUNT" datatype="BIGINT" expressionLanguage="SQL">
+        <formula>1</formula>
+      </calculatedViewAttribute>
+    </calculatedViewAttributes>
+    <input node="DM-Cleasing::MLAN_QAS"/>
+  </calculationView>
+</calculationViews>
+
+<logicalModel id="Projection_1">
+  <attributes>
+    <attribute id="MANDT" order="1" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Mandante"/>
+      <keyMapping columnObjectName="Projection_1" columnName="MANDT"/>
+    </attribute>
+    <attribute id="MATNR" order="2" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Número de material"/>
+      <keyMapping columnObjectName="Projection_1" columnName="MATNR"/>
+    </attribute>
+    <attribute id="ALAND" order="3" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="País suministrador (país del cual se envía la mercancía)"/>
+      <keyMapping columnObjectName="Projection_1" columnName="ALAND"/>
+    </attribute>
+    <attribute id="TAXM1" order="4" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Clasificación fiscal para el material"/>
+      <keyMapping columnObjectName="Projection_1" columnName="TAXM1"/>
+    </attribute>
+    <attribute id="TAXM2" order="5" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Clasificación fiscal para el material"/>
+      <keyMapping columnObjectName="Projection_1" columnName="TAXM2"/>
+    </attribute>
+    <attribute id="TAXM3" order="6" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Clasificación fiscal para el material"/>
+      <keyMapping columnObjectName="Projection_1" columnName="TAXM3"/>
+    </attribute>
+    <attribute id="TAXM4" order="7" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Clasificación fiscal para el material"/>
+      <keyMapping columnObjectName="Projection_1" columnName="TAXM4"/>
+    </attribute>
+    <attribute id="TAXM5" order="8" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Clasificación fiscal para el material"/>
+      <keyMapping columnObjectName="Projection_1" columnName="TAXM5"/>
+    </attribute>
+    <attribute id="TAXM6" order="9" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Clasificación fiscal para el material"/>
+      <keyMapping columnObjectName="Projection_1" columnName="TAXM6"/>
+    </attribute>
+    <attribute id="TAXM7" order="10" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Clasificación fiscal para el material"/>
+      <keyMapping columnObjectName="Projection_1" columnName="TAXM7"/>
+    </attribute>
+    <attribute id="TAXM8" order="11" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Clasificación fiscal para el material"/>
+      <keyMapping columnObjectName="Projection_1" columnName="TAXM8"/>
+    </attribute>
+    <attribute id="TAXM9" order="12" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Clasificación fiscal para el material"/>
+      <keyMapping columnObjectName="Projection_1" columnName="TAXM9"/>
+    </attribute>
+    <attribute id="TAXIM" order="13" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Identificador de impuestos material (Compras)"/>
+      <keyMapping columnObjectName="Projection_1" columnName="TAXIM"/>
+    </attribute>
+  </attributes>
+  <calculatedAttributes/>
+  <baseMeasures>
+    <measure id="COUNT" order="14" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="COUNT"/>
+      <measureMapping columnObjectName="Projection_1" columnName="COUNT"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+  </baseMeasures>
+  <calculatedMeasures/>
+  <restrictedMeasures/>
+  <localDimensions/>
+</logicalModel>
+<layout>
+  <shapes>
+    <shape expanded="true" modelObjectName="Output" modelObjectNameSpace="MeasureGroup">
+      <upperLeftCorner x="40" y="85"/>
+    </shape>
+    
+  
+    <shape expanded="true" modelObjectName="Projection_1" modelObjectNameSpace="CalculationView">
+      <upperLeftCorner x="100" y="204"/>
+      <rectangleSize height="30" width="160"/>
+    </shape>
+  </shapes>
+</layout>
+</Calculation:scenario>

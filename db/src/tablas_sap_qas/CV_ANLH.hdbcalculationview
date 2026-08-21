@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Calculation:scenario xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:Calculation="http://www.sap.com/ndb/BiModelCalculation.ecore" id="DM-Cleasing.tablas_sap_qas::CV_ANLH" applyPrivilegeType="NONE" dataCategory="CUBE" schemaVersion="3.0" hierarchyGeneration="SQL" outputViewType="Aggregation" cacheInvalidationPeriod="NONE" enforceSqlExecution="true" application="BAS">
+<descriptions defaultDescription="CV_ANLH"/>
+<localVariables/>
+<variableMappings/>
+<dataSources>
+  <DataSource id="DM-Cleasing::ANLH_QAS">
+    <resourceUri>DM-Cleasing::ANLH_QAS</resourceUri>
+  </DataSource>
+</dataSources>
+<snapshotProcedures/>
+<calculationViews>
+  <calculationView xsi:type="Calculation:ProjectionView" id="Projection_1">
+    <viewAttributes>
+      <viewAttribute id="MANDT"/>
+      <viewAttribute id="BUKRS"/>
+      <viewAttribute id="ANLN1"/>
+      <viewAttribute id="LUNTN"/>
+      <viewAttribute id="LANEP"/>
+      <viewAttribute id="ANUPD"/>
+      <viewAttribute id="FUNTN"/>
+      <viewAttribute id="ANLHTXT"/>
+    </viewAttributes>
+    <calculatedViewAttributes>
+      <calculatedViewAttribute id="COUNT" datatype="BIGINT" expressionLanguage="SQL">
+        <formula>1</formula>
+      </calculatedViewAttribute>
+    </calculatedViewAttributes>
+    <input node="DM-Cleasing::ANLH_QAS"/>
+  </calculationView>
+</calculationViews>
+
+<logicalModel id="Projection_1">
+  <attributes>
+    <attribute id="MANDT" order="1" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Mandante"/>
+      <keyMapping columnObjectName="Projection_1" columnName="MANDT"/>
+    </attribute>
+    <attribute id="BUKRS" order="2" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Sociedad"/>
+      <keyMapping columnObjectName="Projection_1" columnName="BUKRS"/>
+    </attribute>
+    <attribute id="ANLN1" order="3" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Número principal de activo fijo"/>
+      <keyMapping columnObjectName="Projection_1" columnName="ANLN1"/>
+    </attribute>
+    <attribute id="LUNTN" order="4" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Último subnúmero asignado a este Nº principal"/>
+      <keyMapping columnObjectName="Projection_1" columnName="LUNTN"/>
+    </attribute>
+    <attribute id="LANEP" order="5" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Último Nº de partida individual asignado"/>
+      <keyMapping columnObjectName="Projection_1" columnName="LANEP"/>
+    </attribute>
+    <attribute id="ANUPD" order="6" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Indicador: Clase de modificación de la tabla"/>
+      <keyMapping columnObjectName="Projection_1" columnName="ANUPD"/>
+    </attribute>
+    <attribute id="FUNTN" order="7" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Primer subnúmero asignado"/>
+      <keyMapping columnObjectName="Projection_1" columnName="FUNTN"/>
+    </attribute>
+    <attribute id="ANLHTXT" order="8" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Texto número principal AF"/>
+      <keyMapping columnObjectName="Projection_1" columnName="ANLHTXT"/>
+    </attribute>
+  </attributes>
+  <calculatedAttributes/>
+  <baseMeasures>
+    <measure id="COUNT" order="9" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="COUNT"/>
+      <measureMapping columnObjectName="Projection_1" columnName="COUNT"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+  </baseMeasures>
+  <calculatedMeasures/>
+  <restrictedMeasures/>
+  <localDimensions/>
+</logicalModel>
+<layout>
+  <shapes>
+    <shape expanded="true" modelObjectName="Output" modelObjectNameSpace="MeasureGroup">
+      <upperLeftCorner x="40" y="85"/>
+    </shape>
+    
+  
+    <shape expanded="true" modelObjectName="Projection_1" modelObjectNameSpace="CalculationView">
+      <upperLeftCorner x="80" y="208"/>
+      <rectangleSize height="30" width="199"/>
+    </shape>
+  </shapes>
+</layout>
+</Calculation:scenario>

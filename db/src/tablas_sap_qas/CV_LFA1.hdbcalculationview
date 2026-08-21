@@ -1,0 +1,765 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Calculation:scenario xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:Calculation="http://www.sap.com/ndb/BiModelCalculation.ecore" id="DM-Cleasing.tablas_sap_qas::CV_LFA1" applyPrivilegeType="NONE" dataCategory="CUBE" schemaVersion="3.0" hierarchyGeneration="SQL" outputViewType="Aggregation" cacheInvalidationPeriod="NONE" enforceSqlExecution="true" application="BAS">
+<descriptions defaultDescription="CV_LFA1"/>
+<localVariables/>
+<variableMappings/>
+<dataSources>
+  <DataSource id="DM-Cleasing::LFA1_QAS">
+    <resourceUri>DM-Cleasing::LFA1_QAS</resourceUri>
+  </DataSource>
+</dataSources>
+<snapshotProcedures/>
+<calculationViews>
+  <calculationView xsi:type="Calculation:ProjectionView" id="Projection_1">
+    <viewAttributes>
+      <viewAttribute id="MANDT"/>
+      <viewAttribute id="LIFNR"/>
+      <viewAttribute id="LAND1"/>
+      <viewAttribute id="NAME1"/>
+      <viewAttribute id="NAME2"/>
+      <viewAttribute id="NAME3"/>
+      <viewAttribute id="NAME4"/>
+      <viewAttribute id="ORT01"/>
+      <viewAttribute id="ORT02"/>
+      <viewAttribute id="PFACH"/>
+      <viewAttribute id="PSTL2"/>
+      <viewAttribute id="PSTLZ"/>
+      <viewAttribute id="REGIO"/>
+      <viewAttribute id="SORTL"/>
+      <viewAttribute id="STRAS"/>
+      <viewAttribute id="ADRNR"/>
+      <viewAttribute id="MCOD1"/>
+      <viewAttribute id="MCOD2"/>
+      <viewAttribute id="MCOD3"/>
+      <viewAttribute id="ANRED"/>
+      <viewAttribute id="BAHNS"/>
+      <viewAttribute id="BBBNR"/>
+      <viewAttribute id="BBSNR"/>
+      <viewAttribute id="BEGRU"/>
+      <viewAttribute id="BRSCH"/>
+      <viewAttribute id="BUBKZ"/>
+      <viewAttribute id="DATLT"/>
+      <viewAttribute id="DTAMS"/>
+      <viewAttribute id="DTAWS"/>
+      <viewAttribute id="ERDAT"/>
+      <viewAttribute id="ERNAM"/>
+      <viewAttribute id="ESRNR"/>
+      <viewAttribute id="KONZS"/>
+      <viewAttribute id="KTOKK"/>
+      <viewAttribute id="KUNNR"/>
+      <viewAttribute id="LNRZA"/>
+      <viewAttribute id="LOEVM"/>
+      <viewAttribute id="SPERR"/>
+      <viewAttribute id="SPERM"/>
+      <viewAttribute id="SPRAS"/>
+      <viewAttribute id="STCD1"/>
+      <viewAttribute id="STCD2"/>
+      <viewAttribute id="STKZA"/>
+      <viewAttribute id="STKZU"/>
+      <viewAttribute id="TELBX"/>
+      <viewAttribute id="TELF1"/>
+      <viewAttribute id="TELF2"/>
+      <viewAttribute id="TELFX"/>
+      <viewAttribute id="TELTX"/>
+      <viewAttribute id="TELX1"/>
+      <viewAttribute id="XCPDK"/>
+      <viewAttribute id="XZEMP"/>
+      <viewAttribute id="VBUND"/>
+      <viewAttribute id="FISKN"/>
+      <viewAttribute id="STCEG"/>
+      <viewAttribute id="STKZN"/>
+      <viewAttribute id="SPERQ"/>
+      <viewAttribute id="GBORT"/>
+      <viewAttribute id="GBDAT"/>
+      <viewAttribute id="SEXKZ"/>
+      <viewAttribute id="KRAUS"/>
+      <viewAttribute id="REVDB"/>
+      <viewAttribute id="QSSYS"/>
+      <viewAttribute id="KTOCK"/>
+      <viewAttribute id="PFORT"/>
+      <viewAttribute id="WERKS"/>
+      <viewAttribute id="LTSNA"/>
+      <viewAttribute id="WERKR"/>
+      <viewAttribute id="PLKAL"/>
+      <viewAttribute id="DUEFL"/>
+      <viewAttribute id="TXJCD"/>
+      <viewAttribute id="SPERZ"/>
+      <viewAttribute id="SCACD"/>
+      <viewAttribute id="SFRGR"/>
+      <viewAttribute id="LZONE"/>
+      <viewAttribute id="XLFZA"/>
+      <viewAttribute id="DLGRP"/>
+      <viewAttribute id="FITYP"/>
+      <viewAttribute id="STCDT"/>
+      <viewAttribute id="REGSS"/>
+      <viewAttribute id="ACTSS"/>
+      <viewAttribute id="STCD3"/>
+      <viewAttribute id="STCD4"/>
+      <viewAttribute id="STCD5"/>
+      <viewAttribute id="IPISP"/>
+      <viewAttribute id="TAXBS"/>
+      <viewAttribute id="PROFS"/>
+      <viewAttribute id="STGDL"/>
+      <viewAttribute id="EMNFR"/>
+      <viewAttribute id="LFURL"/>
+      <viewAttribute id="J_1KFREPRE"/>
+      <viewAttribute id="J_1KFTBUS"/>
+      <viewAttribute id="J_1KFTIND"/>
+      <viewAttribute id="CONFS"/>
+      <viewAttribute id="UPDAT"/>
+      <viewAttribute id="UPTIM"/>
+      <viewAttribute id="NODEL"/>
+      <viewAttribute id="QSSYSDAT"/>
+      <viewAttribute id="PODKZB"/>
+      <viewAttribute id="FISKU"/>
+      <viewAttribute id="STENR"/>
+      <viewAttribute id="CARRIER_CONF"/>
+      <viewAttribute id="MIN_COMP"/>
+      <viewAttribute id="TERM_LI"/>
+      <viewAttribute id="CRC_NUM"/>
+      <viewAttribute id="CVP_XBLCK"/>
+      <viewAttribute id="RG"/>
+      <viewAttribute id="EXP"/>
+      <viewAttribute id="UF"/>
+      <viewAttribute id="RGDATE"/>
+      <viewAttribute id="RIC"/>
+      <viewAttribute id="RNE"/>
+      <viewAttribute id="RNEDATE"/>
+      <viewAttribute id="CNAE"/>
+      <viewAttribute id="LEGALNAT"/>
+      <viewAttribute id="CRTN"/>
+      <viewAttribute id="ICMSTAXPAY"/>
+      <viewAttribute id="INDTYP"/>
+      <viewAttribute id="TDT"/>
+      <viewAttribute id="COMSIZE"/>
+      <viewAttribute id="DECREGPC"/>
+      <viewAttribute id="DUNSP4"/>
+      <viewAttribute id="J_SC_CAPITAL"/>
+      <viewAttribute id="J_SC_CURRENCY"/>
+      <viewAttribute id="ALC"/>
+      <viewAttribute id="PMT_OFFICE"/>
+      <viewAttribute id="PPA_RELEVANT"/>
+      <viewAttribute id="PSOFG"/>
+      <viewAttribute id="PSOIS"/>
+      <viewAttribute id="PSON1"/>
+      <viewAttribute id="PSON2"/>
+      <viewAttribute id="PSON3"/>
+      <viewAttribute id="PSOVN"/>
+      <viewAttribute id="PSOTL"/>
+      <viewAttribute id="PSOHS"/>
+      <viewAttribute id="PSOST"/>
+      <viewAttribute id="BORGR_DATUN"/>
+      <viewAttribute id="BORGR_YEAUN"/>
+      <viewAttribute id="TRANSPORT_CHAIN"/>
+      <viewAttribute id="STAGING_TIME"/>
+      <viewAttribute id="SCHEDULING_TYPE"/>
+      <viewAttribute id="SUBMI_RELEVANT"/>
+    </viewAttributes>
+    <calculatedViewAttributes>
+      <calculatedViewAttribute id="COUNT" datatype="BIGINT" expressionLanguage="SQL">
+        <formula>1</formula>
+      </calculatedViewAttribute>
+    </calculatedViewAttributes>
+    <input node="DM-Cleasing::LFA1_QAS"/>
+  </calculationView>
+</calculationViews>
+
+<logicalModel id="Projection_1">
+  <attributes>
+    <attribute id="MANDT" order="1" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Mandante"/>
+      <keyMapping columnObjectName="Projection_1" columnName="MANDT"/>
+    </attribute>
+    <attribute id="LIFNR" order="2" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Número de cuenta del proveedor o acreedor"/>
+      <keyMapping columnObjectName="Projection_1" columnName="LIFNR"/>
+    </attribute>
+    <attribute id="LAND1" order="3" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Clave de país"/>
+      <keyMapping columnObjectName="Projection_1" columnName="LAND1"/>
+    </attribute>
+    <attribute id="NAME1" order="4" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Nombre 1"/>
+      <keyMapping columnObjectName="Projection_1" columnName="NAME1"/>
+    </attribute>
+    <attribute id="NAME2" order="5" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Nombre 2"/>
+      <keyMapping columnObjectName="Projection_1" columnName="NAME2"/>
+    </attribute>
+    <attribute id="NAME3" order="6" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Nombre 3"/>
+      <keyMapping columnObjectName="Projection_1" columnName="NAME3"/>
+    </attribute>
+    <attribute id="NAME4" order="7" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Nombre 4"/>
+      <keyMapping columnObjectName="Projection_1" columnName="NAME4"/>
+    </attribute>
+    <attribute id="ORT01" order="8" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Población"/>
+      <keyMapping columnObjectName="Projection_1" columnName="ORT01"/>
+    </attribute>
+    <attribute id="ORT02" order="9" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Distrito"/>
+      <keyMapping columnObjectName="Projection_1" columnName="ORT02"/>
+    </attribute>
+    <attribute id="PFACH" order="10" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Apartado"/>
+      <keyMapping columnObjectName="Projection_1" columnName="PFACH"/>
+    </attribute>
+    <attribute id="PSTL2" order="11" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Código postal del apartado"/>
+      <keyMapping columnObjectName="Projection_1" columnName="PSTL2"/>
+    </attribute>
+    <attribute id="PSTLZ" order="12" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Código postal"/>
+      <keyMapping columnObjectName="Projection_1" columnName="PSTLZ"/>
+    </attribute>
+    <attribute id="REGIO" order="13" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Región (Estado federal, &quot;land&quot;, provincia, región)"/>
+      <keyMapping columnObjectName="Projection_1" columnName="REGIO"/>
+    </attribute>
+    <attribute id="SORTL" order="14" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Campo de clasificación"/>
+      <keyMapping columnObjectName="Projection_1" columnName="SORTL"/>
+    </attribute>
+    <attribute id="STRAS" order="15" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Calle y nº"/>
+      <keyMapping columnObjectName="Projection_1" columnName="STRAS"/>
+    </attribute>
+    <attribute id="ADRNR" order="16" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Dirección"/>
+      <keyMapping columnObjectName="Projection_1" columnName="ADRNR"/>
+    </attribute>
+    <attribute id="MCOD1" order="17" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Criterio de búsqueda para utilizar matchcode"/>
+      <keyMapping columnObjectName="Projection_1" columnName="MCOD1"/>
+    </attribute>
+    <attribute id="MCOD2" order="18" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Criterio de búsqueda para utilizar matchcode"/>
+      <keyMapping columnObjectName="Projection_1" columnName="MCOD2"/>
+    </attribute>
+    <attribute id="MCOD3" order="19" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Criterio de búsqueda para utilizar matchcode"/>
+      <keyMapping columnObjectName="Projection_1" columnName="MCOD3"/>
+    </attribute>
+    <attribute id="ANRED" order="20" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Tratamiento"/>
+      <keyMapping columnObjectName="Projection_1" columnName="ANRED"/>
+    </attribute>
+    <attribute id="BAHNS" order="21" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Estación de tren"/>
+      <keyMapping columnObjectName="Projection_1" columnName="BAHNS"/>
+    </attribute>
+    <attribute id="BBBNR" order="22" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="International Location Number (parte 1)"/>
+      <keyMapping columnObjectName="Projection_1" columnName="BBBNR"/>
+    </attribute>
+    <attribute id="BBSNR" order="23" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Número de ubicación internacional (parte 2)"/>
+      <keyMapping columnObjectName="Projection_1" columnName="BBSNR"/>
+    </attribute>
+    <attribute id="BEGRU" order="24" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Grupo autorizaciones"/>
+      <keyMapping columnObjectName="Projection_1" columnName="BEGRU"/>
+    </attribute>
+    <attribute id="BRSCH" order="25" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Clave de ramo industrial"/>
+      <keyMapping columnObjectName="Projection_1" columnName="BRSCH"/>
+    </attribute>
+    <attribute id="BUBKZ" order="26" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Dígito de control para el Nº de empresa internacional"/>
+      <keyMapping columnObjectName="Projection_1" columnName="BUBKZ"/>
+    </attribute>
+    <attribute id="DATLT" order="27" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Nº línea transmisión de datos"/>
+      <keyMapping columnObjectName="Projection_1" columnName="DATLT"/>
+    </attribute>
+    <attribute id="DTAMS" order="28" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Clave de notificación para ISD"/>
+      <keyMapping columnObjectName="Projection_1" columnName="DTAMS"/>
+    </attribute>
+    <attribute id="DTAWS" order="29" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Clave de instrucción para ISD"/>
+      <keyMapping columnObjectName="Projection_1" columnName="DTAWS"/>
+    </attribute>
+    <attribute id="ERDAT" order="30" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Fecha de creación del registro"/>
+      <keyMapping columnObjectName="Projection_1" columnName="ERDAT"/>
+    </attribute>
+    <attribute id="ERNAM" order="31" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Nombre del responsable que ha añadido el objeto"/>
+      <keyMapping columnObjectName="Projection_1" columnName="ERNAM"/>
+    </attribute>
+    <attribute id="ESRNR" order="32" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Nº de usuario ESR"/>
+      <keyMapping columnObjectName="Projection_1" columnName="ESRNR"/>
+    </attribute>
+    <attribute id="KONZS" order="33" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Clave de grupo"/>
+      <keyMapping columnObjectName="Projection_1" columnName="KONZS"/>
+    </attribute>
+    <attribute id="KTOKK" order="34" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Grupo de cuentas acreedor"/>
+      <keyMapping columnObjectName="Projection_1" columnName="KTOKK"/>
+    </attribute>
+    <attribute id="KUNNR" order="35" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Nº de cliente 1"/>
+      <keyMapping columnObjectName="Projection_1" columnName="KUNNR"/>
+    </attribute>
+    <attribute id="LNRZA" order="36" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Número de cuenta del receptor alternativo del pago"/>
+      <keyMapping columnObjectName="Projection_1" columnName="LNRZA"/>
+    </attribute>
+    <attribute id="LOEVM" order="37" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Petición borrado central p.registro maestro"/>
+      <keyMapping columnObjectName="Projection_1" columnName="LOEVM"/>
+    </attribute>
+    <attribute id="SPERR" order="38" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Bloqueo contabilización central"/>
+      <keyMapping columnObjectName="Projection_1" columnName="SPERR"/>
+    </attribute>
+    <attribute id="SPERM" order="39" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Bloqueo de compras asignado centralizadamente"/>
+      <keyMapping columnObjectName="Projection_1" columnName="SPERM"/>
+    </attribute>
+    <attribute id="SPRAS" order="40" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Clave de idioma"/>
+      <keyMapping columnObjectName="Projection_1" columnName="SPRAS"/>
+    </attribute>
+    <attribute id="STCD1" order="41" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Número de identificación fiscal 1"/>
+      <keyMapping columnObjectName="Projection_1" columnName="STCD1"/>
+    </attribute>
+    <attribute id="STCD2" order="42" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Número de identificación fiscal suplementario"/>
+      <keyMapping columnObjectName="Projection_1" columnName="STCD2"/>
+    </attribute>
+    <attribute id="STKZA" order="43" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Indicador: ¿Empresa colaboradora sujeta a recargo equival.?"/>
+      <keyMapping columnObjectName="Projection_1" columnName="STKZA"/>
+    </attribute>
+    <attribute id="STKZU" order="44" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Sujeto a IVA"/>
+      <keyMapping columnObjectName="Projection_1" columnName="STKZU"/>
+    </attribute>
+    <attribute id="TELBX" order="45" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Número de telebox"/>
+      <keyMapping columnObjectName="Projection_1" columnName="TELBX"/>
+    </attribute>
+    <attribute id="TELF1" order="46" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="1º número de teléfono"/>
+      <keyMapping columnObjectName="Projection_1" columnName="TELF1"/>
+    </attribute>
+    <attribute id="TELF2" order="47" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Nº de teléfono 2"/>
+      <keyMapping columnObjectName="Projection_1" columnName="TELF2"/>
+    </attribute>
+    <attribute id="TELFX" order="48" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Nº telefax"/>
+      <keyMapping columnObjectName="Projection_1" columnName="TELFX"/>
+    </attribute>
+    <attribute id="TELTX" order="49" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Número de teletex"/>
+      <keyMapping columnObjectName="Projection_1" columnName="TELTX"/>
+    </attribute>
+    <attribute id="TELX1" order="50" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Número de télex"/>
+      <keyMapping columnObjectName="Projection_1" columnName="TELX1"/>
+    </attribute>
+    <attribute id="XCPDK" order="51" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Indicador: ¿Es cuenta pro diversos (CPD)?"/>
+      <keyMapping columnObjectName="Projection_1" columnName="XCPDK"/>
+    </attribute>
+    <attribute id="XZEMP" order="52" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Indicador: ¿ Receptor alternativo del pago en documento ?"/>
+      <keyMapping columnObjectName="Projection_1" columnName="XZEMP"/>
+    </attribute>
+    <attribute id="VBUND" order="53" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Número de sociedad GL asociada"/>
+      <keyMapping columnObjectName="Projection_1" columnName="VBUND"/>
+    </attribute>
+    <attribute id="FISKN" order="54" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Número de cuenta del registro maestro con domicilio fiscal"/>
+      <keyMapping columnObjectName="Projection_1" columnName="FISKN"/>
+    </attribute>
+    <attribute id="STCEG" order="55" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Número de identificación fiscal comunitario"/>
+      <keyMapping columnObjectName="Projection_1" columnName="STCEG"/>
+    </attribute>
+    <attribute id="STKZN" order="56" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Persona física"/>
+      <keyMapping columnObjectName="Projection_1" columnName="STKZN"/>
+    </attribute>
+    <attribute id="SPERQ" order="57" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Función bloqueada"/>
+      <keyMapping columnObjectName="Projection_1" columnName="SPERQ"/>
+    </attribute>
+    <attribute id="GBORT" order="58" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Lugar de nacimiento de la persona sujeta a retención"/>
+      <keyMapping columnObjectName="Projection_1" columnName="GBORT"/>
+    </attribute>
+    <attribute id="GBDAT" order="59" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Fecha de nacimiento de la persona sujeta a retención"/>
+      <keyMapping columnObjectName="Projection_1" columnName="GBDAT"/>
+    </attribute>
+    <attribute id="SEXKZ" order="60" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Clave para el sexo de la persona sujeta a retención"/>
+      <keyMapping columnObjectName="Projection_1" columnName="SEXKZ"/>
+    </attribute>
+    <attribute id="KRAUS" order="61" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Número de información de crédito"/>
+      <keyMapping columnObjectName="Projection_1" columnName="KRAUS"/>
+    </attribute>
+    <attribute id="REVDB" order="62" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Última verificación (externa)"/>
+      <keyMapping columnObjectName="Projection_1" columnName="REVDB"/>
+    </attribute>
+    <attribute id="QSSYS" order="63" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Sist.gestión calidad del proveedor"/>
+      <keyMapping columnObjectName="Projection_1" columnName="QSSYS"/>
+    </attribute>
+    <attribute id="KTOCK" order="64" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Grupo de cuentas de referencia para cuenta CpD (de acreedor)"/>
+      <keyMapping columnObjectName="Projection_1" columnName="KTOCK"/>
+    </attribute>
+    <attribute id="PFORT" order="65" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Población del apartado"/>
+      <keyMapping columnObjectName="Projection_1" columnName="PFORT"/>
+    </attribute>
+    <attribute id="WERKS" order="66" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Centro (propio o externo)"/>
+      <keyMapping columnObjectName="Projection_1" columnName="WERKS"/>
+    </attribute>
+    <attribute id="LTSNA" order="67" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Indicador de relevancia para surtido parcial de proveedor"/>
+      <keyMapping columnObjectName="Projection_1" columnName="LTSNA"/>
+    </attribute>
+    <attribute id="WERKR" order="68" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Indicador: Nivel de centro relevante"/>
+      <keyMapping columnObjectName="Projection_1" columnName="WERKR"/>
+    </attribute>
+    <attribute id="PLKAL" order="69" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Clave de identidad para calendario de fábrica"/>
+      <keyMapping columnObjectName="Projection_1" columnName="PLKAL"/>
+    </attribute>
+    <attribute id="DUEFL" order="70" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Status transferencia datos a release siguiente"/>
+      <keyMapping columnObjectName="Projection_1" columnName="DUEFL"/>
+    </attribute>
+    <attribute id="TXJCD" order="71" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Domicilio fiscal"/>
+      <keyMapping columnObjectName="Projection_1" columnName="TXJCD"/>
+    </attribute>
+    <attribute id="SPERZ" order="72" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Bloqueo de pago"/>
+      <keyMapping columnObjectName="Projection_1" columnName="SPERZ"/>
+    </attribute>
+    <attribute id="SCACD" order="73" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Standard Carrier Access Code"/>
+      <keyMapping columnObjectName="Projection_1" columnName="SCACD"/>
+    </attribute>
+    <attribute id="SFRGR" order="74" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Grupo de porte del transportista"/>
+      <keyMapping columnObjectName="Projection_1" columnName="SFRGR"/>
+    </attribute>
+    <attribute id="LZONE" order="75" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Zona de transporte donde se efectúan las entregas"/>
+      <keyMapping columnObjectName="Projection_1" columnName="LZONE"/>
+    </attribute>
+    <attribute id="XLFZA" order="76" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Indicador: Receptor alternativo pago mediante número cuenta"/>
+      <keyMapping columnObjectName="Projection_1" columnName="XLFZA"/>
+    </attribute>
+    <attribute id="DLGRP" order="77" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Grupo esquema agente de servicios"/>
+      <keyMapping columnObjectName="Projection_1" columnName="DLGRP"/>
+    </attribute>
+    <attribute id="FITYP" order="78" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Clase de impuesto"/>
+      <keyMapping columnObjectName="Projection_1" columnName="FITYP"/>
+    </attribute>
+    <attribute id="STCDT" order="79" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Tipo de número de identificación fiscal"/>
+      <keyMapping columnObjectName="Projection_1" columnName="STCDT"/>
+    </attribute>
+    <attribute id="REGSS" order="80" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Registrado para la Seguridad Social"/>
+      <keyMapping columnObjectName="Projection_1" columnName="REGSS"/>
+    </attribute>
+    <attribute id="ACTSS" order="81" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Indicador de actividad para la Seguridad Social"/>
+      <keyMapping columnObjectName="Projection_1" columnName="ACTSS"/>
+    </attribute>
+    <attribute id="STCD3" order="82" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Número identificación fiscal 3"/>
+      <keyMapping columnObjectName="Projection_1" columnName="STCD3"/>
+    </attribute>
+    <attribute id="STCD4" order="83" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Número identificación fiscal 4"/>
+      <keyMapping columnObjectName="Projection_1" columnName="STCD4"/>
+    </attribute>
+    <attribute id="STCD5" order="84" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="STCD5"/>
+      <keyMapping columnObjectName="Projection_1" columnName="STCD5"/>
+    </attribute>
+    <attribute id="IPISP" order="85" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Indicador: Valor fiscal repartido"/>
+      <keyMapping columnObjectName="Projection_1" columnName="IPISP"/>
+    </attribute>
+    <attribute id="TAXBS" order="86" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Base imponible porcentual"/>
+      <keyMapping columnObjectName="Projection_1" columnName="TAXBS"/>
+    </attribute>
+    <attribute id="PROFS" order="87" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Profesión"/>
+      <keyMapping columnObjectName="Projection_1" columnName="PROFS"/>
+    </attribute>
+    <attribute id="STGDL" order="88" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Transporte: Grupo estadísticas agente serv.transporte"/>
+      <keyMapping columnObjectName="Projection_1" columnName="STGDL"/>
+    </attribute>
+    <attribute id="EMNFR" order="89" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Núm.externo denominación del fabricante"/>
+      <keyMapping columnObjectName="Projection_1" columnName="EMNFR"/>
+    </attribute>
+    <attribute id="LFURL" order="90" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Uniform resource locator"/>
+      <keyMapping columnObjectName="Projection_1" columnName="LFURL"/>
+    </attribute>
+    <attribute id="J_1KFREPRE" order="91" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Nombre del representante"/>
+      <keyMapping columnObjectName="Projection_1" columnName="J_1KFREPRE"/>
+    </attribute>
+    <attribute id="J_1KFTBUS" order="92" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Tipo de operación"/>
+      <keyMapping columnObjectName="Projection_1" columnName="J_1KFTBUS"/>
+    </attribute>
+    <attribute id="J_1KFTIND" order="93" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Tipo de industria"/>
+      <keyMapping columnObjectName="Projection_1" columnName="J_1KFTIND"/>
+    </attribute>
+    <attribute id="CONFS" order="94" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Status de la confirmación de modificación (central)"/>
+      <keyMapping columnObjectName="Projection_1" columnName="CONFS"/>
+    </attribute>
+    <attribute id="UPDAT" order="95" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Fecha en la que se han confirmado las modificaciones"/>
+      <keyMapping columnObjectName="Projection_1" columnName="UPDAT"/>
+    </attribute>
+    <attribute id="UPTIM" order="96" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Hora de la última confirmación de modificación"/>
+      <keyMapping columnObjectName="Projection_1" columnName="UPTIM"/>
+    </attribute>
+    <attribute id="NODEL" order="97" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Bloqueo de borrado central para el registro maestro"/>
+      <keyMapping columnObjectName="Projection_1" columnName="NODEL"/>
+    </attribute>
+    <attribute id="QSSYSDAT" order="98" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Fecha validez de la certificación"/>
+      <keyMapping columnObjectName="Projection_1" columnName="QSSYSDAT"/>
+    </attribute>
+    <attribute id="PODKZB" order="99" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Indicador proveedor relevante para acuse recibo entrega"/>
+      <keyMapping columnObjectName="Projection_1" columnName="PODKZB"/>
+    </attribute>
+    <attribute id="FISKU" order="100" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Nº cuenta de datos maestros de deleg.Hacienda competente"/>
+      <keyMapping columnObjectName="Projection_1" columnName="FISKU"/>
+    </attribute>
+    <attribute id="STENR" order="101" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Número identificación fiscal en Hacienda competente"/>
+      <keyMapping columnObjectName="Projection_1" columnName="STENR"/>
+    </attribute>
+    <attribute id="CARRIER_CONF" order="102" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Confirmación de transportista prevista"/>
+      <keyMapping columnObjectName="Projection_1" columnName="CARRIER_CONF"/>
+    </attribute>
+    <attribute id="MIN_COMP" order="103" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="MIN_COMP"/>
+      <keyMapping columnObjectName="Projection_1" columnName="MIN_COMP"/>
+    </attribute>
+    <attribute id="TERM_LI" order="104" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="TERM_LI"/>
+      <keyMapping columnObjectName="Projection_1" columnName="TERM_LI"/>
+    </attribute>
+    <attribute id="CRC_NUM" order="105" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="CRC_NUM"/>
+      <keyMapping columnObjectName="Projection_1" columnName="CRC_NUM"/>
+    </attribute>
+    <attribute id="CVP_XBLCK" order="106" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Indicador para objetivo empresarial cumplido"/>
+      <keyMapping columnObjectName="Projection_1" columnName="CVP_XBLCK"/>
+    </attribute>
+    <attribute id="RG" order="107" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="RG"/>
+      <keyMapping columnObjectName="Projection_1" columnName="RG"/>
+    </attribute>
+    <attribute id="EXP" order="108" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="EXP"/>
+      <keyMapping columnObjectName="Projection_1" columnName="EXP"/>
+    </attribute>
+    <attribute id="UF" order="109" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="UF"/>
+      <keyMapping columnObjectName="Projection_1" columnName="UF"/>
+    </attribute>
+    <attribute id="RGDATE" order="110" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="RGDATE"/>
+      <keyMapping columnObjectName="Projection_1" columnName="RGDATE"/>
+    </attribute>
+    <attribute id="RIC" order="111" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="RIC"/>
+      <keyMapping columnObjectName="Projection_1" columnName="RIC"/>
+    </attribute>
+    <attribute id="RNE" order="112" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="RNE"/>
+      <keyMapping columnObjectName="Projection_1" columnName="RNE"/>
+    </attribute>
+    <attribute id="RNEDATE" order="113" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="RNEDATE"/>
+      <keyMapping columnObjectName="Projection_1" columnName="RNEDATE"/>
+    </attribute>
+    <attribute id="CNAE" order="114" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="CNAE"/>
+      <keyMapping columnObjectName="Projection_1" columnName="CNAE"/>
+    </attribute>
+    <attribute id="LEGALNAT" order="115" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="LEGALNAT"/>
+      <keyMapping columnObjectName="Projection_1" columnName="LEGALNAT"/>
+    </attribute>
+    <attribute id="CRTN" order="116" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="CRTN"/>
+      <keyMapping columnObjectName="Projection_1" columnName="CRTN"/>
+    </attribute>
+    <attribute id="ICMSTAXPAY" order="117" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="ICMSTAXPAY"/>
+      <keyMapping columnObjectName="Projection_1" columnName="ICMSTAXPAY"/>
+    </attribute>
+    <attribute id="INDTYP" order="118" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="INDTYP"/>
+      <keyMapping columnObjectName="Projection_1" columnName="INDTYP"/>
+    </attribute>
+    <attribute id="TDT" order="119" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="TDT"/>
+      <keyMapping columnObjectName="Projection_1" columnName="TDT"/>
+    </attribute>
+    <attribute id="COMSIZE" order="120" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="COMSIZE"/>
+      <keyMapping columnObjectName="Projection_1" columnName="COMSIZE"/>
+    </attribute>
+    <attribute id="DECREGPC" order="121" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="DECREGPC"/>
+      <keyMapping columnObjectName="Projection_1" columnName="DECREGPC"/>
+    </attribute>
+    <attribute id="DUNSP4" order="122" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Número DUNS+4 (4 últimas posiciones)"/>
+      <keyMapping columnObjectName="Projection_1" columnName="DUNSP4"/>
+    </attribute>
+    <attribute id="J_SC_CURRENCY" order="124" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="J_SC_CURRENCY"/>
+      <keyMapping columnObjectName="Projection_1" columnName="J_SC_CURRENCY"/>
+    </attribute>
+    <attribute id="ALC" order="125" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Agency Location Code"/>
+      <keyMapping columnObjectName="Projection_1" columnName="ALC"/>
+    </attribute>
+    <attribute id="PMT_OFFICE" order="126" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Payment Office"/>
+      <keyMapping columnObjectName="Projection_1" columnName="PMT_OFFICE"/>
+    </attribute>
+    <attribute id="PPA_RELEVANT" order="127" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="PPA_RELEVANT"/>
+      <keyMapping columnObjectName="Projection_1" columnName="PPA_RELEVANT"/>
+    </attribute>
+    <attribute id="PSOFG" order="128" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Equipo responsable"/>
+      <keyMapping columnObjectName="Projection_1" columnName="PSOFG"/>
+    </attribute>
+    <attribute id="PSOIS" order="129" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Procedimiento previo cuenta de terceros"/>
+      <keyMapping columnObjectName="Projection_1" columnName="PSOIS"/>
+    </attribute>
+    <attribute id="PSON1" order="130" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Nombre 1"/>
+      <keyMapping columnObjectName="Projection_1" columnName="PSON1"/>
+    </attribute>
+    <attribute id="PSON2" order="131" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Nombre 2"/>
+      <keyMapping columnObjectName="Projection_1" columnName="PSON2"/>
+    </attribute>
+    <attribute id="PSON3" order="132" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Nombre 3"/>
+      <keyMapping columnObjectName="Projection_1" columnName="PSON3"/>
+    </attribute>
+    <attribute id="PSOVN" order="133" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Nombre"/>
+      <keyMapping columnObjectName="Projection_1" columnName="PSOVN"/>
+    </attribute>
+    <attribute id="PSOTL" order="134" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Título"/>
+      <keyMapping columnObjectName="Projection_1" columnName="PSOTL"/>
+    </attribute>
+    <attribute id="PSOHS" order="135" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Nº: Ya no se utiliza a partir del release 4.6B"/>
+      <keyMapping columnObjectName="Projection_1" columnName="PSOHS"/>
+    </attribute>
+    <attribute id="PSOST" order="136" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Calle: Ya no se utiliza a partir del release 4.6B"/>
+      <keyMapping columnObjectName="Projection_1" columnName="PSOST"/>
+    </attribute>
+    <attribute id="BORGR_DATUN" order="137" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Fecha límite para identificación externa doc."/>
+      <keyMapping columnObjectName="Projection_1" columnName="BORGR_DATUN"/>
+    </attribute>
+    <attribute id="BORGR_YEAUN" order="138" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Repetición anual de la fecha límite"/>
+      <keyMapping columnObjectName="Projection_1" columnName="BORGR_YEAUN"/>
+    </attribute>
+    <attribute id="TRANSPORT_CHAIN" order="139" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Cadena de transporte"/>
+      <keyMapping columnObjectName="Projection_1" columnName="TRANSPORT_CHAIN"/>
+    </attribute>
+    <attribute id="SCHEDULING_TYPE" order="141" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Proceso de programación"/>
+      <keyMapping columnObjectName="Projection_1" columnName="SCHEDULING_TYPE"/>
+    </attribute>
+    <attribute id="SUBMI_RELEVANT" order="142" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Cross-docking: Relevante de licitación"/>
+      <keyMapping columnObjectName="Projection_1" columnName="SUBMI_RELEVANT"/>
+    </attribute>
+  </attributes>
+  <calculatedAttributes/>
+  <baseMeasures>
+    <measure id="J_SC_CAPITAL" order="123" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="J_SC_CAPITAL"/>
+      <measureMapping columnObjectName="Projection_1" columnName="J_SC_CAPITAL"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+    <measure id="STAGING_TIME" order="140" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="Hora de puesta a disposición en días"/>
+      <measureMapping columnObjectName="Projection_1" columnName="STAGING_TIME"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+    <measure id="COUNT" order="143" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="COUNT"/>
+      <measureMapping columnObjectName="Projection_1" columnName="COUNT"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+  </baseMeasures>
+  <calculatedMeasures/>
+  <restrictedMeasures/>
+  <localDimensions/>
+</logicalModel>
+<layout>
+  <shapes>
+    <shape expanded="true" modelObjectName="Output" modelObjectNameSpace="MeasureGroup">
+      <upperLeftCorner x="40" y="85"/>
+    </shape>
+    
+  
+    <shape expanded="true" modelObjectName="Projection_1" modelObjectNameSpace="CalculationView">
+      <upperLeftCorner x="100" y="213"/>
+      <rectangleSize height="30" width="160"/>
+    </shape>
+  </shapes>
+</layout>
+</Calculation:scenario>

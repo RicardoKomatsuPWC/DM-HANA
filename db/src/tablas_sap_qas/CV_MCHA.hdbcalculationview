@@ -1,0 +1,259 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Calculation:scenario xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:Calculation="http://www.sap.com/ndb/BiModelCalculation.ecore" id="DM-Cleasing.tablas_sap_qas::CV_MCHA" applyPrivilegeType="NONE" dataCategory="CUBE" schemaVersion="3.0" hierarchyGeneration="SQL" outputViewType="Aggregation" cacheInvalidationPeriod="NONE" enforceSqlExecution="true" application="BAS">
+<descriptions defaultDescription="CV_MCHA"/>
+<localVariables/>
+<variableMappings/>
+<dataSources>
+  <DataSource id="DM-Cleasing::MCHA_QAS">
+    <resourceUri>DM-Cleasing::MCHA_QAS</resourceUri>
+  </DataSource>
+</dataSources>
+<snapshotProcedures/>
+<calculationViews>
+  <calculationView xsi:type="Calculation:ProjectionView" id="Projection_1">
+    <viewAttributes>
+      <viewAttribute id="MANDT"/>
+      <viewAttribute id="MATNR"/>
+      <viewAttribute id="WERKS"/>
+      <viewAttribute id="CHARG"/>
+      <viewAttribute id="LVORM"/>
+      <viewAttribute id="ERSDA"/>
+      <viewAttribute id="ERNAM"/>
+      <viewAttribute id="AENAM"/>
+      <viewAttribute id="LAEDA"/>
+      <viewAttribute id="VERAB"/>
+      <viewAttribute id="VFDAT"/>
+      <viewAttribute id="ZUSCH"/>
+      <viewAttribute id="ZUSTD"/>
+      <viewAttribute id="ZAEDT"/>
+      <viewAttribute id="LIFNR"/>
+      <viewAttribute id="LICHA"/>
+      <viewAttribute id="VLCHA"/>
+      <viewAttribute id="VLWRK"/>
+      <viewAttribute id="VLMAT"/>
+      <viewAttribute id="XPCBT"/>
+      <viewAttribute id="BWTAR"/>
+      <viewAttribute id="CHAME"/>
+      <viewAttribute id="LWEDT"/>
+      <viewAttribute id="FVDT1"/>
+      <viewAttribute id="FVDT2"/>
+      <viewAttribute id="FVDT3"/>
+      <viewAttribute id="FVDT4"/>
+      <viewAttribute id="FVDT5"/>
+      <viewAttribute id="FVDT6"/>
+      <viewAttribute id="HERKL"/>
+      <viewAttribute id="HERKR"/>
+      <viewAttribute id="MTVER"/>
+      <viewAttribute id="QNDAT"/>
+      <viewAttribute id="HSDAT"/>
+      <viewAttribute id="CUOBJ_BM"/>
+      <viewAttribute id="DEACT_BM"/>
+      <viewAttribute id="BATCH_TYPE"/>
+      <viewAttribute id="SGT_SCAT"/>
+      <viewAttribute id="ERSDA_TMSTP"/>
+      <viewAttribute id="ERSDA_TZ_SYS"/>
+      <viewAttribute id="ERSDA_TZ_USR"/>
+    </viewAttributes>
+    <calculatedViewAttributes>
+      <calculatedViewAttribute id="COUNT" datatype="BIGINT" expressionLanguage="SQL">
+        <formula>1</formula>
+      </calculatedViewAttribute>
+    </calculatedViewAttributes>
+    <input node="DM-Cleasing::MCHA_QAS"/>
+  </calculationView>
+</calculationViews>
+
+<logicalModel id="Projection_1">
+  <attributes>
+    <attribute id="MANDT" order="1" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Mandante"/>
+      <keyMapping columnObjectName="Projection_1" columnName="MANDT"/>
+    </attribute>
+    <attribute id="MATNR" order="2" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Número de material"/>
+      <keyMapping columnObjectName="Projection_1" columnName="MATNR"/>
+    </attribute>
+    <attribute id="WERKS" order="3" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Centro"/>
+      <keyMapping columnObjectName="Projection_1" columnName="WERKS"/>
+    </attribute>
+    <attribute id="CHARG" order="4" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Número de lote"/>
+      <keyMapping columnObjectName="Projection_1" columnName="CHARG"/>
+    </attribute>
+    <attribute id="LVORM" order="5" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Petición de borrado para datos (todos) de lote de centro"/>
+      <keyMapping columnObjectName="Projection_1" columnName="LVORM"/>
+    </attribute>
+    <attribute id="ERSDA" order="6" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Fecha de creación"/>
+      <keyMapping columnObjectName="Projection_1" columnName="ERSDA"/>
+    </attribute>
+    <attribute id="ERNAM" order="7" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Nombre del responsable que ha añadido el objeto"/>
+      <keyMapping columnObjectName="Projection_1" columnName="ERNAM"/>
+    </attribute>
+    <attribute id="AENAM" order="8" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Nombre del responsable que ha modificado el objeto"/>
+      <keyMapping columnObjectName="Projection_1" columnName="AENAM"/>
+    </attribute>
+    <attribute id="LAEDA" order="9" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Fecha última modificación"/>
+      <keyMapping columnObjectName="Projection_1" columnName="LAEDA"/>
+    </attribute>
+    <attribute id="VERAB" order="10" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Fecha de disponibilidad"/>
+      <keyMapping columnObjectName="Projection_1" columnName="VERAB"/>
+    </attribute>
+    <attribute id="VFDAT" order="11" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Fecha de caducidad o fecha preferente de consumo"/>
+      <keyMapping columnObjectName="Projection_1" columnName="VFDAT"/>
+    </attribute>
+    <attribute id="ZUSCH" order="12" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Clave de estado de lote"/>
+      <keyMapping columnObjectName="Projection_1" columnName="ZUSCH"/>
+    </attribute>
+    <attribute id="ZUSTD" order="13" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Lote en stock no libre"/>
+      <keyMapping columnObjectName="Projection_1" columnName="ZUSTD"/>
+    </attribute>
+    <attribute id="ZAEDT" order="14" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Fecha de la última modificación de estado"/>
+      <keyMapping columnObjectName="Projection_1" columnName="ZAEDT"/>
+    </attribute>
+    <attribute id="LIFNR" order="15" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Número de cuenta del proveedor"/>
+      <keyMapping columnObjectName="Projection_1" columnName="LIFNR"/>
+    </attribute>
+    <attribute id="LICHA" order="16" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Número de lote de proveedor"/>
+      <keyMapping columnObjectName="Projection_1" columnName="LICHA"/>
+    </attribute>
+    <attribute id="VLCHA" order="17" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Número de lote original (desactivado)"/>
+      <keyMapping columnObjectName="Projection_1" columnName="VLCHA"/>
+    </attribute>
+    <attribute id="VLWRK" order="18" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Centro de origen (desactivado)"/>
+      <keyMapping columnObjectName="Projection_1" columnName="VLWRK"/>
+    </attribute>
+    <attribute id="VLMAT" order="19" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Núm. material orig. (desactivado)"/>
+      <keyMapping columnObjectName="Projection_1" columnName="VLMAT"/>
+    </attribute>
+    <attribute id="XPCBT" order="20" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Indicador de lote de pieza individual"/>
+      <keyMapping columnObjectName="Projection_1" columnName="XPCBT"/>
+    </attribute>
+    <attribute id="BWTAR" order="21" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Clase de valoración"/>
+      <keyMapping columnObjectName="Projection_1" columnName="BWTAR"/>
+    </attribute>
+    <attribute id="CHAME" order="22" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Unidad de medida de salida del lote (desactivado)"/>
+      <keyMapping columnObjectName="Projection_1" columnName="CHAME"/>
+    </attribute>
+    <attribute id="LWEDT" order="23" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Fecha de la última entrada de mercancía"/>
+      <keyMapping columnObjectName="Projection_1" columnName="LWEDT"/>
+    </attribute>
+    <attribute id="FVDT1" order="24" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Fecha de libre utilización"/>
+      <keyMapping columnObjectName="Projection_1" columnName="FVDT1"/>
+    </attribute>
+    <attribute id="FVDT2" order="25" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Fecha de libre utilización"/>
+      <keyMapping columnObjectName="Projection_1" columnName="FVDT2"/>
+    </attribute>
+    <attribute id="FVDT3" order="26" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Fecha de libre utilización"/>
+      <keyMapping columnObjectName="Projection_1" columnName="FVDT3"/>
+    </attribute>
+    <attribute id="FVDT4" order="27" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Fecha de libre utilización"/>
+      <keyMapping columnObjectName="Projection_1" columnName="FVDT4"/>
+    </attribute>
+    <attribute id="FVDT5" order="28" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Fecha de libre utilización"/>
+      <keyMapping columnObjectName="Projection_1" columnName="FVDT5"/>
+    </attribute>
+    <attribute id="FVDT6" order="29" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Fecha de libre utilización"/>
+      <keyMapping columnObjectName="Projection_1" columnName="FVDT6"/>
+    </attribute>
+    <attribute id="HERKL" order="30" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="País de origen del material (origen CCI)"/>
+      <keyMapping columnObjectName="Projection_1" columnName="HERKL"/>
+    </attribute>
+    <attribute id="HERKR" order="31" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Región de origen del material (origen Cámara de Comercio)"/>
+      <keyMapping columnObjectName="Projection_1" columnName="HERKR"/>
+    </attribute>
+    <attribute id="MTVER" order="32" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Grupo de materiales exportación p.comercio exterior"/>
+      <keyMapping columnObjectName="Projection_1" columnName="MTVER"/>
+    </attribute>
+    <attribute id="QNDAT" order="33" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Próxima fecha inspección"/>
+      <keyMapping columnObjectName="Projection_1" columnName="QNDAT"/>
+    </attribute>
+    <attribute id="HSDAT" order="34" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Fecha de producción/fabricación"/>
+      <keyMapping columnObjectName="Projection_1" columnName="HSDAT"/>
+    </attribute>
+    <attribute id="CUOBJ_BM" order="35" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Número interno objeto: Clasificación lotes"/>
+      <keyMapping columnObjectName="Projection_1" columnName="CUOBJ_BM"/>
+    </attribute>
+    <attribute id="DEACT_BM" order="36" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="El lote ya no está activo"/>
+      <keyMapping columnObjectName="Projection_1" columnName="DEACT_BM"/>
+    </attribute>
+    <attribute id="BATCH_TYPE" order="37" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="BATCH_TYPE"/>
+      <keyMapping columnObjectName="Projection_1" columnName="BATCH_TYPE"/>
+    </attribute>
+    <attribute id="SGT_SCAT" order="38" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Segmento de stock"/>
+      <keyMapping columnObjectName="Projection_1" columnName="SGT_SCAT"/>
+    </attribute>
+    <attribute id="ERSDA_TZ_SYS" order="40" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Huso horario"/>
+      <keyMapping columnObjectName="Projection_1" columnName="ERSDA_TZ_SYS"/>
+    </attribute>
+    <attribute id="ERSDA_TZ_USR" order="41" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Huso horario"/>
+      <keyMapping columnObjectName="Projection_1" columnName="ERSDA_TZ_USR"/>
+    </attribute>
+  </attributes>
+  <calculatedAttributes/>
+  <baseMeasures>
+    <measure id="ERSDA_TMSTP" order="39" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="Cronomarcador UTC en forma breve (AAAAMMDDhhmmss)"/>
+      <measureMapping columnObjectName="Projection_1" columnName="ERSDA_TMSTP"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+    <measure id="COUNT" order="42" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="COUNT"/>
+      <measureMapping columnObjectName="Projection_1" columnName="COUNT"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+  </baseMeasures>
+  <calculatedMeasures/>
+  <restrictedMeasures/>
+  <localDimensions/>
+</logicalModel>
+<layout>
+  <shapes>
+    <shape expanded="true" modelObjectName="Output" modelObjectNameSpace="MeasureGroup">
+      <upperLeftCorner x="40" y="85"/>
+    </shape>
+    
+  
+    <shape expanded="true" modelObjectName="Projection_1" modelObjectNameSpace="CalculationView">
+      <upperLeftCorner x="83" y="196"/>
+      <rectangleSize height="30" width="193"/>
+    </shape>
+  </shapes>
+</layout>
+</Calculation:scenario>

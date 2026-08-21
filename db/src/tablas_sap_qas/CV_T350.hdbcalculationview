@@ -1,0 +1,233 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Calculation:scenario xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:Calculation="http://www.sap.com/ndb/BiModelCalculation.ecore" id="DM-Cleasing.tablas_sap_qas::CV_T350" applyPrivilegeType="NONE" dataCategory="CUBE" schemaVersion="3.0" hierarchyGeneration="SQL" outputViewType="Aggregation" cacheInvalidationPeriod="NONE" enforceSqlExecution="true" application="BAS">
+<descriptions defaultDescription="CV_T350"/>
+<localVariables/>
+<variableMappings/>
+<dataSources>
+  <DataSource id="DM-Cleasing::T350_QAS">
+    <resourceUri>DM-Cleasing::T350_QAS</resourceUri>
+  </DataSource>
+</dataSources>
+<snapshotProcedures/>
+<calculationViews>
+  <calculationView xsi:type="Calculation:ProjectionView" id="Projection_1">
+    <viewAttributes>
+      <viewAttribute id="MANDT"/>
+      <viewAttribute id="AUART"/>
+      <viewAttribute id="ILART"/>
+      <viewAttribute id="PROUE"/>
+      <viewAttribute id="PARGR"/>
+      <viewAttribute id="PLKNZ"/>
+      <viewAttribute id="SDAUART"/>
+      <viewAttribute id="SERVICE"/>
+      <viewAttribute id="INFO_WIND"/>
+      <viewAttribute id="PARVW"/>
+      <viewAttribute id="AVZP"/>
+      <viewAttribute id="ARTPR"/>
+      <viewAttribute id="PARVW_VERA"/>
+      <viewAttribute id="BELAST"/>
+      <viewAttribute id="ABRV"/>
+      <viewAttribute id="BEZZT_ORD"/>
+      <viewAttribute id="IMZS"/>
+      <viewAttribute id="INSCREEN"/>
+      <viewAttribute id="NOTDAT"/>
+      <viewAttribute id="QMART"/>
+      <viewAttribute id="RSORD"/>
+      <viewAttribute id="IVPRO"/>
+      <viewAttribute id="IMORD"/>
+      <viewAttribute id="TDOBJECT"/>
+      <viewAttribute id="TDNAME"/>
+      <viewAttribute id="TDID"/>
+      <viewAttribute id="FFPRF"/>
+      <viewAttribute id="CMCHECK_SM"/>
+      <viewAttribute id="CMGRA"/>
+      <viewAttribute id="PARVW_PAGE"/>
+      <viewAttribute id="DFREG_SUBO"/>
+      <viewAttribute id="PARVW_OPER"/>
+      <viewAttribute id="EXTERN_SCHEDULE"/>
+      <viewAttribute id="EXTENDED_OL"/>
+      <viewAttribute id="LNGTXT"/>
+      <viewAttribute id="RSUPG"/>
+    </viewAttributes>
+    <calculatedViewAttributes>
+      <calculatedViewAttribute id="COUNT" datatype="BIGINT" expressionLanguage="SQL">
+        <formula>1</formula>
+      </calculatedViewAttribute>
+    </calculatedViewAttributes>
+    <input node="DM-Cleasing::T350_QAS"/>
+  </calculationView>
+</calculationViews>
+
+<logicalModel id="Projection_1">
+  <attributes>
+    <attribute id="MANDT" order="1" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="MANDT"/>
+      <keyMapping columnObjectName="Projection_1" columnName="MANDT"/>
+    </attribute>
+    <attribute id="AUART" order="2" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="AUART"/>
+      <keyMapping columnObjectName="Projection_1" columnName="AUART"/>
+    </attribute>
+    <attribute id="ILART" order="3" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="ILART"/>
+      <keyMapping columnObjectName="Projection_1" columnName="ILART"/>
+    </attribute>
+    <attribute id="PROUE" order="4" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="PROUE"/>
+      <keyMapping columnObjectName="Projection_1" columnName="PROUE"/>
+    </attribute>
+    <attribute id="PARGR" order="5" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="PARGR"/>
+      <keyMapping columnObjectName="Projection_1" columnName="PARGR"/>
+    </attribute>
+    <attribute id="PLKNZ" order="6" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="PLKNZ"/>
+      <keyMapping columnObjectName="Projection_1" columnName="PLKNZ"/>
+    </attribute>
+    <attribute id="SDAUART" order="7" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="SDAUART"/>
+      <keyMapping columnObjectName="Projection_1" columnName="SDAUART"/>
+    </attribute>
+    <attribute id="SERVICE" order="8" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="SERVICE"/>
+      <keyMapping columnObjectName="Projection_1" columnName="SERVICE"/>
+    </attribute>
+    <attribute id="INFO_WIND" order="9" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="INFO_WIND"/>
+      <keyMapping columnObjectName="Projection_1" columnName="INFO_WIND"/>
+    </attribute>
+    <attribute id="PARVW" order="10" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="PARVW"/>
+      <keyMapping columnObjectName="Projection_1" columnName="PARVW"/>
+    </attribute>
+    <attribute id="AVZP" order="11" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="AVZP"/>
+      <keyMapping columnObjectName="Projection_1" columnName="AVZP"/>
+    </attribute>
+    <attribute id="ARTPR" order="12" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="ARTPR"/>
+      <keyMapping columnObjectName="Projection_1" columnName="ARTPR"/>
+    </attribute>
+    <attribute id="PARVW_VERA" order="13" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="PARVW_VERA"/>
+      <keyMapping columnObjectName="Projection_1" columnName="PARVW_VERA"/>
+    </attribute>
+    <attribute id="BELAST" order="14" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="BELAST"/>
+      <keyMapping columnObjectName="Projection_1" columnName="BELAST"/>
+    </attribute>
+    <attribute id="ABRV" order="15" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="ABRV"/>
+      <keyMapping columnObjectName="Projection_1" columnName="ABRV"/>
+    </attribute>
+    <attribute id="BEZZT_ORD" order="16" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="BEZZT_ORD"/>
+      <keyMapping columnObjectName="Projection_1" columnName="BEZZT_ORD"/>
+    </attribute>
+    <attribute id="IMZS" order="17" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="IMZS"/>
+      <keyMapping columnObjectName="Projection_1" columnName="IMZS"/>
+    </attribute>
+    <attribute id="INSCREEN" order="18" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="INSCREEN"/>
+      <keyMapping columnObjectName="Projection_1" columnName="INSCREEN"/>
+    </attribute>
+    <attribute id="NOTDAT" order="19" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="NOTDAT"/>
+      <keyMapping columnObjectName="Projection_1" columnName="NOTDAT"/>
+    </attribute>
+    <attribute id="QMART" order="20" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="QMART"/>
+      <keyMapping columnObjectName="Projection_1" columnName="QMART"/>
+    </attribute>
+    <attribute id="RSORD" order="21" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="RSORD"/>
+      <keyMapping columnObjectName="Projection_1" columnName="RSORD"/>
+    </attribute>
+    <attribute id="IVPRO" order="22" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="IVPRO"/>
+      <keyMapping columnObjectName="Projection_1" columnName="IVPRO"/>
+    </attribute>
+    <attribute id="IMORD" order="23" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="IMORD"/>
+      <keyMapping columnObjectName="Projection_1" columnName="IMORD"/>
+    </attribute>
+    <attribute id="TDOBJECT" order="24" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="TDOBJECT"/>
+      <keyMapping columnObjectName="Projection_1" columnName="TDOBJECT"/>
+    </attribute>
+    <attribute id="TDNAME" order="25" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="TDNAME"/>
+      <keyMapping columnObjectName="Projection_1" columnName="TDNAME"/>
+    </attribute>
+    <attribute id="TDID" order="26" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="TDID"/>
+      <keyMapping columnObjectName="Projection_1" columnName="TDID"/>
+    </attribute>
+    <attribute id="FFPRF" order="27" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="FFPRF"/>
+      <keyMapping columnObjectName="Projection_1" columnName="FFPRF"/>
+    </attribute>
+    <attribute id="CMCHECK_SM" order="28" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="CMCHECK_SM"/>
+      <keyMapping columnObjectName="Projection_1" columnName="CMCHECK_SM"/>
+    </attribute>
+    <attribute id="CMGRA" order="29" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="CMGRA"/>
+      <keyMapping columnObjectName="Projection_1" columnName="CMGRA"/>
+    </attribute>
+    <attribute id="PARVW_PAGE" order="30" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="PARVW_PAGE"/>
+      <keyMapping columnObjectName="Projection_1" columnName="PARVW_PAGE"/>
+    </attribute>
+    <attribute id="DFREG_SUBO" order="31" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="DFREG_SUBO"/>
+      <keyMapping columnObjectName="Projection_1" columnName="DFREG_SUBO"/>
+    </attribute>
+    <attribute id="PARVW_OPER" order="32" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="PARVW_OPER"/>
+      <keyMapping columnObjectName="Projection_1" columnName="PARVW_OPER"/>
+    </attribute>
+    <attribute id="EXTERN_SCHEDULE" order="33" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="EXTERN_SCHEDULE"/>
+      <keyMapping columnObjectName="Projection_1" columnName="EXTERN_SCHEDULE"/>
+    </attribute>
+    <attribute id="EXTENDED_OL" order="34" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="EXTENDED_OL"/>
+      <keyMapping columnObjectName="Projection_1" columnName="EXTENDED_OL"/>
+    </attribute>
+    <attribute id="LNGTXT" order="35" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="LNGTXT"/>
+      <keyMapping columnObjectName="Projection_1" columnName="LNGTXT"/>
+    </attribute>
+    <attribute id="RSUPG" order="36" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="RSUPG"/>
+      <keyMapping columnObjectName="Projection_1" columnName="RSUPG"/>
+    </attribute>
+  </attributes>
+  <calculatedAttributes/>
+  <baseMeasures>
+    <measure id="COUNT" order="37" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="COUNT"/>
+      <measureMapping columnObjectName="Projection_1" columnName="COUNT"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+  </baseMeasures>
+  <calculatedMeasures/>
+  <restrictedMeasures/>
+  <localDimensions/>
+</logicalModel>
+<layout>
+  <shapes>
+    <shape expanded="true" modelObjectName="Output" modelObjectNameSpace="MeasureGroup">
+      <upperLeftCorner x="40" y="85"/>
+    </shape>
+    
+  
+    <shape expanded="true" modelObjectName="Projection_1" modelObjectNameSpace="CalculationView">
+      <upperLeftCorner x="100" y="192"/>
+      <rectangleSize height="30" width="160"/>
+    </shape>
+  </shapes>
+</layout>
+</Calculation:scenario>

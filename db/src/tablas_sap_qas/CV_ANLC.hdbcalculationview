@@ -1,0 +1,495 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Calculation:scenario xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:Calculation="http://www.sap.com/ndb/BiModelCalculation.ecore" id="DM-Cleasing.tablas_sap_qas::CV_ANLC" applyPrivilegeType="NONE" dataCategory="CUBE" schemaVersion="3.0" hierarchyGeneration="SQL" outputViewType="Aggregation" cacheInvalidationPeriod="NONE" enforceSqlExecution="true" application="BAS">
+<descriptions defaultDescription="CV_ANLC"/>
+<localVariables/>
+<variableMappings/>
+<dataSources>
+  <DataSource id="DM-Cleasing::ANLC_QAS">
+    <resourceUri>DM-Cleasing::ANLC_QAS</resourceUri>
+  </DataSource>
+</dataSources>
+<snapshotProcedures/>
+<calculationViews>
+  <calculationView xsi:type="Calculation:ProjectionView" id="Projection_1">
+    <viewAttributes>
+      <viewAttribute id="MANDT"/>
+      <viewAttribute id="BUKRS"/>
+      <viewAttribute id="ANLN1"/>
+      <viewAttribute id="ANLN2"/>
+      <viewAttribute id="GJAHR"/>
+      <viewAttribute id="AFABE"/>
+      <viewAttribute id="ZUJHR"/>
+      <viewAttribute id="ZUCOD"/>
+      <viewAttribute id="AFBLPE"/>
+      <viewAttribute id="AFBANZ"/>
+      <viewAttribute id="XAFAR"/>
+      <viewAttribute id="NDABJ"/>
+      <viewAttribute id="NDABP"/>
+      <viewAttribute id="ANDSJ"/>
+      <viewAttribute id="ANDSP"/>
+      <viewAttribute id="RSTCK"/>
+      <viewAttribute id="KANSW"/>
+      <viewAttribute id="KAUFW"/>
+      <viewAttribute id="KINVZ"/>
+      <viewAttribute id="KNAFA"/>
+      <viewAttribute id="KSAFA"/>
+      <viewAttribute id="KAAFA"/>
+      <viewAttribute id="KMAFA"/>
+      <viewAttribute id="KZINW"/>
+      <viewAttribute id="KAUFN"/>
+      <viewAttribute id="KANZA"/>
+      <viewAttribute id="KVOST"/>
+      <viewAttribute id="AUFWP"/>
+      <viewAttribute id="NAFAP"/>
+      <viewAttribute id="SAFAP"/>
+      <viewAttribute id="AAFAP"/>
+      <viewAttribute id="MAFAP"/>
+      <viewAttribute id="ZINSP"/>
+      <viewAttribute id="AUFNP"/>
+      <viewAttribute id="AUFWB"/>
+      <viewAttribute id="NAFAG"/>
+      <viewAttribute id="SAFAG"/>
+      <viewAttribute id="AAFAG"/>
+      <viewAttribute id="MAFAG"/>
+      <viewAttribute id="ZINSG"/>
+      <viewAttribute id="AUFNG"/>
+      <viewAttribute id="ANSWL"/>
+      <viewAttribute id="ABGAN"/>
+      <viewAttribute id="ANSAZ"/>
+      <viewAttribute id="AUFWM"/>
+      <viewAttribute id="INVZM"/>
+      <viewAttribute id="NAFAM"/>
+      <viewAttribute id="SAFAM"/>
+      <viewAttribute id="AAFAM"/>
+      <viewAttribute id="MAFAM"/>
+      <viewAttribute id="ZINSM"/>
+      <viewAttribute id="AUFNM"/>
+      <viewAttribute id="ZUSNA"/>
+      <viewAttribute id="ZUSSA"/>
+      <viewAttribute id="ZUSAA"/>
+      <viewAttribute id="ZUSMA"/>
+      <viewAttribute id="AUFWV"/>
+      <viewAttribute id="INVZV"/>
+      <viewAttribute id="NAFAV"/>
+      <viewAttribute id="SAFAV"/>
+      <viewAttribute id="AAFAV"/>
+      <viewAttribute id="MAFAV"/>
+      <viewAttribute id="AUFNV"/>
+      <viewAttribute id="AUFWL"/>
+      <viewAttribute id="INVZL"/>
+      <viewAttribute id="NAFAL"/>
+      <viewAttribute id="SAFAL"/>
+      <viewAttribute id="AAFAL"/>
+      <viewAttribute id="MAFAL"/>
+      <viewAttribute id="AUFNL"/>
+      <viewAttribute id="ANUPD"/>
+      <viewAttribute id="KSANS"/>
+      <viewAttribute id="SANSL"/>
+      <viewAttribute id="PSTBEG"/>
+      <viewAttribute id="PSTEND"/>
+      <viewAttribute id="PSTCALC"/>
+      <viewAttribute id="PSTPER"/>
+    </viewAttributes>
+    <calculatedViewAttributes>
+      <calculatedViewAttribute id="COUNT" datatype="BIGINT" expressionLanguage="SQL">
+        <formula>1</formula>
+      </calculatedViewAttribute>
+    </calculatedViewAttributes>
+    <input node="DM-Cleasing::ANLC_QAS"/>
+  </calculationView>
+</calculationViews>
+
+<logicalModel id="Projection_1">
+  <attributes>
+    <attribute id="MANDT" order="1" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="MANDT"/>
+      <keyMapping columnObjectName="Projection_1" columnName="MANDT"/>
+    </attribute>
+    <attribute id="BUKRS" order="2" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="BUKRS"/>
+      <keyMapping columnObjectName="Projection_1" columnName="BUKRS"/>
+    </attribute>
+    <attribute id="ANLN1" order="3" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="ANLN1"/>
+      <keyMapping columnObjectName="Projection_1" columnName="ANLN1"/>
+    </attribute>
+    <attribute id="ANLN2" order="4" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="ANLN2"/>
+      <keyMapping columnObjectName="Projection_1" columnName="ANLN2"/>
+    </attribute>
+    <attribute id="GJAHR" order="5" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="GJAHR"/>
+      <keyMapping columnObjectName="Projection_1" columnName="GJAHR"/>
+    </attribute>
+    <attribute id="AFABE" order="6" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="AFABE"/>
+      <keyMapping columnObjectName="Projection_1" columnName="AFABE"/>
+    </attribute>
+    <attribute id="ZUJHR" order="7" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="ZUJHR"/>
+      <keyMapping columnObjectName="Projection_1" columnName="ZUJHR"/>
+    </attribute>
+    <attribute id="ZUCOD" order="8" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="ZUCOD"/>
+      <keyMapping columnObjectName="Projection_1" columnName="ZUCOD"/>
+    </attribute>
+    <attribute id="AFBLPE" order="9" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="AFBLPE"/>
+      <keyMapping columnObjectName="Projection_1" columnName="AFBLPE"/>
+    </attribute>
+    <attribute id="AFBANZ" order="10" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="AFBANZ"/>
+      <keyMapping columnObjectName="Projection_1" columnName="AFBANZ"/>
+    </attribute>
+    <attribute id="XAFAR" order="11" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="XAFAR"/>
+      <keyMapping columnObjectName="Projection_1" columnName="XAFAR"/>
+    </attribute>
+    <attribute id="NDABJ" order="12" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="NDABJ"/>
+      <keyMapping columnObjectName="Projection_1" columnName="NDABJ"/>
+    </attribute>
+    <attribute id="NDABP" order="13" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="NDABP"/>
+      <keyMapping columnObjectName="Projection_1" columnName="NDABP"/>
+    </attribute>
+    <attribute id="ANDSJ" order="14" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="ANDSJ"/>
+      <keyMapping columnObjectName="Projection_1" columnName="ANDSJ"/>
+    </attribute>
+    <attribute id="ANDSP" order="15" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="ANDSP"/>
+      <keyMapping columnObjectName="Projection_1" columnName="ANDSP"/>
+    </attribute>
+    <attribute id="ANUPD" order="71" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="ANUPD"/>
+      <keyMapping columnObjectName="Projection_1" columnName="ANUPD"/>
+    </attribute>
+    <attribute id="PSTBEG" order="74" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="PSTBEG"/>
+      <keyMapping columnObjectName="Projection_1" columnName="PSTBEG"/>
+    </attribute>
+    <attribute id="PSTEND" order="75" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="PSTEND"/>
+      <keyMapping columnObjectName="Projection_1" columnName="PSTEND"/>
+    </attribute>
+    <attribute id="PSTCALC" order="76" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="PSTCALC"/>
+      <keyMapping columnObjectName="Projection_1" columnName="PSTCALC"/>
+    </attribute>
+    <attribute id="PSTPER" order="77" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="PSTPER"/>
+      <keyMapping columnObjectName="Projection_1" columnName="PSTPER"/>
+    </attribute>
+  </attributes>
+  <calculatedAttributes/>
+  <baseMeasures>
+    <measure id="RSTCK" order="16" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="RSTCK"/>
+      <measureMapping columnObjectName="Projection_1" columnName="RSTCK"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+    <measure id="KANSW" order="17" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="KANSW"/>
+      <measureMapping columnObjectName="Projection_1" columnName="KANSW"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+    <measure id="KAUFW" order="18" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="KAUFW"/>
+      <measureMapping columnObjectName="Projection_1" columnName="KAUFW"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+    <measure id="KINVZ" order="19" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="KINVZ"/>
+      <measureMapping columnObjectName="Projection_1" columnName="KINVZ"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+    <measure id="KNAFA" order="20" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="KNAFA"/>
+      <measureMapping columnObjectName="Projection_1" columnName="KNAFA"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+    <measure id="KSAFA" order="21" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="KSAFA"/>
+      <measureMapping columnObjectName="Projection_1" columnName="KSAFA"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+    <measure id="KAAFA" order="22" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="KAAFA"/>
+      <measureMapping columnObjectName="Projection_1" columnName="KAAFA"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+    <measure id="KMAFA" order="23" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="KMAFA"/>
+      <measureMapping columnObjectName="Projection_1" columnName="KMAFA"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+    <measure id="KZINW" order="24" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="KZINW"/>
+      <measureMapping columnObjectName="Projection_1" columnName="KZINW"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+    <measure id="KAUFN" order="25" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="KAUFN"/>
+      <measureMapping columnObjectName="Projection_1" columnName="KAUFN"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+    <measure id="KANZA" order="26" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="KANZA"/>
+      <measureMapping columnObjectName="Projection_1" columnName="KANZA"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+    <measure id="KVOST" order="27" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="KVOST"/>
+      <measureMapping columnObjectName="Projection_1" columnName="KVOST"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+    <measure id="AUFWP" order="28" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="AUFWP"/>
+      <measureMapping columnObjectName="Projection_1" columnName="AUFWP"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+    <measure id="NAFAP" order="29" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="NAFAP"/>
+      <measureMapping columnObjectName="Projection_1" columnName="NAFAP"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+    <measure id="SAFAP" order="30" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="SAFAP"/>
+      <measureMapping columnObjectName="Projection_1" columnName="SAFAP"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+    <measure id="AAFAP" order="31" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="AAFAP"/>
+      <measureMapping columnObjectName="Projection_1" columnName="AAFAP"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+    <measure id="MAFAP" order="32" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="MAFAP"/>
+      <measureMapping columnObjectName="Projection_1" columnName="MAFAP"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+    <measure id="ZINSP" order="33" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="ZINSP"/>
+      <measureMapping columnObjectName="Projection_1" columnName="ZINSP"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+    <measure id="AUFNP" order="34" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="AUFNP"/>
+      <measureMapping columnObjectName="Projection_1" columnName="AUFNP"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+    <measure id="AUFWB" order="35" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="AUFWB"/>
+      <measureMapping columnObjectName="Projection_1" columnName="AUFWB"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+    <measure id="NAFAG" order="36" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="NAFAG"/>
+      <measureMapping columnObjectName="Projection_1" columnName="NAFAG"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+    <measure id="SAFAG" order="37" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="SAFAG"/>
+      <measureMapping columnObjectName="Projection_1" columnName="SAFAG"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+    <measure id="AAFAG" order="38" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="AAFAG"/>
+      <measureMapping columnObjectName="Projection_1" columnName="AAFAG"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+    <measure id="MAFAG" order="39" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="MAFAG"/>
+      <measureMapping columnObjectName="Projection_1" columnName="MAFAG"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+    <measure id="ZINSG" order="40" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="ZINSG"/>
+      <measureMapping columnObjectName="Projection_1" columnName="ZINSG"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+    <measure id="AUFNG" order="41" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="AUFNG"/>
+      <measureMapping columnObjectName="Projection_1" columnName="AUFNG"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+    <measure id="ANSWL" order="42" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="ANSWL"/>
+      <measureMapping columnObjectName="Projection_1" columnName="ANSWL"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+    <measure id="ABGAN" order="43" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="ABGAN"/>
+      <measureMapping columnObjectName="Projection_1" columnName="ABGAN"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+    <measure id="ANSAZ" order="44" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="ANSAZ"/>
+      <measureMapping columnObjectName="Projection_1" columnName="ANSAZ"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+    <measure id="AUFWM" order="45" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="AUFWM"/>
+      <measureMapping columnObjectName="Projection_1" columnName="AUFWM"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+    <measure id="INVZM" order="46" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="INVZM"/>
+      <measureMapping columnObjectName="Projection_1" columnName="INVZM"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+    <measure id="NAFAM" order="47" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="NAFAM"/>
+      <measureMapping columnObjectName="Projection_1" columnName="NAFAM"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+    <measure id="SAFAM" order="48" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="SAFAM"/>
+      <measureMapping columnObjectName="Projection_1" columnName="SAFAM"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+    <measure id="AAFAM" order="49" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="AAFAM"/>
+      <measureMapping columnObjectName="Projection_1" columnName="AAFAM"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+    <measure id="MAFAM" order="50" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="MAFAM"/>
+      <measureMapping columnObjectName="Projection_1" columnName="MAFAM"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+    <measure id="ZINSM" order="51" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="ZINSM"/>
+      <measureMapping columnObjectName="Projection_1" columnName="ZINSM"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+    <measure id="AUFNM" order="52" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="AUFNM"/>
+      <measureMapping columnObjectName="Projection_1" columnName="AUFNM"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+    <measure id="ZUSNA" order="53" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="ZUSNA"/>
+      <measureMapping columnObjectName="Projection_1" columnName="ZUSNA"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+    <measure id="ZUSSA" order="54" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="ZUSSA"/>
+      <measureMapping columnObjectName="Projection_1" columnName="ZUSSA"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+    <measure id="ZUSAA" order="55" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="ZUSAA"/>
+      <measureMapping columnObjectName="Projection_1" columnName="ZUSAA"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+    <measure id="ZUSMA" order="56" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="ZUSMA"/>
+      <measureMapping columnObjectName="Projection_1" columnName="ZUSMA"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+    <measure id="AUFWV" order="57" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="AUFWV"/>
+      <measureMapping columnObjectName="Projection_1" columnName="AUFWV"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+    <measure id="INVZV" order="58" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="INVZV"/>
+      <measureMapping columnObjectName="Projection_1" columnName="INVZV"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+    <measure id="NAFAV" order="59" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="NAFAV"/>
+      <measureMapping columnObjectName="Projection_1" columnName="NAFAV"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+    <measure id="SAFAV" order="60" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="SAFAV"/>
+      <measureMapping columnObjectName="Projection_1" columnName="SAFAV"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+    <measure id="AAFAV" order="61" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="AAFAV"/>
+      <measureMapping columnObjectName="Projection_1" columnName="AAFAV"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+    <measure id="MAFAV" order="62" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="MAFAV"/>
+      <measureMapping columnObjectName="Projection_1" columnName="MAFAV"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+    <measure id="AUFNV" order="63" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="AUFNV"/>
+      <measureMapping columnObjectName="Projection_1" columnName="AUFNV"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+    <measure id="AUFWL" order="64" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="AUFWL"/>
+      <measureMapping columnObjectName="Projection_1" columnName="AUFWL"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+    <measure id="INVZL" order="65" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="INVZL"/>
+      <measureMapping columnObjectName="Projection_1" columnName="INVZL"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+    <measure id="NAFAL" order="66" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="NAFAL"/>
+      <measureMapping columnObjectName="Projection_1" columnName="NAFAL"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+    <measure id="SAFAL" order="67" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="SAFAL"/>
+      <measureMapping columnObjectName="Projection_1" columnName="SAFAL"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+    <measure id="AAFAL" order="68" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="AAFAL"/>
+      <measureMapping columnObjectName="Projection_1" columnName="AAFAL"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+    <measure id="MAFAL" order="69" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="MAFAL"/>
+      <measureMapping columnObjectName="Projection_1" columnName="MAFAL"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+    <measure id="AUFNL" order="70" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="AUFNL"/>
+      <measureMapping columnObjectName="Projection_1" columnName="AUFNL"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+    <measure id="KSANS" order="72" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="KSANS"/>
+      <measureMapping columnObjectName="Projection_1" columnName="KSANS"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+    <measure id="SANSL" order="73" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="SANSL"/>
+      <measureMapping columnObjectName="Projection_1" columnName="SANSL"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+    <measure id="COUNT" order="78" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="COUNT"/>
+      <measureMapping columnObjectName="Projection_1" columnName="COUNT"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+  </baseMeasures>
+  <calculatedMeasures/>
+  <restrictedMeasures/>
+  <localDimensions/>
+</logicalModel>
+<layout>
+  <shapes>
+    <shape expanded="true" modelObjectName="Output" modelObjectNameSpace="MeasureGroup">
+      <upperLeftCorner x="40" y="85"/>
+    </shape>
+    
+  
+    <shape expanded="true" modelObjectName="Projection_1" modelObjectNameSpace="CalculationView">
+      <upperLeftCorner x="100" y="190"/>
+      <rectangleSize height="30" width="160"/>
+    </shape>
+  </shapes>
+</layout>
+</Calculation:scenario>

@@ -1,0 +1,464 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Calculation:scenario xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:Calculation="http://www.sap.com/ndb/BiModelCalculation.ecore" id="DM-Cleasing.tablas_sap_qas::CV_TQ80" applyPrivilegeType="NONE" dataCategory="CUBE" schemaVersion="3.0" hierarchyGeneration="SQL" outputViewType="Aggregation" cacheInvalidationPeriod="NONE" enforceSqlExecution="true" application="BAS">
+<descriptions defaultDescription="CV_TQ80"/>
+<localVariables/>
+<variableMappings/>
+<dataSources>
+  <DataSource id="DM-Cleasing::TQ80_QAS">
+    <resourceUri>DM-Cleasing::TQ80_QAS</resourceUri>
+  </DataSource>
+</dataSources>
+<snapshotProcedures/>
+<calculationViews>
+  <calculationView xsi:type="Calculation:ProjectionView" id="Projection_1">
+    <viewAttributes>
+      <viewAttribute id="MANDT"/>
+      <viewAttribute id="QMART"/>
+      <viewAttribute id="QMTYP"/>
+      <viewAttribute id="RBNR"/>
+      <viewAttribute id="HERKZ"/>
+      <viewAttribute id="BEZZT"/>
+      <viewAttribute id="QMNUK"/>
+      <viewAttribute id="AUART"/>
+      <viewAttribute id="HSCRTP"/>
+      <viewAttribute id="OSCRTP"/>
+      <viewAttribute id="PSCRTP"/>
+      <viewAttribute id="PARGR"/>
+      <viewAttribute id="STSMA"/>
+      <viewAttribute id="SMSTSMA"/>
+      <viewAttribute id="ARTPR"/>
+      <viewAttribute id="SDAUART"/>
+      <viewAttribute id="COAUART"/>
+      <viewAttribute id="PARVW_KUND"/>
+      <viewAttribute id="PARVW_AP"/>
+      <viewAttribute id="PARVW_INT"/>
+      <viewAttribute id="PARVW_LIEF"/>
+      <viewAttribute id="PARVW_HER"/>
+      <viewAttribute id="PARVW_VERA"/>
+      <viewAttribute id="PARVW_AUTO"/>
+      <viewAttribute id="PARVW_QMSM"/>
+      <viewAttribute id="KLAKT"/>
+      <viewAttribute id="INFO_WIND"/>
+      <viewAttribute id="SERWI"/>
+      <viewAttribute id="ESCAL"/>
+      <viewAttribute id="FEKAT"/>
+      <viewAttribute id="URKAT"/>
+      <viewAttribute id="MAKAT"/>
+      <viewAttribute id="MFKAT"/>
+      <viewAttribute id="OTKAT"/>
+      <viewAttribute id="SAKAT"/>
+      <viewAttribute id="STAFO"/>
+      <viewAttribute id="QMWAERS"/>
+      <viewAttribute id="QMWERT"/>
+      <viewAttribute id="FBS_CREATE"/>
+      <viewAttribute id="FBS_DYNNR"/>
+      <viewAttribute id="TDFORMAT"/>
+      <viewAttribute id="KZEILE"/>
+      <viewAttribute id="USERSCR1"/>
+      <viewAttribute id="USERSCR2"/>
+      <viewAttribute id="USERSCR3"/>
+      <viewAttribute id="USERSCR4"/>
+      <viewAttribute id="USERSCR5"/>
+      <viewAttribute id="QMLTXT01"/>
+      <viewAttribute id="QMLTXT02"/>
+      <viewAttribute id="AUART2"/>
+      <viewAttribute id="EARLY_NUM"/>
+      <viewAttribute id="AUTOM_CONT"/>
+      <viewAttribute id="MATKZ"/>
+      <viewAttribute id="KUKZ"/>
+      <viewAttribute id="MATKUKZ"/>
+      <viewAttribute id="LIKZ"/>
+      <viewAttribute id="MATLIKZ"/>
+      <viewAttribute id="MATCHKZ"/>
+      <viewAttribute id="MATCHKUKZ"/>
+      <viewAttribute id="MATCHLIKZ"/>
+      <viewAttribute id="FEGRPKZ"/>
+      <viewAttribute id="FECODKZ"/>
+      <viewAttribute id="FOGRPKZ"/>
+      <viewAttribute id="FOCODKZ"/>
+      <viewAttribute id="MOD"/>
+      <viewAttribute id="ICON1"/>
+      <viewAttribute id="ICON2"/>
+      <viewAttribute id="VERS"/>
+      <viewAttribute id="ZEITRAUM"/>
+      <viewAttribute id="TDOBJECT"/>
+      <viewAttribute id="TDNAME"/>
+      <viewAttribute id="TDID"/>
+      <viewAttribute id="CMCHECK_SM"/>
+      <viewAttribute id="CMGRA"/>
+      <viewAttribute id="PARVW_PAGE"/>
+      <viewAttribute id="CUA_FBS"/>
+      <viewAttribute id="ROLE_VERA"/>
+      <viewAttribute id="PERMIT"/>
+      <viewAttribute id="PARVW_GEH"/>
+      <viewAttribute id="ROLE_GEH"/>
+      <viewAttribute id="ROLE_QMSM"/>
+      <viewAttribute id="PROCESS"/>
+    </viewAttributes>
+    <calculatedViewAttributes>
+      <calculatedViewAttribute id="COUNT" datatype="BIGINT" expressionLanguage="SQL">
+        <formula>1</formula>
+      </calculatedViewAttribute>
+    </calculatedViewAttributes>
+    <input node="DM-Cleasing::TQ80_QAS"/>
+  </calculationView>
+</calculationViews>
+
+<logicalModel id="Projection_1">
+  <attributes>
+    <attribute id="MANDT" order="1" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Mandante"/>
+      <keyMapping columnObjectName="Projection_1" columnName="MANDT"/>
+    </attribute>
+    <attribute id="QMART" order="2" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Clase de aviso"/>
+      <keyMapping columnObjectName="Projection_1" columnName="QMART"/>
+    </attribute>
+    <attribute id="QMTYP" order="3" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Tipo del aviso"/>
+      <keyMapping columnObjectName="Projection_1" columnName="QMTYP"/>
+    </attribute>
+    <attribute id="RBNR" order="4" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Perfil de catálogo"/>
+      <keyMapping columnObjectName="Projection_1" columnName="RBNR"/>
+    </attribute>
+    <attribute id="HERKZ" order="5" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Origen del aviso"/>
+      <keyMapping columnObjectName="Projection_1" columnName="HERKZ"/>
+    </attribute>
+    <attribute id="BEZZT" order="6" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Fecha y hora de referencia del aviso de mantenimiento"/>
+      <keyMapping columnObjectName="Projection_1" columnName="BEZZT"/>
+    </attribute>
+    <attribute id="QMNUK" order="7" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Rango de números para avisos"/>
+      <keyMapping columnObjectName="Projection_1" columnName="QMNUK"/>
+    </attribute>
+    <attribute id="AUART" order="8" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Clase de orden"/>
+      <keyMapping columnObjectName="Projection_1" columnName="AUART"/>
+    </attribute>
+    <attribute id="HSCRTP" order="9" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Tipo de subscreen; cabecera"/>
+      <keyMapping columnObjectName="Projection_1" columnName="HSCRTP"/>
+    </attribute>
+    <attribute id="OSCRTP" order="10" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Tipo subscreen - objeto"/>
+      <keyMapping columnObjectName="Projection_1" columnName="OSCRTP"/>
+    </attribute>
+    <attribute id="PSCRTP" order="11" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Tipo subscreen - interlocutor"/>
+      <keyMapping columnObjectName="Projection_1" columnName="PSCRTP"/>
+    </attribute>
+    <attribute id="PARGR" order="12" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Esquema interlocutor"/>
+      <keyMapping columnObjectName="Projection_1" columnName="PARGR"/>
+    </attribute>
+    <attribute id="STSMA" order="13" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Esquema de status"/>
+      <keyMapping columnObjectName="Projection_1" columnName="STSMA"/>
+    </attribute>
+    <attribute id="SMSTSMA" order="14" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Esquema de status"/>
+      <keyMapping columnObjectName="Projection_1" columnName="SMSTSMA"/>
+    </attribute>
+    <attribute id="ARTPR" order="15" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Clase de prioridad"/>
+      <keyMapping columnObjectName="Projection_1" columnName="ARTPR"/>
+    </attribute>
+    <attribute id="SDAUART" order="16" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Clase de documento de ventas"/>
+      <keyMapping columnObjectName="Projection_1" columnName="SDAUART"/>
+    </attribute>
+    <attribute id="COAUART" order="17" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Clase de orden"/>
+      <keyMapping columnObjectName="Projection_1" columnName="COAUART"/>
+    </attribute>
+    <attribute id="PARVW_KUND" order="18" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Función interlocutor p.cliente"/>
+      <keyMapping columnObjectName="Projection_1" columnName="PARVW_KUND"/>
+    </attribute>
+    <attribute id="PARVW_AP" order="19" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Función interlocutor para persona contacto"/>
+      <keyMapping columnObjectName="Projection_1" columnName="PARVW_AP"/>
+    </attribute>
+    <attribute id="PARVW_INT" order="20" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Función de interlocutor para ejecución (departamento)"/>
+      <keyMapping columnObjectName="Projection_1" columnName="PARVW_INT"/>
+    </attribute>
+    <attribute id="PARVW_LIEF" order="21" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Función interlocutor p.proveedor"/>
+      <keyMapping columnObjectName="Projection_1" columnName="PARVW_LIEF"/>
+    </attribute>
+    <attribute id="PARVW_HER" order="22" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Func.interlocutor p.fabricante"/>
+      <keyMapping columnObjectName="Projection_1" columnName="PARVW_HER"/>
+    </attribute>
+    <attribute id="PARVW_VERA" order="23" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Función de interlocutor función/persona responsable"/>
+      <keyMapping columnObjectName="Projection_1" columnName="PARVW_VERA"/>
+    </attribute>
+    <attribute id="PARVW_AUTO" order="24" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Función de interlocutor para autor del aviso"/>
+      <keyMapping columnObjectName="Projection_1" columnName="PARVW_AUTO"/>
+    </attribute>
+    <attribute id="PARVW_QMSM" order="25" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Rol de responsable de medida"/>
+      <keyMapping columnObjectName="Projection_1" columnName="PARVW_QMSM"/>
+    </attribute>
+    <attribute id="KLAKT" order="26" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Indicador de clasificación activa"/>
+      <keyMapping columnObjectName="Projection_1" columnName="KLAKT"/>
+    </attribute>
+    <attribute id="INFO_WIND" order="27" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="ID parámetros info objetos"/>
+      <keyMapping columnObjectName="Projection_1" columnName="INFO_WIND"/>
+    </attribute>
+    <attribute id="SERWI" order="28" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Perfil de disponibilidad"/>
+      <keyMapping columnObjectName="Projection_1" columnName="SERWI"/>
+    </attribute>
+    <attribute id="ESCAL" order="29" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Perfil de respuesta"/>
+      <keyMapping columnObjectName="Projection_1" columnName="ESCAL"/>
+    </attribute>
+    <attribute id="FEKAT" order="30" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Clase catálogo; problemas/errores"/>
+      <keyMapping columnObjectName="Projection_1" columnName="FEKAT"/>
+    </attribute>
+    <attribute id="URKAT" order="31" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Clase de catálogo: Causas"/>
+      <keyMapping columnObjectName="Projection_1" columnName="URKAT"/>
+    </attribute>
+    <attribute id="MAKAT" order="32" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Clase catálogo: Medidas"/>
+      <keyMapping columnObjectName="Projection_1" columnName="MAKAT"/>
+    </attribute>
+    <attribute id="MFKAT" order="33" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Clase de catálogo: Actividades"/>
+      <keyMapping columnObjectName="Projection_1" columnName="MFKAT"/>
+    </attribute>
+    <attribute id="OTKAT" order="34" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Clase de catálogo: partes del objeto"/>
+      <keyMapping columnObjectName="Projection_1" columnName="OTKAT"/>
+    </attribute>
+    <attribute id="SAKAT" order="35" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Clase catálogo: Codificación"/>
+      <keyMapping columnObjectName="Projection_1" columnName="SAKAT"/>
+    </attribute>
+    <attribute id="STAFO" order="36" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Grupo de actualización para la actual. estadística"/>
+      <keyMapping columnObjectName="Projection_1" columnName="STAFO"/>
+    </attribute>
+    <attribute id="QMWAERS" order="37" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Unidad del gasto estimado del funcionamiento defectuoso"/>
+      <keyMapping columnObjectName="Projection_1" columnName="QMWAERS"/>
+    </attribute>
+    <attribute id="FBS_CREATE" order="39" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Módulo de funciones Crear aviso"/>
+      <keyMapping columnObjectName="Projection_1" columnName="FBS_CREATE"/>
+    </attribute>
+    <attribute id="FBS_DYNNR" order="40" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Número de la imagen inicial"/>
+      <keyMapping columnObjectName="Projection_1" columnName="FBS_DYNNR"/>
+    </attribute>
+    <attribute id="TDFORMAT" order="41" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Columna formato para línes texto explicativo imagen aviso"/>
+      <keyMapping columnObjectName="Projection_1" columnName="TDFORMAT"/>
+    </attribute>
+    <attribute id="KZEILE" order="42" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Ind.: Formateo válido p.cada línea de texto expl.individual"/>
+      <keyMapping columnObjectName="Projection_1" columnName="KZEILE"/>
+    </attribute>
+    <attribute id="USERSCR1" order="43" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Número subscreen p.ámbito imagen cliente: Cabecera aviso"/>
+      <keyMapping columnObjectName="Projection_1" columnName="USERSCR1"/>
+    </attribute>
+    <attribute id="USERSCR2" order="44" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Número subscreen p.ámbito imagen cliente: Posición aviso"/>
+      <keyMapping columnObjectName="Projection_1" columnName="USERSCR2"/>
+    </attribute>
+    <attribute id="USERSCR3" order="45" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Número subscreen p.ámbito imagen cliente: Causa"/>
+      <keyMapping columnObjectName="Projection_1" columnName="USERSCR3"/>
+    </attribute>
+    <attribute id="USERSCR4" order="46" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Nº ámbito imagen p.ámbito imagen cliente: Medida"/>
+      <keyMapping columnObjectName="Projection_1" columnName="USERSCR4"/>
+    </attribute>
+    <attribute id="USERSCR5" order="47" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Número subscreen p.ámbito imagen cliente: Actividad"/>
+      <keyMapping columnObjectName="Projection_1" columnName="USERSCR5"/>
+    </attribute>
+    <attribute id="QMLTXT01" order="48" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Línea de log en modificación de texto explicativo"/>
+      <keyMapping columnObjectName="Projection_1" columnName="QMLTXT01"/>
+    </attribute>
+    <attribute id="QMLTXT02" order="49" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Sin modificaciones en texto explicativo existente"/>
+      <keyMapping columnObjectName="Projection_1" columnName="QMLTXT02"/>
+    </attribute>
+    <attribute id="AUART2" order="50" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Clase de orden"/>
+      <keyMapping columnObjectName="Projection_1" columnName="AUART2"/>
+    </attribute>
+    <attribute id="EARLY_NUM" order="51" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Asignación anticipada de números"/>
+      <keyMapping columnObjectName="Projection_1" columnName="EARLY_NUM"/>
+    </attribute>
+    <attribute id="AUTOM_CONT" order="52" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Determinación automática de contrato"/>
+      <keyMapping columnObjectName="Projection_1" columnName="AUTOM_CONT"/>
+    </attribute>
+    <attribute id="MATKZ" order="53" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Búsqueda de avisos para material"/>
+      <keyMapping columnObjectName="Projection_1" columnName="MATKZ"/>
+    </attribute>
+    <attribute id="KUKZ" order="54" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Búsqueda de avisos para cliente"/>
+      <keyMapping columnObjectName="Projection_1" columnName="KUKZ"/>
+    </attribute>
+    <attribute id="MATKUKZ" order="55" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Búsqueda de avisos para material/cliente"/>
+      <keyMapping columnObjectName="Projection_1" columnName="MATKUKZ"/>
+    </attribute>
+    <attribute id="LIKZ" order="56" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Búsqueda de avisos para proveedor"/>
+      <keyMapping columnObjectName="Projection_1" columnName="LIKZ"/>
+    </attribute>
+    <attribute id="MATLIKZ" order="57" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Búsqueda de avisos para material y proveedor"/>
+      <keyMapping columnObjectName="Projection_1" columnName="MATLIKZ"/>
+    </attribute>
+    <attribute id="MATCHKZ" order="58" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="MATCHKZ"/>
+      <keyMapping columnObjectName="Projection_1" columnName="MATCHKZ"/>
+    </attribute>
+    <attribute id="MATCHKUKZ" order="59" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="MATCHKUKZ"/>
+      <keyMapping columnObjectName="Projection_1" columnName="MATCHKUKZ"/>
+    </attribute>
+    <attribute id="MATCHLIKZ" order="60" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="MATCHLIKZ"/>
+      <keyMapping columnObjectName="Projection_1" columnName="MATCHLIKZ"/>
+    </attribute>
+    <attribute id="FEGRPKZ" order="61" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="FEGRPKZ"/>
+      <keyMapping columnObjectName="Projection_1" columnName="FEGRPKZ"/>
+    </attribute>
+    <attribute id="FECODKZ" order="62" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="FECODKZ"/>
+      <keyMapping columnObjectName="Projection_1" columnName="FECODKZ"/>
+    </attribute>
+    <attribute id="FOGRPKZ" order="63" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="FOGRPKZ"/>
+      <keyMapping columnObjectName="Projection_1" columnName="FOGRPKZ"/>
+    </attribute>
+    <attribute id="FOCODKZ" order="64" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="FOCODKZ"/>
+      <keyMapping columnObjectName="Projection_1" columnName="FOCODKZ"/>
+    </attribute>
+    <attribute id="MOD" order="65" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Modo de visualización de avisos"/>
+      <keyMapping columnObjectName="Projection_1" columnName="MOD"/>
+    </attribute>
+    <attribute id="ICON1" order="66" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Ningún aviso abierto"/>
+      <keyMapping columnObjectName="Projection_1" columnName="ICON1"/>
+    </attribute>
+    <attribute id="ICON2" order="67" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Avisos abiertos"/>
+      <keyMapping columnObjectName="Projection_1" columnName="ICON2"/>
+    </attribute>
+    <attribute id="VERS" order="68" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Variante p.determinar los avisos existentes"/>
+      <keyMapping columnObjectName="Projection_1" columnName="VERS"/>
+    </attribute>
+    <attribute id="ZEITRAUM" order="69" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Cantidad de días"/>
+      <keyMapping columnObjectName="Projection_1" columnName="ZEITRAUM"/>
+    </attribute>
+    <attribute id="TDOBJECT" order="70" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Textos: Objeto de aplicación"/>
+      <keyMapping columnObjectName="Projection_1" columnName="TDOBJECT"/>
+    </attribute>
+    <attribute id="TDNAME" order="71" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Nombre"/>
+      <keyMapping columnObjectName="Projection_1" columnName="TDNAME"/>
+    </attribute>
+    <attribute id="TDID" order="72" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="ID de texto"/>
+      <keyMapping columnObjectName="Projection_1" columnName="TDID"/>
+    </attribute>
+    <attribute id="CMCHECK_SM" order="73" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Verif.límite crédito gestión CS"/>
+      <keyMapping columnObjectName="Projection_1" columnName="CMCHECK_SM"/>
+    </attribute>
+    <attribute id="CMGRA" order="74" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Grupo de crédito pedido"/>
+      <keyMapping columnObjectName="Projection_1" columnName="CMGRA"/>
+    </attribute>
+    <attribute id="PARVW_PAGE" order="75" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Función interlocutor p.paging"/>
+      <keyMapping columnObjectName="Projection_1" columnName="PARVW_PAGE"/>
+    </attribute>
+    <attribute id="CUA_FBS" order="76" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Mód.funciones activador del menú CUA"/>
+      <keyMapping columnObjectName="Projection_1" columnName="CUA_FBS"/>
+    </attribute>
+    <attribute id="ROLE_VERA" order="77" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Función estándar p.determinación interlocutor: Respons.aviso"/>
+      <keyMapping columnObjectName="Projection_1" columnName="ROLE_VERA"/>
+    </attribute>
+    <attribute id="PERMIT" order="78" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Clase de aviso con proceso de autorización"/>
+      <keyMapping columnObjectName="Projection_1" columnName="PERMIT"/>
+    </attribute>
+    <attribute id="PARVW_GEH" order="79" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Función interlocutor autorizador (persona/función)"/>
+      <keyMapping columnObjectName="Projection_1" columnName="PARVW_GEH"/>
+    </attribute>
+    <attribute id="ROLE_GEH" order="80" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Función estándar p.determinación interlocutor: Autorizador"/>
+      <keyMapping columnObjectName="Projection_1" columnName="ROLE_GEH"/>
+    </attribute>
+    <attribute id="ROLE_QMSM" order="81" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Función std.p.determinación interlocutor: Respons.medida"/>
+      <keyMapping columnObjectName="Projection_1" columnName="ROLE_QMSM"/>
+    </attribute>
+    <attribute id="PROCESS" order="82" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="PROCESS"/>
+      <keyMapping columnObjectName="Projection_1" columnName="PROCESS"/>
+    </attribute>
+  </attributes>
+  <calculatedAttributes/>
+  <baseMeasures>
+    <measure id="QMWERT" order="38" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="Valoración del gasto promedio p. gastos operaciones fallidas"/>
+      <measureMapping columnObjectName="Projection_1" columnName="QMWERT"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+    <measure id="COUNT" order="83" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="COUNT"/>
+      <measureMapping columnObjectName="Projection_1" columnName="COUNT"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+  </baseMeasures>
+  <calculatedMeasures/>
+  <restrictedMeasures/>
+  <localDimensions/>
+</logicalModel>
+<layout>
+  <shapes>
+    <shape expanded="true" modelObjectName="Output" modelObjectNameSpace="MeasureGroup">
+      <upperLeftCorner x="40" y="85"/>
+    </shape>
+    
+  
+    <shape expanded="true" modelObjectName="Projection_1" modelObjectNameSpace="CalculationView">
+      <upperLeftCorner x="100" y="204"/>
+      <rectangleSize height="30" width="160"/>
+    </shape>
+  </shapes>
+</layout>
+</Calculation:scenario>

@@ -1,0 +1,226 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Calculation:scenario xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:Calculation="http://www.sap.com/ndb/BiModelCalculation.ecore" id="DM-Cleasing.tablas_sap_qas::CV_QINF" applyPrivilegeType="NONE" dataCategory="CUBE" schemaVersion="3.0" hierarchyGeneration="SQL" outputViewType="Aggregation" cacheInvalidationPeriod="NONE" enforceSqlExecution="true" application="BAS">
+<descriptions defaultDescription="CV_QINF"/>
+<localVariables/>
+<variableMappings/>
+<dataSources>
+  <DataSource id="DM-Cleasing::QINF_QAS">
+    <resourceUri>DM-Cleasing::QINF_QAS</resourceUri>
+  </DataSource>
+</dataSources>
+<snapshotProcedures/>
+<calculationViews>
+  <calculationView xsi:type="Calculation:ProjectionView" id="Projection_1">
+    <viewAttributes>
+      <viewAttribute id="MANDT"/>
+      <viewAttribute id="MATNR"/>
+      <viewAttribute id="ZAEHL"/>
+      <viewAttribute id="ERSTELLER"/>
+      <viewAttribute id="ERSTELLDAT"/>
+      <viewAttribute id="AENDERER"/>
+      <viewAttribute id="AENDERDAT"/>
+      <viewAttribute id="LIEFERANT"/>
+      <viewAttribute id="WERK"/>
+      <viewAttribute id="FREI_DAT"/>
+      <viewAttribute id="FREI_MGKZ"/>
+      <viewAttribute id="ME"/>
+      <viewAttribute id="FREI_MNG"/>
+      <viewAttribute id="BEST_MG"/>
+      <viewAttribute id="DAT_RUECK"/>
+      <viewAttribute id="SPERRGRUND"/>
+      <viewAttribute id="SPRACHE"/>
+      <viewAttribute id="SPERRFKT"/>
+      <viewAttribute id="QVVORH"/>
+      <viewAttribute id="NOINSP"/>
+      <viewAttribute id="QSSYSFAM"/>
+      <viewAttribute id="QSSYSDAT"/>
+      <viewAttribute id="VARIABNAHM"/>
+      <viewAttribute id="LTEXTKZ"/>
+      <viewAttribute id="SPRAS"/>
+      <viewAttribute id="PLOS"/>
+      <viewAttribute id="PLOS2"/>
+      <viewAttribute id="STSMA"/>
+      <viewAttribute id="OBJNR"/>
+      <viewAttribute id="NOINSPABN"/>
+      <viewAttribute id="VORLABN"/>
+      <viewAttribute id="REVLV"/>
+      <viewAttribute id="LOEKZ"/>
+      <viewAttribute id="CERTCONTROL"/>
+    </viewAttributes>
+    <calculatedViewAttributes>
+      <calculatedViewAttribute id="COUNT" datatype="BIGINT" expressionLanguage="SQL">
+        <formula>1</formula>
+      </calculatedViewAttribute>
+    </calculatedViewAttributes>
+    <input node="DM-Cleasing::QINF_QAS"/>
+  </calculationView>
+</calculationViews>
+
+<logicalModel id="Projection_1">
+  <attributes>
+    <attribute id="MANDT" order="2" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Mandante"/>
+      <keyMapping columnObjectName="Projection_1" columnName="MANDT"/>
+    </attribute>
+    <attribute id="MATNR" order="3" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Número de material"/>
+      <keyMapping columnObjectName="Projection_1" columnName="MATNR"/>
+    </attribute>
+    <attribute id="ZAEHL" order="4" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Contador interno para objetos BD"/>
+      <keyMapping columnObjectName="Projection_1" columnName="ZAEHL"/>
+    </attribute>
+    <attribute id="ERSTELLER" order="5" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Creador del registro info Q"/>
+      <keyMapping columnObjectName="Projection_1" columnName="ERSTELLER"/>
+    </attribute>
+    <attribute id="ERSTELLDAT" order="6" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Fecha de creación del registro info Q"/>
+      <keyMapping columnObjectName="Projection_1" columnName="ERSTELLDAT"/>
+    </attribute>
+    <attribute id="AENDERER" order="7" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Registro info calidad ha sido modificado por"/>
+      <keyMapping columnObjectName="Projection_1" columnName="AENDERER"/>
+    </attribute>
+    <attribute id="AENDERDAT" order="8" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Fecha de modificación del registro info Q"/>
+      <keyMapping columnObjectName="Projection_1" columnName="AENDERDAT"/>
+    </attribute>
+    <attribute id="LIEFERANT" order="9" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Número de cuenta del proveedor"/>
+      <keyMapping columnObjectName="Projection_1" columnName="LIEFERANT"/>
+    </attribute>
+    <attribute id="WERK" order="10" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Centro"/>
+      <keyMapping columnObjectName="Projection_1" columnName="WERK"/>
+    </attribute>
+    <attribute id="FREI_DAT" order="11" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Fecha hasta la cual es válida la liberación"/>
+      <keyMapping columnObjectName="Projection_1" columnName="FREI_DAT"/>
+    </attribute>
+    <attribute id="FREI_MGKZ" order="12" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Cantidad liberada activa"/>
+      <keyMapping columnObjectName="Projection_1" columnName="FREI_MGKZ"/>
+    </attribute>
+    <attribute id="ME" order="13" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Unidad de medida base del material"/>
+      <keyMapping columnObjectName="Projection_1" columnName="ME"/>
+    </attribute>
+    <attribute id="DAT_RUECK" order="16" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Fecha en la cual se ha anulado la cantidad pedida"/>
+      <keyMapping columnObjectName="Projection_1" columnName="DAT_RUECK"/>
+    </attribute>
+    <attribute id="SPERRGRUND" order="17" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Motivo de bloqueo"/>
+      <keyMapping columnObjectName="Projection_1" columnName="SPERRGRUND"/>
+    </attribute>
+    <attribute id="SPRACHE" order="18" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Clave de idioma"/>
+      <keyMapping columnObjectName="Projection_1" columnName="SPRACHE"/>
+    </attribute>
+    <attribute id="SPERRFKT" order="19" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Función bloqueada"/>
+      <keyMapping columnObjectName="Projection_1" columnName="SPERRFKT"/>
+    </attribute>
+    <attribute id="QVVORH" order="20" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Existen acuerdos de calidad"/>
+      <keyMapping columnObjectName="Projection_1" columnName="QVVORH"/>
+    </attribute>
+    <attribute id="NOINSP" order="21" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Control de inspección en el registro info de calidad"/>
+      <keyMapping columnObjectName="Projection_1" columnName="NOINSP"/>
+    </attribute>
+    <attribute id="QSSYSFAM" order="22" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Sist.gestión calidad del proveedor"/>
+      <keyMapping columnObjectName="Projection_1" columnName="QSSYSFAM"/>
+    </attribute>
+    <attribute id="QSSYSDAT" order="23" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Fecha validez de la certificación"/>
+      <keyMapping columnObjectName="Projection_1" columnName="QSSYSDAT"/>
+    </attribute>
+    <attribute id="VARIABNAHM" order="24" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Cl.insp.origen lote insp.p.insp.recepción"/>
+      <keyMapping columnObjectName="Projection_1" columnName="VARIABNAHM"/>
+    </attribute>
+    <attribute id="LTEXTKZ" order="25" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Existe txt.expl.p.caract.plan inspección"/>
+      <keyMapping columnObjectName="Projection_1" columnName="LTEXTKZ"/>
+    </attribute>
+    <attribute id="SPRAS" order="26" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Clave de idioma"/>
+      <keyMapping columnObjectName="Projection_1" columnName="SPRAS"/>
+    </attribute>
+    <attribute id="PLOS" order="27" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Número de lote-insp. en QINF en gestión de status activa"/>
+      <keyMapping columnObjectName="Projection_1" columnName="PLOS"/>
+    </attribute>
+    <attribute id="PLOS2" order="28" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Número de lote-insp. en QINF en gestión de status activa"/>
+      <keyMapping columnObjectName="Projection_1" columnName="PLOS2"/>
+    </attribute>
+    <attribute id="STSMA" order="29" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Esquema de status asignado a un registro info de calidad"/>
+      <keyMapping columnObjectName="Projection_1" columnName="STSMA"/>
+    </attribute>
+    <attribute id="OBJNR" order="30" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Número de objeto QINF en gestión status"/>
+      <keyMapping columnObjectName="Projection_1" columnName="OBJNR"/>
+    </attribute>
+    <attribute id="NOINSPABN" order="31" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Sin inspección EM, si existe lote de recepción"/>
+      <keyMapping columnObjectName="Projection_1" columnName="NOINSPABN"/>
+    </attribute>
+    <attribute id="REVLV" order="33" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Estado de revisión"/>
+      <keyMapping columnObjectName="Projection_1" columnName="REVLV"/>
+    </attribute>
+    <attribute id="LOEKZ" order="34" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Petición de borrado"/>
+      <keyMapping columnObjectName="Projection_1" columnName="LOEKZ"/>
+    </attribute>
+    <attribute id="CERTCONTROL" order="35" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Control de entrada de certificado de calidad"/>
+      <keyMapping columnObjectName="Projection_1" columnName="CERTCONTROL"/>
+    </attribute>
+  </attributes>
+  <calculatedAttributes/>
+  <baseMeasures>
+    <measure id="COUNT" order="1" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="COUNT"/>
+      <measureMapping columnObjectName="Projection_1" columnName="COUNT"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+    <measure id="FREI_MNG" order="14" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="Cantidad liberada para el material"/>
+      <measureMapping columnObjectName="Projection_1" columnName="FREI_MNG"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+    <measure id="BEST_MG" order="15" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="Cantidad pedida para el material"/>
+      <measureMapping columnObjectName="Projection_1" columnName="BEST_MG"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+    <measure id="VORLABN" order="32" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="Decalaje negativo para apertura lote en inspección recepción"/>
+      <measureMapping columnObjectName="Projection_1" columnName="VORLABN"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+  </baseMeasures>
+  <calculatedMeasures/>
+  <restrictedMeasures/>
+  <localDimensions/>
+</logicalModel>
+<layout>
+  <shapes>
+    <shape expanded="true" modelObjectName="Output" modelObjectNameSpace="MeasureGroup">
+      <upperLeftCorner x="40" y="85"/>
+    </shape>
+    
+  
+    <shape expanded="true" modelObjectName="Projection_1" modelObjectNameSpace="CalculationView">
+      <upperLeftCorner x="100" y="190"/>
+      <rectangleSize height="30" width="160"/>
+    </shape>
+  </shapes>
+</layout>
+</Calculation:scenario>

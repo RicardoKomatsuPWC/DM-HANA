@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Calculation:scenario xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:Calculation="http://www.sap.com/ndb/BiModelCalculation.ecore" id="DM-Cleasing.tablas_sap_qas::CV_STPU" applyPrivilegeType="NONE" dataCategory="CUBE" schemaVersion="3.0" hierarchyGeneration="SQL" outputViewType="Aggregation" cacheInvalidationPeriod="NONE" enforceSqlExecution="true" application="BAS">
+<descriptions defaultDescription="CV_STPU"/>
+<localVariables/>
+<variableMappings/>
+<dataSources>
+  <DataSource id="DM-Cleasing::STPU_QAS">
+    <resourceUri>DM-Cleasing::STPU_QAS</resourceUri>
+  </DataSource>
+</dataSources>
+<snapshotProcedures/>
+<calculationViews>
+  <calculationView xsi:type="Calculation:ProjectionView" id="Projection_1">
+    <viewAttributes>
+      <viewAttribute id="MANDT"/>
+      <viewAttribute id="STLTY"/>
+      <viewAttribute id="STLNR"/>
+      <viewAttribute id="STLKN"/>
+      <viewAttribute id="STPOZ"/>
+      <viewAttribute id="UPOSZ"/>
+      <viewAttribute id="UPMNG"/>
+      <viewAttribute id="EBORT"/>
+      <viewAttribute id="UPTXT"/>
+    </viewAttributes>
+    <calculatedViewAttributes>
+      <calculatedViewAttribute id="COUNT" datatype="BIGINT" expressionLanguage="SQL">
+        <formula>1</formula>
+      </calculatedViewAttribute>
+    </calculatedViewAttributes>
+    <input node="DM-Cleasing::STPU_QAS"/>
+  </calculationView>
+</calculationViews>
+
+<logicalModel id="Projection_1">
+  <attributes>
+    <attribute id="MANDT" order="1" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Mandante"/>
+      <keyMapping columnObjectName="Projection_1" columnName="MANDT"/>
+    </attribute>
+    <attribute id="STLTY" order="2" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Tipo de lista de materiales"/>
+      <keyMapping columnObjectName="Projection_1" columnName="STLTY"/>
+    </attribute>
+    <attribute id="STLNR" order="3" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Lista de materiales"/>
+      <keyMapping columnObjectName="Projection_1" columnName="STLNR"/>
+    </attribute>
+    <attribute id="STLKN" order="4" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Número de nodo de la posición de la lista de materiales"/>
+      <keyMapping columnObjectName="Projection_1" columnName="STLKN"/>
+    </attribute>
+    <attribute id="STPOZ" order="5" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Contador interno"/>
+      <keyMapping columnObjectName="Projection_1" columnName="STPOZ"/>
+    </attribute>
+    <attribute id="UPOSZ" order="6" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Número de subposición"/>
+      <keyMapping columnObjectName="Projection_1" columnName="UPOSZ"/>
+    </attribute>
+    <attribute id="EBORT" order="8" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Lugar de montaje subposición"/>
+      <keyMapping columnObjectName="Projection_1" columnName="EBORT"/>
+    </attribute>
+    <attribute id="UPTXT" order="9" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Texto para la subposición de la lista de materiales"/>
+      <keyMapping columnObjectName="Projection_1" columnName="UPTXT"/>
+    </attribute>
+  </attributes>
+  <calculatedAttributes/>
+  <baseMeasures>
+    <measure id="UPMNG" order="7" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="Ctd.subposición"/>
+      <measureMapping columnObjectName="Projection_1" columnName="UPMNG"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+    <measure id="COUNT" order="10" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="COUNT"/>
+      <measureMapping columnObjectName="Projection_1" columnName="COUNT"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+  </baseMeasures>
+  <calculatedMeasures/>
+  <restrictedMeasures/>
+  <localDimensions/>
+</logicalModel>
+<layout>
+  <shapes>
+    <shape expanded="true" modelObjectName="Output" modelObjectNameSpace="MeasureGroup">
+      <upperLeftCorner x="40" y="85"/>
+    </shape>
+    
+  
+    <shape expanded="true" modelObjectName="Projection_1" modelObjectNameSpace="CalculationView">
+      <upperLeftCorner x="81" y="207"/>
+      <rectangleSize height="30" width="198"/>
+    </shape>
+  </shapes>
+</layout>
+</Calculation:scenario>

@@ -1,0 +1,356 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Calculation:scenario xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:Calculation="http://www.sap.com/ndb/BiModelCalculation.ecore" id="DM-Cleasing.tablas_sap_qas::CV_ANLP" applyPrivilegeType="NONE" dataCategory="CUBE" schemaVersion="3.0" hierarchyGeneration="SQL" outputViewType="Aggregation" cacheInvalidationPeriod="NONE" enforceSqlExecution="true" application="BAS">
+<descriptions defaultDescription="CV_ANLP"/>
+<localVariables/>
+<variableMappings/>
+<dataSources>
+  <DataSource id="DM-Cleasing::ANLP_QAS">
+    <resourceUri>DM-Cleasing::ANLP_QAS</resourceUri>
+  </DataSource>
+</dataSources>
+<snapshotProcedures/>
+<calculationViews>
+  <calculationView xsi:type="Calculation:ProjectionView" id="Projection_1">
+    <viewAttributes>
+      <viewAttribute id="MANDT"/>
+      <viewAttribute id="BUKRS"/>
+      <viewAttribute id="GJAHR"/>
+      <viewAttribute id="PERAF"/>
+      <viewAttribute id="AFBNR"/>
+      <viewAttribute id="ANLN1"/>
+      <viewAttribute id="ANLN2"/>
+      <viewAttribute id="AFABER"/>
+      <viewAttribute id="ZUJHR"/>
+      <viewAttribute id="ZUCOD"/>
+      <viewAttribute id="AUFWP"/>
+      <viewAttribute id="AUFWB"/>
+      <viewAttribute id="AUFWZ"/>
+      <viewAttribute id="NAFAP"/>
+      <viewAttribute id="NAFAG"/>
+      <viewAttribute id="NAFAZ"/>
+      <viewAttribute id="SAFAP"/>
+      <viewAttribute id="SAFAG"/>
+      <viewAttribute id="SAFAZ"/>
+      <viewAttribute id="AAFAP"/>
+      <viewAttribute id="AAFAG"/>
+      <viewAttribute id="AAFAZ"/>
+      <viewAttribute id="MAFAP"/>
+      <viewAttribute id="MAFAG"/>
+      <viewAttribute id="MAFAZ"/>
+      <viewAttribute id="ZINSP"/>
+      <viewAttribute id="ZINSG"/>
+      <viewAttribute id="ZINSZ"/>
+      <viewAttribute id="AUFNP"/>
+      <viewAttribute id="AUFNG"/>
+      <viewAttribute id="AUFNZ"/>
+      <viewAttribute id="ANSWL"/>
+      <viewAttribute id="INVZM"/>
+      <viewAttribute id="KTOGR"/>
+      <viewAttribute id="AFASL"/>
+      <viewAttribute id="KOSTL"/>
+      <viewAttribute id="GSBER"/>
+      <viewAttribute id="CAUFN"/>
+      <viewAttribute id="XUNUL"/>
+      <viewAttribute id="ANUPD"/>
+      <viewAttribute id="FKBER"/>
+      <viewAttribute id="BELNR"/>
+      <viewAttribute id="LSTAR"/>
+      <viewAttribute id="GEBER"/>
+      <viewAttribute id="GRANT_NBR"/>
+      <viewAttribute id="GEBER2"/>
+      <viewAttribute id="FKBER2"/>
+      <viewAttribute id="GRANT_NBR2"/>
+      <viewAttribute id="FISTL2"/>
+      <viewAttribute id="IMKEY"/>
+      <viewAttribute id="PS_PSP_PNR2"/>
+      <viewAttribute id="BUDGET_PD"/>
+      <viewAttribute id="BUDGET_PD2"/>
+      <viewAttribute id="SEGMENT"/>
+      <viewAttribute id="PRCTR"/>
+      <viewAttribute id="FISTL"/>
+    </viewAttributes>
+    <calculatedViewAttributes>
+      <calculatedViewAttribute id="COUNT" datatype="BIGINT" expressionLanguage="SQL">
+        <formula>1</formula>
+      </calculatedViewAttribute>
+    </calculatedViewAttributes>
+    <input node="DM-Cleasing::ANLP_QAS"/>
+  </calculationView>
+</calculationViews>
+
+<logicalModel id="Projection_1">
+  <attributes>
+    <attribute id="MANDT" order="1" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Mandante"/>
+      <keyMapping columnObjectName="Projection_1" columnName="MANDT"/>
+    </attribute>
+    <attribute id="BUKRS" order="2" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Sociedad"/>
+      <keyMapping columnObjectName="Projection_1" columnName="BUKRS"/>
+    </attribute>
+    <attribute id="GJAHR" order="3" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Ejercicio"/>
+      <keyMapping columnObjectName="Projection_1" columnName="GJAHR"/>
+    </attribute>
+    <attribute id="PERAF" order="4" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Período del cálculo de la amortización"/>
+      <keyMapping columnObjectName="Projection_1" columnName="PERAF"/>
+    </attribute>
+    <attribute id="AFBNR" order="5" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Nº actual de la ejecución de contab.de Amo en el período"/>
+      <keyMapping columnObjectName="Projection_1" columnName="AFBNR"/>
+    </attribute>
+    <attribute id="ANLN1" order="6" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Número principal de activo fijo"/>
+      <keyMapping columnObjectName="Projection_1" columnName="ANLN1"/>
+    </attribute>
+    <attribute id="ANLN2" order="7" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Subnúmero de activo fijo"/>
+      <keyMapping columnObjectName="Projection_1" columnName="ANLN2"/>
+    </attribute>
+    <attribute id="AFABER" order="8" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Área de valoración real o derivada"/>
+      <keyMapping columnObjectName="Projection_1" columnName="AFABER"/>
+    </attribute>
+    <attribute id="ZUJHR" order="9" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Ejercicio de alta del inmovilizado (sin uso actual.)"/>
+      <keyMapping columnObjectName="Projection_1" columnName="ZUJHR"/>
+    </attribute>
+    <attribute id="ZUCOD" order="10" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Subdivisión de las altas de un inmovilizado (sin uso actual)"/>
+      <keyMapping columnObjectName="Projection_1" columnName="ZUCOD"/>
+    </attribute>
+    <attribute id="KTOGR" order="34" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Determinación de cuentas"/>
+      <keyMapping columnObjectName="Projection_1" columnName="KTOGR"/>
+    </attribute>
+    <attribute id="AFASL" order="35" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Clave de amortización"/>
+      <keyMapping columnObjectName="Projection_1" columnName="AFASL"/>
+    </attribute>
+    <attribute id="KOSTL" order="36" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Centro de coste"/>
+      <keyMapping columnObjectName="Projection_1" columnName="KOSTL"/>
+    </attribute>
+    <attribute id="GSBER" order="37" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="División"/>
+      <keyMapping columnObjectName="Projection_1" columnName="GSBER"/>
+    </attribute>
+    <attribute id="CAUFN" order="38" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Orden CO"/>
+      <keyMapping columnObjectName="Projection_1" columnName="CAUFN"/>
+    </attribute>
+    <attribute id="XUNUL" order="39" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Indicador: Contabilizar cuenta bajo cero"/>
+      <keyMapping columnObjectName="Projection_1" columnName="XUNUL"/>
+    </attribute>
+    <attribute id="ANUPD" order="40" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Indicador: Clase de modificación de la tabla"/>
+      <keyMapping columnObjectName="Projection_1" columnName="ANUPD"/>
+    </attribute>
+    <attribute id="FKBER" order="41" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Área funcional"/>
+      <keyMapping columnObjectName="Projection_1" columnName="FKBER"/>
+    </attribute>
+    <attribute id="BELNR" order="42" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Nº de documento de un documento de contab. Amo"/>
+      <keyMapping columnObjectName="Projection_1" columnName="BELNR"/>
+    </attribute>
+    <attribute id="LSTAR" order="43" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Clase de actividad"/>
+      <keyMapping columnObjectName="Projection_1" columnName="LSTAR"/>
+    </attribute>
+    <attribute id="GEBER" order="44" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Fondo"/>
+      <keyMapping columnObjectName="Projection_1" columnName="GEBER"/>
+    </attribute>
+    <attribute id="GRANT_NBR" order="45" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Subvención"/>
+      <keyMapping columnObjectName="Projection_1" columnName="GRANT_NBR"/>
+    </attribute>
+    <attribute id="GEBER2" order="46" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Fondos para imputaciones balance"/>
+      <keyMapping columnObjectName="Projection_1" columnName="GEBER2"/>
+    </attribute>
+    <attribute id="FKBER2" order="47" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Área funcional para imputaciones balance"/>
+      <keyMapping columnObjectName="Projection_1" columnName="FKBER2"/>
+    </attribute>
+    <attribute id="GRANT_NBR2" order="48" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Subvención para imputaciones de balance"/>
+      <keyMapping columnObjectName="Projection_1" columnName="GRANT_NBR2"/>
+    </attribute>
+    <attribute id="FISTL2" order="49" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Centro gestor para imputaciones balance"/>
+      <keyMapping columnObjectName="Projection_1" columnName="FISTL2"/>
+    </attribute>
+    <attribute id="IMKEY" order="50" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Clave interna para objeto inmueble"/>
+      <keyMapping columnObjectName="Projection_1" columnName="IMKEY"/>
+    </attribute>
+    <attribute id="PS_PSP_PNR2" order="51" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Elem.plan estruct.proyecto (elem.PEP) - Costes"/>
+      <keyMapping columnObjectName="Projection_1" columnName="PS_PSP_PNR2"/>
+    </attribute>
+    <attribute id="BUDGET_PD" order="52" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="BUDGET_PD"/>
+      <keyMapping columnObjectName="Projection_1" columnName="BUDGET_PD"/>
+    </attribute>
+    <attribute id="BUDGET_PD2" order="53" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="BUDGET_PD2"/>
+      <keyMapping columnObjectName="Projection_1" columnName="BUDGET_PD2"/>
+    </attribute>
+    <attribute id="SEGMENT" order="54" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Segmento para reporting de segmento"/>
+      <keyMapping columnObjectName="Projection_1" columnName="SEGMENT"/>
+    </attribute>
+    <attribute id="PRCTR" order="55" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Centro de beneficio"/>
+      <keyMapping columnObjectName="Projection_1" columnName="PRCTR"/>
+    </attribute>
+    <attribute id="FISTL" order="56" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Centro gestor"/>
+      <keyMapping columnObjectName="Projection_1" columnName="FISTL"/>
+    </attribute>
+  </attributes>
+  <calculatedAttributes/>
+  <baseMeasures>
+    <measure id="AUFWP" order="11" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="Revalorización prevista del valor de reposición"/>
+      <measureMapping columnObjectName="Projection_1" columnName="AUFWP"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+    <measure id="AUFWB" order="12" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="Revalorización contabilizada del valor de reposición"/>
+      <measureMapping columnObjectName="Projection_1" columnName="AUFWB"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+    <measure id="AUFWZ" order="13" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="Revalorización del valor de reposición a contabilizar"/>
+      <measureMapping columnObjectName="Projection_1" columnName="AUFWZ"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+    <measure id="NAFAP" order="14" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="Amortización normal planificada del año"/>
+      <measureMapping columnObjectName="Projection_1" columnName="NAFAP"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+    <measure id="NAFAG" order="15" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="Amortización normal contabilizada en el año"/>
+      <measureMapping columnObjectName="Projection_1" columnName="NAFAG"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+    <measure id="NAFAZ" order="16" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="Amortización normal a contabilizar"/>
+      <measureMapping columnObjectName="Projection_1" columnName="NAFAZ"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+    <measure id="SAFAP" order="17" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="Amortización especial planificada del ejercicio"/>
+      <measureMapping columnObjectName="Projection_1" columnName="SAFAP"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+    <measure id="SAFAG" order="18" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="Amortización especial contabilizada en el ejercicio"/>
+      <measureMapping columnObjectName="Projection_1" columnName="SAFAG"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+    <measure id="SAFAZ" order="19" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="Amortización especial a contabilizar"/>
+      <measureMapping columnObjectName="Projection_1" columnName="SAFAZ"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+    <measure id="AAFAP" order="20" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="Amo no planificada prevista del ejercicio"/>
+      <measureMapping columnObjectName="Projection_1" columnName="AAFAP"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+    <measure id="AAFAG" order="21" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="Amo no planif.contabilizada en el ejercicio"/>
+      <measureMapping columnObjectName="Projection_1" columnName="AAFAG"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+    <measure id="AAFAZ" order="22" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="Amo no planificada a contabilizar"/>
+      <measureMapping columnObjectName="Projection_1" columnName="AAFAZ"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+    <measure id="MAFAP" order="23" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="Traslado planificado de reservas del ejercicio"/>
+      <measureMapping columnObjectName="Projection_1" columnName="MAFAP"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+    <measure id="MAFAG" order="24" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="Amortización con reducción VA contabilizada en el ejercicio"/>
+      <measureMapping columnObjectName="Projection_1" columnName="MAFAG"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+    <measure id="MAFAZ" order="25" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="Amortización con reducción VA a contabilizar en el ejercicio"/>
+      <measureMapping columnObjectName="Projection_1" columnName="MAFAZ"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+    <measure id="ZINSP" order="26" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="Intereses planificados del ejercicio"/>
+      <measureMapping columnObjectName="Projection_1" columnName="ZINSP"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+    <measure id="ZINSG" order="27" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="Intereses contabilizados del ejercicio"/>
+      <measureMapping columnObjectName="Projection_1" columnName="ZINSG"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+    <measure id="ZINSZ" order="28" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="Intereses a contabilizar del ejercicio"/>
+      <measureMapping columnObjectName="Projection_1" columnName="ZINSZ"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+    <measure id="AUFNP" order="29" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="Revalorización planificada de la Amo normal acumulada"/>
+      <measureMapping columnObjectName="Projection_1" columnName="AUFNP"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+    <measure id="AUFNG" order="30" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="Revalorización contabilizada de la Amo normal acumulada"/>
+      <measureMapping columnObjectName="Projection_1" columnName="AUFNG"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+    <measure id="AUFNZ" order="31" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="Revalorización de la Amo normal acumulada a contabilizar"/>
+      <measureMapping columnObjectName="Projection_1" columnName="AUFNZ"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+    <measure id="ANSWL" order="32" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="Movimientos con efecto sobre valor adquisición del ejercicio"/>
+      <measureMapping columnObjectName="Projection_1" columnName="ANSWL"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+    <measure id="INVZM" order="33" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="Subvención del ejercicio"/>
+      <measureMapping columnObjectName="Projection_1" columnName="INVZM"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+    <measure id="COUNT" order="57" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="COUNT"/>
+      <measureMapping columnObjectName="Projection_1" columnName="COUNT"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+  </baseMeasures>
+  <calculatedMeasures/>
+  <restrictedMeasures/>
+  <localDimensions/>
+</logicalModel>
+<layout>
+  <shapes>
+    <shape expanded="true" modelObjectName="Output" modelObjectNameSpace="MeasureGroup">
+      <upperLeftCorner x="40" y="85"/>
+    </shape>
+    
+  
+    <shape expanded="true" modelObjectName="Projection_1" modelObjectNameSpace="CalculationView">
+      <upperLeftCorner x="100" y="190"/>
+      <rectangleSize height="30" width="160"/>
+    </shape>
+  </shapes>
+</layout>
+</Calculation:scenario>

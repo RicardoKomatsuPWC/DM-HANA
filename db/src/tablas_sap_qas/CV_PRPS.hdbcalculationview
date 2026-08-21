@@ -1,0 +1,629 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Calculation:scenario xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:Calculation="http://www.sap.com/ndb/BiModelCalculation.ecore" id="DM-Cleasing.tablas_sap_qas::CV_PRPS" applyPrivilegeType="NONE" dataCategory="CUBE" schemaVersion="3.0" hierarchyGeneration="SQL" outputViewType="Aggregation" cacheInvalidationPeriod="NONE" enforceSqlExecution="true" application="BAS">
+<descriptions defaultDescription="CV_PRPS"/>
+<localVariables/>
+<variableMappings/>
+<dataSources>
+  <DataSource id="DM-Cleasing::PRPS_QAS">
+    <resourceUri>DM-Cleasing::PRPS_QAS</resourceUri>
+  </DataSource>
+</dataSources>
+<snapshotProcedures/>
+<calculationViews>
+  <calculationView xsi:type="Calculation:ProjectionView" id="Projection_1">
+    <viewAttributes>
+      <viewAttribute id="MANDT"/>
+      <viewAttribute id="PSPNR"/>
+      <viewAttribute id="POSID"/>
+      <viewAttribute id="POST1"/>
+      <viewAttribute id="OBJNR"/>
+      <viewAttribute id="PSPHI"/>
+      <viewAttribute id="POSKI"/>
+      <viewAttribute id="ERNAM"/>
+      <viewAttribute id="ERDAT"/>
+      <viewAttribute id="AENAM"/>
+      <viewAttribute id="AEDAT"/>
+      <viewAttribute id="VERNR"/>
+      <viewAttribute id="VERNA"/>
+      <viewAttribute id="ASTNR"/>
+      <viewAttribute id="ASTNA"/>
+      <viewAttribute id="PBUKR"/>
+      <viewAttribute id="PGSBR"/>
+      <viewAttribute id="PKOKR"/>
+      <viewAttribute id="PRCTR"/>
+      <viewAttribute id="PRART"/>
+      <viewAttribute id="STUFE"/>
+      <viewAttribute id="PLAKZ"/>
+      <viewAttribute id="BELKZ"/>
+      <viewAttribute id="FAKKZ"/>
+      <viewAttribute id="NPFAZ"/>
+      <viewAttribute id="ZUORD"/>
+      <viewAttribute id="TRMEQ"/>
+      <viewAttribute id="KVEWE"/>
+      <viewAttribute id="KAPPL"/>
+      <viewAttribute id="KALSM"/>
+      <viewAttribute id="ZSCHL"/>
+      <viewAttribute id="ABGSL"/>
+      <viewAttribute id="AKOKR"/>
+      <viewAttribute id="AKSTL"/>
+      <viewAttribute id="FKOKR"/>
+      <viewAttribute id="FKSTL"/>
+      <viewAttribute id="FABKL"/>
+      <viewAttribute id="PSPRI"/>
+      <viewAttribute id="EQUNR"/>
+      <viewAttribute id="TPLNR"/>
+      <viewAttribute id="PWPOS"/>
+      <viewAttribute id="WERKS"/>
+      <viewAttribute id="TXTSP"/>
+      <viewAttribute id="SLWID"/>
+      <viewAttribute id="USR00"/>
+      <viewAttribute id="USR01"/>
+      <viewAttribute id="USR02"/>
+      <viewAttribute id="USR03"/>
+      <viewAttribute id="USR04"/>
+      <viewAttribute id="USE04"/>
+      <viewAttribute id="USR05"/>
+      <viewAttribute id="USE05"/>
+      <viewAttribute id="USR06"/>
+      <viewAttribute id="USE06"/>
+      <viewAttribute id="USR07"/>
+      <viewAttribute id="USE07"/>
+      <viewAttribute id="USR08"/>
+      <viewAttribute id="USR09"/>
+      <viewAttribute id="USR10"/>
+      <viewAttribute id="USR11"/>
+      <viewAttribute id="KOSTL"/>
+      <viewAttribute id="KTRG"/>
+      <viewAttribute id="BERST"/>
+      <viewAttribute id="BERTR"/>
+      <viewAttribute id="BERKO"/>
+      <viewAttribute id="BERBU"/>
+      <viewAttribute id="CLASF"/>
+      <viewAttribute id="SPSNR"/>
+      <viewAttribute id="SCOPE"/>
+      <viewAttribute id="XSTAT"/>
+      <viewAttribute id="TXJCD"/>
+      <viewAttribute id="ZSCHM"/>
+      <viewAttribute id="IMPRF"/>
+      <viewAttribute id="EVGEW"/>
+      <viewAttribute id="AENNR"/>
+      <viewAttribute id="SUBPR"/>
+      <viewAttribute id="POSTU"/>
+      <viewAttribute id="PLINT"/>
+      <viewAttribute id="LOEVM"/>
+      <viewAttribute id="KZBWS"/>
+      <viewAttribute id="FPLNR"/>
+      <viewAttribute id="TADAT"/>
+      <viewAttribute id="IZWEK"/>
+      <viewAttribute id="ISIZE"/>
+      <viewAttribute id="IUMKZ"/>
+      <viewAttribute id="ABUKR"/>
+      <viewAttribute id="GRPKZ"/>
+      <viewAttribute id="PGPRF"/>
+      <viewAttribute id="LOGSYSTEM"/>
+      <viewAttribute id="PSPNR_LOGS"/>
+      <viewAttribute id="STORT"/>
+      <viewAttribute id="FUNC_AREA"/>
+      <viewAttribute id="KLVAR"/>
+      <viewAttribute id="KALNR"/>
+      <viewAttribute id="POSID_EDIT"/>
+      <viewAttribute id="PSPKZ"/>
+      <viewAttribute id="MATNR"/>
+      <viewAttribute id="VLPSP"/>
+      <viewAttribute id="VLPKZ"/>
+      <viewAttribute id="SORT1"/>
+      <viewAttribute id="SORT2"/>
+      <viewAttribute id="SORT3"/>
+      <viewAttribute id="VNAME"/>
+      <viewAttribute id="RECID"/>
+      <viewAttribute id="ETYPE"/>
+      <viewAttribute id="OTYPE"/>
+      <viewAttribute id="JIBCL"/>
+      <viewAttribute id="JIBSA"/>
+      <viewAttribute id="CGPL_GUID16"/>
+      <viewAttribute id="CGPL_LOGSYS"/>
+      <viewAttribute id="CGPL_OBJTYPE"/>
+      <viewAttribute id="ADPSP"/>
+      <viewAttribute id="RFIPPNT"/>
+      <viewAttribute id="FERC_IND"/>
+    </viewAttributes>
+    <calculatedViewAttributes>
+      <calculatedViewAttribute id="COUNT" datatype="BIGINT" expressionLanguage="SQL">
+        <formula>1</formula>
+      </calculatedViewAttribute>
+    </calculatedViewAttributes>
+    <input node="DM-Cleasing::PRPS_QAS"/>
+  </calculationView>
+</calculationViews>
+
+<logicalModel id="Projection_1">
+  <attributes>
+    <attribute id="MANDT" order="1" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Mandante"/>
+      <keyMapping columnObjectName="Projection_1" columnName="MANDT"/>
+    </attribute>
+    <attribute id="PSPNR" order="2" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Elemento PEP"/>
+      <keyMapping columnObjectName="Projection_1" columnName="PSPNR"/>
+    </attribute>
+    <attribute id="POSID" order="3" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Elemento del plan de estructura de proyecto (elemento PEP)"/>
+      <keyMapping columnObjectName="Projection_1" columnName="POSID"/>
+    </attribute>
+    <attribute id="POST1" order="4" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="PS: Descripción breve (primera línea de texto)"/>
+      <keyMapping columnObjectName="Projection_1" columnName="POST1"/>
+    </attribute>
+    <attribute id="OBJNR" order="5" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Número de objeto"/>
+      <keyMapping columnObjectName="Projection_1" columnName="OBJNR"/>
+    </attribute>
+    <attribute id="PSPHI" order="6" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Número actual del proyecto correspondiente"/>
+      <keyMapping columnObjectName="Projection_1" columnName="PSPHI"/>
+    </attribute>
+    <attribute id="POSKI" order="7" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Identificación breve del elemento PEP"/>
+      <keyMapping columnObjectName="Projection_1" columnName="POSKI"/>
+    </attribute>
+    <attribute id="ERNAM" order="8" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Nombre del responsable que ha añadido el objeto"/>
+      <keyMapping columnObjectName="Projection_1" columnName="ERNAM"/>
+    </attribute>
+    <attribute id="ERDAT" order="9" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Fecha de creación del registro"/>
+      <keyMapping columnObjectName="Projection_1" columnName="ERDAT"/>
+    </attribute>
+    <attribute id="AENAM" order="10" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Nombre del responsable que ha modificado el objeto"/>
+      <keyMapping columnObjectName="Projection_1" columnName="AENAM"/>
+    </attribute>
+    <attribute id="AEDAT" order="11" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Fecha de la últ. modificación de un objeto"/>
+      <keyMapping columnObjectName="Projection_1" columnName="AEDAT"/>
+    </attribute>
+    <attribute id="VERNR" order="12" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Número del responsable (jefe de proyecto)"/>
+      <keyMapping columnObjectName="Projection_1" columnName="VERNR"/>
+    </attribute>
+    <attribute id="VERNA" order="13" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Responsable (jefe de proyecto)"/>
+      <keyMapping columnObjectName="Projection_1" columnName="VERNA"/>
+    </attribute>
+    <attribute id="ASTNR" order="14" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Número del solicitante"/>
+      <keyMapping columnObjectName="Projection_1" columnName="ASTNR"/>
+    </attribute>
+    <attribute id="ASTNA" order="15" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Solicitante"/>
+      <keyMapping columnObjectName="Projection_1" columnName="ASTNA"/>
+    </attribute>
+    <attribute id="PBUKR" order="16" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Sociedad del elemento PEP"/>
+      <keyMapping columnObjectName="Projection_1" columnName="PBUKR"/>
+    </attribute>
+    <attribute id="PGSBR" order="17" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="División del elemento PEP"/>
+      <keyMapping columnObjectName="Projection_1" columnName="PGSBR"/>
+    </attribute>
+    <attribute id="PKOKR" order="18" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Sociedad CO del elemento PEP"/>
+      <keyMapping columnObjectName="Projection_1" columnName="PKOKR"/>
+    </attribute>
+    <attribute id="PRCTR" order="19" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Centro de beneficio"/>
+      <keyMapping columnObjectName="Projection_1" columnName="PRCTR"/>
+    </attribute>
+    <attribute id="PRART" order="20" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Clase del proyecto"/>
+      <keyMapping columnObjectName="Projection_1" columnName="PRART"/>
+    </attribute>
+    <attribute id="PLAKZ" order="22" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Indicador del elemento de planificación"/>
+      <keyMapping columnObjectName="Projection_1" columnName="PLAKZ"/>
+    </attribute>
+    <attribute id="BELKZ" order="23" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Indicador: Elemento de imputación"/>
+      <keyMapping columnObjectName="Projection_1" columnName="BELKZ"/>
+    </attribute>
+    <attribute id="FAKKZ" order="24" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Indicador: Elemento de facturación"/>
+      <keyMapping columnObjectName="Projection_1" columnName="FAKKZ"/>
+    </attribute>
+    <attribute id="NPFAZ" order="25" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Relación de operación de grafos - orden de producción"/>
+      <keyMapping columnObjectName="Projection_1" columnName="NPFAZ"/>
+    </attribute>
+    <attribute id="ZUORD" order="26" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Asignación del grafo"/>
+      <keyMapping columnObjectName="Projection_1" columnName="ZUORD"/>
+    </attribute>
+    <attribute id="TRMEQ" order="27" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Indicador: Fechas PEP detalladas por fechas de operación"/>
+      <keyMapping columnObjectName="Projection_1" columnName="TRMEQ"/>
+    </attribute>
+    <attribute id="KVEWE" order="28" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Utilización de tabla de condiciones"/>
+      <keyMapping columnObjectName="Projection_1" columnName="KVEWE"/>
+    </attribute>
+    <attribute id="KAPPL" order="29" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Aplicación"/>
+      <keyMapping columnObjectName="Projection_1" columnName="KAPPL"/>
+    </attribute>
+    <attribute id="KALSM" order="30" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Esquema de cálculo del coste"/>
+      <keyMapping columnObjectName="Projection_1" columnName="KALSM"/>
+    </attribute>
+    <attribute id="ZSCHL" order="31" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Clave de recargo"/>
+      <keyMapping columnObjectName="Projection_1" columnName="ZSCHL"/>
+    </attribute>
+    <attribute id="ABGSL" order="32" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Clave de periodificación"/>
+      <keyMapping columnObjectName="Projection_1" columnName="ABGSL"/>
+    </attribute>
+    <attribute id="AKOKR" order="33" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Sociedad CO del centro de coste solicitante"/>
+      <keyMapping columnObjectName="Projection_1" columnName="AKOKR"/>
+    </attribute>
+    <attribute id="AKSTL" order="34" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Centro de coste solicitante"/>
+      <keyMapping columnObjectName="Projection_1" columnName="AKSTL"/>
+    </attribute>
+    <attribute id="FKOKR" order="35" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Sociedad CO del centro de coste responsable"/>
+      <keyMapping columnObjectName="Projection_1" columnName="FKOKR"/>
+    </attribute>
+    <attribute id="FKSTL" order="36" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Centro de coste responsable"/>
+      <keyMapping columnObjectName="Projection_1" columnName="FKSTL"/>
+    </attribute>
+    <attribute id="FABKL" order="37" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Clave de identidad para calendario de fábrica"/>
+      <keyMapping columnObjectName="Projection_1" columnName="FABKL"/>
+    </attribute>
+    <attribute id="PSPRI" order="38" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Prioridad"/>
+      <keyMapping columnObjectName="Projection_1" columnName="PSPRI"/>
+    </attribute>
+    <attribute id="EQUNR" order="39" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Número de equipo"/>
+      <keyMapping columnObjectName="Projection_1" columnName="EQUNR"/>
+    </attribute>
+    <attribute id="TPLNR" order="40" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Ubicación técnica"/>
+      <keyMapping columnObjectName="Projection_1" columnName="TPLNR"/>
+    </attribute>
+    <attribute id="PWPOS" order="41" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Moneda del elemento PEP"/>
+      <keyMapping columnObjectName="Projection_1" columnName="PWPOS"/>
+    </attribute>
+    <attribute id="WERKS" order="42" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Centro"/>
+      <keyMapping columnObjectName="Projection_1" columnName="WERKS"/>
+    </attribute>
+    <attribute id="TXTSP" order="43" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Clave de idioma"/>
+      <keyMapping columnObjectName="Projection_1" columnName="TXTSP"/>
+    </attribute>
+    <attribute id="SLWID" order="44" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Indicador de palabra clave para campos de usuarios"/>
+      <keyMapping columnObjectName="Projection_1" columnName="SLWID"/>
+    </attribute>
+    <attribute id="USR00" order="45" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="1º campo de usuario para 20 caracteres: Elemento PEP"/>
+      <keyMapping columnObjectName="Projection_1" columnName="USR00"/>
+    </attribute>
+    <attribute id="USR01" order="46" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="2º campo de usuario para 20 caracteres - elemento PEP -"/>
+      <keyMapping columnObjectName="Projection_1" columnName="USR01"/>
+    </attribute>
+    <attribute id="USR02" order="47" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="3er campo de usuario para 10 caracteres - elemento PEP -"/>
+      <keyMapping columnObjectName="Projection_1" columnName="USR02"/>
+    </attribute>
+    <attribute id="USR03" order="48" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="4º campo de usuario para 10 caracteres - elemento PEP -"/>
+      <keyMapping columnObjectName="Projection_1" columnName="USR03"/>
+    </attribute>
+    <attribute id="USE04" order="50" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="1. Campo usuario para unidad campos cantidades; elemento PEP"/>
+      <keyMapping columnObjectName="Projection_1" columnName="USE04"/>
+    </attribute>
+    <attribute id="USE05" order="52" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="2. Campo usuario para unidad campos cantidades; elemento PEP"/>
+      <keyMapping columnObjectName="Projection_1" columnName="USE05"/>
+    </attribute>
+    <attribute id="USE06" order="54" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="1. Campo usuario para unidad campos cantidades; elemento PEP"/>
+      <keyMapping columnObjectName="Projection_1" columnName="USE06"/>
+    </attribute>
+    <attribute id="USE07" order="56" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="2º campo de usuario para unidad campos de valor - elem.PEP -"/>
+      <keyMapping columnObjectName="Projection_1" columnName="USE07"/>
+    </attribute>
+    <attribute id="USR08" order="57" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="1º campo de usuario para fecha: Elemento PEP"/>
+      <keyMapping columnObjectName="Projection_1" columnName="USR08"/>
+    </attribute>
+    <attribute id="USR09" order="58" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="2º campo de usuario para fecha - elemento PEP -"/>
+      <keyMapping columnObjectName="Projection_1" columnName="USR09"/>
+    </attribute>
+    <attribute id="USR10" order="59" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="1º campo usuario p.Indicador para evaluaciones elemento PEP"/>
+      <keyMapping columnObjectName="Projection_1" columnName="USR10"/>
+    </attribute>
+    <attribute id="USR11" order="60" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="2º campo usuario para &quot;Indicador para evaluaciones&quot; elem.PEP"/>
+      <keyMapping columnObjectName="Projection_1" columnName="USR11"/>
+    </attribute>
+    <attribute id="KOSTL" order="61" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Centro de coste realmente contabilizado"/>
+      <keyMapping columnObjectName="Projection_1" columnName="KOSTL"/>
+    </attribute>
+    <attribute id="KTRG" order="62" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Objeto de coste"/>
+      <keyMapping columnObjectName="Projection_1" columnName="KTRG"/>
+    </attribute>
+    <attribute id="BERST" order="63" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Clave de autorización, datos maestros del proyecto"/>
+      <keyMapping columnObjectName="Projection_1" columnName="BERST"/>
+    </attribute>
+    <attribute id="BERTR" order="64" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Clave de autorización, fechas del proyecto (PEP)"/>
+      <keyMapping columnObjectName="Projection_1" columnName="BERTR"/>
+    </attribute>
+    <attribute id="BERKO" order="65" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Clave de autorización, costes e ingresos"/>
+      <keyMapping columnObjectName="Projection_1" columnName="BERKO"/>
+    </attribute>
+    <attribute id="BERBU" order="66" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Clave de autorización, presupuesto del proyecto"/>
+      <keyMapping columnObjectName="Projection_1" columnName="BERBU"/>
+    </attribute>
+    <attribute id="CLASF" order="67" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Indicador: considerar elemento PEP en integración proyectos"/>
+      <keyMapping columnObjectName="Projection_1" columnName="CLASF"/>
+    </attribute>
+    <attribute id="SPSNR" order="68" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="PEPE: nº de pos. de proyecto interno (con salida conv. a ID)"/>
+      <keyMapping columnObjectName="Projection_1" columnName="SPSNR"/>
+    </attribute>
+    <attribute id="SCOPE" order="69" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Clase de objeto"/>
+      <keyMapping columnObjectName="Projection_1" columnName="SCOPE"/>
+    </attribute>
+    <attribute id="XSTAT" order="70" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Elemento PEP estadístico (X)"/>
+      <keyMapping columnObjectName="Projection_1" columnName="XSTAT"/>
+    </attribute>
+    <attribute id="TXJCD" order="71" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Domicilio fiscal"/>
+      <keyMapping columnObjectName="Projection_1" columnName="TXJCD"/>
+    </attribute>
+    <attribute id="ZSCHM" order="72" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Esquema de intereses para cálculo de intereses de proyectos"/>
+      <keyMapping columnObjectName="Projection_1" columnName="ZSCHM"/>
+    </attribute>
+    <attribute id="IMPRF" order="73" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Perfil de medidas de inversión"/>
+      <keyMapping columnObjectName="Projection_1" columnName="IMPRF"/>
+    </attribute>
+    <attribute id="AENNR" order="75" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Número de modificación"/>
+      <keyMapping columnObjectName="Projection_1" columnName="AENNR"/>
+    </attribute>
+    <attribute id="SUBPR" order="76" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Subproyecto en el plan de estructura de proyecto"/>
+      <keyMapping columnObjectName="Projection_1" columnName="SUBPR"/>
+    </attribute>
+    <attribute id="POSTU" order="77" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="PS: descripción breve (primera línea texto) en mayúscula"/>
+      <keyMapping columnObjectName="Projection_1" columnName="POSTU"/>
+    </attribute>
+    <attribute id="PLINT" order="78" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Indicador &apos;integración plan&apos;"/>
+      <keyMapping columnObjectName="Projection_1" columnName="PLINT"/>
+    </attribute>
+    <attribute id="LOEVM" order="79" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Indicador de borrado"/>
+      <keyMapping columnObjectName="Projection_1" columnName="LOEVM"/>
+    </attribute>
+    <attribute id="KZBWS" order="80" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Valoración stock especial"/>
+      <keyMapping columnObjectName="Projection_1" columnName="KZBWS"/>
+    </attribute>
+    <attribute id="FPLNR" order="81" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Número de facturación y de plan de facturación"/>
+      <keyMapping columnObjectName="Projection_1" columnName="FPLNR"/>
+    </attribute>
+    <attribute id="TADAT" order="82" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Fecha de cierre técnico"/>
+      <keyMapping columnObjectName="Projection_1" columnName="TADAT"/>
+    </attribute>
+    <attribute id="IZWEK" order="83" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Destino de la inversión"/>
+      <keyMapping columnObjectName="Projection_1" columnName="IZWEK"/>
+    </attribute>
+    <attribute id="ISIZE" order="84" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Escalas de objetos de inversión"/>
+      <keyMapping columnObjectName="Projection_1" columnName="ISIZE"/>
+    </attribute>
+    <attribute id="IUMKZ" order="85" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Motivo para inversiones en protección del medio ambiente"/>
+      <keyMapping columnObjectName="Projection_1" columnName="IUMKZ"/>
+    </attribute>
+    <attribute id="ABUKR" order="86" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Sociedad solicitante"/>
+      <keyMapping columnObjectName="Projection_1" columnName="ABUKR"/>
+    </attribute>
+    <attribute id="GRPKZ" order="87" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Indicador: Elemento PEP de planificación de necesidades"/>
+      <keyMapping columnObjectName="Projection_1" columnName="GRPKZ"/>
+    </attribute>
+    <attribute id="PGPRF" order="88" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Perfil de distribución"/>
+      <keyMapping columnObjectName="Projection_1" columnName="PGPRF"/>
+    </attribute>
+    <attribute id="LOGSYSTEM" order="89" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Sistema lógico"/>
+      <keyMapping columnObjectName="Projection_1" columnName="LOGSYSTEM"/>
+    </attribute>
+    <attribute id="PSPNR_LOGS" order="90" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Campo numérico de longitud 8"/>
+      <keyMapping columnObjectName="Projection_1" columnName="PSPNR_LOGS"/>
+    </attribute>
+    <attribute id="STORT" order="91" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Emplaz."/>
+      <keyMapping columnObjectName="Projection_1" columnName="STORT"/>
+    </attribute>
+    <attribute id="FUNC_AREA" order="92" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Área funcional"/>
+      <keyMapping columnObjectName="Projection_1" columnName="FUNC_AREA"/>
+    </attribute>
+    <attribute id="KLVAR" order="93" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Variante cálc.coste"/>
+      <keyMapping columnObjectName="Projection_1" columnName="KLVAR"/>
+    </attribute>
+    <attribute id="KALNR" order="94" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Nº cálculo del coste p/cálculo del coste sin estr.cuantitat."/>
+      <keyMapping columnObjectName="Projection_1" columnName="KALNR"/>
+    </attribute>
+    <attribute id="POSID_EDIT" order="95" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Elemento plan estruct.proyecto (elemento PEP) editado"/>
+      <keyMapping columnObjectName="Projection_1" columnName="POSID_EDIT"/>
+    </attribute>
+    <attribute id="PSPKZ" order="96" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Indicador: Elemento PEP p.lote producción"/>
+      <keyMapping columnObjectName="Projection_1" columnName="PSPKZ"/>
+    </attribute>
+    <attribute id="MATNR" order="97" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Número de material"/>
+      <keyMapping columnObjectName="Projection_1" columnName="MATNR"/>
+    </attribute>
+    <attribute id="VLPSP" order="98" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="PEP: Modelo elemento plan estructura proyecto"/>
+      <keyMapping columnObjectName="Projection_1" columnName="VLPSP"/>
+    </attribute>
+    <attribute id="VLPKZ" order="99" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Indicador: Modelo elemento PEP para lote producción"/>
+      <keyMapping columnObjectName="Projection_1" columnName="VLPKZ"/>
+    </attribute>
+    <attribute id="SORT1" order="100" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Concepto clasific.1 p.lote producción"/>
+      <keyMapping columnObjectName="Projection_1" columnName="SORT1"/>
+    </attribute>
+    <attribute id="SORT2" order="101" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Concepto clasific.2 p.lote producción"/>
+      <keyMapping columnObjectName="Projection_1" columnName="SORT2"/>
+    </attribute>
+    <attribute id="SORT3" order="102" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Concepto clasific.3 p.lote producción"/>
+      <keyMapping columnObjectName="Projection_1" columnName="SORT3"/>
+    </attribute>
+    <attribute id="VNAME" order="103" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Joint Venture"/>
+      <keyMapping columnObjectName="Projection_1" columnName="VNAME"/>
+    </attribute>
+    <attribute id="RECID" order="104" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Tipo de coste"/>
+      <keyMapping columnObjectName="Projection_1" columnName="RECID"/>
+    </attribute>
+    <attribute id="ETYPE" order="105" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Clase de participación"/>
+      <keyMapping columnObjectName="Projection_1" columnName="ETYPE"/>
+    </attribute>
+    <attribute id="OTYPE" order="106" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Tipo de objeto Joint Venture"/>
+      <keyMapping columnObjectName="Projection_1" columnName="OTYPE"/>
+    </attribute>
+    <attribute id="JIBCL" order="107" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Clase JIB/JIBE"/>
+      <keyMapping columnObjectName="Projection_1" columnName="JIBCL"/>
+    </attribute>
+    <attribute id="JIBSA" order="108" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Subclase A JIB/JIBE"/>
+      <keyMapping columnObjectName="Projection_1" columnName="JIBSA"/>
+    </attribute>
+    <attribute id="CGPL_GUID16" order="109" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Planificación genérica proyecto: GUID de Sistema R/3 ext."/>
+      <keyMapping columnObjectName="Projection_1" columnName="CGPL_GUID16"/>
+    </attribute>
+    <attribute id="CGPL_LOGSYS" order="110" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Planificación genérica: Sist. lógico de CGPL_GUID16_R3"/>
+      <keyMapping columnObjectName="Projection_1" columnName="CGPL_LOGSYS"/>
+    </attribute>
+    <attribute id="CGPL_OBJTYPE" order="111" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Planif.genérica proyecto: tipo de obj.de Sistema R/3 ext."/>
+      <keyMapping columnObjectName="Projection_1" columnName="CGPL_OBJTYPE"/>
+    </attribute>
+    <attribute id="ADPSP" order="112" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Elemento de referencia PM/PS"/>
+      <keyMapping columnObjectName="Projection_1" columnName="ADPSP"/>
+    </attribute>
+    <attribute id="RFIPPNT" order="113" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Campo de referencia p.relaciones asignación entre iPPE y PS"/>
+      <keyMapping columnObjectName="Projection_1" columnName="RFIPPNT"/>
+    </attribute>
+    <attribute id="FERC_IND" order="114" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="FERC_IND"/>
+      <keyMapping columnObjectName="Projection_1" columnName="FERC_IND"/>
+    </attribute>
+  </attributes>
+  <calculatedAttributes/>
+  <baseMeasures>
+    <measure id="STUFE" order="21" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="Nivel en jerarquía del proyecto"/>
+      <measureMapping columnObjectName="Projection_1" columnName="STUFE"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+    <measure id="USR04" order="49" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="1º campo usuario para cantidad (longitud 10,3): Elem.PEP"/>
+      <measureMapping columnObjectName="Projection_1" columnName="USR04"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+    <measure id="USR05" order="51" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="2º campo usuario para cantidad (longitud 10,3) - elem.PEP -"/>
+      <measureMapping columnObjectName="Projection_1" columnName="USR05"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+    <measure id="USR06" order="53" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="1º campo usuario para valores (longitud 10,3): Elem.PEP"/>
+      <measureMapping columnObjectName="Projection_1" columnName="USR06"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+    <measure id="USR07" order="55" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="2º campo usuario para valores (longitud 10,3) - elem.PEP -"/>
+      <measureMapping columnObjectName="Projection_1" columnName="USR07"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+    <measure id="EVGEW" order="74" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="Peso de agregación para grado de terminación (progreso PS)"/>
+      <measureMapping columnObjectName="Projection_1" columnName="EVGEW"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+    <measure id="COUNT" order="115" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="COUNT"/>
+      <measureMapping columnObjectName="Projection_1" columnName="COUNT"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+  </baseMeasures>
+  <calculatedMeasures/>
+  <restrictedMeasures/>
+  <localDimensions/>
+</logicalModel>
+<layout>
+  <shapes>
+    <shape expanded="true" modelObjectName="Output" modelObjectNameSpace="MeasureGroup">
+      <upperLeftCorner x="40" y="85"/>
+    </shape>
+    
+  
+    <shape expanded="true" modelObjectName="Projection_1" modelObjectNameSpace="CalculationView">
+      <upperLeftCorner x="75" y="204"/>
+      <rectangleSize height="30" width="210"/>
+    </shape>
+  </shapes>
+</layout>
+</Calculation:scenario>

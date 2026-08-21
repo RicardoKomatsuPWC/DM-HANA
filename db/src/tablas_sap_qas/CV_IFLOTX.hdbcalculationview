@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Calculation:scenario xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:Calculation="http://www.sap.com/ndb/BiModelCalculation.ecore" id="DM-Cleasing.tablas_sap_qas::CV_IFLOTX" applyPrivilegeType="NONE" dataCategory="CUBE" schemaVersion="3.0" hierarchyGeneration="SQL" outputViewType="Aggregation" cacheInvalidationPeriod="NONE" enforceSqlExecution="true" application="BAS">
+<descriptions defaultDescription="CV_IFLOTX"/>
+<localVariables/>
+<variableMappings/>
+<dataSources>
+  <DataSource id="DM-Cleasing::IFLOTX_QAS">
+    <resourceUri>DM-Cleasing::IFLOTX_QAS</resourceUri>
+  </DataSource>
+</dataSources>
+<snapshotProcedures/>
+<calculationViews>
+  <calculationView xsi:type="Calculation:ProjectionView" id="Projection_1">
+    <viewAttributes>
+      <viewAttribute id="MANDT"/>
+      <viewAttribute id="TPLNR"/>
+      <viewAttribute id="SPRAS"/>
+      <viewAttribute id="PLTXT"/>
+      <viewAttribute id="KZLTX"/>
+      <viewAttribute id="KZMLA"/>
+      <viewAttribute id="PLTXU"/>
+    </viewAttributes>
+    <calculatedViewAttributes>
+      <calculatedViewAttribute id="COUNT" datatype="BIGINT" expressionLanguage="SQL">
+        <formula>1</formula>
+      </calculatedViewAttribute>
+    </calculatedViewAttributes>
+    <input node="DM-Cleasing::IFLOTX_QAS"/>
+  </calculationView>
+</calculationViews>
+
+<logicalModel id="Projection_1">
+  <attributes>
+    <attribute id="MANDT" order="1" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Mandante"/>
+      <keyMapping columnObjectName="Projection_1" columnName="MANDT"/>
+    </attribute>
+    <attribute id="TPLNR" order="2" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Ubicación técnica"/>
+      <keyMapping columnObjectName="Projection_1" columnName="TPLNR"/>
+    </attribute>
+    <attribute id="SPRAS" order="3" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Clave de idioma"/>
+      <keyMapping columnObjectName="Projection_1" columnName="SPRAS"/>
+    </attribute>
+    <attribute id="PLTXT" order="4" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Denominación de la ubicación técnica"/>
+      <keyMapping columnObjectName="Projection_1" columnName="PLTXT"/>
+    </attribute>
+    <attribute id="KZLTX" order="5" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Indicador: existe texto explicativo"/>
+      <keyMapping columnObjectName="Projection_1" columnName="KZLTX"/>
+    </attribute>
+    <attribute id="KZMLA" order="6" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Indicador: Segmento de texto en el idioma director"/>
+      <keyMapping columnObjectName="Projection_1" columnName="KZMLA"/>
+    </attribute>
+    <attribute id="PLTXU" order="7" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Denominación de la ubicación técnica en mayúsculas"/>
+      <keyMapping columnObjectName="Projection_1" columnName="PLTXU"/>
+    </attribute>
+  </attributes>
+  <calculatedAttributes/>
+  <baseMeasures>
+    <measure id="COUNT" order="8" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="COUNT"/>
+      <measureMapping columnObjectName="Projection_1" columnName="COUNT"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+  </baseMeasures>
+  <calculatedMeasures/>
+  <restrictedMeasures/>
+  <localDimensions/>
+</logicalModel>
+<layout>
+  <shapes>
+    <shape expanded="true" modelObjectName="Output" modelObjectNameSpace="MeasureGroup">
+      <upperLeftCorner x="40" y="85"/>
+    </shape>
+    
+  
+    <shape expanded="true" modelObjectName="Projection_1" modelObjectNameSpace="CalculationView">
+      <upperLeftCorner x="100" y="206"/>
+      <rectangleSize height="30" width="160"/>
+    </shape>
+  </shapes>
+</layout>
+</Calculation:scenario>

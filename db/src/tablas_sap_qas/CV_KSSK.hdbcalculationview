@@ -1,0 +1,124 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Calculation:scenario xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:Calculation="http://www.sap.com/ndb/BiModelCalculation.ecore" id="DM-Cleasing.tablas_sap_qas::CV_KSSK" applyPrivilegeType="NONE" dataCategory="CUBE" schemaVersion="3.0" hierarchyGeneration="SQL" outputViewType="Aggregation" cacheInvalidationPeriod="NONE" enforceSqlExecution="true" application="BAS">
+<descriptions defaultDescription="CV_KSSK"/>
+<localVariables/>
+<variableMappings/>
+<dataSources>
+  <DataSource id="DM-Cleasing::KSSK_QAS">
+    <resourceUri>DM-Cleasing::KSSK_QAS</resourceUri>
+  </DataSource>
+</dataSources>
+<snapshotProcedures/>
+<calculationViews>
+  <calculationView xsi:type="Calculation:ProjectionView" id="Projection_1">
+    <viewAttributes>
+      <viewAttribute id="MANDT"/>
+      <viewAttribute id="OBJEK"/>
+      <viewAttribute id="MAFID"/>
+      <viewAttribute id="KLART"/>
+      <viewAttribute id="CLINT"/>
+      <viewAttribute id="ADZHL"/>
+      <viewAttribute id="ZAEHL"/>
+      <viewAttribute id="STATU"/>
+      <viewAttribute id="STDCL"/>
+      <viewAttribute id="REKRI"/>
+      <viewAttribute id="AENNR"/>
+      <viewAttribute id="DATUV"/>
+      <viewAttribute id="LKENZ"/>
+      <viewAttribute id="DATUB"/>
+    </viewAttributes>
+    <calculatedViewAttributes>
+      <calculatedViewAttribute id="COUNT" datatype="BIGINT" expressionLanguage="SQL">
+        <formula>1</formula>
+      </calculatedViewAttribute>
+    </calculatedViewAttributes>
+    <input node="DM-Cleasing::KSSK_QAS"/>
+  </calculationView>
+</calculationViews>
+
+<logicalModel id="Projection_1">
+  <attributes>
+    <attribute id="MANDT" order="1" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Mandante"/>
+      <keyMapping columnObjectName="Projection_1" columnName="MANDT"/>
+    </attribute>
+    <attribute id="OBJEK" order="2" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Clave del objeto a clasificar"/>
+      <keyMapping columnObjectName="Projection_1" columnName="OBJEK"/>
+    </attribute>
+    <attribute id="MAFID" order="3" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Indicador objeto/clase"/>
+      <keyMapping columnObjectName="Projection_1" columnName="MAFID"/>
+    </attribute>
+    <attribute id="KLART" order="4" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Categoría de la clase"/>
+      <keyMapping columnObjectName="Projection_1" columnName="KLART"/>
+    </attribute>
+    <attribute id="CLINT" order="5" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Número de clase interno"/>
+      <keyMapping columnObjectName="Projection_1" columnName="CLINT"/>
+    </attribute>
+    <attribute id="ADZHL" order="6" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Contador interno p.archivo objetos por servicio modific."/>
+      <keyMapping columnObjectName="Projection_1" columnName="ADZHL"/>
+    </attribute>
+    <attribute id="STATU" order="8" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Status de la clasificación"/>
+      <keyMapping columnObjectName="Projection_1" columnName="STATU"/>
+    </attribute>
+    <attribute id="STDCL" order="9" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Indicador: Clase estándar"/>
+      <keyMapping columnObjectName="Projection_1" columnName="STDCL"/>
+    </attribute>
+    <attribute id="REKRI" order="10" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Indicador: Lista de materiales es recursiva"/>
+      <keyMapping columnObjectName="Projection_1" columnName="REKRI"/>
+    </attribute>
+    <attribute id="AENNR" order="11" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Número de modificación"/>
+      <keyMapping columnObjectName="Projection_1" columnName="AENNR"/>
+    </attribute>
+    <attribute id="DATUV" order="12" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Fecha inicio validez"/>
+      <keyMapping columnObjectName="Projection_1" columnName="DATUV"/>
+    </attribute>
+    <attribute id="LKENZ" order="13" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Indicador de borrado"/>
+      <keyMapping columnObjectName="Projection_1" columnName="LKENZ"/>
+    </attribute>
+    <attribute id="DATUB" order="14" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Fecha fin validez"/>
+      <keyMapping columnObjectName="Projection_1" columnName="DATUB"/>
+    </attribute>
+  </attributes>
+  <calculatedAttributes/>
+  <baseMeasures>
+    <measure id="ZAEHL" order="7" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="Posición de clasif."/>
+      <measureMapping columnObjectName="Projection_1" columnName="ZAEHL"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+    <measure id="COUNT" order="15" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="COUNT"/>
+      <measureMapping columnObjectName="Projection_1" columnName="COUNT"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+  </baseMeasures>
+  <calculatedMeasures/>
+  <restrictedMeasures/>
+  <localDimensions/>
+</logicalModel>
+<layout>
+  <shapes>
+    <shape expanded="true" modelObjectName="Output" modelObjectNameSpace="MeasureGroup">
+      <upperLeftCorner x="40" y="85"/>
+    </shape>
+    
+  
+    <shape expanded="true" modelObjectName="Projection_1" modelObjectNameSpace="CalculationView">
+      <upperLeftCorner x="77" y="239"/>
+      <rectangleSize height="30" width="206"/>
+    </shape>
+  </shapes>
+</layout>
+</Calculation:scenario>

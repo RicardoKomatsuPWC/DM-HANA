@@ -1,0 +1,193 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Calculation:scenario xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:Calculation="http://www.sap.com/ndb/BiModelCalculation.ecore" id="DM-Cleasing.tablas_sap_qas::CV_T012D" applyPrivilegeType="NONE" dataCategory="CUBE" schemaVersion="3.0" hierarchyGeneration="SQL" outputViewType="Aggregation" cacheInvalidationPeriod="NONE" enforceSqlExecution="true" application="BAS">
+<descriptions defaultDescription="CV_T012D"/>
+<localVariables/>
+<variableMappings/>
+<dataSources>
+  <DataSource id="DM-Cleasing::T012D_QAS">
+    <resourceUri>DM-Cleasing::T012D_QAS</resourceUri>
+  </DataSource>
+</dataSources>
+<snapshotProcedures/>
+<calculationViews>
+  <calculationView xsi:type="Calculation:ProjectionView" id="Projection_1">
+    <viewAttributes>
+      <viewAttribute id="MANDT"/>
+      <viewAttribute id="BUKRS"/>
+      <viewAttribute id="HBKID"/>
+      <viewAttribute id="XBRIE"/>
+      <viewAttribute id="DTXBB"/>
+      <viewAttribute id="DTAWS"/>
+      <viewAttribute id="DTVTA"/>
+      <viewAttribute id="DTLBE"/>
+      <viewAttribute id="DTXMS"/>
+      <viewAttribute id="DTGIS"/>
+      <viewAttribute id="DTGBK"/>
+      <viewAttribute id="DTGKO"/>
+      <viewAttribute id="DTGLZ"/>
+      <viewAttribute id="DTELZ"/>
+      <viewAttribute id="DTFIN"/>
+      <viewAttribute id="EDIPN"/>
+      <viewAttribute id="EDISN"/>
+      <viewAttribute id="DTBID"/>
+      <viewAttribute id="DTKID"/>
+      <viewAttribute id="XDRAH"/>
+      <viewAttribute id="XKOBA"/>
+      <viewAttribute id="XBABE"/>
+      <viewAttribute id="XBEGU"/>
+      <viewAttribute id="DTBLZ"/>
+      <viewAttribute id="DTLFI"/>
+      <viewAttribute id="DTLBR"/>
+      <viewAttribute id="DTGBL"/>
+      <viewAttribute id="DTGKT"/>
+    </viewAttributes>
+    <calculatedViewAttributes>
+      <calculatedViewAttribute id="COUNT" datatype="BIGINT" expressionLanguage="SQL">
+        <formula>1</formula>
+      </calculatedViewAttribute>
+    </calculatedViewAttributes>
+    <input node="DM-Cleasing::T012D_QAS"/>
+  </calculationView>
+</calculationViews>
+
+<logicalModel id="Projection_1">
+  <attributes>
+    <attribute id="MANDT" order="1" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Mandante"/>
+      <keyMapping columnObjectName="Projection_1" columnName="MANDT"/>
+    </attribute>
+    <attribute id="BUKRS" order="2" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Sociedad"/>
+      <keyMapping columnObjectName="Projection_1" columnName="BUKRS"/>
+    </attribute>
+    <attribute id="HBKID" order="3" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Clave breve para banco propio"/>
+      <keyMapping columnObjectName="Projection_1" columnName="HBKID"/>
+    </attribute>
+    <attribute id="XBRIE" order="4" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Efectuar pago - por carta"/>
+      <keyMapping columnObjectName="Projection_1" columnName="XBRIE"/>
+    </attribute>
+    <attribute id="DTXBB" order="5" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Crear notificación al banco central"/>
+      <keyMapping columnObjectName="Projection_1" columnName="DTXBB"/>
+    </attribute>
+    <attribute id="DTAWS" order="6" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Clave de instrucción para ISD"/>
+      <keyMapping columnObjectName="Projection_1" columnName="DTAWS"/>
+    </attribute>
+    <attribute id="DTVTA" order="7" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Días preliminares a la fecha de ejecución"/>
+      <keyMapping columnObjectName="Projection_1" columnName="DTVTA"/>
+    </attribute>
+    <attribute id="DTLBE" order="8" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Nº estado federado"/>
+      <keyMapping columnObjectName="Projection_1" columnName="DTLBE"/>
+    </attribute>
+    <attribute id="DTXMS" order="9" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Transferir datos de pago al banco central"/>
+      <keyMapping columnObjectName="Projection_1" columnName="DTXMS"/>
+    </attribute>
+    <attribute id="DTGIS" order="10" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Código ISO de moneda para cuenta gastos"/>
+      <keyMapping columnObjectName="Projection_1" columnName="DTGIS"/>
+    </attribute>
+    <attribute id="DTGBK" order="11" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Número cuenta de gastos"/>
+      <keyMapping columnObjectName="Projection_1" columnName="DTGBK"/>
+    </attribute>
+    <attribute id="DTGKO" order="12" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Clave de control de bancos"/>
+      <keyMapping columnObjectName="Projection_1" columnName="DTGKO"/>
+    </attribute>
+    <attribute id="DTGLZ" order="13" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Código bancario de cuenta de gastos"/>
+      <keyMapping columnObjectName="Projection_1" columnName="DTGLZ"/>
+    </attribute>
+    <attribute id="DTELZ" order="14" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Código bancario del receptor del soporte de datos"/>
+      <keyMapping columnObjectName="Projection_1" columnName="DTELZ"/>
+    </attribute>
+    <attribute id="DTFIN" order="15" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Número de empresa del ordenante"/>
+      <keyMapping columnObjectName="Projection_1" columnName="DTFIN"/>
+    </attribute>
+    <attribute id="EDIPN" order="16" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Nº interlocutor banco propio"/>
+      <keyMapping columnObjectName="Projection_1" columnName="EDIPN"/>
+    </attribute>
+    <attribute id="EDISN" order="17" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Clase de firma"/>
+      <keyMapping columnObjectName="Projection_1" columnName="EDISN"/>
+    </attribute>
+    <attribute id="DTBID" order="18" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Identificador banco DTA"/>
+      <keyMapping columnObjectName="Projection_1" columnName="DTBID"/>
+    </attribute>
+    <attribute id="DTKID" order="19" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Identificación del cliente en el banco propio"/>
+      <keyMapping columnObjectName="Projection_1" columnName="DTKID"/>
+    </attribute>
+    <attribute id="XDRAH" order="20" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Efectuar pago por vía telegráfica"/>
+      <keyMapping columnObjectName="Projection_1" columnName="XDRAH"/>
+    </attribute>
+    <attribute id="XKOBA" order="21" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Efectuar pago - telegráficamente hasta banco interlocutor"/>
+      <keyMapping columnObjectName="Projection_1" columnName="XKOBA"/>
+    </attribute>
+    <attribute id="XBABE" order="22" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Efectuar pago por vía telegráfica al banco del beneficiario"/>
+      <keyMapping columnObjectName="Projection_1" columnName="XBABE"/>
+    </attribute>
+    <attribute id="XBEGU" order="23" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Efectuar pago por vía telegráfica al beneficiario"/>
+      <keyMapping columnObjectName="Projection_1" columnName="XBEGU"/>
+    </attribute>
+    <attribute id="DTBLZ" order="24" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Campo numérico de longitud 8"/>
+      <keyMapping columnObjectName="Projection_1" columnName="DTBLZ"/>
+    </attribute>
+    <attribute id="DTLFI" order="25" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Número de formato ISD"/>
+      <keyMapping columnObjectName="Projection_1" columnName="DTLFI"/>
+    </attribute>
+    <attribute id="DTLBR" order="26" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Sector BCR al que pertenece el solicitante"/>
+      <keyMapping columnObjectName="Projection_1" columnName="DTLBR"/>
+    </attribute>
+    <attribute id="DTGBL" order="27" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Campo numérico de longitud 8"/>
+      <keyMapping columnObjectName="Projection_1" columnName="DTGBL"/>
+    </attribute>
+    <attribute id="DTGKT" order="28" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Número, 10 posiciones"/>
+      <keyMapping columnObjectName="Projection_1" columnName="DTGKT"/>
+    </attribute>
+  </attributes>
+  <calculatedAttributes/>
+  <baseMeasures>
+    <measure id="COUNT" order="29" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="COUNT"/>
+      <measureMapping columnObjectName="Projection_1" columnName="COUNT"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+  </baseMeasures>
+  <calculatedMeasures/>
+  <restrictedMeasures/>
+  <localDimensions/>
+</logicalModel>
+<layout>
+  <shapes>
+    <shape expanded="true" modelObjectName="Output" modelObjectNameSpace="MeasureGroup">
+      <upperLeftCorner x="40" y="85"/>
+    </shape>
+    
+  
+    <shape expanded="true" modelObjectName="Projection_1" modelObjectNameSpace="CalculationView">
+      <upperLeftCorner x="66" y="201"/>
+      <rectangleSize height="30" width="228"/>
+    </shape>
+  </shapes>
+</layout>
+</Calculation:scenario>

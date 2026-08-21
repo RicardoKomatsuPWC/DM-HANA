@@ -1,0 +1,329 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Calculation:scenario xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:Calculation="http://www.sap.com/ndb/BiModelCalculation.ecore" id="DM-Cleasing.tablas_sap_qas::CV_PLMZ" applyPrivilegeType="NONE" dataCategory="CUBE" schemaVersion="3.0" hierarchyGeneration="SQL" outputViewType="Aggregation" cacheInvalidationPeriod="NONE" enforceSqlExecution="true" application="BAS">
+<descriptions defaultDescription="CV_PLMZ"/>
+<localVariables/>
+<variableMappings/>
+<dataSources>
+  <DataSource id="DM-Cleasing::PLMZ_QAS">
+    <resourceUri>DM-Cleasing::PLMZ_QAS</resourceUri>
+  </DataSource>
+</dataSources>
+<snapshotProcedures/>
+<calculationViews>
+  <calculationView xsi:type="Calculation:ProjectionView" id="Projection_1">
+    <viewAttributes>
+      <viewAttribute id="MANDT"/>
+      <viewAttribute id="PLNTY"/>
+      <viewAttribute id="PLNNR"/>
+      <viewAttribute id="ZUONR"/>
+      <viewAttribute id="ZAEHL"/>
+      <viewAttribute id="DATUV"/>
+      <viewAttribute id="TECHV"/>
+      <viewAttribute id="AENNR"/>
+      <viewAttribute id="LOEKZ"/>
+      <viewAttribute id="PARKZ"/>
+      <viewAttribute id="PLNAL"/>
+      <viewAttribute id="PLNFL"/>
+      <viewAttribute id="PLNKN"/>
+      <viewAttribute id="STLTY"/>
+      <viewAttribute id="STLNR"/>
+      <viewAttribute id="STLAL"/>
+      <viewAttribute id="STLKN"/>
+      <viewAttribute id="WERK_STL"/>
+      <viewAttribute id="ZUDIV"/>
+      <viewAttribute id="ZUMS1"/>
+      <viewAttribute id="ZUMS2"/>
+      <viewAttribute id="ZUMS3"/>
+      <viewAttribute id="ZUMEI"/>
+      <viewAttribute id="IMENG"/>
+      <viewAttribute id="IMEIN"/>
+      <viewAttribute id="ANDAT"/>
+      <viewAttribute id="ANNAM"/>
+      <viewAttribute id="AEDAT"/>
+      <viewAttribute id="AENAM"/>
+      <viewAttribute id="RGEKZ"/>
+      <viewAttribute id="STLST"/>
+      <viewAttribute id="STLWG"/>
+      <viewAttribute id="REFKN"/>
+      <viewAttribute id="GP_MATNR"/>
+      <viewAttribute id="GP_WERKS"/>
+      <viewAttribute id="GP_UVORN"/>
+      <viewAttribute id="GP_KRIT1"/>
+      <viewAttribute id="GP_FREET"/>
+      <viewAttribute id="AOBAR"/>
+      <viewAttribute id="ZEINH"/>
+      <viewAttribute id="DAUER"/>
+      <viewAttribute id="DMENG"/>
+      <viewAttribute id="KNTTP"/>
+      <viewAttribute id="FLGEX"/>
+      <viewAttribute id="VORAB"/>
+      <viewAttribute id="STRECKE"/>
+      <viewAttribute id="STLTY_W"/>
+      <viewAttribute id="STLNR_W"/>
+      <viewAttribute id="STLAL_W"/>
+      <viewAttribute id="KANTE"/>
+      <viewAttribute id="LGORT"/>
+      <viewAttribute id="DISP"/>
+      <viewAttribute id="PRODFLOWID"/>
+      <viewAttribute id="BEIKZ"/>
+    </viewAttributes>
+    <calculatedViewAttributes>
+      <calculatedViewAttribute id="COUNT" datatype="BIGINT" expressionLanguage="SQL">
+        <formula>1</formula>
+      </calculatedViewAttribute>
+    </calculatedViewAttributes>
+    <input node="DM-Cleasing::PLMZ_QAS"/>
+  </calculationView>
+</calculationViews>
+
+<logicalModel id="Projection_1">
+  <attributes>
+    <attribute id="MANDT" order="1" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Mandante"/>
+      <keyMapping columnObjectName="Projection_1" columnName="MANDT"/>
+    </attribute>
+    <attribute id="PLNTY" order="2" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Tipo de hoja de ruta"/>
+      <keyMapping columnObjectName="Projection_1" columnName="PLNTY"/>
+    </attribute>
+    <attribute id="PLNNR" order="3" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Clave de grupo hojas de ruta"/>
+      <keyMapping columnObjectName="Projection_1" columnName="PLNNR"/>
+    </attribute>
+    <attribute id="ZUONR" order="4" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Número de asignación para componentes-material-hoja de ruta"/>
+      <keyMapping columnObjectName="Projection_1" columnName="ZUONR"/>
+    </attribute>
+    <attribute id="ZAEHL" order="5" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Contador interno"/>
+      <keyMapping columnObjectName="Projection_1" columnName="ZAEHL"/>
+    </attribute>
+    <attribute id="DATUV" order="6" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Fecha inicio validez"/>
+      <keyMapping columnObjectName="Projection_1" columnName="DATUV"/>
+    </attribute>
+    <attribute id="TECHV" order="7" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Estado técnico desde"/>
+      <keyMapping columnObjectName="Projection_1" columnName="TECHV"/>
+    </attribute>
+    <attribute id="AENNR" order="8" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Número de modificación"/>
+      <keyMapping columnObjectName="Projection_1" columnName="AENNR"/>
+    </attribute>
+    <attribute id="LOEKZ" order="9" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Indicador de borrado"/>
+      <keyMapping columnObjectName="Projection_1" columnName="LOEKZ"/>
+    </attribute>
+    <attribute id="PARKZ" order="10" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Indicador: Modificación inactivada"/>
+      <keyMapping columnObjectName="Projection_1" columnName="PARKZ"/>
+    </attribute>
+    <attribute id="PLNAL" order="11" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Contador grupo hojas ruta"/>
+      <keyMapping columnObjectName="Projection_1" columnName="PLNAL"/>
+    </attribute>
+    <attribute id="PLNFL" order="12" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Secuencia"/>
+      <keyMapping columnObjectName="Projection_1" columnName="PLNFL"/>
+    </attribute>
+    <attribute id="PLNKN" order="13" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Número de nodos de plan para la actividad"/>
+      <keyMapping columnObjectName="Projection_1" columnName="PLNKN"/>
+    </attribute>
+    <attribute id="STLTY" order="14" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Tipo de lista de materiales"/>
+      <keyMapping columnObjectName="Projection_1" columnName="STLTY"/>
+    </attribute>
+    <attribute id="STLNR" order="15" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Lista de materiales"/>
+      <keyMapping columnObjectName="Projection_1" columnName="STLNR"/>
+    </attribute>
+    <attribute id="STLAL" order="16" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Alternativa de la lista de materiales"/>
+      <keyMapping columnObjectName="Projection_1" columnName="STLAL"/>
+    </attribute>
+    <attribute id="STLKN" order="17" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Número de nodos"/>
+      <keyMapping columnObjectName="Projection_1" columnName="STLKN"/>
+    </attribute>
+    <attribute id="WERK_STL" order="18" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Centro"/>
+      <keyMapping columnObjectName="Projection_1" columnName="WERK_STL"/>
+    </attribute>
+    <attribute id="ZUDIV" order="19" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Divisor entero para medida de corte"/>
+      <keyMapping columnObjectName="Projection_1" columnName="ZUDIV"/>
+    </attribute>
+    <attribute id="ZUMEI" order="23" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Unidad de medida de corte"/>
+      <keyMapping columnObjectName="Projection_1" columnName="ZUMEI"/>
+    </attribute>
+    <attribute id="IMEIN" order="25" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Unidad de medida del componente"/>
+      <keyMapping columnObjectName="Projection_1" columnName="IMEIN"/>
+    </attribute>
+    <attribute id="ANDAT" order="26" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Fecha de creación registro"/>
+      <keyMapping columnObjectName="Projection_1" columnName="ANDAT"/>
+    </attribute>
+    <attribute id="ANNAM" order="27" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Encargado que ha creado el registro"/>
+      <keyMapping columnObjectName="Projection_1" columnName="ANNAM"/>
+    </attribute>
+    <attribute id="AEDAT" order="28" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Fecha de modificación sin actualización de documento"/>
+      <keyMapping columnObjectName="Projection_1" columnName="AEDAT"/>
+    </attribute>
+    <attribute id="AENAM" order="29" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Nombre del responsable que ha modificado el objeto"/>
+      <keyMapping columnObjectName="Projection_1" columnName="AENAM"/>
+    </attribute>
+    <attribute id="RGEKZ" order="30" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Indicador: toma retroactiva"/>
+      <keyMapping columnObjectName="Projection_1" columnName="RGEKZ"/>
+    </attribute>
+    <attribute id="STLST" order="31" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Nivel de la orden"/>
+      <keyMapping columnObjectName="Projection_1" columnName="STLST"/>
+    </attribute>
+    <attribute id="STLWG" order="32" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Camino de la orden"/>
+      <keyMapping columnObjectName="Projection_1" columnName="STLWG"/>
+    </attribute>
+    <attribute id="REFKN" order="33" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Número del nodo de hoja de ruta"/>
+      <keyMapping columnObjectName="Projection_1" columnName="REFKN"/>
+    </attribute>
+    <attribute id="GP_MATNR" order="34" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Número de material"/>
+      <keyMapping columnObjectName="Projection_1" columnName="GP_MATNR"/>
+    </attribute>
+    <attribute id="GP_WERKS" order="35" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Centro"/>
+      <keyMapping columnObjectName="Projection_1" columnName="GP_WERKS"/>
+    </attribute>
+    <attribute id="GP_UVORN" order="36" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Suboperación"/>
+      <keyMapping columnObjectName="Projection_1" columnName="GP_UVORN"/>
+    </attribute>
+    <attribute id="GP_KRIT1" order="37" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Objeto de planificación"/>
+      <keyMapping columnObjectName="Projection_1" columnName="GP_KRIT1"/>
+    </attribute>
+    <attribute id="GP_FREET" order="38" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Texto línea planificación global"/>
+      <keyMapping columnObjectName="Projection_1" columnName="GP_FREET"/>
+    </attribute>
+    <attribute id="AOBAR" order="39" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Clase de relación de orden"/>
+      <keyMapping columnObjectName="Projection_1" columnName="AOBAR"/>
+    </attribute>
+    <attribute id="ZEINH" order="40" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Unidad del intervalo de las relaciones de ordenación"/>
+      <keyMapping columnObjectName="Projection_1" columnName="ZEINH"/>
+    </attribute>
+    <attribute id="KNTTP" order="43" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Tipo de imputación"/>
+      <keyMapping columnObjectName="Projection_1" columnName="KNTTP"/>
+    </attribute>
+    <attribute id="FLGEX" order="44" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Indicador: aprovisionamiento externo"/>
+      <keyMapping columnObjectName="Projection_1" columnName="FLGEX"/>
+    </attribute>
+    <attribute id="VORAB" order="45" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Ind.: Pedido previo"/>
+      <keyMapping columnObjectName="Projection_1" columnName="VORAB"/>
+    </attribute>
+    <attribute id="STRECKE" order="46" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Ind.solicitud de pedido para terceros"/>
+      <keyMapping columnObjectName="Projection_1" columnName="STRECKE"/>
+    </attribute>
+    <attribute id="STLTY_W" order="47" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Tipo de lista de materiales"/>
+      <keyMapping columnObjectName="Projection_1" columnName="STLTY_W"/>
+    </attribute>
+    <attribute id="STLNR_W" order="48" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Lista de materiales"/>
+      <keyMapping columnObjectName="Projection_1" columnName="STLNR_W"/>
+    </attribute>
+    <attribute id="STLAL_W" order="49" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Alternativa de la lista de materiales"/>
+      <keyMapping columnObjectName="Projection_1" columnName="STLAL_W"/>
+    </attribute>
+    <attribute id="KANTE" order="50" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Vía acceso en árbol LMat desglosado"/>
+      <keyMapping columnObjectName="Projection_1" columnName="KANTE"/>
+    </attribute>
+    <attribute id="LGORT" order="51" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Almacén recurso de almacén"/>
+      <keyMapping columnObjectName="Projection_1" columnName="LGORT"/>
+    </attribute>
+    <attribute id="DISP" order="52" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Efectividad planif.necesidades/solicitud pedido"/>
+      <keyMapping columnObjectName="Projection_1" columnName="DISP"/>
+    </attribute>
+    <attribute id="PRODFLOWID" order="53" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Indicador flujo producto"/>
+      <keyMapping columnObjectName="Projection_1" columnName="PRODFLOWID"/>
+    </attribute>
+    <attribute id="BEIKZ" order="54" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Indicador de pieza facilitada"/>
+      <keyMapping columnObjectName="Projection_1" columnName="BEIKZ"/>
+    </attribute>
+  </attributes>
+  <calculatedAttributes/>
+  <baseMeasures>
+    <measure id="ZUMS1" order="20" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="Medida de corte 1"/>
+      <measureMapping columnObjectName="Projection_1" columnName="ZUMS1"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+    <measure id="ZUMS2" order="21" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="Medida de corte 2"/>
+      <measureMapping columnObjectName="Projection_1" columnName="ZUMS2"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+    <measure id="ZUMS3" order="22" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="Medida de corte 3"/>
+      <measureMapping columnObjectName="Projection_1" columnName="ZUMS3"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+    <measure id="IMENG" order="24" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="Cantidad de componente"/>
+      <measureMapping columnObjectName="Projection_1" columnName="IMENG"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+    <measure id="DAUER" order="41" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="Intervalo de relaciones de ordenación"/>
+      <measureMapping columnObjectName="Projection_1" columnName="DAUER"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+    <measure id="DMENG" order="42" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="Cantidad promedia del componente"/>
+      <measureMapping columnObjectName="Projection_1" columnName="DMENG"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+    <measure id="COUNT" order="55" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="COUNT"/>
+      <measureMapping columnObjectName="Projection_1" columnName="COUNT"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+  </baseMeasures>
+  <calculatedMeasures/>
+  <restrictedMeasures/>
+  <localDimensions/>
+</logicalModel>
+<layout>
+  <shapes>
+    <shape expanded="true" modelObjectName="Output" modelObjectNameSpace="MeasureGroup">
+      <upperLeftCorner x="40" y="85"/>
+    </shape>
+    
+  
+    <shape expanded="true" modelObjectName="Projection_1" modelObjectNameSpace="CalculationView">
+      <upperLeftCorner x="82" y="202"/>
+      <rectangleSize height="30" width="195"/>
+    </shape>
+  </shapes>
+</layout>
+</Calculation:scenario>

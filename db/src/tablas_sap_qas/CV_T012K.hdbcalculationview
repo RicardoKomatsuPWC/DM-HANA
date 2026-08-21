@@ -1,0 +1,168 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Calculation:scenario xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:Calculation="http://www.sap.com/ndb/BiModelCalculation.ecore" id="DM-Cleasing.tablas_sap_qas::CV_T012K" applyPrivilegeType="NONE" dataCategory="CUBE" schemaVersion="3.0" hierarchyGeneration="SQL" outputViewType="Aggregation" cacheInvalidationPeriod="NONE" enforceSqlExecution="true" application="BAS">
+<descriptions defaultDescription="CV_T012K"/>
+<localVariables/>
+<variableMappings/>
+<dataSources>
+  <DataSource id="DM-Cleasing::T012K_QAS">
+    <resourceUri>DM-Cleasing::T012K_QAS</resourceUri>
+  </DataSource>
+</dataSources>
+<snapshotProcedures/>
+<calculationViews>
+  <calculationView xsi:type="Calculation:ProjectionView" id="Projection_1">
+    <viewAttributes>
+      <viewAttribute id="MANDT"/>
+      <viewAttribute id="BUKRS"/>
+      <viewAttribute id="HBKID"/>
+      <viewAttribute id="HKTID"/>
+      <viewAttribute id="BANKN"/>
+      <viewAttribute id="BKONT"/>
+      <viewAttribute id="WAERS"/>
+      <viewAttribute id="REFZL"/>
+      <viewAttribute id="DTAAI"/>
+      <viewAttribute id="BNKN2"/>
+      <viewAttribute id="FDGRP"/>
+      <viewAttribute id="ABWAE"/>
+      <viewAttribute id="HKONT"/>
+      <viewAttribute id="WEKON"/>
+      <viewAttribute id="MINDT"/>
+      <viewAttribute id="HBID1"/>
+      <viewAttribute id="HKID1"/>
+      <viewAttribute id="HBID2"/>
+      <viewAttribute id="HKID2"/>
+      <viewAttribute id="WKKON"/>
+      <viewAttribute id="WIKON"/>
+      <viewAttribute id="BROLL"/>
+      <viewAttribute id="XTPRB"/>
+    </viewAttributes>
+    <calculatedViewAttributes>
+      <calculatedViewAttribute id="COUNT" datatype="BIGINT" expressionLanguage="SQL">
+        <formula>1</formula>
+      </calculatedViewAttribute>
+    </calculatedViewAttributes>
+    <input node="DM-Cleasing::T012K_QAS"/>
+  </calculationView>
+</calculationViews>
+
+<logicalModel id="Projection_1">
+  <attributes>
+    <attribute id="MANDT" order="1" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Mandante"/>
+      <keyMapping columnObjectName="Projection_1" columnName="MANDT"/>
+    </attribute>
+    <attribute id="BUKRS" order="2" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Sociedad"/>
+      <keyMapping columnObjectName="Projection_1" columnName="BUKRS"/>
+    </attribute>
+    <attribute id="HBKID" order="3" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Clave breve para banco propio"/>
+      <keyMapping columnObjectName="Projection_1" columnName="HBKID"/>
+    </attribute>
+    <attribute id="HKTID" order="4" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Clave breve para un banco/cuenta"/>
+      <keyMapping columnObjectName="Projection_1" columnName="HKTID"/>
+    </attribute>
+    <attribute id="BANKN" order="5" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Nº cuenta bancaria"/>
+      <keyMapping columnObjectName="Projection_1" columnName="BANKN"/>
+    </attribute>
+    <attribute id="BKONT" order="6" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Clave de control de bancos"/>
+      <keyMapping columnObjectName="Projection_1" columnName="BKONT"/>
+    </attribute>
+    <attribute id="WAERS" order="7" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Clave de moneda"/>
+      <keyMapping columnObjectName="Projection_1" columnName="WAERS"/>
+    </attribute>
+    <attribute id="REFZL" order="8" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Datos de referencia"/>
+      <keyMapping columnObjectName="Projection_1" columnName="REFZL"/>
+    </attribute>
+    <attribute id="DTAAI" order="9" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Identificación del solicitante del ISD - Suiza"/>
+      <keyMapping columnObjectName="Projection_1" columnName="DTAAI"/>
+    </attribute>
+    <attribute id="BNKN2" order="10" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Nº cuenta bancaria alternativa (para núm.cuenta equívoco)"/>
+      <keyMapping columnObjectName="Projection_1" columnName="BNKN2"/>
+    </attribute>
+    <attribute id="FDGRP" order="11" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Grupo de tesorería"/>
+      <keyMapping columnObjectName="Projection_1" columnName="FDGRP"/>
+    </attribute>
+    <attribute id="ABWAE" order="12" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Moneda de liquidación para transferencias"/>
+      <keyMapping columnObjectName="Projection_1" columnName="ABWAE"/>
+    </attribute>
+    <attribute id="HKONT" order="13" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Cuenta de mayor de la contabilidad principal"/>
+      <keyMapping columnObjectName="Projection_1" columnName="HKONT"/>
+    </attribute>
+    <attribute id="WEKON" order="14" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Cuenta transitoria para la presentación de efectos"/>
+      <keyMapping columnObjectName="Projection_1" columnName="WEKON"/>
+    </attribute>
+    <attribute id="MINDT" order="15" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Mínimo de días hasta vencimiento en caso present. al cobro"/>
+      <keyMapping columnObjectName="Projection_1" columnName="MINDT"/>
+    </attribute>
+    <attribute id="HBID1" order="16" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Banco local dif. para nota de cargo a la presen. de efectos"/>
+      <keyMapping columnObjectName="Projection_1" columnName="HBID1"/>
+    </attribute>
+    <attribute id="HKID1" order="17" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Bancos/cuentas para nota de cargo a la present. de efectos"/>
+      <keyMapping columnObjectName="Projection_1" columnName="HKID1"/>
+    </attribute>
+    <attribute id="HBID2" order="18" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Bco. loc. diferente para efecto a cobrar impagado"/>
+      <keyMapping columnObjectName="Projection_1" columnName="HBID2"/>
+    </attribute>
+    <attribute id="HKID2" order="19" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Bancos/cuentas para nota de cargo a la present. de efectos"/>
+      <keyMapping columnObjectName="Projection_1" columnName="HKID2"/>
+    </attribute>
+    <attribute id="WKKON" order="20" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Cta.bancaria para cargo de efecto devuelto acreedor"/>
+      <keyMapping columnObjectName="Projection_1" columnName="WKKON"/>
+    </attribute>
+    <attribute id="WIKON" order="21" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Subcuenta para presentación de efectos a cobrar"/>
+      <keyMapping columnObjectName="Projection_1" columnName="WIKON"/>
+    </attribute>
+    <attribute id="BROLL" order="22" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Atributo p.utilizar bancos propios en programa de pago PRQ"/>
+      <keyMapping columnObjectName="Projection_1" columnName="BROLL"/>
+    </attribute>
+    <attribute id="XTPRB" order="23" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Indicador q.determina si el banco es principal o de tránsito"/>
+      <keyMapping columnObjectName="Projection_1" columnName="XTPRB"/>
+    </attribute>
+  </attributes>
+  <calculatedAttributes/>
+  <baseMeasures>
+    <measure id="COUNT" order="24" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="COUNT"/>
+      <measureMapping columnObjectName="Projection_1" columnName="COUNT"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+  </baseMeasures>
+  <calculatedMeasures/>
+  <restrictedMeasures/>
+  <localDimensions/>
+</logicalModel>
+<layout>
+  <shapes>
+    <shape expanded="true" modelObjectName="Output" modelObjectNameSpace="MeasureGroup">
+      <upperLeftCorner x="40" y="85"/>
+    </shape>
+    
+  
+    <shape expanded="true" modelObjectName="Projection_1" modelObjectNameSpace="CalculationView">
+      <upperLeftCorner x="100" y="200"/>
+      <rectangleSize height="30" width="200"/>
+    </shape>
+  </shapes>
+</layout>
+</Calculation:scenario>

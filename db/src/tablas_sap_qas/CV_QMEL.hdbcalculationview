@@ -1,0 +1,836 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Calculation:scenario xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:Calculation="http://www.sap.com/ndb/BiModelCalculation.ecore" id="DM-Cleasing.tablas_sap_qas::CV_QMEL" applyPrivilegeType="NONE" dataCategory="CUBE" schemaVersion="3.0" hierarchyGeneration="SQL" outputViewType="Aggregation" cacheInvalidationPeriod="NONE" enforceSqlExecution="true" application="BAS">
+<descriptions defaultDescription="CV_QMEL"/>
+<localVariables/>
+<variableMappings/>
+<dataSources>
+  <DataSource id="DM-Cleasing::QMEL_QAS">
+    <resourceUri>DM-Cleasing::QMEL_QAS</resourceUri>
+  </DataSource>
+</dataSources>
+<snapshotProcedures/>
+<calculationViews>
+  <calculationView xsi:type="Calculation:ProjectionView" id="Projection_1">
+    <viewAttributes>
+      <viewAttribute id="MANDT"/>
+      <viewAttribute id="QMNUM"/>
+      <viewAttribute id="QMART"/>
+      <viewAttribute id="QMTXT"/>
+      <viewAttribute id="ARTPR"/>
+      <viewAttribute id="PRIOK"/>
+      <viewAttribute id="ERNAM"/>
+      <viewAttribute id="ERDAT"/>
+      <viewAttribute id="AENAM"/>
+      <viewAttribute id="AEDAT"/>
+      <viewAttribute id="MZEIT"/>
+      <viewAttribute id="QMDAT"/>
+      <viewAttribute id="QMNAM"/>
+      <viewAttribute id="STRMN"/>
+      <viewAttribute id="STRUR"/>
+      <viewAttribute id="LTRMN"/>
+      <viewAttribute id="LTRUR"/>
+      <viewAttribute id="WAERS"/>
+      <viewAttribute id="AUFNR"/>
+      <viewAttribute id="VERID"/>
+      <viewAttribute id="RM_MATNR"/>
+      <viewAttribute id="RM_WERKS"/>
+      <viewAttribute id="SA_AUFNR"/>
+      <viewAttribute id="MATNR"/>
+      <viewAttribute id="REVLV"/>
+      <viewAttribute id="MATKL"/>
+      <viewAttribute id="PRDHA"/>
+      <viewAttribute id="KZKRI"/>
+      <viewAttribute id="KZDKZ"/>
+      <viewAttribute id="KUNUM"/>
+      <viewAttribute id="FEKNZ"/>
+      <viewAttribute id="MAKNZ"/>
+      <viewAttribute id="OBJNR"/>
+      <viewAttribute id="QMDAB"/>
+      <viewAttribute id="QMZAB"/>
+      <viewAttribute id="RBNR"/>
+      <viewAttribute id="RBNRI"/>
+      <viewAttribute id="INDTX"/>
+      <viewAttribute id="KZMLA"/>
+      <viewAttribute id="HERKZ"/>
+      <viewAttribute id="BEZDT"/>
+      <viewAttribute id="BEZUR"/>
+      <viewAttribute id="LIFNUM"/>
+      <viewAttribute id="BUNAME"/>
+      <viewAttribute id="VBELN"/>
+      <viewAttribute id="BSTNK"/>
+      <viewAttribute id="BSTDK"/>
+      <viewAttribute id="SPART"/>
+      <viewAttribute id="VKORG"/>
+      <viewAttribute id="VTWEG"/>
+      <viewAttribute id="ADRNR"/>
+      <viewAttribute id="AEZEIT"/>
+      <viewAttribute id="ERZEIT"/>
+      <viewAttribute id="MAWERK"/>
+      <viewAttribute id="QMKAT"/>
+      <viewAttribute id="QMGRP"/>
+      <viewAttribute id="QMCOD"/>
+      <viewAttribute id="AUSWIRK"/>
+      <viewAttribute id="TEILEV"/>
+      <viewAttribute id="PRUEFLOS"/>
+      <viewAttribute id="CHARG"/>
+      <viewAttribute id="LGORTCHARG"/>
+      <viewAttribute id="LICHN"/>
+      <viewAttribute id="HERSTELLER"/>
+      <viewAttribute id="EMATNR"/>
+      <viewAttribute id="EKORG"/>
+      <viewAttribute id="BKGRP"/>
+      <viewAttribute id="LGORTVORG"/>
+      <viewAttribute id="FERTAUFNR"/>
+      <viewAttribute id="FERTAUFPL"/>
+      <viewAttribute id="EBELN"/>
+      <viewAttribute id="EBELP"/>
+      <viewAttribute id="MJAHR"/>
+      <viewAttribute id="MBLNR"/>
+      <viewAttribute id="MBLPO"/>
+      <viewAttribute id="LS_KDAUF"/>
+      <viewAttribute id="LS_KDPOS"/>
+      <viewAttribute id="LS_VBELN"/>
+      <viewAttribute id="LS_POSNR"/>
+      <viewAttribute id="CROBJTY"/>
+      <viewAttribute id="ARBPL"/>
+      <viewAttribute id="ARBPLWERK"/>
+      <viewAttribute id="FEART"/>
+      <viewAttribute id="PNLKN"/>
+      <viewAttribute id="MGEIG"/>
+      <viewAttribute id="MGFRD"/>
+      <viewAttribute id="MGEIN"/>
+      <viewAttribute id="BZMNG"/>
+      <viewAttribute id="RKMNG"/>
+      <viewAttribute id="RGMNG"/>
+      <viewAttribute id="RKDAT"/>
+      <viewAttribute id="COAUFNR"/>
+      <viewAttribute id="QWRNUM"/>
+      <viewAttribute id="REFNUM"/>
+      <viewAttribute id="KDMAT"/>
+      <viewAttribute id="IDNLF"/>
+      <viewAttribute id="SERIALNR"/>
+      <viewAttribute id="KZLOESCH"/>
+      <viewAttribute id="PRODDAT"/>
+      <viewAttribute id="DEVICEID"/>
+      <viewAttribute id="VKBUR"/>
+      <viewAttribute id="VKGRP"/>
+      <viewAttribute id="AUTKZ"/>
+      <viewAttribute id="BEDID"/>
+      <viewAttribute id="BEDZL"/>
+      <viewAttribute id="PROFIL_TYP"/>
+      <viewAttribute id="PROFIL_ID"/>
+      <viewAttribute id="HANDLE"/>
+      <viewAttribute id="TSEGFL"/>
+      <viewAttribute id="TSEGTP"/>
+      <viewAttribute id="TZONSO"/>
+      <viewAttribute id="TZONID"/>
+      <viewAttribute id="FUNKTION"/>
+      <viewAttribute id="ZZTBT"/>
+      <viewAttribute id="ZZBT"/>
+      <viewAttribute id="_SAPSMOSS_INSTN"/>
+      <viewAttribute id="_SAPSMOSS_MNUMM"/>
+      <viewAttribute id="_SAPSMOSS_OSSYS"/>
+      <viewAttribute id="_SAPSMOSS_DBSYS"/>
+      <viewAttribute id="_SAPSMOSS_REL"/>
+      <viewAttribute id="_SAPSMOSS_COMP"/>
+      <viewAttribute id="_SAPSMOSS_FRONT"/>
+      <viewAttribute id="_SAPSMOSS_SYSTYP"/>
+      <viewAttribute id="_SAPSMOSS_ADDID"/>
+      <viewAttribute id="_SAPSMOSS_ADDREL"/>
+      <viewAttribute id="_SAPSMOSS_TSTMP"/>
+      <viewAttribute id="_SAPSMOSS_STATUS"/>
+      <viewAttribute id="_SAPSMOSS_ERDAT"/>
+      <viewAttribute id="_SAPSMOSS_ERZEIT"/>
+      <viewAttribute id="_SAPSMOSS_SYSID"/>
+      <viewAttribute id="_SAPSMOSS_MANDT"/>
+      <viewAttribute id="PSP_NR"/>
+      <viewAttribute id="ESTIMATED_COSTS"/>
+      <viewAttribute id="CLAIMED_COSTS"/>
+      <viewAttribute id="RESULT_COSTS"/>
+      <viewAttribute id="CHANCE"/>
+      <viewAttribute id="OPPONENT"/>
+      <viewAttribute id="KALNR"/>
+      <viewAttribute id="KALVAR"/>
+      <viewAttribute id="OBJNR_REAL"/>
+      <viewAttribute id="OBJNR_STAT"/>
+      <viewAttribute id="PHASE"/>
+      <viewAttribute id="_ISDFPS_OBJNR"/>
+      <viewAttribute id="LOGSYSTEM"/>
+      <viewAttribute id="_ISDFPS_MEQUI"/>
+      <viewAttribute id="SHN_OBJTY"/>
+      <viewAttribute id="SHN_OBJID"/>
+      <viewAttribute id="SHN_FUNCT_LOC"/>
+      <viewAttribute id="SHN_EQUIPMENT"/>
+      <viewAttribute id="SHN_ORIGIN"/>
+      <viewAttribute id="UII"/>
+    </viewAttributes>
+    <calculatedViewAttributes>
+      <calculatedViewAttribute id="COUNT" datatype="BIGINT" expressionLanguage="SQL">
+        <formula>1</formula>
+      </calculatedViewAttribute>
+    </calculatedViewAttributes>
+    <input node="DM-Cleasing::QMEL_QAS">
+      <mapping xsi:type="Calculation:AttributeMapping" target="_SAPSMOSS_INSTN" source="/SAPSMOSS/INSTN"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="_SAPSMOSS_MNUMM" source="/SAPSMOSS/MNUMM"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="_SAPSMOSS_OSSYS" source="/SAPSMOSS/OSSYS"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="_SAPSMOSS_DBSYS" source="/SAPSMOSS/DBSYS"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="_SAPSMOSS_REL" source="/SAPSMOSS/REL"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="_SAPSMOSS_COMP" source="/SAPSMOSS/COMP"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="_SAPSMOSS_FRONT" source="/SAPSMOSS/FRONT"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="_SAPSMOSS_SYSTYP" source="/SAPSMOSS/SYSTYP"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="_SAPSMOSS_ADDID" source="/SAPSMOSS/ADDID"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="_SAPSMOSS_ADDREL" source="/SAPSMOSS/ADDREL"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="_SAPSMOSS_TSTMP" source="/SAPSMOSS/TSTMP"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="_SAPSMOSS_STATUS" source="/SAPSMOSS/STATUS"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="_SAPSMOSS_ERDAT" source="/SAPSMOSS/ERDAT"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="_SAPSMOSS_ERZEIT" source="/SAPSMOSS/ERZEIT"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="_SAPSMOSS_SYSID" source="/SAPSMOSS/SYSID"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="_SAPSMOSS_MANDT" source="/SAPSMOSS/MANDT"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="_ISDFPS_OBJNR" source="/ISDFPS/OBJNR"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="_ISDFPS_MEQUI" source="/ISDFPS/MEQUI"/>
+    </input>
+  </calculationView>
+</calculationViews>
+
+<logicalModel id="Projection_1">
+  <attributes>
+    <attribute id="MANDT" order="1" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="MANDT"/>
+      <keyMapping columnObjectName="Projection_1" columnName="MANDT"/>
+    </attribute>
+    <attribute id="QMNUM" order="2" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="QMNUM"/>
+      <keyMapping columnObjectName="Projection_1" columnName="QMNUM"/>
+    </attribute>
+    <attribute id="QMART" order="3" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="QMART"/>
+      <keyMapping columnObjectName="Projection_1" columnName="QMART"/>
+    </attribute>
+    <attribute id="QMTXT" order="4" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="QMTXT"/>
+      <keyMapping columnObjectName="Projection_1" columnName="QMTXT"/>
+    </attribute>
+    <attribute id="ARTPR" order="5" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="ARTPR"/>
+      <keyMapping columnObjectName="Projection_1" columnName="ARTPR"/>
+    </attribute>
+    <attribute id="PRIOK" order="6" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="PRIOK"/>
+      <keyMapping columnObjectName="Projection_1" columnName="PRIOK"/>
+    </attribute>
+    <attribute id="ERNAM" order="7" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="ERNAM"/>
+      <keyMapping columnObjectName="Projection_1" columnName="ERNAM"/>
+    </attribute>
+    <attribute id="ERDAT" order="8" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="ERDAT"/>
+      <keyMapping columnObjectName="Projection_1" columnName="ERDAT"/>
+    </attribute>
+    <attribute id="AENAM" order="9" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="AENAM"/>
+      <keyMapping columnObjectName="Projection_1" columnName="AENAM"/>
+    </attribute>
+    <attribute id="AEDAT" order="10" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="AEDAT"/>
+      <keyMapping columnObjectName="Projection_1" columnName="AEDAT"/>
+    </attribute>
+    <attribute id="MZEIT" order="11" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="MZEIT"/>
+      <keyMapping columnObjectName="Projection_1" columnName="MZEIT"/>
+    </attribute>
+    <attribute id="QMDAT" order="12" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="QMDAT"/>
+      <keyMapping columnObjectName="Projection_1" columnName="QMDAT"/>
+    </attribute>
+    <attribute id="QMNAM" order="13" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="QMNAM"/>
+      <keyMapping columnObjectName="Projection_1" columnName="QMNAM"/>
+    </attribute>
+    <attribute id="STRMN" order="14" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="STRMN"/>
+      <keyMapping columnObjectName="Projection_1" columnName="STRMN"/>
+    </attribute>
+    <attribute id="STRUR" order="15" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="STRUR"/>
+      <keyMapping columnObjectName="Projection_1" columnName="STRUR"/>
+    </attribute>
+    <attribute id="LTRMN" order="16" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="LTRMN"/>
+      <keyMapping columnObjectName="Projection_1" columnName="LTRMN"/>
+    </attribute>
+    <attribute id="LTRUR" order="17" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="LTRUR"/>
+      <keyMapping columnObjectName="Projection_1" columnName="LTRUR"/>
+    </attribute>
+    <attribute id="WAERS" order="18" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="WAERS"/>
+      <keyMapping columnObjectName="Projection_1" columnName="WAERS"/>
+    </attribute>
+    <attribute id="AUFNR" order="19" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="AUFNR"/>
+      <keyMapping columnObjectName="Projection_1" columnName="AUFNR"/>
+    </attribute>
+    <attribute id="VERID" order="20" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="VERID"/>
+      <keyMapping columnObjectName="Projection_1" columnName="VERID"/>
+    </attribute>
+    <attribute id="RM_MATNR" order="21" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="RM_MATNR"/>
+      <keyMapping columnObjectName="Projection_1" columnName="RM_MATNR"/>
+    </attribute>
+    <attribute id="RM_WERKS" order="22" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="RM_WERKS"/>
+      <keyMapping columnObjectName="Projection_1" columnName="RM_WERKS"/>
+    </attribute>
+    <attribute id="SA_AUFNR" order="23" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="SA_AUFNR"/>
+      <keyMapping columnObjectName="Projection_1" columnName="SA_AUFNR"/>
+    </attribute>
+    <attribute id="MATNR" order="24" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="MATNR"/>
+      <keyMapping columnObjectName="Projection_1" columnName="MATNR"/>
+    </attribute>
+    <attribute id="REVLV" order="25" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="REVLV"/>
+      <keyMapping columnObjectName="Projection_1" columnName="REVLV"/>
+    </attribute>
+    <attribute id="MATKL" order="26" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="MATKL"/>
+      <keyMapping columnObjectName="Projection_1" columnName="MATKL"/>
+    </attribute>
+    <attribute id="PRDHA" order="27" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="PRDHA"/>
+      <keyMapping columnObjectName="Projection_1" columnName="PRDHA"/>
+    </attribute>
+    <attribute id="KZKRI" order="28" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="KZKRI"/>
+      <keyMapping columnObjectName="Projection_1" columnName="KZKRI"/>
+    </attribute>
+    <attribute id="KZDKZ" order="29" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="KZDKZ"/>
+      <keyMapping columnObjectName="Projection_1" columnName="KZDKZ"/>
+    </attribute>
+    <attribute id="KUNUM" order="30" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="KUNUM"/>
+      <keyMapping columnObjectName="Projection_1" columnName="KUNUM"/>
+    </attribute>
+    <attribute id="FEKNZ" order="31" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="FEKNZ"/>
+      <keyMapping columnObjectName="Projection_1" columnName="FEKNZ"/>
+    </attribute>
+    <attribute id="MAKNZ" order="32" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="MAKNZ"/>
+      <keyMapping columnObjectName="Projection_1" columnName="MAKNZ"/>
+    </attribute>
+    <attribute id="OBJNR" order="33" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="OBJNR"/>
+      <keyMapping columnObjectName="Projection_1" columnName="OBJNR"/>
+    </attribute>
+    <attribute id="QMDAB" order="34" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="QMDAB"/>
+      <keyMapping columnObjectName="Projection_1" columnName="QMDAB"/>
+    </attribute>
+    <attribute id="QMZAB" order="35" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="QMZAB"/>
+      <keyMapping columnObjectName="Projection_1" columnName="QMZAB"/>
+    </attribute>
+    <attribute id="RBNR" order="36" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="RBNR"/>
+      <keyMapping columnObjectName="Projection_1" columnName="RBNR"/>
+    </attribute>
+    <attribute id="RBNRI" order="37" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="RBNRI"/>
+      <keyMapping columnObjectName="Projection_1" columnName="RBNRI"/>
+    </attribute>
+    <attribute id="INDTX" order="38" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="INDTX"/>
+      <keyMapping columnObjectName="Projection_1" columnName="INDTX"/>
+    </attribute>
+    <attribute id="KZMLA" order="39" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="KZMLA"/>
+      <keyMapping columnObjectName="Projection_1" columnName="KZMLA"/>
+    </attribute>
+    <attribute id="HERKZ" order="40" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="HERKZ"/>
+      <keyMapping columnObjectName="Projection_1" columnName="HERKZ"/>
+    </attribute>
+    <attribute id="BEZDT" order="41" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="BEZDT"/>
+      <keyMapping columnObjectName="Projection_1" columnName="BEZDT"/>
+    </attribute>
+    <attribute id="BEZUR" order="42" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="BEZUR"/>
+      <keyMapping columnObjectName="Projection_1" columnName="BEZUR"/>
+    </attribute>
+    <attribute id="LIFNUM" order="43" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="LIFNUM"/>
+      <keyMapping columnObjectName="Projection_1" columnName="LIFNUM"/>
+    </attribute>
+    <attribute id="BUNAME" order="44" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="BUNAME"/>
+      <keyMapping columnObjectName="Projection_1" columnName="BUNAME"/>
+    </attribute>
+    <attribute id="VBELN" order="45" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="VBELN"/>
+      <keyMapping columnObjectName="Projection_1" columnName="VBELN"/>
+    </attribute>
+    <attribute id="BSTNK" order="46" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="BSTNK"/>
+      <keyMapping columnObjectName="Projection_1" columnName="BSTNK"/>
+    </attribute>
+    <attribute id="BSTDK" order="47" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="BSTDK"/>
+      <keyMapping columnObjectName="Projection_1" columnName="BSTDK"/>
+    </attribute>
+    <attribute id="SPART" order="48" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="SPART"/>
+      <keyMapping columnObjectName="Projection_1" columnName="SPART"/>
+    </attribute>
+    <attribute id="VKORG" order="49" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="VKORG"/>
+      <keyMapping columnObjectName="Projection_1" columnName="VKORG"/>
+    </attribute>
+    <attribute id="VTWEG" order="50" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="VTWEG"/>
+      <keyMapping columnObjectName="Projection_1" columnName="VTWEG"/>
+    </attribute>
+    <attribute id="ADRNR" order="51" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="ADRNR"/>
+      <keyMapping columnObjectName="Projection_1" columnName="ADRNR"/>
+    </attribute>
+    <attribute id="AEZEIT" order="52" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="AEZEIT"/>
+      <keyMapping columnObjectName="Projection_1" columnName="AEZEIT"/>
+    </attribute>
+    <attribute id="ERZEIT" order="53" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="ERZEIT"/>
+      <keyMapping columnObjectName="Projection_1" columnName="ERZEIT"/>
+    </attribute>
+    <attribute id="MAWERK" order="54" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="MAWERK"/>
+      <keyMapping columnObjectName="Projection_1" columnName="MAWERK"/>
+    </attribute>
+    <attribute id="QMKAT" order="55" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="QMKAT"/>
+      <keyMapping columnObjectName="Projection_1" columnName="QMKAT"/>
+    </attribute>
+    <attribute id="QMGRP" order="56" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="QMGRP"/>
+      <keyMapping columnObjectName="Projection_1" columnName="QMGRP"/>
+    </attribute>
+    <attribute id="QMCOD" order="57" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="QMCOD"/>
+      <keyMapping columnObjectName="Projection_1" columnName="QMCOD"/>
+    </attribute>
+    <attribute id="AUSWIRK" order="58" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="AUSWIRK"/>
+      <keyMapping columnObjectName="Projection_1" columnName="AUSWIRK"/>
+    </attribute>
+    <attribute id="TEILEV" order="59" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="TEILEV"/>
+      <keyMapping columnObjectName="Projection_1" columnName="TEILEV"/>
+    </attribute>
+    <attribute id="PRUEFLOS" order="60" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="PRUEFLOS"/>
+      <keyMapping columnObjectName="Projection_1" columnName="PRUEFLOS"/>
+    </attribute>
+    <attribute id="CHARG" order="61" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="CHARG"/>
+      <keyMapping columnObjectName="Projection_1" columnName="CHARG"/>
+    </attribute>
+    <attribute id="LGORTCHARG" order="62" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="LGORTCHARG"/>
+      <keyMapping columnObjectName="Projection_1" columnName="LGORTCHARG"/>
+    </attribute>
+    <attribute id="LICHN" order="63" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="LICHN"/>
+      <keyMapping columnObjectName="Projection_1" columnName="LICHN"/>
+    </attribute>
+    <attribute id="HERSTELLER" order="64" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="HERSTELLER"/>
+      <keyMapping columnObjectName="Projection_1" columnName="HERSTELLER"/>
+    </attribute>
+    <attribute id="EMATNR" order="65" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="EMATNR"/>
+      <keyMapping columnObjectName="Projection_1" columnName="EMATNR"/>
+    </attribute>
+    <attribute id="EKORG" order="66" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="EKORG"/>
+      <keyMapping columnObjectName="Projection_1" columnName="EKORG"/>
+    </attribute>
+    <attribute id="BKGRP" order="67" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="BKGRP"/>
+      <keyMapping columnObjectName="Projection_1" columnName="BKGRP"/>
+    </attribute>
+    <attribute id="LGORTVORG" order="68" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="LGORTVORG"/>
+      <keyMapping columnObjectName="Projection_1" columnName="LGORTVORG"/>
+    </attribute>
+    <attribute id="FERTAUFNR" order="69" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="FERTAUFNR"/>
+      <keyMapping columnObjectName="Projection_1" columnName="FERTAUFNR"/>
+    </attribute>
+    <attribute id="FERTAUFPL" order="70" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="FERTAUFPL"/>
+      <keyMapping columnObjectName="Projection_1" columnName="FERTAUFPL"/>
+    </attribute>
+    <attribute id="EBELN" order="71" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="EBELN"/>
+      <keyMapping columnObjectName="Projection_1" columnName="EBELN"/>
+    </attribute>
+    <attribute id="EBELP" order="72" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="EBELP"/>
+      <keyMapping columnObjectName="Projection_1" columnName="EBELP"/>
+    </attribute>
+    <attribute id="MJAHR" order="73" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="MJAHR"/>
+      <keyMapping columnObjectName="Projection_1" columnName="MJAHR"/>
+    </attribute>
+    <attribute id="MBLNR" order="74" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="MBLNR"/>
+      <keyMapping columnObjectName="Projection_1" columnName="MBLNR"/>
+    </attribute>
+    <attribute id="MBLPO" order="75" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="MBLPO"/>
+      <keyMapping columnObjectName="Projection_1" columnName="MBLPO"/>
+    </attribute>
+    <attribute id="LS_KDAUF" order="76" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="LS_KDAUF"/>
+      <keyMapping columnObjectName="Projection_1" columnName="LS_KDAUF"/>
+    </attribute>
+    <attribute id="LS_KDPOS" order="77" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="LS_KDPOS"/>
+      <keyMapping columnObjectName="Projection_1" columnName="LS_KDPOS"/>
+    </attribute>
+    <attribute id="LS_VBELN" order="78" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="LS_VBELN"/>
+      <keyMapping columnObjectName="Projection_1" columnName="LS_VBELN"/>
+    </attribute>
+    <attribute id="LS_POSNR" order="79" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="LS_POSNR"/>
+      <keyMapping columnObjectName="Projection_1" columnName="LS_POSNR"/>
+    </attribute>
+    <attribute id="CROBJTY" order="80" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="CROBJTY"/>
+      <keyMapping columnObjectName="Projection_1" columnName="CROBJTY"/>
+    </attribute>
+    <attribute id="ARBPL" order="81" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="ARBPL"/>
+      <keyMapping columnObjectName="Projection_1" columnName="ARBPL"/>
+    </attribute>
+    <attribute id="ARBPLWERK" order="82" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="ARBPLWERK"/>
+      <keyMapping columnObjectName="Projection_1" columnName="ARBPLWERK"/>
+    </attribute>
+    <attribute id="FEART" order="83" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="FEART"/>
+      <keyMapping columnObjectName="Projection_1" columnName="FEART"/>
+    </attribute>
+    <attribute id="PNLKN" order="84" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="PNLKN"/>
+      <keyMapping columnObjectName="Projection_1" columnName="PNLKN"/>
+    </attribute>
+    <attribute id="MGEIN" order="87" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="MGEIN"/>
+      <keyMapping columnObjectName="Projection_1" columnName="MGEIN"/>
+    </attribute>
+    <attribute id="RKDAT" order="91" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="RKDAT"/>
+      <keyMapping columnObjectName="Projection_1" columnName="RKDAT"/>
+    </attribute>
+    <attribute id="COAUFNR" order="92" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="COAUFNR"/>
+      <keyMapping columnObjectName="Projection_1" columnName="COAUFNR"/>
+    </attribute>
+    <attribute id="QWRNUM" order="93" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="QWRNUM"/>
+      <keyMapping columnObjectName="Projection_1" columnName="QWRNUM"/>
+    </attribute>
+    <attribute id="REFNUM" order="94" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="REFNUM"/>
+      <keyMapping columnObjectName="Projection_1" columnName="REFNUM"/>
+    </attribute>
+    <attribute id="KDMAT" order="95" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="KDMAT"/>
+      <keyMapping columnObjectName="Projection_1" columnName="KDMAT"/>
+    </attribute>
+    <attribute id="IDNLF" order="96" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="IDNLF"/>
+      <keyMapping columnObjectName="Projection_1" columnName="IDNLF"/>
+    </attribute>
+    <attribute id="SERIALNR" order="97" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="SERIALNR"/>
+      <keyMapping columnObjectName="Projection_1" columnName="SERIALNR"/>
+    </attribute>
+    <attribute id="KZLOESCH" order="98" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="KZLOESCH"/>
+      <keyMapping columnObjectName="Projection_1" columnName="KZLOESCH"/>
+    </attribute>
+    <attribute id="PRODDAT" order="99" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="PRODDAT"/>
+      <keyMapping columnObjectName="Projection_1" columnName="PRODDAT"/>
+    </attribute>
+    <attribute id="DEVICEID" order="100" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="DEVICEID"/>
+      <keyMapping columnObjectName="Projection_1" columnName="DEVICEID"/>
+    </attribute>
+    <attribute id="VKBUR" order="101" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="VKBUR"/>
+      <keyMapping columnObjectName="Projection_1" columnName="VKBUR"/>
+    </attribute>
+    <attribute id="VKGRP" order="102" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="VKGRP"/>
+      <keyMapping columnObjectName="Projection_1" columnName="VKGRP"/>
+    </attribute>
+    <attribute id="AUTKZ" order="103" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="AUTKZ"/>
+      <keyMapping columnObjectName="Projection_1" columnName="AUTKZ"/>
+    </attribute>
+    <attribute id="BEDID" order="104" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="BEDID"/>
+      <keyMapping columnObjectName="Projection_1" columnName="BEDID"/>
+    </attribute>
+    <attribute id="BEDZL" order="105" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="BEDZL"/>
+      <keyMapping columnObjectName="Projection_1" columnName="BEDZL"/>
+    </attribute>
+    <attribute id="PROFIL_TYP" order="106" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="PROFIL_TYP"/>
+      <keyMapping columnObjectName="Projection_1" columnName="PROFIL_TYP"/>
+    </attribute>
+    <attribute id="PROFIL_ID" order="107" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="PROFIL_ID"/>
+      <keyMapping columnObjectName="Projection_1" columnName="PROFIL_ID"/>
+    </attribute>
+    <attribute id="HANDLE" order="108" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="HANDLE"/>
+      <keyMapping columnObjectName="Projection_1" columnName="HANDLE"/>
+    </attribute>
+    <attribute id="TSEGFL" order="109" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="TSEGFL"/>
+      <keyMapping columnObjectName="Projection_1" columnName="TSEGFL"/>
+    </attribute>
+    <attribute id="TSEGTP" order="110" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="TSEGTP"/>
+      <keyMapping columnObjectName="Projection_1" columnName="TSEGTP"/>
+    </attribute>
+    <attribute id="TZONSO" order="111" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="TZONSO"/>
+      <keyMapping columnObjectName="Projection_1" columnName="TZONSO"/>
+    </attribute>
+    <attribute id="TZONID" order="112" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="TZONID"/>
+      <keyMapping columnObjectName="Projection_1" columnName="TZONID"/>
+    </attribute>
+    <attribute id="FUNKTION" order="113" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="FUNKTION"/>
+      <keyMapping columnObjectName="Projection_1" columnName="FUNKTION"/>
+    </attribute>
+    <attribute id="ZZBT" order="115" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="ZZBT"/>
+      <keyMapping columnObjectName="Projection_1" columnName="ZZBT"/>
+    </attribute>
+    <attribute id="_SAPSMOSS_INSTN" order="116" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="_SAPSMOSS_INSTN"/>
+      <keyMapping columnObjectName="Projection_1" columnName="_SAPSMOSS_INSTN"/>
+    </attribute>
+    <attribute id="_SAPSMOSS_MNUMM" order="117" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="_SAPSMOSS_MNUMM"/>
+      <keyMapping columnObjectName="Projection_1" columnName="_SAPSMOSS_MNUMM"/>
+    </attribute>
+    <attribute id="_SAPSMOSS_OSSYS" order="118" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="_SAPSMOSS_OSSYS"/>
+      <keyMapping columnObjectName="Projection_1" columnName="_SAPSMOSS_OSSYS"/>
+    </attribute>
+    <attribute id="_SAPSMOSS_DBSYS" order="119" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="_SAPSMOSS_DBSYS"/>
+      <keyMapping columnObjectName="Projection_1" columnName="_SAPSMOSS_DBSYS"/>
+    </attribute>
+    <attribute id="_SAPSMOSS_REL" order="120" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="_SAPSMOSS_REL"/>
+      <keyMapping columnObjectName="Projection_1" columnName="_SAPSMOSS_REL"/>
+    </attribute>
+    <attribute id="_SAPSMOSS_COMP" order="121" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="_SAPSMOSS_COMP"/>
+      <keyMapping columnObjectName="Projection_1" columnName="_SAPSMOSS_COMP"/>
+    </attribute>
+    <attribute id="_SAPSMOSS_FRONT" order="122" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="_SAPSMOSS_FRONT"/>
+      <keyMapping columnObjectName="Projection_1" columnName="_SAPSMOSS_FRONT"/>
+    </attribute>
+    <attribute id="_SAPSMOSS_SYSTYP" order="123" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="_SAPSMOSS_SYSTYP"/>
+      <keyMapping columnObjectName="Projection_1" columnName="_SAPSMOSS_SYSTYP"/>
+    </attribute>
+    <attribute id="_SAPSMOSS_ADDID" order="124" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="_SAPSMOSS_ADDID"/>
+      <keyMapping columnObjectName="Projection_1" columnName="_SAPSMOSS_ADDID"/>
+    </attribute>
+    <attribute id="_SAPSMOSS_ADDREL" order="125" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="_SAPSMOSS_ADDREL"/>
+      <keyMapping columnObjectName="Projection_1" columnName="_SAPSMOSS_ADDREL"/>
+    </attribute>
+    <attribute id="_SAPSMOSS_TSTMP" order="126" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="_SAPSMOSS_TSTMP"/>
+      <keyMapping columnObjectName="Projection_1" columnName="_SAPSMOSS_TSTMP"/>
+    </attribute>
+    <attribute id="_SAPSMOSS_STATUS" order="127" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="_SAPSMOSS_STATUS"/>
+      <keyMapping columnObjectName="Projection_1" columnName="_SAPSMOSS_STATUS"/>
+    </attribute>
+    <attribute id="_SAPSMOSS_ERDAT" order="128" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="_SAPSMOSS_ERDAT"/>
+      <keyMapping columnObjectName="Projection_1" columnName="_SAPSMOSS_ERDAT"/>
+    </attribute>
+    <attribute id="_SAPSMOSS_ERZEIT" order="129" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="_SAPSMOSS_ERZEIT"/>
+      <keyMapping columnObjectName="Projection_1" columnName="_SAPSMOSS_ERZEIT"/>
+    </attribute>
+    <attribute id="_SAPSMOSS_SYSID" order="130" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="_SAPSMOSS_SYSID"/>
+      <keyMapping columnObjectName="Projection_1" columnName="_SAPSMOSS_SYSID"/>
+    </attribute>
+    <attribute id="_SAPSMOSS_MANDT" order="131" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="_SAPSMOSS_MANDT"/>
+      <keyMapping columnObjectName="Projection_1" columnName="_SAPSMOSS_MANDT"/>
+    </attribute>
+    <attribute id="PSP_NR" order="132" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="PSP_NR"/>
+      <keyMapping columnObjectName="Projection_1" columnName="PSP_NR"/>
+    </attribute>
+    <attribute id="CHANCE" order="136" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="CHANCE"/>
+      <keyMapping columnObjectName="Projection_1" columnName="CHANCE"/>
+    </attribute>
+    <attribute id="OPPONENT" order="137" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="OPPONENT"/>
+      <keyMapping columnObjectName="Projection_1" columnName="OPPONENT"/>
+    </attribute>
+    <attribute id="KALNR" order="138" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="KALNR"/>
+      <keyMapping columnObjectName="Projection_1" columnName="KALNR"/>
+    </attribute>
+    <attribute id="KALVAR" order="139" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="KALVAR"/>
+      <keyMapping columnObjectName="Projection_1" columnName="KALVAR"/>
+    </attribute>
+    <attribute id="OBJNR_REAL" order="140" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="OBJNR_REAL"/>
+      <keyMapping columnObjectName="Projection_1" columnName="OBJNR_REAL"/>
+    </attribute>
+    <attribute id="OBJNR_STAT" order="141" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="OBJNR_STAT"/>
+      <keyMapping columnObjectName="Projection_1" columnName="OBJNR_STAT"/>
+    </attribute>
+    <attribute id="PHASE" order="142" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="PHASE"/>
+      <keyMapping columnObjectName="Projection_1" columnName="PHASE"/>
+    </attribute>
+    <attribute id="_ISDFPS_OBJNR" order="143" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="_ISDFPS_OBJNR"/>
+      <keyMapping columnObjectName="Projection_1" columnName="_ISDFPS_OBJNR"/>
+    </attribute>
+    <attribute id="LOGSYSTEM" order="144" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="LOGSYSTEM"/>
+      <keyMapping columnObjectName="Projection_1" columnName="LOGSYSTEM"/>
+    </attribute>
+    <attribute id="_ISDFPS_MEQUI" order="145" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="_ISDFPS_MEQUI"/>
+      <keyMapping columnObjectName="Projection_1" columnName="_ISDFPS_MEQUI"/>
+    </attribute>
+    <attribute id="SHN_OBJTY" order="146" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="SHN_OBJTY"/>
+      <keyMapping columnObjectName="Projection_1" columnName="SHN_OBJTY"/>
+    </attribute>
+    <attribute id="SHN_OBJID" order="147" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="SHN_OBJID"/>
+      <keyMapping columnObjectName="Projection_1" columnName="SHN_OBJID"/>
+    </attribute>
+    <attribute id="SHN_FUNCT_LOC" order="148" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="SHN_FUNCT_LOC"/>
+      <keyMapping columnObjectName="Projection_1" columnName="SHN_FUNCT_LOC"/>
+    </attribute>
+    <attribute id="SHN_EQUIPMENT" order="149" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="SHN_EQUIPMENT"/>
+      <keyMapping columnObjectName="Projection_1" columnName="SHN_EQUIPMENT"/>
+    </attribute>
+    <attribute id="SHN_ORIGIN" order="150" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="SHN_ORIGIN"/>
+      <keyMapping columnObjectName="Projection_1" columnName="SHN_ORIGIN"/>
+    </attribute>
+    <attribute id="UII" order="151" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="UII"/>
+      <keyMapping columnObjectName="Projection_1" columnName="UII"/>
+    </attribute>
+  </attributes>
+  <calculatedAttributes/>
+  <baseMeasures>
+    <measure id="MGEIG" order="85" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="MGEIG"/>
+      <measureMapping columnObjectName="Projection_1" columnName="MGEIG"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+    <measure id="MGFRD" order="86" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="MGFRD"/>
+      <measureMapping columnObjectName="Projection_1" columnName="MGFRD"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+    <measure id="BZMNG" order="88" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="BZMNG"/>
+      <measureMapping columnObjectName="Projection_1" columnName="BZMNG"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+    <measure id="RKMNG" order="89" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="RKMNG"/>
+      <measureMapping columnObjectName="Projection_1" columnName="RKMNG"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+    <measure id="RGMNG" order="90" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="RGMNG"/>
+      <measureMapping columnObjectName="Projection_1" columnName="RGMNG"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+    <measure id="ZZTBT" order="114" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="ZZTBT"/>
+      <measureMapping columnObjectName="Projection_1" columnName="ZZTBT"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+    <measure id="ESTIMATED_COSTS" order="133" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="ESTIMATED_COSTS"/>
+      <measureMapping columnObjectName="Projection_1" columnName="ESTIMATED_COSTS"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+    <measure id="CLAIMED_COSTS" order="134" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="CLAIMED_COSTS"/>
+      <measureMapping columnObjectName="Projection_1" columnName="CLAIMED_COSTS"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+    <measure id="RESULT_COSTS" order="135" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="RESULT_COSTS"/>
+      <measureMapping columnObjectName="Projection_1" columnName="RESULT_COSTS"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+    <measure id="COUNT" order="152" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="COUNT"/>
+      <measureMapping columnObjectName="Projection_1" columnName="COUNT"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+  </baseMeasures>
+  <calculatedMeasures/>
+  <restrictedMeasures/>
+  <localDimensions/>
+</logicalModel>
+<layout>
+  <shapes>
+    <shape expanded="true" modelObjectName="Output" modelObjectNameSpace="MeasureGroup">
+      <upperLeftCorner x="40" y="85"/>
+    </shape>
+    
+  
+    <shape expanded="true" modelObjectName="Projection_1" modelObjectNameSpace="CalculationView">
+      <upperLeftCorner x="100" y="197"/>
+      <rectangleSize height="30" width="160"/>
+    </shape>
+  </shapes>
+</layout>
+</Calculation:scenario>

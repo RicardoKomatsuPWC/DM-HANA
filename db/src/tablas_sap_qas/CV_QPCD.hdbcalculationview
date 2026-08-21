@@ -1,0 +1,128 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Calculation:scenario xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:Calculation="http://www.sap.com/ndb/BiModelCalculation.ecore" id="DM-Cleasing.tablas_sap_qas::CV_QPCD" applyPrivilegeType="NONE" dataCategory="CUBE" schemaVersion="3.0" hierarchyGeneration="SQL" outputViewType="Aggregation" cacheInvalidationPeriod="NONE" enforceSqlExecution="true" application="BAS">
+<descriptions defaultDescription="CV_QPCD"/>
+<localVariables/>
+<variableMappings/>
+<dataSources>
+  <DataSource id="DM-Cleasing::QPCD_QAS">
+    <resourceUri>DM-Cleasing::QPCD_QAS</resourceUri>
+  </DataSource>
+</dataSources>
+<snapshotProcedures/>
+<calculationViews>
+  <calculationView xsi:type="Calculation:ProjectionView" id="Projection_1">
+    <viewAttributes>
+      <viewAttribute id="MANDT"/>
+      <viewAttribute id="KATALOGART"/>
+      <viewAttribute id="CODEGRUPPE"/>
+      <viewAttribute id="CODE"/>
+      <viewAttribute id="VERSION"/>
+      <viewAttribute id="GUELTIGAB"/>
+      <viewAttribute id="FEHLKLASSE"/>
+      <viewAttribute id="ERSTELLER"/>
+      <viewAttribute id="E_DATUM"/>
+      <viewAttribute id="AENDERER"/>
+      <viewAttribute id="A_DATUM"/>
+      <viewAttribute id="INAKTIV"/>
+      <viewAttribute id="VERWENDUNG"/>
+      <viewAttribute id="GELOESCHT"/>
+      <viewAttribute id="FOLGEAKTI"/>
+    </viewAttributes>
+    <calculatedViewAttributes>
+      <calculatedViewAttribute id="COUNT" datatype="BIGINT" expressionLanguage="SQL">
+        <formula>1</formula>
+      </calculatedViewAttribute>
+    </calculatedViewAttributes>
+    <input node="DM-Cleasing::QPCD_QAS"/>
+  </calculationView>
+</calculationViews>
+
+<logicalModel id="Projection_1">
+  <attributes>
+    <attribute id="MANDT" order="1" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Mandante"/>
+      <keyMapping columnObjectName="Projection_1" columnName="MANDT"/>
+    </attribute>
+    <attribute id="KATALOGART" order="2" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Catálogo"/>
+      <keyMapping columnObjectName="Projection_1" columnName="KATALOGART"/>
+    </attribute>
+    <attribute id="CODEGRUPPE" order="3" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Grupo de códigos"/>
+      <keyMapping columnObjectName="Projection_1" columnName="CODEGRUPPE"/>
+    </attribute>
+    <attribute id="CODE" order="4" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Código"/>
+      <keyMapping columnObjectName="Projection_1" columnName="CODE"/>
+    </attribute>
+    <attribute id="VERSION" order="5" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Número de versión"/>
+      <keyMapping columnObjectName="Projection_1" columnName="VERSION"/>
+    </attribute>
+    <attribute id="GUELTIGAB" order="6" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Fecha inicio validez"/>
+      <keyMapping columnObjectName="Projection_1" columnName="GUELTIGAB"/>
+    </attribute>
+    <attribute id="FEHLKLASSE" order="7" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Clase de defecto"/>
+      <keyMapping columnObjectName="Projection_1" columnName="FEHLKLASSE"/>
+    </attribute>
+    <attribute id="ERSTELLER" order="8" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Creador del registro de datos"/>
+      <keyMapping columnObjectName="Projection_1" columnName="ERSTELLER"/>
+    </attribute>
+    <attribute id="E_DATUM" order="9" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Fecha de creación del registro de datos"/>
+      <keyMapping columnObjectName="Projection_1" columnName="E_DATUM"/>
+    </attribute>
+    <attribute id="AENDERER" order="10" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Último modificador del registro de datos"/>
+      <keyMapping columnObjectName="Projection_1" columnName="AENDERER"/>
+    </attribute>
+    <attribute id="A_DATUM" order="11" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Fecha de modificación del registro de datos"/>
+      <keyMapping columnObjectName="Projection_1" columnName="A_DATUM"/>
+    </attribute>
+    <attribute id="INAKTIV" order="12" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Status registro de gr.código y código"/>
+      <keyMapping columnObjectName="Projection_1" columnName="INAKTIV"/>
+    </attribute>
+    <attribute id="VERWENDUNG" order="13" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Registro de datos en uso"/>
+      <keyMapping columnObjectName="Projection_1" columnName="VERWENDUNG"/>
+    </attribute>
+    <attribute id="GELOESCHT" order="14" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Registro de datos borrado"/>
+      <keyMapping columnObjectName="Projection_1" columnName="GELOESCHT"/>
+    </attribute>
+    <attribute id="FOLGEAKTI" order="15" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Acción siguiente"/>
+      <keyMapping columnObjectName="Projection_1" columnName="FOLGEAKTI"/>
+    </attribute>
+  </attributes>
+  <calculatedAttributes/>
+  <baseMeasures>
+    <measure id="COUNT" order="16" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="COUNT"/>
+      <measureMapping columnObjectName="Projection_1" columnName="COUNT"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+  </baseMeasures>
+  <calculatedMeasures/>
+  <restrictedMeasures/>
+  <localDimensions/>
+</logicalModel>
+<layout>
+  <shapes>
+    <shape expanded="true" modelObjectName="Output" modelObjectNameSpace="MeasureGroup">
+      <upperLeftCorner x="40" y="85"/>
+    </shape>
+    
+  
+    <shape expanded="true" modelObjectName="Projection_1" modelObjectNameSpace="CalculationView">
+      <upperLeftCorner x="100" y="208"/>
+      <rectangleSize height="30" width="160"/>
+    </shape>
+  </shapes>
+</layout>
+</Calculation:scenario>

@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Calculation:scenario xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:Calculation="http://www.sap.com/ndb/BiModelCalculation.ecore" id="DM-Cleasing.tablas_sap_qas::CV_MAST" applyPrivilegeType="NONE" dataCategory="CUBE" schemaVersion="3.0" hierarchyGeneration="SQL" outputViewType="Aggregation" cacheInvalidationPeriod="NONE" enforceSqlExecution="true" application="BAS">
+<descriptions defaultDescription="CV_MAST"/>
+<localVariables/>
+<variableMappings/>
+<dataSources>
+  <DataSource id="DM-Cleasing::MAST_QAS">
+    <resourceUri>DM-Cleasing::MAST_QAS</resourceUri>
+  </DataSource>
+</dataSources>
+<snapshotProcedures/>
+<calculationViews>
+  <calculationView xsi:type="Calculation:ProjectionView" id="Projection_1">
+    <viewAttributes>
+      <viewAttribute id="MANDT"/>
+      <viewAttribute id="MATNR"/>
+      <viewAttribute id="WERKS"/>
+      <viewAttribute id="STLAN"/>
+      <viewAttribute id="STLNR"/>
+      <viewAttribute id="STLAL"/>
+      <viewAttribute id="LOSVN"/>
+      <viewAttribute id="LOSBS"/>
+      <viewAttribute id="ANDAT"/>
+      <viewAttribute id="ANNAM"/>
+      <viewAttribute id="AEDAT"/>
+      <viewAttribute id="AENAM"/>
+      <viewAttribute id="CSLTY"/>
+    </viewAttributes>
+    <calculatedViewAttributes>
+      <calculatedViewAttribute id="COUNT" datatype="BIGINT" expressionLanguage="SQL">
+        <formula>1</formula>
+      </calculatedViewAttribute>
+    </calculatedViewAttributes>
+    <input node="DM-Cleasing::MAST_QAS"/>
+  </calculationView>
+</calculationViews>
+
+<logicalModel id="Projection_1">
+  <attributes>
+    <attribute id="MANDT" order="1" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Mandante"/>
+      <keyMapping columnObjectName="Projection_1" columnName="MANDT"/>
+    </attribute>
+    <attribute id="MATNR" order="2" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Número de material"/>
+      <keyMapping columnObjectName="Projection_1" columnName="MATNR"/>
+    </attribute>
+    <attribute id="WERKS" order="3" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Centro"/>
+      <keyMapping columnObjectName="Projection_1" columnName="WERKS"/>
+    </attribute>
+    <attribute id="STLAN" order="4" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Utilización de la lista de materiales"/>
+      <keyMapping columnObjectName="Projection_1" columnName="STLAN"/>
+    </attribute>
+    <attribute id="STLNR" order="5" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Lista de materiales"/>
+      <keyMapping columnObjectName="Projection_1" columnName="STLNR"/>
+    </attribute>
+    <attribute id="STLAL" order="6" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Alternativa de la lista de materiales"/>
+      <keyMapping columnObjectName="Projection_1" columnName="STLAL"/>
+    </attribute>
+    <attribute id="ANDAT" order="9" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Fecha de creación registro"/>
+      <keyMapping columnObjectName="Projection_1" columnName="ANDAT"/>
+    </attribute>
+    <attribute id="ANNAM" order="10" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Encargado que ha creado el registro"/>
+      <keyMapping columnObjectName="Projection_1" columnName="ANNAM"/>
+    </attribute>
+    <attribute id="AEDAT" order="11" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Fecha última modificación"/>
+      <keyMapping columnObjectName="Projection_1" columnName="AEDAT"/>
+    </attribute>
+    <attribute id="AENAM" order="12" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Nombre del responsable que ha modificado el objeto"/>
+      <keyMapping columnObjectName="Projection_1" columnName="AENAM"/>
+    </attribute>
+    <attribute id="CSLTY" order="13" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Indicador: material configurado (tipo de almacén)"/>
+      <keyMapping columnObjectName="Projection_1" columnName="CSLTY"/>
+    </attribute>
+  </attributes>
+  <calculatedAttributes/>
+  <baseMeasures>
+    <measure id="LOSVN" order="7" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="Tamaño lote de"/>
+      <measureMapping columnObjectName="Projection_1" columnName="LOSVN"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+    <measure id="LOSBS" order="8" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="Tamaño lote a"/>
+      <measureMapping columnObjectName="Projection_1" columnName="LOSBS"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+    <measure id="COUNT" order="14" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="COUNT"/>
+      <measureMapping columnObjectName="Projection_1" columnName="COUNT"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+  </baseMeasures>
+  <calculatedMeasures/>
+  <restrictedMeasures/>
+  <localDimensions/>
+</logicalModel>
+<layout>
+  <shapes>
+    <shape expanded="true" modelObjectName="Output" modelObjectNameSpace="MeasureGroup">
+      <upperLeftCorner x="40" y="85"/>
+    </shape>
+    
+  
+    <shape expanded="true" modelObjectName="Projection_1" modelObjectNameSpace="CalculationView">
+      <upperLeftCorner x="65" y="208"/>
+      <rectangleSize height="30" width="230"/>
+    </shape>
+  </shapes>
+</layout>
+</Calculation:scenario>

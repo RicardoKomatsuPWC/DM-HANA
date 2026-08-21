@@ -1,0 +1,413 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Calculation:scenario xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:Calculation="http://www.sap.com/ndb/BiModelCalculation.ecore" id="DM-Cleasing.tablas_sap_qas::CV_QPMK" applyPrivilegeType="NONE" dataCategory="CUBE" schemaVersion="3.0" hierarchyGeneration="SQL" outputViewType="Aggregation" cacheInvalidationPeriod="NONE" enforceSqlExecution="true" application="BAS">
+<descriptions defaultDescription="CV_QPMK"/>
+<localVariables/>
+<variableMappings/>
+<dataSources>
+  <DataSource id="DM-Cleasing::QPMK_QAS">
+    <resourceUri>DM-Cleasing::QPMK_QAS</resourceUri>
+  </DataSource>
+</dataSources>
+<snapshotProcedures/>
+<calculationViews>
+  <calculationView xsi:type="Calculation:ProjectionView" id="Projection_1">
+    <viewAttributes>
+      <viewAttribute id="MANDT"/>
+      <viewAttribute id="ZAEHLER"/>
+      <viewAttribute id="MKMNR"/>
+      <viewAttribute id="VERSION"/>
+      <viewAttribute id="WERKS"/>
+      <viewAttribute id="GUELTIGAB"/>
+      <viewAttribute id="SORTFELD"/>
+      <viewAttribute id="CHARACT_ID1"/>
+      <viewAttribute id="LOEKZ"/>
+      <viewAttribute id="LSPER"/>
+      <viewAttribute id="KONSISTENT"/>
+      <viewAttribute id="AUTOR"/>
+      <viewAttribute id="DATES"/>
+      <viewAttribute id="AEAUT"/>
+      <viewAttribute id="DATAE"/>
+      <viewAttribute id="STEUERKZ"/>
+      <viewAttribute id="MERKGEW"/>
+      <viewAttribute id="PRFQL"/>
+      <viewAttribute id="DUMMY10"/>
+      <viewAttribute id="DUMMY20"/>
+      <viewAttribute id="DUMMY40"/>
+      <viewAttribute id="QAUTH"/>
+      <viewAttribute id="TOLERANZSL"/>
+      <viewAttribute id="STELLEN"/>
+      <viewAttribute id="MASSEINHSW"/>
+      <viewAttribute id="SOLLWERT"/>
+      <viewAttribute id="SOLLWNI"/>
+      <viewAttribute id="TOLERANZOB"/>
+      <viewAttribute id="TOLOBNI"/>
+      <viewAttribute id="TOLERANZUN"/>
+      <viewAttribute id="TOLUNNI"/>
+      <viewAttribute id="KLASANZAHL"/>
+      <viewAttribute id="KLASBREITE"/>
+      <viewAttribute id="KLASBRNI"/>
+      <viewAttribute id="KLASMITTE"/>
+      <viewAttribute id="KLASMINI"/>
+      <viewAttribute id="GRENZEOB1"/>
+      <viewAttribute id="GRENZOB1NI"/>
+      <viewAttribute id="GRENZEUN1"/>
+      <viewAttribute id="GRENZUN1NI"/>
+      <viewAttribute id="GRENZEOB2"/>
+      <viewAttribute id="GRENZOB2NI"/>
+      <viewAttribute id="GRENZEUN2"/>
+      <viewAttribute id="GRENZUN2NI"/>
+      <viewAttribute id="PLAUSIOBEN"/>
+      <viewAttribute id="PLAUSIOBNI"/>
+      <viewAttribute id="PLAUSIUNTE"/>
+      <viewAttribute id="PLAUSIUNNI"/>
+      <viewAttribute id="TOLERWEIOB"/>
+      <viewAttribute id="TOLWOBNI"/>
+      <viewAttribute id="TOLERWEIUN"/>
+      <viewAttribute id="TOLWUNNI"/>
+      <viewAttribute id="TOLERWAB"/>
+      <viewAttribute id="TOLERWBIS"/>
+      <viewAttribute id="CODEGR9U"/>
+      <viewAttribute id="CODE9U"/>
+      <viewAttribute id="CODEVR9U"/>
+      <viewAttribute id="CODEGR9O"/>
+      <viewAttribute id="CODE9O"/>
+      <viewAttribute id="CODEVR9O"/>
+      <viewAttribute id="ATINN"/>
+      <viewAttribute id="EEANTVERF"/>
+      <viewAttribute id="CODEGRQUAL"/>
+      <viewAttribute id="CODEQUAL"/>
+      <viewAttribute id="INPPROC"/>
+      <viewAttribute id="SPEC_DET_RULE"/>
+      <viewAttribute id="SPEC_DET_ACTIVE"/>
+      <viewAttribute id="PARAMETER1"/>
+      <viewAttribute id="PARAMETER2"/>
+    </viewAttributes>
+    <calculatedViewAttributes>
+      <calculatedViewAttribute id="COUNT" datatype="BIGINT" expressionLanguage="SQL">
+        <formula>1</formula>
+      </calculatedViewAttribute>
+    </calculatedViewAttributes>
+    <input node="DM-Cleasing::QPMK_QAS"/>
+  </calculationView>
+</calculationViews>
+
+<logicalModel id="Projection_1">
+  <attributes>
+    <attribute id="MANDT" order="1" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Mandante"/>
+      <keyMapping columnObjectName="Projection_1" columnName="MANDT"/>
+    </attribute>
+    <attribute id="ZAEHLER" order="2" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Centro de caract.insp.maestra"/>
+      <keyMapping columnObjectName="Projection_1" columnName="ZAEHLER"/>
+    </attribute>
+    <attribute id="MKMNR" order="3" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Car.inspección maestras"/>
+      <keyMapping columnObjectName="Projection_1" columnName="MKMNR"/>
+    </attribute>
+    <attribute id="VERSION" order="4" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Número versión de caract.insp.maestra"/>
+      <keyMapping columnObjectName="Projection_1" columnName="VERSION"/>
+    </attribute>
+    <attribute id="WERKS" order="5" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Centro"/>
+      <keyMapping columnObjectName="Projection_1" columnName="WERKS"/>
+    </attribute>
+    <attribute id="GUELTIGAB" order="6" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Fecha inicio validez"/>
+      <keyMapping columnObjectName="Projection_1" columnName="GUELTIGAB"/>
+    </attribute>
+    <attribute id="SORTFELD" order="7" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Campo de búsqueda"/>
+      <keyMapping columnObjectName="Projection_1" columnName="SORTFELD"/>
+    </attribute>
+    <attribute id="CHARACT_ID1" order="8" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Identificación característica para intercambio datos calidad"/>
+      <keyMapping columnObjectName="Projection_1" columnName="CHARACT_ID1"/>
+    </attribute>
+    <attribute id="LOEKZ" order="9" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Status del registro maestro"/>
+      <keyMapping columnObjectName="Projection_1" columnName="LOEKZ"/>
+    </attribute>
+    <attribute id="LSPER" order="10" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Registro de datos en uso"/>
+      <keyMapping columnObjectName="Projection_1" columnName="LSPER"/>
+    </attribute>
+    <attribute id="KONSISTENT" order="11" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Modelo p.copiar/Caract.ref."/>
+      <keyMapping columnObjectName="Projection_1" columnName="KONSISTENT"/>
+    </attribute>
+    <attribute id="AUTOR" order="12" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Creador del registro de datos"/>
+      <keyMapping columnObjectName="Projection_1" columnName="AUTOR"/>
+    </attribute>
+    <attribute id="DATES" order="13" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Fecha de creación del registro de datos"/>
+      <keyMapping columnObjectName="Projection_1" columnName="DATES"/>
+    </attribute>
+    <attribute id="AEAUT" order="14" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Último modificador del registro de datos"/>
+      <keyMapping columnObjectName="Projection_1" columnName="AEAUT"/>
+    </attribute>
+    <attribute id="DATAE" order="15" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Fecha de modificación del registro de datos"/>
+      <keyMapping columnObjectName="Projection_1" columnName="DATAE"/>
+    </attribute>
+    <attribute id="STEUERKZ" order="16" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Línea indicadores control para característ./caract. maestra"/>
+      <keyMapping columnObjectName="Projection_1" columnName="STEUERKZ"/>
+    </attribute>
+    <attribute id="MERKGEW" order="17" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Ponderación de la característica"/>
+      <keyMapping columnObjectName="Projection_1" columnName="MERKGEW"/>
+    </attribute>
+    <attribute id="PRFQL" order="18" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Cualificación del inspector"/>
+      <keyMapping columnObjectName="Projection_1" columnName="PRFQL"/>
+    </attribute>
+    <attribute id="DUMMY10" order="19" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Textos para informaciones adicionales"/>
+      <keyMapping columnObjectName="Projection_1" columnName="DUMMY10"/>
+    </attribute>
+    <attribute id="DUMMY20" order="20" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Textos para informaciones adicionales"/>
+      <keyMapping columnObjectName="Projection_1" columnName="DUMMY20"/>
+    </attribute>
+    <attribute id="DUMMY40" order="21" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Textos para informaciones adicionales"/>
+      <keyMapping columnObjectName="Projection_1" columnName="DUMMY40"/>
+    </attribute>
+    <attribute id="QAUTH" order="22" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Gru.autorizaciones p.datos maestros QM"/>
+      <keyMapping columnObjectName="Projection_1" columnName="QAUTH"/>
+    </attribute>
+    <attribute id="TOLERANZSL" order="23" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Clave de tolerancia"/>
+      <keyMapping columnObjectName="Projection_1" columnName="TOLERANZSL"/>
+    </attribute>
+    <attribute id="MASSEINHSW" order="25" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Un.medida en que se graban dat.cuantitativos"/>
+      <keyMapping columnObjectName="Projection_1" columnName="MASSEINHSW"/>
+    </attribute>
+    <attribute id="SOLLWNI" order="27" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Si está fijado, el valor no es inicial"/>
+      <keyMapping columnObjectName="Projection_1" columnName="SOLLWNI"/>
+    </attribute>
+    <attribute id="TOLOBNI" order="29" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Si está fijado, el valor no es inicial"/>
+      <keyMapping columnObjectName="Projection_1" columnName="TOLOBNI"/>
+    </attribute>
+    <attribute id="TOLUNNI" order="31" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Si está fijado, el valor no es inicial"/>
+      <keyMapping columnObjectName="Projection_1" columnName="TOLUNNI"/>
+    </attribute>
+    <attribute id="KLASBRNI" order="34" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Si está fijado, el valor no es inicial"/>
+      <keyMapping columnObjectName="Projection_1" columnName="KLASBRNI"/>
+    </attribute>
+    <attribute id="KLASMINI" order="36" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Si está fijado, el valor no es inicial"/>
+      <keyMapping columnObjectName="Projection_1" columnName="KLASMINI"/>
+    </attribute>
+    <attribute id="GRENZOB1NI" order="38" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Si está fijado, el valor no es inicial"/>
+      <keyMapping columnObjectName="Projection_1" columnName="GRENZOB1NI"/>
+    </attribute>
+    <attribute id="GRENZUN1NI" order="40" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Si está fijado, el valor no es inicial"/>
+      <keyMapping columnObjectName="Projection_1" columnName="GRENZUN1NI"/>
+    </attribute>
+    <attribute id="GRENZOB2NI" order="42" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Si está fijado, el valor no es inicial"/>
+      <keyMapping columnObjectName="Projection_1" columnName="GRENZOB2NI"/>
+    </attribute>
+    <attribute id="GRENZUN2NI" order="44" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Si está fijado, el valor no es inicial"/>
+      <keyMapping columnObjectName="Projection_1" columnName="GRENZUN2NI"/>
+    </attribute>
+    <attribute id="PLAUSIOBNI" order="46" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Si está fijado, el valor no es inicial"/>
+      <keyMapping columnObjectName="Projection_1" columnName="PLAUSIOBNI"/>
+    </attribute>
+    <attribute id="PLAUSIUNNI" order="48" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Si está fijado, el valor no es inicial"/>
+      <keyMapping columnObjectName="Projection_1" columnName="PLAUSIUNNI"/>
+    </attribute>
+    <attribute id="TOLWOBNI" order="50" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Si está fijado, el valor no es inicial"/>
+      <keyMapping columnObjectName="Projection_1" columnName="TOLWOBNI"/>
+    </attribute>
+    <attribute id="TOLWUNNI" order="52" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Si está fijado, el valor no es inicial"/>
+      <keyMapping columnObjectName="Projection_1" columnName="TOLWUNNI"/>
+    </attribute>
+    <attribute id="TOLERWAB" order="53" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Fecha inicio validez p.modif.tolerancia"/>
+      <keyMapping columnObjectName="Projection_1" columnName="TOLERWAB"/>
+    </attribute>
+    <attribute id="TOLERWBIS" order="54" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Fecha fin validez p.modif.tolerancia"/>
+      <keyMapping columnObjectName="Projection_1" columnName="TOLERWBIS"/>
+    </attribute>
+    <attribute id="CODEGR9U" order="55" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Gr. códigos defecto para interferencia de valores límit.inf."/>
+      <keyMapping columnObjectName="Projection_1" columnName="CODEGR9U"/>
+    </attribute>
+    <attribute id="CODE9U" order="56" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Código defecto p.rechazo en lím.tolerancia inferior"/>
+      <keyMapping columnObjectName="Projection_1" columnName="CODE9U"/>
+    </attribute>
+    <attribute id="CODEVR9U" order="57" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Número de versión"/>
+      <keyMapping columnObjectName="Projection_1" columnName="CODEVR9U"/>
+    </attribute>
+    <attribute id="CODEGR9O" order="58" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Gr. códigos defecto para interferencia con valor límite sup."/>
+      <keyMapping columnObjectName="Projection_1" columnName="CODEGR9O"/>
+    </attribute>
+    <attribute id="CODE9O" order="59" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Cód.defecto p.rechazo en lím.tolerancia superior"/>
+      <keyMapping columnObjectName="Projection_1" columnName="CODE9O"/>
+    </attribute>
+    <attribute id="CODEVR9O" order="60" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Número de versión"/>
+      <keyMapping columnObjectName="Projection_1" columnName="CODEVR9O"/>
+    </attribute>
+    <attribute id="ATINN" order="61" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Característica interna"/>
+      <keyMapping columnObjectName="Projection_1" columnName="ATINN"/>
+    </attribute>
+    <attribute id="EEANTVERF" order="62" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Cálculo cuotas"/>
+      <keyMapping columnObjectName="Projection_1" columnName="EEANTVERF"/>
+    </attribute>
+    <attribute id="CODEGRQUAL" order="63" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Grupo de códigos por defecto en caso de rechazo general"/>
+      <keyMapping columnObjectName="Projection_1" columnName="CODEGRQUAL"/>
+    </attribute>
+    <attribute id="CODEQUAL" order="64" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Código de defecto en caso de rechazo general"/>
+      <keyMapping columnObjectName="Projection_1" columnName="CODEQUAL"/>
+    </attribute>
+    <attribute id="INPPROC" order="65" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Parámetros p.tratamiento entradas en entrada resultados QM"/>
+      <keyMapping columnObjectName="Projection_1" columnName="INPPROC"/>
+    </attribute>
+    <attribute id="SPEC_DET_RULE" order="66" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="SPEC_DET_RULE"/>
+      <keyMapping columnObjectName="Projection_1" columnName="SPEC_DET_RULE"/>
+    </attribute>
+    <attribute id="SPEC_DET_ACTIVE" order="67" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="SPEC_DET_ACTIVE"/>
+      <keyMapping columnObjectName="Projection_1" columnName="SPEC_DET_ACTIVE"/>
+    </attribute>
+    <attribute id="PARAMETER1" order="68" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="PARAMETER1"/>
+      <keyMapping columnObjectName="Projection_1" columnName="PARAMETER1"/>
+    </attribute>
+    <attribute id="PARAMETER2" order="69" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="PARAMETER2"/>
+      <keyMapping columnObjectName="Projection_1" columnName="PARAMETER2"/>
+    </attribute>
+  </attributes>
+  <calculatedAttributes/>
+  <baseMeasures>
+    <measure id="STELLEN" order="24" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="Decimales (exactitud)"/>
+      <measureMapping columnObjectName="Projection_1" columnName="STELLEN"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+    <measure id="SOLLWERT" order="26" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="Valor teórico para una característica cuantitativa"/>
+      <measureMapping columnObjectName="Projection_1" columnName="SOLLWERT"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+    <measure id="TOLERANZOB" order="28" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="Lím.tolerancia sup."/>
+      <measureMapping columnObjectName="Projection_1" columnName="TOLERANZOB"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+    <measure id="TOLERANZUN" order="30" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="Límite de tolerancia inferior"/>
+      <measureMapping columnObjectName="Projection_1" columnName="TOLERANZUN"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+    <measure id="KLASANZAHL" order="32" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="Ctd.cl.valores p.result.insp."/>
+      <measureMapping columnObjectName="Projection_1" columnName="KLASANZAHL"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+    <measure id="KLASBREITE" order="33" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="Alcance de clase"/>
+      <measureMapping columnObjectName="Projection_1" columnName="KLASBREITE"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+    <measure id="KLASMITTE" order="35" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="Marca de clase"/>
+      <measureMapping columnObjectName="Projection_1" columnName="KLASMITTE"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+    <measure id="GRENZEOB1" order="37" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="Primer límite superior"/>
+      <measureMapping columnObjectName="Projection_1" columnName="GRENZEOB1"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+    <measure id="GRENZEUN1" order="39" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="Primer límite inferior"/>
+      <measureMapping columnObjectName="Projection_1" columnName="GRENZEUN1"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+    <measure id="GRENZEOB2" order="41" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="Segundo límite superior"/>
+      <measureMapping columnObjectName="Projection_1" columnName="GRENZEOB2"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+    <measure id="GRENZEUN2" order="43" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="Segundo límite inferior"/>
+      <measureMapping columnObjectName="Projection_1" columnName="GRENZEUN2"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+    <measure id="PLAUSIOBEN" order="45" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="Límite superior de plausibilidad"/>
+      <measureMapping columnObjectName="Projection_1" columnName="PLAUSIOBEN"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+    <measure id="PLAUSIUNTE" order="47" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="Límite inferior de plausibilidad"/>
+      <measureMapping columnObjectName="Projection_1" columnName="PLAUSIUNTE"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+    <measure id="TOLERWEIOB" order="49" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="Modificación de tolerancia superior"/>
+      <measureMapping columnObjectName="Projection_1" columnName="TOLERWEIOB"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+    <measure id="TOLERWEIUN" order="51" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="Modificación de tolerancia inferior"/>
+      <measureMapping columnObjectName="Projection_1" columnName="TOLERWEIUN"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+    <measure id="COUNT" order="70" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="COUNT"/>
+      <measureMapping columnObjectName="Projection_1" columnName="COUNT"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+  </baseMeasures>
+  <calculatedMeasures/>
+  <restrictedMeasures/>
+  <localDimensions/>
+</logicalModel>
+<layout>
+  <shapes>
+    <shape expanded="true" modelObjectName="Output" modelObjectNameSpace="MeasureGroup">
+      <upperLeftCorner x="40" y="85"/>
+    </shape>
+    
+  
+    <shape expanded="true" modelObjectName="Projection_1" modelObjectNameSpace="CalculationView">
+      <upperLeftCorner x="100" y="188"/>
+      <rectangleSize height="30" width="160"/>
+    </shape>
+  </shapes>
+</layout>
+</Calculation:scenario>

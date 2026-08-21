@@ -1,0 +1,138 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Calculation:scenario xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:Calculation="http://www.sap.com/ndb/BiModelCalculation.ecore" id="DM-Cleasing.tablas_sap_qas::CV_QMTB" applyPrivilegeType="NONE" dataCategory="CUBE" schemaVersion="3.0" hierarchyGeneration="SQL" outputViewType="Aggregation" cacheInvalidationPeriod="NONE" enforceSqlExecution="true" application="BAS">
+<descriptions defaultDescription="CV_QMTB"/>
+<localVariables/>
+<variableMappings/>
+<dataSources>
+  <DataSource id="DM-Cleasing::QMTB_QAS">
+    <resourceUri>DM-Cleasing::QMTB_QAS</resourceUri>
+  </DataSource>
+</dataSources>
+<snapshotProcedures/>
+<calculationViews>
+  <calculationView xsi:type="Calculation:ProjectionView" id="Projection_1">
+    <viewAttributes>
+      <viewAttribute id="MANDT"/>
+      <viewAttribute id="WERKS"/>
+      <viewAttribute id="PMTNR"/>
+      <viewAttribute id="VERSION"/>
+      <viewAttribute id="GUELTIGAB"/>
+      <viewAttribute id="SORTFELD"/>
+      <viewAttribute id="AUTOR"/>
+      <viewAttribute id="DATES"/>
+      <viewAttribute id="AEAUT"/>
+      <viewAttribute id="DATAE"/>
+      <viewAttribute id="LOEKZ"/>
+      <viewAttribute id="LSPER"/>
+      <viewAttribute id="PRFQL"/>
+      <viewAttribute id="DUMMY10"/>
+      <viewAttribute id="DUMMY20"/>
+      <viewAttribute id="DUMMY40"/>
+      <viewAttribute id="QAUTH"/>
+    </viewAttributes>
+    <calculatedViewAttributes>
+      <calculatedViewAttribute id="COUNT" datatype="BIGINT" expressionLanguage="SQL">
+        <formula>1</formula>
+      </calculatedViewAttribute>
+    </calculatedViewAttributes>
+    <input node="DM-Cleasing::QMTB_QAS"/>
+  </calculationView>
+</calculationViews>
+
+<logicalModel id="Projection_1">
+  <attributes>
+    <attribute id="MANDT" order="2" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Mandante"/>
+      <keyMapping columnObjectName="Projection_1" columnName="MANDT"/>
+    </attribute>
+    <attribute id="WERKS" order="3" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Centro para método inspección"/>
+      <keyMapping columnObjectName="Projection_1" columnName="WERKS"/>
+    </attribute>
+    <attribute id="PMTNR" order="4" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Método de inspección"/>
+      <keyMapping columnObjectName="Projection_1" columnName="PMTNR"/>
+    </attribute>
+    <attribute id="VERSION" order="5" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Número de versión del método de inspección"/>
+      <keyMapping columnObjectName="Projection_1" columnName="VERSION"/>
+    </attribute>
+    <attribute id="GUELTIGAB" order="6" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Fecha inicio validez"/>
+      <keyMapping columnObjectName="Projection_1" columnName="GUELTIGAB"/>
+    </attribute>
+    <attribute id="SORTFELD" order="7" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Campo de búsqueda"/>
+      <keyMapping columnObjectName="Projection_1" columnName="SORTFELD"/>
+    </attribute>
+    <attribute id="AUTOR" order="8" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Creador del registro de datos"/>
+      <keyMapping columnObjectName="Projection_1" columnName="AUTOR"/>
+    </attribute>
+    <attribute id="DATES" order="9" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Fecha de creación del registro de datos"/>
+      <keyMapping columnObjectName="Projection_1" columnName="DATES"/>
+    </attribute>
+    <attribute id="AEAUT" order="10" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Último modificador del registro de datos"/>
+      <keyMapping columnObjectName="Projection_1" columnName="AEAUT"/>
+    </attribute>
+    <attribute id="DATAE" order="11" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Fecha de modificación del registro de datos"/>
+      <keyMapping columnObjectName="Projection_1" columnName="DATAE"/>
+    </attribute>
+    <attribute id="LOEKZ" order="12" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Status del registro maestro"/>
+      <keyMapping columnObjectName="Projection_1" columnName="LOEKZ"/>
+    </attribute>
+    <attribute id="LSPER" order="13" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Registro de datos en uso"/>
+      <keyMapping columnObjectName="Projection_1" columnName="LSPER"/>
+    </attribute>
+    <attribute id="PRFQL" order="14" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Cualificación del inspector"/>
+      <keyMapping columnObjectName="Projection_1" columnName="PRFQL"/>
+    </attribute>
+    <attribute id="DUMMY10" order="15" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Textos para informaciones adicionales"/>
+      <keyMapping columnObjectName="Projection_1" columnName="DUMMY10"/>
+    </attribute>
+    <attribute id="DUMMY20" order="16" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Textos para informaciones adicionales"/>
+      <keyMapping columnObjectName="Projection_1" columnName="DUMMY20"/>
+    </attribute>
+    <attribute id="DUMMY40" order="17" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Textos para informaciones adicionales"/>
+      <keyMapping columnObjectName="Projection_1" columnName="DUMMY40"/>
+    </attribute>
+    <attribute id="QAUTH" order="18" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Gru.autorizaciones p.datos maestros QM"/>
+      <keyMapping columnObjectName="Projection_1" columnName="QAUTH"/>
+    </attribute>
+  </attributes>
+  <calculatedAttributes/>
+  <baseMeasures>
+    <measure id="COUNT" order="1" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="COUNT"/>
+      <measureMapping columnObjectName="Projection_1" columnName="COUNT"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+  </baseMeasures>
+  <calculatedMeasures/>
+  <restrictedMeasures/>
+  <localDimensions/>
+</logicalModel>
+<layout>
+  <shapes>
+    <shape expanded="true" modelObjectName="Output" modelObjectNameSpace="MeasureGroup">
+      <upperLeftCorner x="40" y="85"/>
+    </shape>
+    
+  
+    <shape expanded="true" modelObjectName="Projection_1" modelObjectNameSpace="CalculationView">
+      <upperLeftCorner x="100" y="199"/>
+      <rectangleSize height="30" width="160"/>
+    </shape>
+  </shapes>
+</layout>
+</Calculation:scenario>

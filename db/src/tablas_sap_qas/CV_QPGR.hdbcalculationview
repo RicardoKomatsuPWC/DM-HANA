@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Calculation:scenario xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:Calculation="http://www.sap.com/ndb/BiModelCalculation.ecore" id="DM-Cleasing.tablas_sap_qas::CV_QPGR" applyPrivilegeType="NONE" dataCategory="CUBE" schemaVersion="3.0" hierarchyGeneration="SQL" outputViewType="Aggregation" cacheInvalidationPeriod="NONE" enforceSqlExecution="true" application="BAS">
+<descriptions defaultDescription="CV_QPGR"/>
+<localVariables/>
+<variableMappings/>
+<dataSources>
+  <DataSource id="DM-Cleasing::QPGR_QAS">
+    <resourceUri>DM-Cleasing::QPGR_QAS</resourceUri>
+  </DataSource>
+</dataSources>
+<snapshotProcedures/>
+<calculationViews>
+  <calculationView xsi:type="Calculation:ProjectionView" id="Projection_1">
+    <viewAttributes>
+      <viewAttribute id="MANDT"/>
+      <viewAttribute id="KATALOGART"/>
+      <viewAttribute id="CODEGRUPPE"/>
+      <viewAttribute id="ERSTELLER"/>
+      <viewAttribute id="E_DATUM"/>
+      <viewAttribute id="AENDERER"/>
+      <viewAttribute id="A_DATUM"/>
+      <viewAttribute id="VERWENDUNG"/>
+      <viewAttribute id="INAKTIV"/>
+      <viewAttribute id="STATUS"/>
+    </viewAttributes>
+    <calculatedViewAttributes>
+      <calculatedViewAttribute id="COUNT" datatype="BIGINT" expressionLanguage="SQL">
+        <formula>1</formula>
+      </calculatedViewAttribute>
+    </calculatedViewAttributes>
+    <input node="DM-Cleasing::QPGR_QAS"/>
+  </calculationView>
+</calculationViews>
+
+<logicalModel id="Projection_1">
+  <attributes>
+    <attribute id="MANDT" order="1" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Mandante"/>
+      <keyMapping columnObjectName="Projection_1" columnName="MANDT"/>
+    </attribute>
+    <attribute id="KATALOGART" order="2" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Catálogo"/>
+      <keyMapping columnObjectName="Projection_1" columnName="KATALOGART"/>
+    </attribute>
+    <attribute id="CODEGRUPPE" order="3" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Grupo de códigos"/>
+      <keyMapping columnObjectName="Projection_1" columnName="CODEGRUPPE"/>
+    </attribute>
+    <attribute id="ERSTELLER" order="4" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Creador del registro de datos"/>
+      <keyMapping columnObjectName="Projection_1" columnName="ERSTELLER"/>
+    </attribute>
+    <attribute id="E_DATUM" order="5" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Fecha de creación del registro de datos"/>
+      <keyMapping columnObjectName="Projection_1" columnName="E_DATUM"/>
+    </attribute>
+    <attribute id="AENDERER" order="6" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Último modificador del registro de datos"/>
+      <keyMapping columnObjectName="Projection_1" columnName="AENDERER"/>
+    </attribute>
+    <attribute id="A_DATUM" order="7" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Fecha de modificación del registro de datos"/>
+      <keyMapping columnObjectName="Projection_1" columnName="A_DATUM"/>
+    </attribute>
+    <attribute id="VERWENDUNG" order="8" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Registro de datos en uso"/>
+      <keyMapping columnObjectName="Projection_1" columnName="VERWENDUNG"/>
+    </attribute>
+    <attribute id="INAKTIV" order="9" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Status registro de gr.código y código"/>
+      <keyMapping columnObjectName="Projection_1" columnName="INAKTIV"/>
+    </attribute>
+    <attribute id="STATUS" order="10" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Status del registro maestro"/>
+      <keyMapping columnObjectName="Projection_1" columnName="STATUS"/>
+    </attribute>
+  </attributes>
+  <calculatedAttributes/>
+  <baseMeasures>
+    <measure id="COUNT" order="11" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="COUNT"/>
+      <measureMapping columnObjectName="Projection_1" columnName="COUNT"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+  </baseMeasures>
+  <calculatedMeasures/>
+  <restrictedMeasures/>
+  <localDimensions/>
+</logicalModel>
+<layout>
+  <shapes>
+    <shape expanded="true" modelObjectName="Output" modelObjectNameSpace="MeasureGroup">
+      <upperLeftCorner x="40" y="85"/>
+    </shape>
+    
+  
+    <shape expanded="true" modelObjectName="Projection_1" modelObjectNameSpace="CalculationView">
+      <upperLeftCorner x="100" y="200"/>
+      <rectangleSize height="30" width="160"/>
+    </shape>
+  </shapes>
+</layout>
+</Calculation:scenario>

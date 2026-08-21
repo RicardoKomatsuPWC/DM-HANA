@@ -1,0 +1,191 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Calculation:scenario xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:Calculation="http://www.sap.com/ndb/BiModelCalculation.ecore" id="DM-Cleasing.tablas_sap_qas::CV_CRCA" applyPrivilegeType="NONE" dataCategory="CUBE" schemaVersion="3.0" hierarchyGeneration="SQL" outputViewType="Aggregation" cacheInvalidationPeriod="NONE" enforceSqlExecution="true" application="BAS">
+<descriptions defaultDescription="CV_CRCA"/>
+<localVariables/>
+<variableMappings/>
+<dataSources>
+  <DataSource id="DM-Cleasing::CRCA_QAS">
+    <resourceUri>DM-Cleasing::CRCA_QAS</resourceUri>
+  </DataSource>
+</dataSources>
+<snapshotProcedures/>
+<calculationViews>
+  <calculationView xsi:type="Calculation:ProjectionView" id="Projection_1" filterExpressionLanguage="SQL">
+    <viewAttributes>
+      <viewAttribute id="MANDT"/>
+      <viewAttribute id="OBJTY"/>
+      <viewAttribute id="OBJID"/>
+      <viewAttribute id="CANUM"/>
+      <viewAttribute id="BEGDA"/>
+      <viewAttribute id="ENDDA"/>
+      <viewAttribute id="AEDAT_KAPA"/>
+      <viewAttribute id="AENAM_KAPA"/>
+      <viewAttribute id="KAPID"/>
+      <viewAttribute id="FORK1"/>
+      <viewAttribute id="FORK2"/>
+      <viewAttribute id="FORK3"/>
+      <viewAttribute id="FORKN"/>
+      <viewAttribute id="PROZT"/>
+      <viewAttribute id="VERT1"/>
+      <viewAttribute id="VERT2"/>
+      <viewAttribute id="VERT3"/>
+      <viewAttribute id="VERTN"/>
+      <viewAttribute id="CAROL"/>
+      <viewAttribute id="ISTBED_KZ"/>
+      <viewAttribute id="VGWT1"/>
+      <viewAttribute id="VGWT2"/>
+      <viewAttribute id="VGWT3"/>
+      <viewAttribute id="VGWTN"/>
+      <viewAttribute id="CAP_BACKFLUSH_SU"/>
+      <viewAttribute id="CAP_BACKFLUSH_PR"/>
+      <viewAttribute id="CAP_BACKFLUSH_TD"/>
+    </viewAttributes>
+    <calculatedViewAttributes>
+      <calculatedViewAttribute id="COUNT" datatype="BIGINT" expressionLanguage="SQL">
+        <formula>1</formula>
+      </calculatedViewAttribute>
+    </calculatedViewAttributes>
+    <input node="DM-Cleasing::CRCA_QAS"/>
+    <filter>&quot;MANDT&quot; = '300'</filter>
+  </calculationView>
+</calculationViews>
+
+<logicalModel id="Projection_1">
+  <attributes>
+    <attribute id="MANDT" order="1" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Mandante"/>
+      <keyMapping columnObjectName="Projection_1" columnName="MANDT"/>
+    </attribute>
+    <attribute id="OBJTY" order="2" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="CIM Tipo de objeto del recurso"/>
+      <keyMapping columnObjectName="Projection_1" columnName="OBJTY"/>
+    </attribute>
+    <attribute id="OBJID" order="3" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Recursos empleados identificación de objeto"/>
+      <keyMapping columnObjectName="Projection_1" columnName="OBJID"/>
+    </attribute>
+    <attribute id="CANUM" order="4" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Número de asignación de capacidad"/>
+      <keyMapping columnObjectName="Projection_1" columnName="CANUM"/>
+    </attribute>
+    <attribute id="BEGDA" order="5" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Fecha de inicio"/>
+      <keyMapping columnObjectName="Projection_1" columnName="BEGDA"/>
+    </attribute>
+    <attribute id="ENDDA" order="6" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Fecha final"/>
+      <keyMapping columnObjectName="Projection_1" columnName="ENDDA"/>
+    </attribute>
+    <attribute id="AEDAT_KAPA" order="7" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Fecha de modificación"/>
+      <keyMapping columnObjectName="Projection_1" columnName="AEDAT_KAPA"/>
+    </attribute>
+    <attribute id="AENAM_KAPA" order="8" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Usuario"/>
+      <keyMapping columnObjectName="Projection_1" columnName="AENAM_KAPA"/>
+    </attribute>
+    <attribute id="KAPID" order="9" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="ID de la capacidad"/>
+      <keyMapping columnObjectName="Projection_1" columnName="KAPID"/>
+    </attribute>
+    <attribute id="FORK1" order="10" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Fórmula de necesidad de capacidad para preparación"/>
+      <keyMapping columnObjectName="Projection_1" columnName="FORK1"/>
+    </attribute>
+    <attribute id="FORK2" order="11" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Fórmula para tratar la necesidad de capacidad"/>
+      <keyMapping columnObjectName="Projection_1" columnName="FORK2"/>
+    </attribute>
+    <attribute id="FORK3" order="12" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Fórmula de necesidad de capacidad para desmontaje"/>
+      <keyMapping columnObjectName="Projection_1" columnName="FORK3"/>
+    </attribute>
+    <attribute id="FORKN" order="13" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Fórmula necesidad de capacidad fabricación propia"/>
+      <keyMapping columnObjectName="Projection_1" columnName="FORKN"/>
+    </attribute>
+    <attribute id="PROZT" order="14" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Parte porcentual en oferta de capacidad"/>
+      <keyMapping columnObjectName="Projection_1" columnName="PROZT"/>
+    </attribute>
+    <attribute id="VERT1" order="15" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Distrib.necesidades de capacidad (orden fabr.y previsional)"/>
+      <keyMapping columnObjectName="Projection_1" columnName="VERT1"/>
+    </attribute>
+    <attribute id="VERT2" order="16" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Clave de distribución para necesidad tratamiento"/>
+      <keyMapping columnObjectName="Projection_1" columnName="VERT2"/>
+    </attribute>
+    <attribute id="VERT3" order="17" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Clave de distribución para necesidad desmontaje"/>
+      <keyMapping columnObjectName="Projection_1" columnName="VERT3"/>
+    </attribute>
+    <attribute id="VERTN" order="18" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Distrib.nec.capacidad (orden manten., orden proceso, grafo)"/>
+      <keyMapping columnObjectName="Projection_1" columnName="VERTN"/>
+    </attribute>
+    <attribute id="CAROL" order="19" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Rol de capacidad de puesto de trabajo"/>
+      <keyMapping columnObjectName="Projection_1" columnName="CAROL"/>
+    </attribute>
+    <attribute id="ISTBED_KZ" order="20" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Determinación de necesidades capacidad reales"/>
+      <keyMapping columnObjectName="Projection_1" columnName="ISTBED_KZ"/>
+    </attribute>
+    <attribute id="VGWT1" order="21" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Necesidad capacidad real p.segmento operación Preparar"/>
+      <keyMapping columnObjectName="Projection_1" columnName="VGWT1"/>
+    </attribute>
+    <attribute id="VGWT2" order="22" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Necesidad capacidad real p.segmento operación Tratar"/>
+      <keyMapping columnObjectName="Projection_1" columnName="VGWT2"/>
+    </attribute>
+    <attribute id="VGWT3" order="23" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Necesidad capacidad real p.segmento operación Desmontar"/>
+      <keyMapping columnObjectName="Projection_1" columnName="VGWT3"/>
+    </attribute>
+    <attribute id="VGWTN" order="24" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Necesidad capacidad real para fabricación interna"/>
+      <keyMapping columnObjectName="Projection_1" columnName="VGWTN"/>
+    </attribute>
+    <attribute id="CAP_BACKFLUSH_SU" order="25" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Control: Cálculo necesidad/duración restante tras notif."/>
+      <keyMapping columnObjectName="Projection_1" columnName="CAP_BACKFLUSH_SU"/>
+    </attribute>
+    <attribute id="CAP_BACKFLUSH_PR" order="26" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Control: Cálculo necesidad/duración restante tras notif."/>
+      <keyMapping columnObjectName="Projection_1" columnName="CAP_BACKFLUSH_PR"/>
+    </attribute>
+    <attribute id="CAP_BACKFLUSH_TD" order="27" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Control: Cálculo necesidad/duración restante tras notif."/>
+      <keyMapping columnObjectName="Projection_1" columnName="CAP_BACKFLUSH_TD"/>
+    </attribute>
+  </attributes>
+  <calculatedAttributes/>
+  <baseMeasures>
+    <measure id="COUNT" order="28" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="COUNT"/>
+      <measureMapping columnObjectName="Projection_1" columnName="COUNT"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+  </baseMeasures>
+  <calculatedMeasures/>
+  <restrictedMeasures/>
+  <localDimensions/>
+</logicalModel>
+<layout>
+  <shapes>
+    <shape expanded="true" modelObjectName="Output" modelObjectNameSpace="MeasureGroup">
+      <upperLeftCorner x="100" y="105"/>
+    
+      <rectangleSize width="160"/>
+    </shape>
+    
+  
+    <shape expanded="true" modelObjectName="Projection_1" modelObjectNameSpace="CalculationView">
+      <upperLeftCorner x="64" y="202"/>
+      <rectangleSize height="30" width="232"/>
+    </shape>
+  </shapes>
+</layout>
+</Calculation:scenario>

@@ -1,0 +1,205 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Calculation:scenario xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:Calculation="http://www.sap.com/ndb/BiModelCalculation.ecore" id="DM-Cleasing.tablas_sap_qas::CV_ANEA" applyPrivilegeType="NONE" dataCategory="CUBE" schemaVersion="3.0" hierarchyGeneration="SQL" outputViewType="Aggregation" cacheInvalidationPeriod="NONE" enforceSqlExecution="true" application="BAS">
+<descriptions defaultDescription="CV_ANEA"/>
+<localVariables/>
+<variableMappings/>
+<dataSources>
+  <DataSource id="DM-Cleasing::ANEA_QAS">
+    <resourceUri>DM-Cleasing::ANEA_QAS</resourceUri>
+  </DataSource>
+</dataSources>
+<snapshotProcedures/>
+<calculationViews>
+  <calculationView xsi:type="Calculation:ProjectionView" id="Projection_1">
+    <viewAttributes>
+      <viewAttribute id="MANDT"/>
+      <viewAttribute id="BUKRS"/>
+      <viewAttribute id="ANLN1"/>
+      <viewAttribute id="ANLN2"/>
+      <viewAttribute id="GJAHR"/>
+      <viewAttribute id="LNRAN"/>
+      <viewAttribute id="AFABE"/>
+      <viewAttribute id="ZUJHR"/>
+      <viewAttribute id="ZUCOD"/>
+      <viewAttribute id="AUFWV"/>
+      <viewAttribute id="INVZV"/>
+      <viewAttribute id="NAFAV"/>
+      <viewAttribute id="SAFAV"/>
+      <viewAttribute id="AAFAV"/>
+      <viewAttribute id="MAFAV"/>
+      <viewAttribute id="AUFNV"/>
+      <viewAttribute id="AUFWL"/>
+      <viewAttribute id="INVZL"/>
+      <viewAttribute id="NAFAL"/>
+      <viewAttribute id="SAFAL"/>
+      <viewAttribute id="AAFAL"/>
+      <viewAttribute id="MAFAL"/>
+      <viewAttribute id="AUFNL"/>
+      <viewAttribute id="ERLBT"/>
+      <viewAttribute id="ANUPD"/>
+      <viewAttribute id="VERKO"/>
+      <viewAttribute id="SANWV"/>
+    </viewAttributes>
+    <calculatedViewAttributes>
+      <calculatedViewAttribute id="COUNT" datatype="BIGINT" expressionLanguage="SQL">
+        <formula>1</formula>
+      </calculatedViewAttribute>
+    </calculatedViewAttributes>
+    <input node="DM-Cleasing::ANEA_QAS"/>
+  </calculationView>
+</calculationViews>
+
+<logicalModel id="Projection_1">
+  <attributes>
+    <attribute id="MANDT" order="1" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Mandante"/>
+      <keyMapping columnObjectName="Projection_1" columnName="MANDT"/>
+    </attribute>
+    <attribute id="BUKRS" order="2" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Sociedad"/>
+      <keyMapping columnObjectName="Projection_1" columnName="BUKRS"/>
+    </attribute>
+    <attribute id="ANLN1" order="3" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Número principal de activo fijo"/>
+      <keyMapping columnObjectName="Projection_1" columnName="ANLN1"/>
+    </attribute>
+    <attribute id="ANLN2" order="4" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Subnúmero de activo fijo"/>
+      <keyMapping columnObjectName="Projection_1" columnName="ANLN2"/>
+    </attribute>
+    <attribute id="GJAHR" order="5" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Ejercicio"/>
+      <keyMapping columnObjectName="Projection_1" columnName="GJAHR"/>
+    </attribute>
+    <attribute id="LNRAN" order="6" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Nº actual de partida individual de activo fijo en ejercicio"/>
+      <keyMapping columnObjectName="Projection_1" columnName="LNRAN"/>
+    </attribute>
+    <attribute id="AFABE" order="7" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Área de valoración real"/>
+      <keyMapping columnObjectName="Projection_1" columnName="AFABE"/>
+    </attribute>
+    <attribute id="ZUJHR" order="8" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Ejercicio de alta del inmovilizado (sin uso actual.)"/>
+      <keyMapping columnObjectName="Projection_1" columnName="ZUJHR"/>
+    </attribute>
+    <attribute id="ZUCOD" order="9" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Subdivisión de las altas de un inmovilizado (sin uso actual)"/>
+      <keyMapping columnObjectName="Projection_1" columnName="ZUCOD"/>
+    </attribute>
+    <attribute id="ANUPD" order="25" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Indicador: Clase de modificación de la tabla"/>
+      <keyMapping columnObjectName="Projection_1" columnName="ANUPD"/>
+    </attribute>
+  </attributes>
+  <calculatedAttributes/>
+  <baseMeasures>
+    <measure id="AUFWV" order="10" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="Revalorización acumulada proporc.del valor de reposición"/>
+      <measureMapping columnObjectName="Projection_1" columnName="AUFWV"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+    <measure id="INVZV" order="11" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="Subvenciones proporcionales acumuladas"/>
+      <measureMapping columnObjectName="Projection_1" columnName="INVZV"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+    <measure id="NAFAV" order="12" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="Amortización normal proporcional acumulada"/>
+      <measureMapping columnObjectName="Projection_1" columnName="NAFAV"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+    <measure id="SAFAV" order="13" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="Amortización especial proporcional acumulada"/>
+      <measureMapping columnObjectName="Projection_1" columnName="SAFAV"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+    <measure id="AAFAV" order="14" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="Amo no planificada proporcional acumulada"/>
+      <measureMapping columnObjectName="Projection_1" columnName="AAFAV"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+    <measure id="MAFAV" order="15" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="Traslado de reservas proporcional acumulado"/>
+      <measureMapping columnObjectName="Projection_1" columnName="MAFAV"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+    <measure id="AUFNV" order="16" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="Revalorización proporcional acumulada de amortización normal"/>
+      <measureMapping columnObjectName="Projection_1" columnName="AUFNV"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+    <measure id="AUFWL" order="17" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="Revalorización anual proporcional del valor de reposición"/>
+      <measureMapping columnObjectName="Projection_1" columnName="AUFWL"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+    <measure id="INVZL" order="18" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="Subvención proporcional del ejercicio"/>
+      <measureMapping columnObjectName="Projection_1" columnName="INVZL"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+    <measure id="NAFAL" order="19" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="Amortización normal proporcional del ejercicio"/>
+      <measureMapping columnObjectName="Projection_1" columnName="NAFAL"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+    <measure id="SAFAL" order="20" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="Amortización especial proporcional del ejercicio"/>
+      <measureMapping columnObjectName="Projection_1" columnName="SAFAL"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+    <measure id="AAFAL" order="21" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="Amo no planificada proporcional del ejercicio"/>
+      <measureMapping columnObjectName="Projection_1" columnName="AAFAL"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+    <measure id="MAFAL" order="22" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="Traslado de reservas proporcional del ejercicio"/>
+      <measureMapping columnObjectName="Projection_1" columnName="MAFAL"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+    <measure id="AUFNL" order="23" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="Revalorización proporcional de la Amo normal del ejercicio"/>
+      <measureMapping columnObjectName="Projection_1" columnName="AUFNL"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+    <measure id="ERLBT" order="24" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="Ingresos por venta de activos fijos"/>
+      <measureMapping columnObjectName="Projection_1" columnName="ERLBT"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+    <measure id="VERKO" order="26" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="Costes por baja de activo fijo"/>
+      <measureMapping columnObjectName="Projection_1" columnName="VERKO"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+    <measure id="SANWV" order="27" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="Valor proporcional de adquisición estadístico emitido"/>
+      <measureMapping columnObjectName="Projection_1" columnName="SANWV"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+    <measure id="COUNT" order="28" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="COUNT"/>
+      <measureMapping columnObjectName="Projection_1" columnName="COUNT"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+  </baseMeasures>
+  <calculatedMeasures/>
+  <restrictedMeasures/>
+  <localDimensions/>
+</logicalModel>
+<layout>
+  <shapes>
+    <shape expanded="true" modelObjectName="Output" modelObjectNameSpace="MeasureGroup">
+      <upperLeftCorner x="40" y="85"/>
+    </shape>
+    
+  
+    <shape expanded="true" modelObjectName="Projection_1" modelObjectNameSpace="CalculationView">
+      <upperLeftCorner x="53" y="194"/>
+      <rectangleSize height="30" width="214"/>
+    </shape>
+  </shapes>
+</layout>
+</Calculation:scenario>

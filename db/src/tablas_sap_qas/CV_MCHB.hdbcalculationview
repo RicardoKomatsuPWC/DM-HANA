@@ -1,0 +1,255 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Calculation:scenario xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:Calculation="http://www.sap.com/ndb/BiModelCalculation.ecore" id="DM-Cleasing.tablas_sap_qas::CV_MCHB" applyPrivilegeType="NONE" dataCategory="CUBE" schemaVersion="3.0" hierarchyGeneration="SQL" outputViewType="Aggregation" cacheInvalidationPeriod="NONE" enforceSqlExecution="true" application="BAS">
+<descriptions defaultDescription="CV_MCHB"/>
+<localVariables/>
+<variableMappings/>
+<dataSources>
+  <DataSource id="DM-Cleasing::MCHB_QAS">
+    <resourceUri>DM-Cleasing::MCHB_QAS</resourceUri>
+  </DataSource>
+</dataSources>
+<snapshotProcedures/>
+<calculationViews>
+  <calculationView xsi:type="Calculation:ProjectionView" id="Projection_1">
+    <viewAttributes>
+      <viewAttribute id="MANDT"/>
+      <viewAttribute id="MATNR"/>
+      <viewAttribute id="WERKS"/>
+      <viewAttribute id="LGORT"/>
+      <viewAttribute id="CHARG"/>
+      <viewAttribute id="LVORM"/>
+      <viewAttribute id="ERSDA"/>
+      <viewAttribute id="ERNAM"/>
+      <viewAttribute id="LAEDA"/>
+      <viewAttribute id="AENAM"/>
+      <viewAttribute id="LFGJA"/>
+      <viewAttribute id="LFMON"/>
+      <viewAttribute id="SPERC"/>
+      <viewAttribute id="CLABS"/>
+      <viewAttribute id="CUMLM"/>
+      <viewAttribute id="CINSM"/>
+      <viewAttribute id="CEINM"/>
+      <viewAttribute id="CSPEM"/>
+      <viewAttribute id="CRETM"/>
+      <viewAttribute id="CVMLA"/>
+      <viewAttribute id="CVMUM"/>
+      <viewAttribute id="CVMIN"/>
+      <viewAttribute id="CVMEI"/>
+      <viewAttribute id="CVMSP"/>
+      <viewAttribute id="CVMRE"/>
+      <viewAttribute id="KZICL"/>
+      <viewAttribute id="KZICQ"/>
+      <viewAttribute id="KZICE"/>
+      <viewAttribute id="KZICS"/>
+      <viewAttribute id="KZVCL"/>
+      <viewAttribute id="KZVCQ"/>
+      <viewAttribute id="KZVCE"/>
+      <viewAttribute id="KZVCS"/>
+      <viewAttribute id="HERKL"/>
+      <viewAttribute id="CHDLL"/>
+      <viewAttribute id="CHJIN"/>
+      <viewAttribute id="CHRUE"/>
+      <viewAttribute id="SGT_SCAT"/>
+    </viewAttributes>
+    <calculatedViewAttributes>
+      <calculatedViewAttribute id="COUNT" datatype="BIGINT" expressionLanguage="SQL">
+        <formula>1</formula>
+      </calculatedViewAttribute>
+    </calculatedViewAttributes>
+    <input node="DM-Cleasing::MCHB_QAS"/>
+  </calculationView>
+</calculationViews>
+
+<logicalModel id="Projection_1">
+  <attributes>
+    <attribute id="MANDT" order="1" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Mandante"/>
+      <keyMapping columnObjectName="Projection_1" columnName="MANDT"/>
+    </attribute>
+    <attribute id="MATNR" order="2" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Número de material"/>
+      <keyMapping columnObjectName="Projection_1" columnName="MATNR"/>
+    </attribute>
+    <attribute id="WERKS" order="3" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Centro"/>
+      <keyMapping columnObjectName="Projection_1" columnName="WERKS"/>
+    </attribute>
+    <attribute id="LGORT" order="4" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Almacén"/>
+      <keyMapping columnObjectName="Projection_1" columnName="LGORT"/>
+    </attribute>
+    <attribute id="CHARG" order="5" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Número de lote"/>
+      <keyMapping columnObjectName="Projection_1" columnName="CHARG"/>
+    </attribute>
+    <attribute id="LVORM" order="6" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Petición de borrado para datos (todos) de stock lotes"/>
+      <keyMapping columnObjectName="Projection_1" columnName="LVORM"/>
+    </attribute>
+    <attribute id="ERSDA" order="7" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Fecha de creación"/>
+      <keyMapping columnObjectName="Projection_1" columnName="ERSDA"/>
+    </attribute>
+    <attribute id="ERNAM" order="8" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Nombre del responsable que ha añadido el objeto"/>
+      <keyMapping columnObjectName="Projection_1" columnName="ERNAM"/>
+    </attribute>
+    <attribute id="LAEDA" order="9" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Fecha última modificación"/>
+      <keyMapping columnObjectName="Projection_1" columnName="LAEDA"/>
+    </attribute>
+    <attribute id="AENAM" order="10" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Nombre del responsable que ha modificado el objeto"/>
+      <keyMapping columnObjectName="Projection_1" columnName="AENAM"/>
+    </attribute>
+    <attribute id="LFGJA" order="11" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Ejercicio del período actual"/>
+      <keyMapping columnObjectName="Projection_1" columnName="LFGJA"/>
+    </attribute>
+    <attribute id="LFMON" order="12" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Período actual (período contable)"/>
+      <keyMapping columnObjectName="Projection_1" columnName="LFMON"/>
+    </attribute>
+    <attribute id="SPERC" order="13" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Indicador de bloqueo para inventario"/>
+      <keyMapping columnObjectName="Projection_1" columnName="SPERC"/>
+    </attribute>
+    <attribute id="KZICL" order="26" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Indicador de inventario para stock almacén año actual"/>
+      <keyMapping columnObjectName="Projection_1" columnName="KZICL"/>
+    </attribute>
+    <attribute id="KZICQ" order="27" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Ind. de invent. para stock en control calidad año actual"/>
+      <keyMapping columnObjectName="Projection_1" columnName="KZICQ"/>
+    </attribute>
+    <attribute id="KZICE" order="28" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Indicador de inventario para stock de utilización limitada"/>
+      <keyMapping columnObjectName="Projection_1" columnName="KZICE"/>
+    </attribute>
+    <attribute id="KZICS" order="29" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Indicador de inventario para stock bloqueado"/>
+      <keyMapping columnObjectName="Projection_1" columnName="KZICS"/>
+    </attribute>
+    <attribute id="KZVCL" order="30" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Ind.de inventario para stock almacén en el período anterior"/>
+      <keyMapping columnObjectName="Projection_1" columnName="KZVCL"/>
+    </attribute>
+    <attribute id="KZVCQ" order="31" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Ind-inventario para stock en control-calidad en periodo ant."/>
+      <keyMapping columnObjectName="Projection_1" columnName="KZVCQ"/>
+    </attribute>
+    <attribute id="KZVCE" order="32" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Ind-inventario para stock utiliz. restring en periodo anter."/>
+      <keyMapping columnObjectName="Projection_1" columnName="KZVCE"/>
+    </attribute>
+    <attribute id="KZVCS" order="33" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Ind. de inventario para stock bloqueado en el periodo anter."/>
+      <keyMapping columnObjectName="Projection_1" columnName="KZVCS"/>
+    </attribute>
+    <attribute id="HERKL" order="34" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="País de origen del material (origen CCI)"/>
+      <keyMapping columnObjectName="Projection_1" columnName="HERKL"/>
+    </attribute>
+    <attribute id="CHDLL" order="35" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Fecha último recuento inventario stock libre utilización"/>
+      <keyMapping columnObjectName="Projection_1" columnName="CHDLL"/>
+    </attribute>
+    <attribute id="CHJIN" order="36" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Ejercicio del indicador de inventario actual"/>
+      <keyMapping columnObjectName="Projection_1" columnName="CHJIN"/>
+    </attribute>
+    <attribute id="CHRUE" order="37" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="El reg.MCHBH p.per.ante-anterior del per.MCHB ya existe"/>
+      <keyMapping columnObjectName="Projection_1" columnName="CHRUE"/>
+    </attribute>
+    <attribute id="SGT_SCAT" order="38" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Segmento de stock"/>
+      <keyMapping columnObjectName="Projection_1" columnName="SGT_SCAT"/>
+    </attribute>
+  </attributes>
+  <calculatedAttributes/>
+  <baseMeasures>
+    <measure id="CLABS" order="14" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="Stock valorado de libre utilización"/>
+      <measureMapping columnObjectName="Projection_1" columnName="CLABS"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+    <measure id="CUMLM" order="15" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="Stock en traslado (de almacén a almacén)"/>
+      <measureMapping columnObjectName="Projection_1" columnName="CUMLM"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+    <measure id="CINSM" order="16" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="Stock en control de calidad"/>
+      <measureMapping columnObjectName="Projection_1" columnName="CINSM"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+    <measure id="CEINM" order="17" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="Stock total de lotes (todos) no libres"/>
+      <measureMapping columnObjectName="Projection_1" columnName="CEINM"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+    <measure id="CSPEM" order="18" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="Stock bloqueado"/>
+      <measureMapping columnObjectName="Projection_1" columnName="CSPEM"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+    <measure id="CRETM" order="19" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="Stock bloqueado de devoluciones"/>
+      <measureMapping columnObjectName="Projection_1" columnName="CRETM"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+    <measure id="CVMLA" order="20" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="Stock valorado de utilización libre de periodo anterior"/>
+      <measureMapping columnObjectName="Projection_1" columnName="CVMLA"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+    <measure id="CVMUM" order="21" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="Stock en traslado a otro almacén del periodo anterior"/>
+      <measureMapping columnObjectName="Projection_1" columnName="CVMUM"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+    <measure id="CVMIN" order="22" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="Stock en inspección de calidad del periodo precedente"/>
+      <measureMapping columnObjectName="Projection_1" columnName="CVMIN"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+    <measure id="CVMEI" order="23" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="Stock no libre del periodo anterior"/>
+      <measureMapping columnObjectName="Projection_1" columnName="CVMEI"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+    <measure id="CVMSP" order="24" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="Stock bloqueado del periodo anterior"/>
+      <measureMapping columnObjectName="Projection_1" columnName="CVMSP"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+    <measure id="CVMRE" order="25" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="Stock bloqueado de devoluciones del período anterior"/>
+      <measureMapping columnObjectName="Projection_1" columnName="CVMRE"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+    <measure id="COUNT" order="39" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="COUNT"/>
+      <measureMapping columnObjectName="Projection_1" columnName="COUNT"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+  </baseMeasures>
+  <calculatedMeasures/>
+  <restrictedMeasures/>
+  <localDimensions/>
+</logicalModel>
+<layout>
+  <shapes>
+    <shape expanded="true" modelObjectName="Output" modelObjectNameSpace="MeasureGroup">
+      <upperLeftCorner x="40" y="85"/>
+    </shape>
+    
+  
+    <shape expanded="true" modelObjectName="Projection_1" modelObjectNameSpace="CalculationView">
+      <upperLeftCorner x="81" y="220"/>
+      <rectangleSize height="30" width="197"/>
+    </shape>
+  </shapes>
+</layout>
+</Calculation:scenario>

@@ -1,0 +1,153 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Calculation:scenario xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:Calculation="http://www.sap.com/ndb/BiModelCalculation.ecore" id="DM-Cleasing.tablas_sap_qas::CV_CRCO" applyPrivilegeType="NONE" dataCategory="CUBE" schemaVersion="3.0" hierarchyGeneration="SQL" outputViewType="Aggregation" cacheInvalidationPeriod="NONE" enforceSqlExecution="true" application="BAS">
+<descriptions defaultDescription="CV_CRCO"/>
+<localVariables/>
+<variableMappings/>
+<dataSources>
+  <DataSource id="DM-Cleasing::CRCO_QAS">
+    <resourceUri>DM-Cleasing::CRCO_QAS</resourceUri>
+  </DataSource>
+</dataSources>
+<snapshotProcedures/>
+<calculationViews>
+  <calculationView xsi:type="Calculation:ProjectionView" id="Projection_1">
+    <viewAttributes>
+      <viewAttribute id="MANDT"/>
+      <viewAttribute id="OBJTY"/>
+      <viewAttribute id="OBJID"/>
+      <viewAttribute id="LASET"/>
+      <viewAttribute id="ENDDA"/>
+      <viewAttribute id="LANUM"/>
+      <viewAttribute id="BEGDA"/>
+      <viewAttribute id="AEDAT_KOST"/>
+      <viewAttribute id="AENAM_KOST"/>
+      <viewAttribute id="KOKRS"/>
+      <viewAttribute id="KOSTL"/>
+      <viewAttribute id="LSTAR"/>
+      <viewAttribute id="LSTAR_REF"/>
+      <viewAttribute id="FORML"/>
+      <viewAttribute id="PRZ"/>
+      <viewAttribute id="ACTXY"/>
+      <viewAttribute id="ACTXK"/>
+      <viewAttribute id="LEINH"/>
+      <viewAttribute id="BDE"/>
+      <viewAttribute id="SAKL"/>
+    </viewAttributes>
+    <calculatedViewAttributes>
+      <calculatedViewAttribute id="COUNT" datatype="BIGINT" expressionLanguage="SQL">
+        <formula>1</formula>
+      </calculatedViewAttribute>
+    </calculatedViewAttributes>
+    <input node="DM-Cleasing::CRCO_QAS"/>
+  </calculationView>
+</calculationViews>
+
+<logicalModel id="Projection_1">
+  <attributes>
+    <attribute id="MANDT" order="1" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Mandante"/>
+      <keyMapping columnObjectName="Projection_1" columnName="MANDT"/>
+    </attribute>
+    <attribute id="OBJTY" order="2" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="CIM Tipo de objeto del recurso"/>
+      <keyMapping columnObjectName="Projection_1" columnName="OBJTY"/>
+    </attribute>
+    <attribute id="OBJID" order="3" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Recursos empleados identificación de objeto"/>
+      <keyMapping columnObjectName="Projection_1" columnName="OBJID"/>
+    </attribute>
+    <attribute id="LASET" order="4" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Set de clases de actividad"/>
+      <keyMapping columnObjectName="Projection_1" columnName="LASET"/>
+    </attribute>
+    <attribute id="ENDDA" order="5" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Fecha final"/>
+      <keyMapping columnObjectName="Projection_1" columnName="ENDDA"/>
+    </attribute>
+    <attribute id="LANUM" order="6" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Número de la clase de actividad dentro de un set"/>
+      <keyMapping columnObjectName="Projection_1" columnName="LANUM"/>
+    </attribute>
+    <attribute id="BEGDA" order="7" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Fecha de inicio"/>
+      <keyMapping columnObjectName="Projection_1" columnName="BEGDA"/>
+    </attribute>
+    <attribute id="AEDAT_KOST" order="8" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Fecha de modificación"/>
+      <keyMapping columnObjectName="Projection_1" columnName="AEDAT_KOST"/>
+    </attribute>
+    <attribute id="AENAM_KOST" order="9" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Usuario"/>
+      <keyMapping columnObjectName="Projection_1" columnName="AENAM_KOST"/>
+    </attribute>
+    <attribute id="KOKRS" order="10" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Sociedad CO"/>
+      <keyMapping columnObjectName="Projection_1" columnName="KOKRS"/>
+    </attribute>
+    <attribute id="KOSTL" order="11" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Centro de coste"/>
+      <keyMapping columnObjectName="Projection_1" columnName="KOSTL"/>
+    </attribute>
+    <attribute id="LSTAR" order="12" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Clase de actividad"/>
+      <keyMapping columnObjectName="Projection_1" columnName="LSTAR"/>
+    </attribute>
+    <attribute id="LSTAR_REF" order="13" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="El campo será referenciado"/>
+      <keyMapping columnObjectName="Projection_1" columnName="LSTAR_REF"/>
+    </attribute>
+    <attribute id="FORML" order="14" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Clave de fórmula para cálculo de costes"/>
+      <keyMapping columnObjectName="Projection_1" columnName="FORML"/>
+    </attribute>
+    <attribute id="PRZ" order="15" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Proceso empresarial"/>
+      <keyMapping columnObjectName="Projection_1" columnName="PRZ"/>
+    </attribute>
+    <attribute id="ACTXY" order="16" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Tipo de texto de actividad"/>
+      <keyMapping columnObjectName="Projection_1" columnName="ACTXY"/>
+    </attribute>
+    <attribute id="ACTXK" order="17" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Clave del texto de actividad alternativo"/>
+      <keyMapping columnObjectName="Projection_1" columnName="ACTXK"/>
+    </attribute>
+    <attribute id="LEINH" order="18" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Unidad de actividad"/>
+      <keyMapping columnObjectName="Projection_1" columnName="LEINH"/>
+    </attribute>
+    <attribute id="BDE" order="19" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Transferencia de clases de actividad a incentivos"/>
+      <keyMapping columnObjectName="Projection_1" columnName="BDE"/>
+    </attribute>
+    <attribute id="SAKL" order="20" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Grupo clase registro"/>
+      <keyMapping columnObjectName="Projection_1" columnName="SAKL"/>
+    </attribute>
+  </attributes>
+  <calculatedAttributes/>
+  <baseMeasures>
+    <measure id="COUNT" order="21" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="COUNT"/>
+      <measureMapping columnObjectName="Projection_1" columnName="COUNT"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+  </baseMeasures>
+  <calculatedMeasures/>
+  <restrictedMeasures/>
+  <localDimensions/>
+</logicalModel>
+<layout>
+  <shapes>
+    <shape expanded="true" modelObjectName="Output" modelObjectNameSpace="MeasureGroup">
+      <upperLeftCorner x="40" y="85"/>
+    </shape>
+    
+  
+    <shape expanded="true" modelObjectName="Projection_1" modelObjectNameSpace="CalculationView">
+      <upperLeftCorner x="100" y="196"/>
+      <rectangleSize height="30" width="160"/>
+    </shape>
+  </shapes>
+</layout>
+</Calculation:scenario>

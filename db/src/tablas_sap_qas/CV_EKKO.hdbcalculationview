@@ -1,0 +1,827 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Calculation:scenario xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:Calculation="http://www.sap.com/ndb/BiModelCalculation.ecore" id="DM-Cleasing.tablas_sap_qas::CV_EKKO" applyPrivilegeType="NONE" dataCategory="CUBE" schemaVersion="3.0" hierarchyGeneration="SQL" outputViewType="Aggregation" cacheInvalidationPeriod="NONE" enforceSqlExecution="true" application="BAS">
+<descriptions defaultDescription="CV_EKKO"/>
+<localVariables/>
+<variableMappings/>
+<dataSources>
+  <DataSource id="DM-Cleasing::EKKO_QAS">
+    <resourceUri>DM-Cleasing::EKKO_QAS</resourceUri>
+  </DataSource>
+</dataSources>
+<snapshotProcedures/>
+<calculationViews>
+  <calculationView xsi:type="Calculation:ProjectionView" id="Projection_1">
+    <viewAttributes>
+      <viewAttribute id="MANDT"/>
+      <viewAttribute id="EBELN"/>
+      <viewAttribute id="BUKRS"/>
+      <viewAttribute id="BSTYP"/>
+      <viewAttribute id="BSART"/>
+      <viewAttribute id="BSAKZ"/>
+      <viewAttribute id="LOEKZ"/>
+      <viewAttribute id="STATU"/>
+      <viewAttribute id="AEDAT"/>
+      <viewAttribute id="ERNAM"/>
+      <viewAttribute id="PINCR"/>
+      <viewAttribute id="LPONR"/>
+      <viewAttribute id="LIFNR"/>
+      <viewAttribute id="SPRAS"/>
+      <viewAttribute id="ZTERM"/>
+      <viewAttribute id="ZBD1T"/>
+      <viewAttribute id="ZBD2T"/>
+      <viewAttribute id="ZBD3T"/>
+      <viewAttribute id="ZBD1P"/>
+      <viewAttribute id="ZBD2P"/>
+      <viewAttribute id="EKORG"/>
+      <viewAttribute id="EKGRP"/>
+      <viewAttribute id="WAERS"/>
+      <viewAttribute id="WKURS"/>
+      <viewAttribute id="KUFIX"/>
+      <viewAttribute id="BEDAT"/>
+      <viewAttribute id="KDATB"/>
+      <viewAttribute id="KDATE"/>
+      <viewAttribute id="BWBDT"/>
+      <viewAttribute id="ANGDT"/>
+      <viewAttribute id="BNDDT"/>
+      <viewAttribute id="GWLDT"/>
+      <viewAttribute id="AUSNR"/>
+      <viewAttribute id="ANGNR"/>
+      <viewAttribute id="IHRAN"/>
+      <viewAttribute id="IHREZ"/>
+      <viewAttribute id="VERKF"/>
+      <viewAttribute id="TELF1"/>
+      <viewAttribute id="LLIEF"/>
+      <viewAttribute id="KUNNR"/>
+      <viewAttribute id="KONNR"/>
+      <viewAttribute id="ABGRU"/>
+      <viewAttribute id="AUTLF"/>
+      <viewAttribute id="WEAKT"/>
+      <viewAttribute id="RESWK"/>
+      <viewAttribute id="LBLIF"/>
+      <viewAttribute id="INCO1"/>
+      <viewAttribute id="INCO2"/>
+      <viewAttribute id="KTWRT"/>
+      <viewAttribute id="SUBMI"/>
+      <viewAttribute id="KNUMV"/>
+      <viewAttribute id="KALSM"/>
+      <viewAttribute id="STAFO"/>
+      <viewAttribute id="LIFRE"/>
+      <viewAttribute id="EXNUM"/>
+      <viewAttribute id="UNSEZ"/>
+      <viewAttribute id="LOGSY"/>
+      <viewAttribute id="UPINC"/>
+      <viewAttribute id="STAKO"/>
+      <viewAttribute id="FRGGR"/>
+      <viewAttribute id="FRGSX"/>
+      <viewAttribute id="FRGKE"/>
+      <viewAttribute id="FRGZU"/>
+      <viewAttribute id="FRGRL"/>
+      <viewAttribute id="LANDS"/>
+      <viewAttribute id="LPHIS"/>
+      <viewAttribute id="ADRNR"/>
+      <viewAttribute id="STCEG_L"/>
+      <viewAttribute id="STCEG"/>
+      <viewAttribute id="ABSGR"/>
+      <viewAttribute id="ADDNR"/>
+      <viewAttribute id="KORNR"/>
+      <viewAttribute id="MEMORY"/>
+      <viewAttribute id="PROCSTAT"/>
+      <viewAttribute id="RLWRT"/>
+      <viewAttribute id="REVNO"/>
+      <viewAttribute id="SCMPROC"/>
+      <viewAttribute id="REASON_CODE"/>
+      <viewAttribute id="MEMORYTYPE"/>
+      <viewAttribute id="RETTP"/>
+      <viewAttribute id="RETPC"/>
+      <viewAttribute id="DPTYP"/>
+      <viewAttribute id="DPPCT"/>
+      <viewAttribute id="DPAMT"/>
+      <viewAttribute id="DPDAT"/>
+      <viewAttribute id="MSR_ID"/>
+      <viewAttribute id="HIERARCHY_EXISTS"/>
+      <viewAttribute id="THRESHOLD_EXISTS"/>
+      <viewAttribute id="LEGAL_CONTRACT"/>
+      <viewAttribute id="DESCRIPTION"/>
+      <viewAttribute id="RELEASE_DATE"/>
+      <viewAttribute id="VSART"/>
+      <viewAttribute id="HANDOVERLOC"/>
+      <viewAttribute id="SHIPCOND"/>
+      <viewAttribute id="INCOV"/>
+      <viewAttribute id="INCO2_L"/>
+      <viewAttribute id="INCO3_L"/>
+      <viewAttribute id="FORCE_ID"/>
+      <viewAttribute id="FORCE_CNT"/>
+      <viewAttribute id="RELOC_ID"/>
+      <viewAttribute id="RELOC_SEQ_ID"/>
+      <viewAttribute id="SOURCE_LOGSYS"/>
+      <viewAttribute id="ZZAREA"/>
+      <viewAttribute id="ZZAREABPM"/>
+      <viewAttribute id="PLC"/>
+      <viewAttribute id="SMB"/>
+      <viewAttribute id="ECC"/>
+      <viewAttribute id="IPP"/>
+      <viewAttribute id="CUR"/>
+      <viewAttribute id="ECO"/>
+      <viewAttribute id="PCO"/>
+      <viewAttribute id="DPT"/>
+      <viewAttribute id="TOP"/>
+      <viewAttribute id="SUS"/>
+      <viewAttribute id="PCN"/>
+      <viewAttribute id="TRU"/>
+      <viewAttribute id="PCY"/>
+      <viewAttribute id="PCD"/>
+      <viewAttribute id="PBN"/>
+      <viewAttribute id="AMN"/>
+      <viewAttribute id="DNO"/>
+      <viewAttribute id="POSTAT"/>
+      <viewAttribute id="VZSKZ"/>
+      <viewAttribute id="POHF_TYPE"/>
+      <viewAttribute id="EQ_EINDT"/>
+      <viewAttribute id="EQ_WERKS"/>
+      <viewAttribute id="FIXPO"/>
+      <viewAttribute id="EKGRP_ALLOW"/>
+      <viewAttribute id="WERKS_ALLOW"/>
+      <viewAttribute id="CONTRACT_ALLOW"/>
+      <viewAttribute id="PSTYP_ALLOW"/>
+      <viewAttribute id="FIXPO_ALLOW"/>
+      <viewAttribute id="KEY_ID_ALLOW"/>
+      <viewAttribute id="AUREL_ALLOW"/>
+      <viewAttribute id="DELPER_ALLOW"/>
+      <viewAttribute id="EINDT_ALLOW"/>
+      <viewAttribute id="LTSNR_ALLOW"/>
+      <viewAttribute id="OTB_LEVEL"/>
+      <viewAttribute id="OTB_COND_TYPE"/>
+      <viewAttribute id="KEY_ID"/>
+      <viewAttribute id="OTB_VALUE"/>
+      <viewAttribute id="OTB_CURR"/>
+      <viewAttribute id="OTB_RES_VALUE"/>
+      <viewAttribute id="OTB_SPEC_VALUE"/>
+      <viewAttribute id="SPR_RSN_PROFILE"/>
+      <viewAttribute id="BUDG_TYPE"/>
+      <viewAttribute id="OTB_STATUS"/>
+      <viewAttribute id="OTB_REASON"/>
+      <viewAttribute id="CHECK_TYPE"/>
+      <viewAttribute id="CON_OTB_REQ"/>
+      <viewAttribute id="CON_PREBOOK_LEV"/>
+      <viewAttribute id="CON_DISTR_LEV"/>
+    </viewAttributes>
+    <calculatedViewAttributes>
+      <calculatedViewAttribute id="COUNT" datatype="BIGINT" expressionLanguage="SQL">
+        <formula>1</formula>
+      </calculatedViewAttribute>
+    </calculatedViewAttributes>
+    <input node="DM-Cleasing::EKKO_QAS"/>
+  </calculationView>
+</calculationViews>
+
+<logicalModel id="Projection_1">
+  <attributes>
+    <attribute id="MANDT" order="1" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Mandante"/>
+      <keyMapping columnObjectName="Projection_1" columnName="MANDT"/>
+    </attribute>
+    <attribute id="EBELN" order="2" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Número del documento de compras"/>
+      <keyMapping columnObjectName="Projection_1" columnName="EBELN"/>
+    </attribute>
+    <attribute id="BUKRS" order="3" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Sociedad"/>
+      <keyMapping columnObjectName="Projection_1" columnName="BUKRS"/>
+    </attribute>
+    <attribute id="BSTYP" order="4" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Tipo de documento de compras"/>
+      <keyMapping columnObjectName="Projection_1" columnName="BSTYP"/>
+    </attribute>
+    <attribute id="BSART" order="5" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Clase de documento de compras"/>
+      <keyMapping columnObjectName="Projection_1" columnName="BSART"/>
+    </attribute>
+    <attribute id="BSAKZ" order="6" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Indicador de control para clase de documento de compras"/>
+      <keyMapping columnObjectName="Projection_1" columnName="BSAKZ"/>
+    </attribute>
+    <attribute id="LOEKZ" order="7" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Indicador de borrado en el documento de compras"/>
+      <keyMapping columnObjectName="Projection_1" columnName="LOEKZ"/>
+    </attribute>
+    <attribute id="STATU" order="8" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Status del documento de compras"/>
+      <keyMapping columnObjectName="Projection_1" columnName="STATU"/>
+    </attribute>
+    <attribute id="AEDAT" order="9" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Fecha de creación del registro"/>
+      <keyMapping columnObjectName="Projection_1" columnName="AEDAT"/>
+    </attribute>
+    <attribute id="ERNAM" order="10" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Nombre del responsable que ha añadido el objeto"/>
+      <keyMapping columnObjectName="Projection_1" columnName="ERNAM"/>
+    </attribute>
+    <attribute id="PINCR" order="11" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Intervalo de posición"/>
+      <keyMapping columnObjectName="Projection_1" columnName="PINCR"/>
+    </attribute>
+    <attribute id="LPONR" order="12" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Último número de posición"/>
+      <keyMapping columnObjectName="Projection_1" columnName="LPONR"/>
+    </attribute>
+    <attribute id="LIFNR" order="13" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Número de cuenta del proveedor"/>
+      <keyMapping columnObjectName="Projection_1" columnName="LIFNR"/>
+    </attribute>
+    <attribute id="SPRAS" order="14" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Clave de idioma"/>
+      <keyMapping columnObjectName="Projection_1" columnName="SPRAS"/>
+    </attribute>
+    <attribute id="ZTERM" order="15" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Clave de condiciones de pago"/>
+      <keyMapping columnObjectName="Projection_1" columnName="ZTERM"/>
+    </attribute>
+    <attribute id="EKORG" order="21" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Organización de compras"/>
+      <keyMapping columnObjectName="Projection_1" columnName="EKORG"/>
+    </attribute>
+    <attribute id="EKGRP" order="22" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Grupo de compras"/>
+      <keyMapping columnObjectName="Projection_1" columnName="EKGRP"/>
+    </attribute>
+    <attribute id="WAERS" order="23" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Clave de moneda"/>
+      <keyMapping columnObjectName="Projection_1" columnName="WAERS"/>
+    </attribute>
+    <attribute id="KUFIX" order="25" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Indicador: Fijación del tipo de cambio"/>
+      <keyMapping columnObjectName="Projection_1" columnName="KUFIX"/>
+    </attribute>
+    <attribute id="BEDAT" order="26" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Fecha del documento de compras"/>
+      <keyMapping columnObjectName="Projection_1" columnName="BEDAT"/>
+    </attribute>
+    <attribute id="KDATB" order="27" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="In.período validez"/>
+      <keyMapping columnObjectName="Projection_1" columnName="KDATB"/>
+    </attribute>
+    <attribute id="KDATE" order="28" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Fin período validez"/>
+      <keyMapping columnObjectName="Projection_1" columnName="KDATE"/>
+    </attribute>
+    <attribute id="BWBDT" order="29" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Plazo de presentación para licitación"/>
+      <keyMapping columnObjectName="Projection_1" columnName="BWBDT"/>
+    </attribute>
+    <attribute id="ANGDT" order="30" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Plazo p.presentación oferta"/>
+      <keyMapping columnObjectName="Projection_1" columnName="ANGDT"/>
+    </attribute>
+    <attribute id="BNDDT" order="31" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Plazo de vinculación de la oferta"/>
+      <keyMapping columnObjectName="Projection_1" columnName="BNDDT"/>
+    </attribute>
+    <attribute id="GWLDT" order="32" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Fecha de garantía"/>
+      <keyMapping columnObjectName="Projection_1" columnName="GWLDT"/>
+    </attribute>
+    <attribute id="AUSNR" order="33" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Número de licitación"/>
+      <keyMapping columnObjectName="Projection_1" columnName="AUSNR"/>
+    </attribute>
+    <attribute id="ANGNR" order="34" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Número de oferta"/>
+      <keyMapping columnObjectName="Projection_1" columnName="ANGNR"/>
+    </attribute>
+    <attribute id="IHRAN" order="35" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Fecha de presentación de la oferta"/>
+      <keyMapping columnObjectName="Projection_1" columnName="IHRAN"/>
+    </attribute>
+    <attribute id="IHREZ" order="36" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Referencia"/>
+      <keyMapping columnObjectName="Projection_1" columnName="IHREZ"/>
+    </attribute>
+    <attribute id="VERKF" order="37" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Vendedor encargado en el proveedor"/>
+      <keyMapping columnObjectName="Projection_1" columnName="VERKF"/>
+    </attribute>
+    <attribute id="TELF1" order="38" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Número de teléfono del proveedor"/>
+      <keyMapping columnObjectName="Projection_1" columnName="TELF1"/>
+    </attribute>
+    <attribute id="LLIEF" order="39" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Proveedor para suministro"/>
+      <keyMapping columnObjectName="Projection_1" columnName="LLIEF"/>
+    </attribute>
+    <attribute id="KUNNR" order="40" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Nº de cliente 1"/>
+      <keyMapping columnObjectName="Projection_1" columnName="KUNNR"/>
+    </attribute>
+    <attribute id="KONNR" order="41" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Número del contrato superior"/>
+      <keyMapping columnObjectName="Projection_1" columnName="KONNR"/>
+    </attribute>
+    <attribute id="ABGRU" order="42" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Campo no utilizado"/>
+      <keyMapping columnObjectName="Projection_1" columnName="ABGRU"/>
+    </attribute>
+    <attribute id="AUTLF" order="43" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Prescrita entrega total por pedido"/>
+      <keyMapping columnObjectName="Projection_1" columnName="AUTLF"/>
+    </attribute>
+    <attribute id="WEAKT" order="44" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Indicador: Mensaje de entrada de mercancías"/>
+      <keyMapping columnObjectName="Projection_1" columnName="WEAKT"/>
+    </attribute>
+    <attribute id="RESWK" order="45" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Centro suministrador en el pedido de transporte"/>
+      <keyMapping columnObjectName="Projection_1" columnName="RESWK"/>
+    </attribute>
+    <attribute id="LBLIF" order="46" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Campo no utilizado"/>
+      <keyMapping columnObjectName="Projection_1" columnName="LBLIF"/>
+    </attribute>
+    <attribute id="INCO1" order="47" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Incoterms parte 1"/>
+      <keyMapping columnObjectName="Projection_1" columnName="INCO1"/>
+    </attribute>
+    <attribute id="INCO2" order="48" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Incoterms, parte 2"/>
+      <keyMapping columnObjectName="Projection_1" columnName="INCO2"/>
+    </attribute>
+    <attribute id="SUBMI" order="50" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Número de licitación"/>
+      <keyMapping columnObjectName="Projection_1" columnName="SUBMI"/>
+    </attribute>
+    <attribute id="KNUMV" order="51" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Número de la condición de documento"/>
+      <keyMapping columnObjectName="Projection_1" columnName="KNUMV"/>
+    </attribute>
+    <attribute id="KALSM" order="52" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Esquema (determ.precio, mensajes, determ.cuentas,...)"/>
+      <keyMapping columnObjectName="Projection_1" columnName="KALSM"/>
+    </attribute>
+    <attribute id="STAFO" order="53" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Grupo de actualización para la actual. estadística"/>
+      <keyMapping columnObjectName="Projection_1" columnName="STAFO"/>
+    </attribute>
+    <attribute id="LIFRE" order="54" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Emisor de factura diferente"/>
+      <keyMapping columnObjectName="Projection_1" columnName="LIFRE"/>
+    </attribute>
+    <attribute id="EXNUM" order="55" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Número datos de comercio exterior en doc.MM y SD"/>
+      <keyMapping columnObjectName="Projection_1" columnName="EXNUM"/>
+    </attribute>
+    <attribute id="UNSEZ" order="56" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Nuestra referencia"/>
+      <keyMapping columnObjectName="Projection_1" columnName="UNSEZ"/>
+    </attribute>
+    <attribute id="LOGSY" order="57" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Sistema lógico"/>
+      <keyMapping columnObjectName="Projection_1" columnName="LOGSY"/>
+    </attribute>
+    <attribute id="UPINC" order="58" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Intervalo de posición para subposiciones"/>
+      <keyMapping columnObjectName="Projection_1" columnName="UPINC"/>
+    </attribute>
+    <attribute id="STAKO" order="59" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Documento con condiciones temporales"/>
+      <keyMapping columnObjectName="Projection_1" columnName="STAKO"/>
+    </attribute>
+    <attribute id="FRGGR" order="60" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Grupo de liberación"/>
+      <keyMapping columnObjectName="Projection_1" columnName="FRGGR"/>
+    </attribute>
+    <attribute id="FRGSX" order="61" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Estrategia liberación"/>
+      <keyMapping columnObjectName="Projection_1" columnName="FRGSX"/>
+    </attribute>
+    <attribute id="FRGKE" order="62" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Ind.liberación documento compras"/>
+      <keyMapping columnObjectName="Projection_1" columnName="FRGKE"/>
+    </attribute>
+    <attribute id="FRGZU" order="63" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Estado liberación"/>
+      <keyMapping columnObjectName="Projection_1" columnName="FRGZU"/>
+    </attribute>
+    <attribute id="FRGRL" order="64" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Liberación incompleta"/>
+      <keyMapping columnObjectName="Projection_1" columnName="FRGRL"/>
+    </attribute>
+    <attribute id="LANDS" order="65" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="País para declaración fiscal"/>
+      <keyMapping columnObjectName="Projection_1" columnName="LANDS"/>
+    </attribute>
+    <attribute id="LPHIS" order="66" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Indicador para documentación ord. entrg. plan de entregas"/>
+      <keyMapping columnObjectName="Projection_1" columnName="LPHIS"/>
+    </attribute>
+    <attribute id="ADRNR" order="67" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Nº dirección"/>
+      <keyMapping columnObjectName="Projection_1" columnName="ADRNR"/>
+    </attribute>
+    <attribute id="STCEG_L" order="68" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="País del Número de Identificación Fiscal"/>
+      <keyMapping columnObjectName="Projection_1" columnName="STCEG_L"/>
+    </attribute>
+    <attribute id="STCEG" order="69" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Número de identificación fiscal comunitario"/>
+      <keyMapping columnObjectName="Projection_1" columnName="STCEG"/>
+    </attribute>
+    <attribute id="ABSGR" order="70" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Motivo de rechazo"/>
+      <keyMapping columnObjectName="Projection_1" columnName="ABSGR"/>
+    </attribute>
+    <attribute id="ADDNR" order="71" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Número de documento p.accesorio de venta"/>
+      <keyMapping columnObjectName="Projection_1" columnName="ADDNR"/>
+    </attribute>
+    <attribute id="KORNR" order="72" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Corrección provisiones neutrales"/>
+      <keyMapping columnObjectName="Projection_1" columnName="KORNR"/>
+    </attribute>
+    <attribute id="MEMORY" order="73" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Pedido incompleto"/>
+      <keyMapping columnObjectName="Projection_1" columnName="MEMORY"/>
+    </attribute>
+    <attribute id="PROCSTAT" order="74" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Status tratamiento documento compras"/>
+      <keyMapping columnObjectName="Projection_1" columnName="PROCSTAT"/>
+    </attribute>
+    <attribute id="REVNO" order="76" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Número de versión en Compras"/>
+      <keyMapping columnObjectName="Projection_1" columnName="REVNO"/>
+    </attribute>
+    <attribute id="SCMPROC" order="77" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Proceso SCM que ha creado el pedido"/>
+      <keyMapping columnObjectName="Projection_1" columnName="SCMPROC"/>
+    </attribute>
+    <attribute id="REASON_CODE" order="78" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Código de causas para entrada de mercancías"/>
+      <keyMapping columnObjectName="Projection_1" columnName="REASON_CODE"/>
+    </attribute>
+    <attribute id="MEMORYTYPE" order="79" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="MEMORYTYPE"/>
+      <keyMapping columnObjectName="Projection_1" columnName="MEMORYTYPE"/>
+    </attribute>
+    <attribute id="RETTP" order="80" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="RETTP"/>
+      <keyMapping columnObjectName="Projection_1" columnName="RETTP"/>
+    </attribute>
+    <attribute id="DPTYP" order="82" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="DPTYP"/>
+      <keyMapping columnObjectName="Projection_1" columnName="DPTYP"/>
+    </attribute>
+    <attribute id="DPDAT" order="85" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="DPDAT"/>
+      <keyMapping columnObjectName="Projection_1" columnName="DPDAT"/>
+    </attribute>
+    <attribute id="MSR_ID" order="86" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Número de identificación de proceso"/>
+      <keyMapping columnObjectName="Projection_1" columnName="MSR_ID"/>
+    </attribute>
+    <attribute id="HIERARCHY_EXISTS" order="87" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="HIERARCHY_EXISTS"/>
+      <keyMapping columnObjectName="Projection_1" columnName="HIERARCHY_EXISTS"/>
+    </attribute>
+    <attribute id="THRESHOLD_EXISTS" order="88" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="THRESHOLD_EXISTS"/>
+      <keyMapping columnObjectName="Projection_1" columnName="THRESHOLD_EXISTS"/>
+    </attribute>
+    <attribute id="LEGAL_CONTRACT" order="89" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="LEGAL_CONTRACT"/>
+      <keyMapping columnObjectName="Projection_1" columnName="LEGAL_CONTRACT"/>
+    </attribute>
+    <attribute id="DESCRIPTION" order="90" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="DESCRIPTION"/>
+      <keyMapping columnObjectName="Projection_1" columnName="DESCRIPTION"/>
+    </attribute>
+    <attribute id="RELEASE_DATE" order="91" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="RELEASE_DATE"/>
+      <keyMapping columnObjectName="Projection_1" columnName="RELEASE_DATE"/>
+    </attribute>
+    <attribute id="VSART" order="92" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Clase de expedición"/>
+      <keyMapping columnObjectName="Projection_1" columnName="VSART"/>
+    </attribute>
+    <attribute id="HANDOVERLOC" order="93" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Lugar para una entrega física de mercancías"/>
+      <keyMapping columnObjectName="Projection_1" columnName="HANDOVERLOC"/>
+    </attribute>
+    <attribute id="SHIPCOND" order="94" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Condición de expedición"/>
+      <keyMapping columnObjectName="Projection_1" columnName="SHIPCOND"/>
+    </attribute>
+    <attribute id="INCOV" order="95" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Versión de incoterm"/>
+      <keyMapping columnObjectName="Projection_1" columnName="INCOV"/>
+    </attribute>
+    <attribute id="INCO2_L" order="96" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Incoterms - ubicación 1"/>
+      <keyMapping columnObjectName="Projection_1" columnName="INCO2_L"/>
+    </attribute>
+    <attribute id="INCO3_L" order="97" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Incoterms - ubicación 2"/>
+      <keyMapping columnObjectName="Projection_1" columnName="INCO3_L"/>
+    </attribute>
+    <attribute id="FORCE_ID" order="98" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Clave interna para un elemento estructural"/>
+      <keyMapping columnObjectName="Projection_1" columnName="FORCE_ID"/>
+    </attribute>
+    <attribute id="FORCE_CNT" order="99" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Contador (de versión) interno"/>
+      <keyMapping columnObjectName="Projection_1" columnName="FORCE_CNT"/>
+    </attribute>
+    <attribute id="RELOC_ID" order="100" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="ID del traslado"/>
+      <keyMapping columnObjectName="Projection_1" columnName="RELOC_ID"/>
+    </attribute>
+    <attribute id="RELOC_SEQ_ID" order="101" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="ID etapa de traslado"/>
+      <keyMapping columnObjectName="Projection_1" columnName="RELOC_SEQ_ID"/>
+    </attribute>
+    <attribute id="SOURCE_LOGSYS" order="102" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Sistema lógico"/>
+      <keyMapping columnObjectName="Projection_1" columnName="SOURCE_LOGSYS"/>
+    </attribute>
+    <attribute id="ZZAREA" order="103" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Área"/>
+      <keyMapping columnObjectName="Projection_1" columnName="ZZAREA"/>
+    </attribute>
+    <attribute id="ZZAREABPM" order="104" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Area estrategia BPM."/>
+      <keyMapping columnObjectName="Projection_1" columnName="ZZAREABPM"/>
+    </attribute>
+    <attribute id="PLC" order="105" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="PLC"/>
+      <keyMapping columnObjectName="Projection_1" columnName="PLC"/>
+    </attribute>
+    <attribute id="SMB" order="106" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="SMB"/>
+      <keyMapping columnObjectName="Projection_1" columnName="SMB"/>
+    </attribute>
+    <attribute id="ECC" order="107" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="ECC"/>
+      <keyMapping columnObjectName="Projection_1" columnName="ECC"/>
+    </attribute>
+    <attribute id="IPP" order="108" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="IPP"/>
+      <keyMapping columnObjectName="Projection_1" columnName="IPP"/>
+    </attribute>
+    <attribute id="CUR" order="109" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="CUR"/>
+      <keyMapping columnObjectName="Projection_1" columnName="CUR"/>
+    </attribute>
+    <attribute id="ECO" order="110" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="ECO"/>
+      <keyMapping columnObjectName="Projection_1" columnName="ECO"/>
+    </attribute>
+    <attribute id="PCO" order="111" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="PCO"/>
+      <keyMapping columnObjectName="Projection_1" columnName="PCO"/>
+    </attribute>
+    <attribute id="DPT" order="112" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="DPT"/>
+      <keyMapping columnObjectName="Projection_1" columnName="DPT"/>
+    </attribute>
+    <attribute id="TOP" order="113" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="TOP"/>
+      <keyMapping columnObjectName="Projection_1" columnName="TOP"/>
+    </attribute>
+    <attribute id="SUS" order="114" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="SUS"/>
+      <keyMapping columnObjectName="Projection_1" columnName="SUS"/>
+    </attribute>
+    <attribute id="PCN" order="115" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="PCN"/>
+      <keyMapping columnObjectName="Projection_1" columnName="PCN"/>
+    </attribute>
+    <attribute id="TRU" order="116" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="TRU"/>
+      <keyMapping columnObjectName="Projection_1" columnName="TRU"/>
+    </attribute>
+    <attribute id="PCY" order="117" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="PCY"/>
+      <keyMapping columnObjectName="Projection_1" columnName="PCY"/>
+    </attribute>
+    <attribute id="PCD" order="118" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="PCD"/>
+      <keyMapping columnObjectName="Projection_1" columnName="PCD"/>
+    </attribute>
+    <attribute id="PBN" order="119" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="PBN"/>
+      <keyMapping columnObjectName="Projection_1" columnName="PBN"/>
+    </attribute>
+    <attribute id="AMN" order="120" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="AMN"/>
+      <keyMapping columnObjectName="Projection_1" columnName="AMN"/>
+    </attribute>
+    <attribute id="DNO" order="121" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="DNO"/>
+      <keyMapping columnObjectName="Projection_1" columnName="DNO"/>
+    </attribute>
+    <attribute id="POSTAT" order="122" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Indicador para mensaje S1POSTAT"/>
+      <keyMapping columnObjectName="Projection_1" columnName="POSTAT"/>
+    </attribute>
+    <attribute id="VZSKZ" order="123" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Indicador de cálculo de intereses"/>
+      <keyMapping columnObjectName="Projection_1" columnName="VZSKZ"/>
+    </attribute>
+    <attribute id="POHF_TYPE" order="124" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Documento para gestión de pedidos estacional"/>
+      <keyMapping columnObjectName="Projection_1" columnName="POHF_TYPE"/>
+    </attribute>
+    <attribute id="EQ_EINDT" order="125" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Cab.fecha entrega: Todas posiciones tienen misma fe.entrega"/>
+      <keyMapping columnObjectName="Projection_1" columnName="EQ_EINDT"/>
+    </attribute>
+    <attribute id="EQ_WERKS" order="126" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Cab.centro: Todas las posiciones tienen mismo centro recep."/>
+      <keyMapping columnObjectName="Projection_1" columnName="EQ_WERKS"/>
+    </attribute>
+    <attribute id="FIXPO" order="127" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Indicador de operación comercial de fecha fija"/>
+      <keyMapping columnObjectName="Projection_1" columnName="FIXPO"/>
+    </attribute>
+    <attribute id="EKGRP_ALLOW" order="128" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Considerar grupo de compras"/>
+      <keyMapping columnObjectName="Projection_1" columnName="EKGRP_ALLOW"/>
+    </attribute>
+    <attribute id="WERKS_ALLOW" order="129" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Considerar centros"/>
+      <keyMapping columnObjectName="Projection_1" columnName="WERKS_ALLOW"/>
+    </attribute>
+    <attribute id="CONTRACT_ALLOW" order="130" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Considerar pedidos abiertos"/>
+      <keyMapping columnObjectName="Projection_1" columnName="CONTRACT_ALLOW"/>
+    </attribute>
+    <attribute id="PSTYP_ALLOW" order="131" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Considerar tipos de posiciones"/>
+      <keyMapping columnObjectName="Projection_1" columnName="PSTYP_ALLOW"/>
+    </attribute>
+    <attribute id="FIXPO_ALLOW" order="132" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Considerar ID operación comercial de fecha fija"/>
+      <keyMapping columnObjectName="Projection_1" columnName="FIXPO_ALLOW"/>
+    </attribute>
+    <attribute id="KEY_ID_ALLOW" order="133" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Considerar presupuesto"/>
+      <keyMapping columnObjectName="Projection_1" columnName="KEY_ID_ALLOW"/>
+    </attribute>
+    <attribute id="AUREL_ALLOW" order="134" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Considerar la relevancia de la tabla de asignación"/>
+      <keyMapping columnObjectName="Projection_1" columnName="AUREL_ALLOW"/>
+    </attribute>
+    <attribute id="DELPER_ALLOW" order="135" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Considerar período de entrega"/>
+      <keyMapping columnObjectName="Projection_1" columnName="DELPER_ALLOW"/>
+    </attribute>
+    <attribute id="EINDT_ALLOW" order="136" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Considerar fecha de entrega"/>
+      <keyMapping columnObjectName="Projection_1" columnName="EINDT_ALLOW"/>
+    </attribute>
+    <attribute id="LTSNR_ALLOW" order="137" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Considerar surtido parcial de proveedor"/>
+      <keyMapping columnObjectName="Projection_1" columnName="LTSNR_ALLOW"/>
+    </attribute>
+    <attribute id="OTB_LEVEL" order="138" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Nivel verificación DPC"/>
+      <keyMapping columnObjectName="Projection_1" columnName="OTB_LEVEL"/>
+    </attribute>
+    <attribute id="OTB_COND_TYPE" order="139" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Clase condición DPC"/>
+      <keyMapping columnObjectName="Projection_1" columnName="OTB_COND_TYPE"/>
+    </attribute>
+    <attribute id="KEY_ID" order="140" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Número unívoco de un presupuesto"/>
+      <keyMapping columnObjectName="Projection_1" columnName="KEY_ID"/>
+    </attribute>
+    <attribute id="OTB_CURR" order="142" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Moneda DPC"/>
+      <keyMapping columnObjectName="Projection_1" columnName="OTB_CURR"/>
+    </attribute>
+    <attribute id="SPR_RSN_PROFILE" order="145" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Perfil de motivo p.aceptación no conforme dispon.p.compras"/>
+      <keyMapping columnObjectName="Projection_1" columnName="SPR_RSN_PROFILE"/>
+    </attribute>
+    <attribute id="BUDG_TYPE" order="146" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Clase de presupuesto"/>
+      <keyMapping columnObjectName="Projection_1" columnName="BUDG_TYPE"/>
+    </attribute>
+    <attribute id="OTB_STATUS" order="147" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Status verificación DPC"/>
+      <keyMapping columnObjectName="Projection_1" columnName="OTB_STATUS"/>
+    </attribute>
+    <attribute id="OTB_REASON" order="148" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Indicador de justificación para status verificación DPC"/>
+      <keyMapping columnObjectName="Projection_1" columnName="OTB_REASON"/>
+    </attribute>
+    <attribute id="CHECK_TYPE" order="149" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Clase de verificación OTB"/>
+      <keyMapping columnObjectName="Projection_1" columnName="CHECK_TYPE"/>
+    </attribute>
+    <attribute id="CON_OTB_REQ" order="150" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Activar pedidos abiertos vinculantes DPC"/>
+      <keyMapping columnObjectName="Projection_1" columnName="CON_OTB_REQ"/>
+    </attribute>
+    <attribute id="CON_PREBOOK_LEV" order="151" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Nivel de preadmisión DPC para pedidos abiertos"/>
+      <keyMapping columnObjectName="Projection_1" columnName="CON_PREBOOK_LEV"/>
+    </attribute>
+    <attribute id="CON_DISTR_LEV" order="152" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Distribución mediante valor previsto o datos posición"/>
+      <keyMapping columnObjectName="Projection_1" columnName="CON_DISTR_LEV"/>
+    </attribute>
+  </attributes>
+  <calculatedAttributes/>
+  <baseMeasures>
+    <measure id="ZBD1T" order="16" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="Días de descuento"/>
+      <measureMapping columnObjectName="Projection_1" columnName="ZBD1T"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+    <measure id="ZBD2T" order="17" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="Días de descuento"/>
+      <measureMapping columnObjectName="Projection_1" columnName="ZBD2T"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+    <measure id="ZBD3T" order="18" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="Días de descuento"/>
+      <measureMapping columnObjectName="Projection_1" columnName="ZBD3T"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+    <measure id="ZBD1P" order="19" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="Porcentaje de descuento por pronto pago 1"/>
+      <measureMapping columnObjectName="Projection_1" columnName="ZBD1P"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+    <measure id="ZBD2P" order="20" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="Porcentaje de descuento por pronto pago 2"/>
+      <measureMapping columnObjectName="Projection_1" columnName="ZBD2P"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+    <measure id="WKURS" order="24" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="Tipo de cambio de moneda"/>
+      <measureMapping columnObjectName="Projection_1" columnName="WKURS"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+    <measure id="KTWRT" order="49" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="Valor previsto acumulado"/>
+      <measureMapping columnObjectName="Projection_1" columnName="KTWRT"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+    <measure id="RLWRT" order="75" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="Valor total en liberación"/>
+      <measureMapping columnObjectName="Projection_1" columnName="RLWRT"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+    <measure id="RETPC" order="81" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="RETPC"/>
+      <measureMapping columnObjectName="Projection_1" columnName="RETPC"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+    <measure id="DPPCT" order="83" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="DPPCT"/>
+      <measureMapping columnObjectName="Projection_1" columnName="DPPCT"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+    <measure id="DPAMT" order="84" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="DPAMT"/>
+      <measureMapping columnObjectName="Projection_1" columnName="DPAMT"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+    <measure id="OTB_VALUE" order="141" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="Presupuesto necesario"/>
+      <measureMapping columnObjectName="Projection_1" columnName="OTB_VALUE"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+    <measure id="OTB_RES_VALUE" order="143" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="Presupuesto reservado p.un documento compras relev.DPC"/>
+      <measureMapping columnObjectName="Projection_1" columnName="OTB_RES_VALUE"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+    <measure id="OTB_SPEC_VALUE" order="144" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="Presup. liberación especial"/>
+      <measureMapping columnObjectName="Projection_1" columnName="OTB_SPEC_VALUE"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+    <measure id="COUNT" order="153" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="COUNT"/>
+      <measureMapping columnObjectName="Projection_1" columnName="COUNT"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+  </baseMeasures>
+  <calculatedMeasures/>
+  <restrictedMeasures/>
+  <localDimensions/>
+</logicalModel>
+<layout>
+  <shapes>
+    <shape expanded="true" modelObjectName="Output" modelObjectNameSpace="MeasureGroup">
+      <upperLeftCorner x="40" y="85"/>
+    </shape>
+    
+  
+    <shape expanded="true" modelObjectName="Projection_1" modelObjectNameSpace="CalculationView">
+      <upperLeftCorner x="83" y="201"/>
+      <rectangleSize height="30" width="194"/>
+    </shape>
+  </shapes>
+</layout>
+</Calculation:scenario>

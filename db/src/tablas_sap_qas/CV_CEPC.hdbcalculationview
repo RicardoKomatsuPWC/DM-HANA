@@ -1,0 +1,295 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Calculation:scenario xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:Calculation="http://www.sap.com/ndb/BiModelCalculation.ecore" id="DM-Cleasing.tablas_sap_qas::CV_CEPC" applyPrivilegeType="NONE" dataCategory="CUBE" schemaVersion="3.0" hierarchyGeneration="SQL" outputViewType="Aggregation" cacheInvalidationPeriod="NONE" enforceSqlExecution="true" application="BAS">
+<descriptions defaultDescription="CV_CEPC"/>
+<localVariables/>
+<variableMappings/>
+<dataSources>
+  <DataSource id="DM-Cleasing::CEPC_QAS">
+    <resourceUri>DM-Cleasing::CEPC_QAS</resourceUri>
+  </DataSource>
+</dataSources>
+<snapshotProcedures/>
+<calculationViews>
+  <calculationView xsi:type="Calculation:ProjectionView" id="Projection_1">
+    <viewAttributes>
+      <viewAttribute id="MANDT"/>
+      <viewAttribute id="PRCTR"/>
+      <viewAttribute id="DATBI"/>
+      <viewAttribute id="KOKRS"/>
+      <viewAttribute id="DATAB"/>
+      <viewAttribute id="ERSDA"/>
+      <viewAttribute id="USNAM"/>
+      <viewAttribute id="MERKMAL"/>
+      <viewAttribute id="ABTEI"/>
+      <viewAttribute id="VERAK"/>
+      <viewAttribute id="VERAK_USER"/>
+      <viewAttribute id="WAERS"/>
+      <viewAttribute id="NPRCTR"/>
+      <viewAttribute id="LAND1"/>
+      <viewAttribute id="ANRED"/>
+      <viewAttribute id="NAME1"/>
+      <viewAttribute id="NAME2"/>
+      <viewAttribute id="NAME3"/>
+      <viewAttribute id="NAME4"/>
+      <viewAttribute id="ORT01"/>
+      <viewAttribute id="ORT02"/>
+      <viewAttribute id="STRAS"/>
+      <viewAttribute id="PFACH"/>
+      <viewAttribute id="PSTLZ"/>
+      <viewAttribute id="PSTL2"/>
+      <viewAttribute id="SPRAS"/>
+      <viewAttribute id="TELBX"/>
+      <viewAttribute id="TELF1"/>
+      <viewAttribute id="TELF2"/>
+      <viewAttribute id="TELFX"/>
+      <viewAttribute id="TELTX"/>
+      <viewAttribute id="TELX1"/>
+      <viewAttribute id="DATLT"/>
+      <viewAttribute id="DRNAM"/>
+      <viewAttribute id="KHINR"/>
+      <viewAttribute id="BUKRS"/>
+      <viewAttribute id="VNAME"/>
+      <viewAttribute id="RECID"/>
+      <viewAttribute id="ETYPE"/>
+      <viewAttribute id="TXJCD"/>
+      <viewAttribute id="REGIO"/>
+      <viewAttribute id="KVEWE"/>
+      <viewAttribute id="KAPPL"/>
+      <viewAttribute id="KALSM"/>
+      <viewAttribute id="LOGSYSTEM"/>
+      <viewAttribute id="LOCK_IND"/>
+      <viewAttribute id="PCA_TEMPLATE"/>
+      <viewAttribute id="SEGMENT"/>
+    </viewAttributes>
+    <calculatedViewAttributes>
+      <calculatedViewAttribute id="COUNT" datatype="BIGINT" expressionLanguage="SQL">
+        <formula>1</formula>
+      </calculatedViewAttribute>
+    </calculatedViewAttributes>
+    <input node="DM-Cleasing::CEPC_QAS"/>
+  </calculationView>
+</calculationViews>
+
+<logicalModel id="Projection_1">
+  <attributes>
+    <attribute id="MANDT" order="1" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Mandante"/>
+      <keyMapping columnObjectName="Projection_1" columnName="MANDT"/>
+    </attribute>
+    <attribute id="PRCTR" order="2" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Centro de beneficio"/>
+      <keyMapping columnObjectName="Projection_1" columnName="PRCTR"/>
+    </attribute>
+    <attribute id="DATBI" order="3" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Fecha fin validez"/>
+      <keyMapping columnObjectName="Projection_1" columnName="DATBI"/>
+    </attribute>
+    <attribute id="KOKRS" order="4" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Sociedad CO"/>
+      <keyMapping columnObjectName="Projection_1" columnName="KOKRS"/>
+    </attribute>
+    <attribute id="DATAB" order="5" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Fecha inicio validez"/>
+      <keyMapping columnObjectName="Projection_1" columnName="DATAB"/>
+    </attribute>
+    <attribute id="ERSDA" order="6" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Fecha entrada"/>
+      <keyMapping columnObjectName="Projection_1" columnName="ERSDA"/>
+    </attribute>
+    <attribute id="USNAM" order="7" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Nombre del autor"/>
+      <keyMapping columnObjectName="Projection_1" columnName="USNAM"/>
+    </attribute>
+    <attribute id="MERKMAL" order="8" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Nombre del campo de una característica del CO-PA"/>
+      <keyMapping columnObjectName="Projection_1" columnName="MERKMAL"/>
+    </attribute>
+    <attribute id="ABTEI" order="9" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Departamento"/>
+      <keyMapping columnObjectName="Projection_1" columnName="ABTEI"/>
+    </attribute>
+    <attribute id="VERAK" order="10" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Responsable del centro de beneficio"/>
+      <keyMapping columnObjectName="Projection_1" columnName="VERAK"/>
+    </attribute>
+    <attribute id="VERAK_USER" order="11" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Usuario responsable del centro de beneficio"/>
+      <keyMapping columnObjectName="Projection_1" columnName="VERAK_USER"/>
+    </attribute>
+    <attribute id="WAERS" order="12" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Clave de moneda"/>
+      <keyMapping columnObjectName="Projection_1" columnName="WAERS"/>
+    </attribute>
+    <attribute id="NPRCTR" order="13" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Profit center sucesor"/>
+      <keyMapping columnObjectName="Projection_1" columnName="NPRCTR"/>
+    </attribute>
+    <attribute id="LAND1" order="14" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Clave de país"/>
+      <keyMapping columnObjectName="Projection_1" columnName="LAND1"/>
+    </attribute>
+    <attribute id="ANRED" order="15" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Tratamiento"/>
+      <keyMapping columnObjectName="Projection_1" columnName="ANRED"/>
+    </attribute>
+    <attribute id="NAME1" order="16" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Nombre 1"/>
+      <keyMapping columnObjectName="Projection_1" columnName="NAME1"/>
+    </attribute>
+    <attribute id="NAME2" order="17" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Nombre 2"/>
+      <keyMapping columnObjectName="Projection_1" columnName="NAME2"/>
+    </attribute>
+    <attribute id="NAME3" order="18" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Nombre 3"/>
+      <keyMapping columnObjectName="Projection_1" columnName="NAME3"/>
+    </attribute>
+    <attribute id="NAME4" order="19" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Nombre 4"/>
+      <keyMapping columnObjectName="Projection_1" columnName="NAME4"/>
+    </attribute>
+    <attribute id="ORT01" order="20" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Población"/>
+      <keyMapping columnObjectName="Projection_1" columnName="ORT01"/>
+    </attribute>
+    <attribute id="ORT02" order="21" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Distrito"/>
+      <keyMapping columnObjectName="Projection_1" columnName="ORT02"/>
+    </attribute>
+    <attribute id="STRAS" order="22" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Calle y nº"/>
+      <keyMapping columnObjectName="Projection_1" columnName="STRAS"/>
+    </attribute>
+    <attribute id="PFACH" order="23" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Apartado"/>
+      <keyMapping columnObjectName="Projection_1" columnName="PFACH"/>
+    </attribute>
+    <attribute id="PSTLZ" order="24" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Código postal"/>
+      <keyMapping columnObjectName="Projection_1" columnName="PSTLZ"/>
+    </attribute>
+    <attribute id="PSTL2" order="25" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Código postal del apartado"/>
+      <keyMapping columnObjectName="Projection_1" columnName="PSTL2"/>
+    </attribute>
+    <attribute id="SPRAS" order="26" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Clave de idioma"/>
+      <keyMapping columnObjectName="Projection_1" columnName="SPRAS"/>
+    </attribute>
+    <attribute id="TELBX" order="27" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Número de telebox"/>
+      <keyMapping columnObjectName="Projection_1" columnName="TELBX"/>
+    </attribute>
+    <attribute id="TELF1" order="28" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="1º número de teléfono"/>
+      <keyMapping columnObjectName="Projection_1" columnName="TELF1"/>
+    </attribute>
+    <attribute id="TELF2" order="29" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Nº de teléfono 2"/>
+      <keyMapping columnObjectName="Projection_1" columnName="TELF2"/>
+    </attribute>
+    <attribute id="TELFX" order="30" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Nº telefax"/>
+      <keyMapping columnObjectName="Projection_1" columnName="TELFX"/>
+    </attribute>
+    <attribute id="TELTX" order="31" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Número de teletex"/>
+      <keyMapping columnObjectName="Projection_1" columnName="TELTX"/>
+    </attribute>
+    <attribute id="TELX1" order="32" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Número de télex"/>
+      <keyMapping columnObjectName="Projection_1" columnName="TELX1"/>
+    </attribute>
+    <attribute id="DATLT" order="33" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Nº línea transmisión de datos"/>
+      <keyMapping columnObjectName="Projection_1" columnName="DATLT"/>
+    </attribute>
+    <attribute id="DRNAM" order="34" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Nombre de impresora p.CeBe"/>
+      <keyMapping columnObjectName="Projection_1" columnName="DRNAM"/>
+    </attribute>
+    <attribute id="KHINR" order="35" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Área de centros de beneficio"/>
+      <keyMapping columnObjectName="Projection_1" columnName="KHINR"/>
+    </attribute>
+    <attribute id="BUKRS" order="36" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Sociedad"/>
+      <keyMapping columnObjectName="Projection_1" columnName="BUKRS"/>
+    </attribute>
+    <attribute id="VNAME" order="37" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Joint Venture"/>
+      <keyMapping columnObjectName="Projection_1" columnName="VNAME"/>
+    </attribute>
+    <attribute id="RECID" order="38" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Tipo de coste"/>
+      <keyMapping columnObjectName="Projection_1" columnName="RECID"/>
+    </attribute>
+    <attribute id="ETYPE" order="39" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Clase de participación"/>
+      <keyMapping columnObjectName="Projection_1" columnName="ETYPE"/>
+    </attribute>
+    <attribute id="TXJCD" order="40" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Domicilio fiscal"/>
+      <keyMapping columnObjectName="Projection_1" columnName="TXJCD"/>
+    </attribute>
+    <attribute id="REGIO" order="41" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Región (Estado federal, &quot;land&quot;, provincia, región)"/>
+      <keyMapping columnObjectName="Projection_1" columnName="REGIO"/>
+    </attribute>
+    <attribute id="KVEWE" order="42" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Utilización de tabla de condiciones"/>
+      <keyMapping columnObjectName="Projection_1" columnName="KVEWE"/>
+    </attribute>
+    <attribute id="KAPPL" order="43" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Aplicación"/>
+      <keyMapping columnObjectName="Projection_1" columnName="KAPPL"/>
+    </attribute>
+    <attribute id="KALSM" order="44" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Esquema (determ.precio, mensajes, determ.cuentas,...)"/>
+      <keyMapping columnObjectName="Projection_1" columnName="KALSM"/>
+    </attribute>
+    <attribute id="LOGSYSTEM" order="45" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Sistema lógico"/>
+      <keyMapping columnObjectName="Projection_1" columnName="LOGSYSTEM"/>
+    </attribute>
+    <attribute id="LOCK_IND" order="46" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Indicador de bloqueo"/>
+      <keyMapping columnObjectName="Projection_1" columnName="LOCK_IND"/>
+    </attribute>
+    <attribute id="PCA_TEMPLATE" order="47" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Modelo para la planificación fórmulas en CeBe"/>
+      <keyMapping columnObjectName="Projection_1" columnName="PCA_TEMPLATE"/>
+    </attribute>
+    <attribute id="SEGMENT" order="48" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Segmento para reporting de segmento"/>
+      <keyMapping columnObjectName="Projection_1" columnName="SEGMENT"/>
+    </attribute>
+  </attributes>
+  <calculatedAttributes/>
+  <baseMeasures>
+    <measure id="COUNT" order="49" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="COUNT"/>
+      <measureMapping columnObjectName="Projection_1" columnName="COUNT"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+  </baseMeasures>
+  <calculatedMeasures/>
+  <restrictedMeasures/>
+  <localDimensions/>
+</logicalModel>
+<layout>
+  <shapes>
+    <shape expanded="true" modelObjectName="Output" modelObjectNameSpace="MeasureGroup">
+      <upperLeftCorner x="100" y="105"/>
+    
+      <rectangleSize width="160"/>
+    </shape>
+    
+  
+    <shape expanded="true" modelObjectName="Projection_1" modelObjectNameSpace="CalculationView">
+      <upperLeftCorner x="76" y="213"/>
+      <rectangleSize height="30" width="207"/>
+    </shape>
+  </shapes>
+</layout>
+</Calculation:scenario>

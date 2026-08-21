@@ -1,0 +1,407 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Calculation:scenario xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:Calculation="http://www.sap.com/ndb/BiModelCalculation.ecore" id="DM-Cleasing.tablas_sap_qas::CV_MPOS" applyPrivilegeType="NONE" dataCategory="CUBE" schemaVersion="3.0" hierarchyGeneration="SQL" outputViewType="Aggregation" cacheInvalidationPeriod="NONE" enforceSqlExecution="true" application="BAS">
+<descriptions defaultDescription="CV_MPOS"/>
+<localVariables/>
+<variableMappings/>
+<dataSources>
+  <DataSource id="DM-Cleasing::MPOS_QAS">
+    <resourceUri>DM-Cleasing::MPOS_QAS</resourceUri>
+  </DataSource>
+</dataSources>
+<snapshotProcedures/>
+<calculationViews>
+  <calculationView xsi:type="Calculation:ProjectionView" id="Projection_1">
+    <viewAttributes>
+      <viewAttribute id="MANDT"/>
+      <viewAttribute id="WAPOS"/>
+      <viewAttribute id="WARPL"/>
+      <viewAttribute id="WSTRA"/>
+      <viewAttribute id="WPPOS"/>
+      <viewAttribute id="PSTXT"/>
+      <viewAttribute id="EQUNR"/>
+      <viewAttribute id="OBKNR"/>
+      <viewAttribute id="ERKNZ"/>
+      <viewAttribute id="AEKNZ"/>
+      <viewAttribute id="ERNAM"/>
+      <viewAttribute id="ERSDT"/>
+      <viewAttribute id="AEDAT"/>
+      <viewAttribute id="AENAM"/>
+      <viewAttribute id="PLNTY"/>
+      <viewAttribute id="PLNNR"/>
+      <viewAttribute id="PLNAL"/>
+      <viewAttribute id="STATUS"/>
+      <viewAttribute id="LTKNZ"/>
+      <viewAttribute id="WPGRP"/>
+      <viewAttribute id="OBJTY"/>
+      <viewAttribute id="GEWRK"/>
+      <viewAttribute id="IWERK"/>
+      <viewAttribute id="LANGU"/>
+      <viewAttribute id="ILOAN"/>
+      <viewAttribute id="ILOAI"/>
+      <viewAttribute id="LAUFN"/>
+      <viewAttribute id="BAUTL"/>
+      <viewAttribute id="ANLZU"/>
+      <viewAttribute id="AUART"/>
+      <viewAttribute id="INACT"/>
+      <viewAttribute id="ILART"/>
+      <viewAttribute id="GSBER"/>
+      <viewAttribute id="OBJNR"/>
+      <viewAttribute id="IND_ABRVO"/>
+      <viewAttribute id="PSPEL"/>
+      <viewAttribute id="STD_NETZ"/>
+      <viewAttribute id="STD_AVO"/>
+      <viewAttribute id="KDAUF"/>
+      <viewAttribute id="KDPOS"/>
+      <viewAttribute id="MITYP"/>
+      <viewAttribute id="BSTNR"/>
+      <viewAttribute id="BSTPO"/>
+      <viewAttribute id="PACKNO"/>
+      <viewAttribute id="NETPR"/>
+      <viewAttribute id="WAERS"/>
+      <viewAttribute id="SAKTO"/>
+      <viewAttribute id="AUFNR"/>
+      <viewAttribute id="APFKT"/>
+      <viewAttribute id="SCRRENTY"/>
+      <viewAttribute id="SERIALNR"/>
+      <viewAttribute id="SERMAT"/>
+      <viewAttribute id="DEVICEID"/>
+      <viewAttribute id="QMNUM"/>
+      <viewAttribute id="QMART"/>
+      <viewAttribute id="LBLNI"/>
+      <viewAttribute id="TASK_DETERMINE"/>
+      <viewAttribute id="PRIOK"/>
+      <viewAttribute id="QMKAT"/>
+      <viewAttribute id="QMGRP"/>
+      <viewAttribute id="QMCOD"/>
+      <viewAttribute id="PHYNR"/>
+      <viewAttribute id="ART"/>
+      <viewAttribute id="PRUEFLOS"/>
+      <viewAttribute id="TSTMP_BW"/>
+      <viewAttribute id="NO_AUFRELKZ"/>
+      <viewAttribute id="DESNUM"/>
+      <viewAttribute id="CYCLESEQIND"/>
+      <viewAttribute id="ADPSP"/>
+      <viewAttribute id="IND_MPOS_API"/>
+    </viewAttributes>
+    <calculatedViewAttributes>
+      <calculatedViewAttribute id="COUNT" datatype="BIGINT" expressionLanguage="SQL">
+        <formula>1</formula>
+      </calculatedViewAttribute>
+    </calculatedViewAttributes>
+    <input node="DM-Cleasing::MPOS_QAS"/>
+  </calculationView>
+</calculationViews>
+
+<logicalModel id="Projection_1">
+  <attributes>
+    <attribute id="MANDT" order="1" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Mandante"/>
+      <keyMapping columnObjectName="Projection_1" columnName="MANDT"/>
+    </attribute>
+    <attribute id="WAPOS" order="2" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Posición de mantenimiento"/>
+      <keyMapping columnObjectName="Projection_1" columnName="WAPOS"/>
+    </attribute>
+    <attribute id="WARPL" order="3" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Plan mantenimiento preventivo"/>
+      <keyMapping columnObjectName="Projection_1" columnName="WARPL"/>
+    </attribute>
+    <attribute id="WSTRA" order="4" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Estrategia de mantenimiento"/>
+      <keyMapping columnObjectName="Projection_1" columnName="WSTRA"/>
+    </attribute>
+    <attribute id="WPPOS" order="5" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Posición en el plan de mantenimiento"/>
+      <keyMapping columnObjectName="Projection_1" columnName="WPPOS"/>
+    </attribute>
+    <attribute id="PSTXT" order="6" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Texto breve de la posición"/>
+      <keyMapping columnObjectName="Projection_1" columnName="PSTXT"/>
+    </attribute>
+    <attribute id="EQUNR" order="7" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Número de equipo"/>
+      <keyMapping columnObjectName="Projection_1" columnName="EQUNR"/>
+    </attribute>
+    <attribute id="ERKNZ" order="9" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Indicador de creación"/>
+      <keyMapping columnObjectName="Projection_1" columnName="ERKNZ"/>
+    </attribute>
+    <attribute id="AEKNZ" order="10" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Indicador de modificación"/>
+      <keyMapping columnObjectName="Projection_1" columnName="AEKNZ"/>
+    </attribute>
+    <attribute id="ERNAM" order="11" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Nombre del responsable que ha añadido el objeto"/>
+      <keyMapping columnObjectName="Projection_1" columnName="ERNAM"/>
+    </attribute>
+    <attribute id="ERSDT" order="12" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Fecha de la creación"/>
+      <keyMapping columnObjectName="Projection_1" columnName="ERSDT"/>
+    </attribute>
+    <attribute id="AEDAT" order="13" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Fecha última modificación"/>
+      <keyMapping columnObjectName="Projection_1" columnName="AEDAT"/>
+    </attribute>
+    <attribute id="AENAM" order="14" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Nombre del responsable que ha modificado el objeto"/>
+      <keyMapping columnObjectName="Projection_1" columnName="AENAM"/>
+    </attribute>
+    <attribute id="PLNTY" order="15" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Tipo de hoja de ruta"/>
+      <keyMapping columnObjectName="Projection_1" columnName="PLNTY"/>
+    </attribute>
+    <attribute id="PLNNR" order="16" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Clave de grupo hojas de ruta"/>
+      <keyMapping columnObjectName="Projection_1" columnName="PLNNR"/>
+    </attribute>
+    <attribute id="PLNAL" order="17" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Contador grupo hojas ruta"/>
+      <keyMapping columnObjectName="Projection_1" columnName="PLNAL"/>
+    </attribute>
+    <attribute id="STATUS" order="18" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Status de la posición de mantenimiento"/>
+      <keyMapping columnObjectName="Projection_1" columnName="STATUS"/>
+    </attribute>
+    <attribute id="LTKNZ" order="19" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Indicador de texto explicativo"/>
+      <keyMapping columnObjectName="Projection_1" columnName="LTKNZ"/>
+    </attribute>
+    <attribute id="WPGRP" order="20" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Grupo planificador p.servicio cliente y mantenimiento"/>
+      <keyMapping columnObjectName="Projection_1" columnName="WPGRP"/>
+    </attribute>
+    <attribute id="OBJTY" order="21" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="CIM Tipo de objeto del recurso"/>
+      <keyMapping columnObjectName="Projection_1" columnName="OBJTY"/>
+    </attribute>
+    <attribute id="GEWRK" order="22" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="ID objeto del puesto de trabajo"/>
+      <keyMapping columnObjectName="Projection_1" columnName="GEWRK"/>
+    </attribute>
+    <attribute id="IWERK" order="23" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Centro de planificación del mantenimiento"/>
+      <keyMapping columnObjectName="Projection_1" columnName="IWERK"/>
+    </attribute>
+    <attribute id="LANGU" order="24" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Clave de idioma del idioma del texto explicativo"/>
+      <keyMapping columnObjectName="Projection_1" columnName="LANGU"/>
+    </attribute>
+    <attribute id="ILOAN" order="25" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Emplazamiento e imputación para objeto técnico"/>
+      <keyMapping columnObjectName="Projection_1" columnName="ILOAN"/>
+    </attribute>
+    <attribute id="ILOAI" order="26" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="ILOA individual"/>
+      <keyMapping columnObjectName="Projection_1" columnName="ILOAI"/>
+    </attribute>
+    <attribute id="LAUFN" order="27" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Número de orden"/>
+      <keyMapping columnObjectName="Projection_1" columnName="LAUFN"/>
+    </attribute>
+    <attribute id="BAUTL" order="28" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Conjunto"/>
+      <keyMapping columnObjectName="Projection_1" columnName="BAUTL"/>
+    </attribute>
+    <attribute id="ANLZU" order="29" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Estado de la instalación"/>
+      <keyMapping columnObjectName="Projection_1" columnName="ANLZU"/>
+    </attribute>
+    <attribute id="AUART" order="30" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Clase de orden"/>
+      <keyMapping columnObjectName="Projection_1" columnName="AUART"/>
+    </attribute>
+    <attribute id="INACT" order="31" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Indicador de inactividad de la posición de mantenimiento"/>
+      <keyMapping columnObjectName="Projection_1" columnName="INACT"/>
+    </attribute>
+    <attribute id="ILART" order="32" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Clase de actividad de mantenimiento"/>
+      <keyMapping columnObjectName="Projection_1" columnName="ILART"/>
+    </attribute>
+    <attribute id="GSBER" order="33" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="División"/>
+      <keyMapping columnObjectName="Projection_1" columnName="GSBER"/>
+    </attribute>
+    <attribute id="OBJNR" order="34" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Número de objeto"/>
+      <keyMapping columnObjectName="Projection_1" columnName="OBJNR"/>
+    </attribute>
+    <attribute id="IND_ABRVO" order="35" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Indicador actualizada norma liquidación"/>
+      <keyMapping columnObjectName="Projection_1" columnName="IND_ABRVO"/>
+    </attribute>
+    <attribute id="PSPEL" order="36" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Elemento del plan de estructura de proyecto (elemento PEP)"/>
+      <keyMapping columnObjectName="Projection_1" columnName="PSPEL"/>
+    </attribute>
+    <attribute id="STD_NETZ" order="37" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Clave de grupo hojas de ruta"/>
+      <keyMapping columnObjectName="Projection_1" columnName="STD_NETZ"/>
+    </attribute>
+    <attribute id="STD_AVO" order="38" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Número del nodo de hoja de ruta"/>
+      <keyMapping columnObjectName="Projection_1" columnName="STD_AVO"/>
+    </attribute>
+    <attribute id="KDAUF" order="39" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Documento de ventas"/>
+      <keyMapping columnObjectName="Projection_1" columnName="KDAUF"/>
+    </attribute>
+    <attribute id="KDPOS" order="40" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Posición documento ventas"/>
+      <keyMapping columnObjectName="Projection_1" columnName="KDPOS"/>
+    </attribute>
+    <attribute id="MITYP" order="41" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Tipo de posición de mantenimiento"/>
+      <keyMapping columnObjectName="Projection_1" columnName="MITYP"/>
+    </attribute>
+    <attribute id="BSTNR" order="42" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Número de pedido"/>
+      <keyMapping columnObjectName="Projection_1" columnName="BSTNR"/>
+    </attribute>
+    <attribute id="BSTPO" order="43" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Número de la posición de pedido"/>
+      <keyMapping columnObjectName="Projection_1" columnName="BSTPO"/>
+    </attribute>
+    <attribute id="PACKNO" order="44" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Nº paquete"/>
+      <keyMapping columnObjectName="Projection_1" columnName="PACKNO"/>
+    </attribute>
+    <attribute id="WAERS" order="46" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Clave de moneda"/>
+      <keyMapping columnObjectName="Projection_1" columnName="WAERS"/>
+    </attribute>
+    <attribute id="SAKTO" order="47" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Clase de coste"/>
+      <keyMapping columnObjectName="Projection_1" columnName="SAKTO"/>
+    </attribute>
+    <attribute id="AUFNR" order="48" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Orden de liquidación"/>
+      <keyMapping columnObjectName="Projection_1" columnName="AUFNR"/>
+    </attribute>
+    <attribute id="SCRRENTY" order="50" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Tipo de screen: para orden-tipo de orden (Ver dominio)"/>
+      <keyMapping columnObjectName="Projection_1" columnName="SCRRENTY"/>
+    </attribute>
+    <attribute id="SERIALNR" order="51" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Número de serie"/>
+      <keyMapping columnObjectName="Projection_1" columnName="SERIALNR"/>
+    </attribute>
+    <attribute id="SERMAT" order="52" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Número de material"/>
+      <keyMapping columnObjectName="Projection_1" columnName="SERMAT"/>
+    </attribute>
+    <attribute id="DEVICEID" order="53" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Datos adicionales dispositivos"/>
+      <keyMapping columnObjectName="Projection_1" columnName="DEVICEID"/>
+    </attribute>
+    <attribute id="QMNUM" order="54" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Número de aviso"/>
+      <keyMapping columnObjectName="Projection_1" columnName="QMNUM"/>
+    </attribute>
+    <attribute id="QMART" order="55" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Clase de aviso"/>
+      <keyMapping columnObjectName="Projection_1" columnName="QMART"/>
+    </attribute>
+    <attribute id="LBLNI" order="56" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Número de hoja de entrada"/>
+      <keyMapping columnObjectName="Projection_1" columnName="LBLNI"/>
+    </attribute>
+    <attribute id="TASK_DETERMINE" order="57" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Determinación automática de medidas en aviso"/>
+      <keyMapping columnObjectName="Projection_1" columnName="TASK_DETERMINE"/>
+    </attribute>
+    <attribute id="PRIOK" order="58" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Prioridad"/>
+      <keyMapping columnObjectName="Projection_1" columnName="PRIOK"/>
+    </attribute>
+    <attribute id="QMKAT" order="59" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Clase catálogo: Codificación"/>
+      <keyMapping columnObjectName="Projection_1" columnName="QMKAT"/>
+    </attribute>
+    <attribute id="QMGRP" order="60" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Grupo de códigos: Codificación"/>
+      <keyMapping columnObjectName="Projection_1" columnName="QMGRP"/>
+    </attribute>
+    <attribute id="QMCOD" order="61" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Codificación"/>
+      <keyMapping columnObjectName="Projection_1" columnName="QMCOD"/>
+    </attribute>
+    <attribute id="PHYNR" order="62" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Número de muestra física"/>
+      <keyMapping columnObjectName="Projection_1" columnName="PHYNR"/>
+    </attribute>
+    <attribute id="ART" order="63" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Clase de inspección"/>
+      <keyMapping columnObjectName="Projection_1" columnName="ART"/>
+    </attribute>
+    <attribute id="PRUEFLOS" order="64" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Nº lote inspección"/>
+      <keyMapping columnObjectName="Projection_1" columnName="PRUEFLOS"/>
+    </attribute>
+    <attribute id="NO_AUFRELKZ" order="66" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="NO_AUFRELKZ"/>
+      <keyMapping columnObjectName="Projection_1" columnName="NO_AUFRELKZ"/>
+    </attribute>
+    <attribute id="DESNUM" order="67" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="DESNUM"/>
+      <keyMapping columnObjectName="Projection_1" columnName="DESNUM"/>
+    </attribute>
+    <attribute id="CYCLESEQIND" order="68" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Secuencia set ciclo"/>
+      <keyMapping columnObjectName="Projection_1" columnName="CYCLESEQIND"/>
+    </attribute>
+    <attribute id="ADPSP" order="69" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Elemento de referencia PM/PS"/>
+      <keyMapping columnObjectName="Projection_1" columnName="ADPSP"/>
+    </attribute>
+    <attribute id="IND_MPOS_API" order="70" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="IND_MPOS_API"/>
+      <keyMapping columnObjectName="Projection_1" columnName="IND_MPOS_API"/>
+    </attribute>
+  </attributes>
+  <calculatedAttributes/>
+  <baseMeasures>
+    <measure id="OBKNR" order="8" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="Número de la lista de objetos"/>
+      <measureMapping columnObjectName="Projection_1" columnName="OBKNR"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+    <measure id="NETPR" order="45" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="Precio neto"/>
+      <measureMapping columnObjectName="Projection_1" columnName="NETPR"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+    <measure id="APFKT" order="49" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="Factor de ejecución para toda la hoja de ruta"/>
+      <measureMapping columnObjectName="Projection_1" columnName="APFKT"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+    <measure id="TSTMP_BW" order="65" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="TSTMP_BW"/>
+      <measureMapping columnObjectName="Projection_1" columnName="TSTMP_BW"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+    <measure id="COUNT" order="71" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="COUNT"/>
+      <measureMapping columnObjectName="Projection_1" columnName="COUNT"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+  </baseMeasures>
+  <calculatedMeasures/>
+  <restrictedMeasures/>
+  <localDimensions/>
+</logicalModel>
+<layout>
+  <shapes>
+    <shape expanded="true" modelObjectName="Output" modelObjectNameSpace="MeasureGroup">
+      <upperLeftCorner x="40" y="85"/>
+    </shape>
+    
+  
+    <shape expanded="true" modelObjectName="Projection_1" modelObjectNameSpace="CalculationView">
+      <upperLeftCorner x="100" y="199"/>
+      <rectangleSize height="30" width="160"/>
+    </shape>
+  </shapes>
+</layout>
+</Calculation:scenario>

@@ -1,0 +1,213 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Calculation:scenario xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:Calculation="http://www.sap.com/ndb/BiModelCalculation.ecore" id="DM-Cleasing.tablas_sap_qas::CV_MARM" applyPrivilegeType="NONE" dataCategory="CUBE" schemaVersion="3.0" hierarchyGeneration="SQL" outputViewType="Aggregation" cacheInvalidationPeriod="NONE" enforceSqlExecution="true" application="BAS">
+<descriptions defaultDescription="CVMARM"/>
+<localVariables/>
+<variableMappings/>
+<dataSources>
+  <DataSource id="DM-Cleasing::MARM_QAS">
+    <resourceUri>DM-Cleasing::MARM_QAS</resourceUri>
+  </DataSource>
+</dataSources>
+<snapshotProcedures/>
+<calculationViews>
+  <calculationView xsi:type="Calculation:ProjectionView" id="Projection_1">
+    <viewAttributes>
+      <viewAttribute id="MANDT"/>
+      <viewAttribute id="MATNR"/>
+      <viewAttribute id="MEINH"/>
+      <viewAttribute id="UMREZ"/>
+      <viewAttribute id="UMREN"/>
+      <viewAttribute id="EANNR"/>
+      <viewAttribute id="EAN11"/>
+      <viewAttribute id="NUMTP"/>
+      <viewAttribute id="LAENG"/>
+      <viewAttribute id="BREIT"/>
+      <viewAttribute id="HOEHE"/>
+      <viewAttribute id="MEABM"/>
+      <viewAttribute id="VOLUM"/>
+      <viewAttribute id="VOLEH"/>
+      <viewAttribute id="BRGEW"/>
+      <viewAttribute id="GEWEI"/>
+      <viewAttribute id="MESUB"/>
+      <viewAttribute id="ATINN"/>
+      <viewAttribute id="MESRT"/>
+      <viewAttribute id="XFHDW"/>
+      <viewAttribute id="XBEWW"/>
+      <viewAttribute id="KZWSO"/>
+      <viewAttribute id="MSEHI"/>
+      <viewAttribute id="BFLME_MARM"/>
+      <viewAttribute id="GTIN_VARIANT"/>
+      <viewAttribute id="NEST_FTR"/>
+      <viewAttribute id="MAX_STACK"/>
+      <viewAttribute id="CAPAUSE"/>
+      <viewAttribute id="TY2TQ"/>
+      <viewAttribute id="PCBUT"/>
+    </viewAttributes>
+    <calculatedViewAttributes>
+      <calculatedViewAttribute id="COUNT" datatype="BIGINT" expressionLanguage="SQL">
+        <formula>1</formula>
+      </calculatedViewAttribute>
+    </calculatedViewAttributes>
+    <input node="DM-Cleasing::MARM_QAS"/>
+  </calculationView>
+</calculationViews>
+
+<logicalModel id="Projection_1">
+  <attributes>
+    <attribute id="MANDT" order="1" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Mandante"/>
+      <keyMapping columnObjectName="Projection_1" columnName="MANDT"/>
+    </attribute>
+    <attribute id="MATNR" order="2" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Número de material"/>
+      <keyMapping columnObjectName="Projection_1" columnName="MATNR"/>
+    </attribute>
+    <attribute id="MEINH" order="3" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Unidad medida alternativa p.unidad medida almacén"/>
+      <keyMapping columnObjectName="Projection_1" columnName="MEINH"/>
+    </attribute>
+    <attribute id="EANNR" order="6" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Número de artículo europeo; obsoleto"/>
+      <keyMapping columnObjectName="Projection_1" columnName="EANNR"/>
+    </attribute>
+    <attribute id="EAN11" order="7" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Número de artículo europeo (EAN)"/>
+      <keyMapping columnObjectName="Projection_1" columnName="EAN11"/>
+    </attribute>
+    <attribute id="NUMTP" order="8" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Tipo de número del Número de Artículo Europeo"/>
+      <keyMapping columnObjectName="Projection_1" columnName="NUMTP"/>
+    </attribute>
+    <attribute id="MEABM" order="12" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Unidad de medida para longitud/ancho/altura"/>
+      <keyMapping columnObjectName="Projection_1" columnName="MEABM"/>
+    </attribute>
+    <attribute id="VOLEH" order="14" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Unidad de volumen"/>
+      <keyMapping columnObjectName="Projection_1" columnName="VOLEH"/>
+    </attribute>
+    <attribute id="GEWEI" order="16" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Unidad de peso"/>
+      <keyMapping columnObjectName="Projection_1" columnName="GEWEI"/>
+    </attribute>
+    <attribute id="MESUB" order="17" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Unidad de medida inferior en jerarquía embalaje"/>
+      <keyMapping columnObjectName="Projection_1" columnName="MESUB"/>
+    </attribute>
+    <attribute id="ATINN" order="18" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Característica interna"/>
+      <keyMapping columnObjectName="Projection_1" columnName="ATINN"/>
+    </attribute>
+    <attribute id="MESRT" order="19" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Nº de clasificación unidad de medida"/>
+      <keyMapping columnObjectName="Projection_1" columnName="MESRT"/>
+    </attribute>
+    <attribute id="XFHDW" order="20" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Unidad de medida específica de lote principal"/>
+      <keyMapping columnObjectName="Projection_1" columnName="XFHDW"/>
+    </attribute>
+    <attribute id="XBEWW" order="21" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Valoración en base de la unidad de medida específica de lote"/>
+      <keyMapping columnObjectName="Projection_1" columnName="XBEWW"/>
+    </attribute>
+    <attribute id="KZWSO" order="22" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Utilización/Clases de unidades de medida"/>
+      <keyMapping columnObjectName="Projection_1" columnName="KZWSO"/>
+    </attribute>
+    <attribute id="MSEHI" order="23" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Unidad de medida de la característica"/>
+      <keyMapping columnObjectName="Projection_1" columnName="MSEHI"/>
+    </attribute>
+    <attribute id="BFLME_MARM" order="24" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Material genérico con variantes logísticas"/>
+      <keyMapping columnObjectName="Projection_1" columnName="BFLME_MARM"/>
+    </attribute>
+    <attribute id="GTIN_VARIANT" order="25" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Variante para Global Trade Item Number"/>
+      <keyMapping columnObjectName="Projection_1" columnName="GTIN_VARIANT"/>
+    </attribute>
+    <attribute id="TY2TQ" order="29" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="EWM-CW: Tipo de unidad de medida"/>
+      <keyMapping columnObjectName="Projection_1" columnName="TY2TQ"/>
+    </attribute>
+    <attribute id="PCBUT" order="30" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Tipo de unidad de medida de pieza individual"/>
+      <keyMapping columnObjectName="Projection_1" columnName="PCBUT"/>
+    </attribute>
+  </attributes>
+  <calculatedAttributes/>
+  <baseMeasures>
+    <measure id="UMREZ" order="4" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="Numerador para la conversión en unidades de medida base"/>
+      <measureMapping columnObjectName="Projection_1" columnName="UMREZ"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+    <measure id="UMREN" order="5" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="Denominador para la conversión en unidades de medida base"/>
+      <measureMapping columnObjectName="Projection_1" columnName="UMREN"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+    <measure id="LAENG" order="9" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="Longitud"/>
+      <measureMapping columnObjectName="Projection_1" columnName="LAENG"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+    <measure id="BREIT" order="10" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="Ancho"/>
+      <measureMapping columnObjectName="Projection_1" columnName="BREIT"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+    <measure id="HOEHE" order="11" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="Altura"/>
+      <measureMapping columnObjectName="Projection_1" columnName="HOEHE"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+    <measure id="VOLUM" order="13" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="Volumen"/>
+      <measureMapping columnObjectName="Projection_1" columnName="VOLUM"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+    <measure id="BRGEW" order="15" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="Peso bruto"/>
+      <measureMapping columnObjectName="Projection_1" columnName="BRGEW"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+    <measure id="NEST_FTR" order="26" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="Volumen restante por anidamiento (en porc.)"/>
+      <measureMapping columnObjectName="Projection_1" columnName="NEST_FTR"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+    <measure id="MAX_STACK" order="27" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="Factor máximo apilado"/>
+      <measureMapping columnObjectName="Projection_1" columnName="MAX_STACK"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+    <measure id="CAPAUSE" order="28" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="Consumo capacidad"/>
+      <measureMapping columnObjectName="Projection_1" columnName="CAPAUSE"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+    <measure id="COUNT" order="31" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="COUNT"/>
+      <measureMapping columnObjectName="Projection_1" columnName="COUNT"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+  </baseMeasures>
+  <calculatedMeasures/>
+  <restrictedMeasures/>
+  <localDimensions/>
+</logicalModel>
+<layout>
+  <shapes>
+    <shape expanded="true" modelObjectName="Output" modelObjectNameSpace="MeasureGroup">
+      <upperLeftCorner x="40" y="85"/>
+    </shape>
+    
+  
+    <shape expanded="true" modelObjectName="Projection_1" modelObjectNameSpace="CalculationView">
+      <upperLeftCorner x="100" y="206"/>
+      <rectangleSize height="30" width="160"/>
+    </shape>
+  </shapes>
+</layout>
+</Calculation:scenario>

@@ -1,0 +1,118 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Calculation:scenario xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:Calculation="http://www.sap.com/ndb/BiModelCalculation.ecore" id="DM-Cleasing.tablas_sap_qas::CV_WYT3" applyPrivilegeType="NONE" dataCategory="CUBE" schemaVersion="3.0" hierarchyGeneration="SQL" outputViewType="Aggregation" cacheInvalidationPeriod="NONE" enforceSqlExecution="true" application="BAS">
+<descriptions defaultDescription="CV_WYT3"/>
+<localVariables/>
+<variableMappings/>
+<dataSources>
+  <DataSource id="DM-Cleasing::WYT3_QAS">
+    <resourceUri>DM-Cleasing::WYT3_QAS</resourceUri>
+  </DataSource>
+</dataSources>
+<snapshotProcedures/>
+<calculationViews>
+  <calculationView xsi:type="Calculation:ProjectionView" id="Projection_1">
+    <viewAttributes>
+      <viewAttribute id="MANDT"/>
+      <viewAttribute id="LIFNR"/>
+      <viewAttribute id="EKORG"/>
+      <viewAttribute id="LTSNR"/>
+      <viewAttribute id="WERKS"/>
+      <viewAttribute id="PARVW"/>
+      <viewAttribute id="PARZA"/>
+      <viewAttribute id="ERNAM"/>
+      <viewAttribute id="ERDAT"/>
+      <viewAttribute id="LIFN2"/>
+      <viewAttribute id="DEFPA"/>
+      <viewAttribute id="PERNR"/>
+      <viewAttribute id="PARNR"/>
+    </viewAttributes>
+    <calculatedViewAttributes>
+      <calculatedViewAttribute id="COUNT" datatype="BIGINT" expressionLanguage="SQL">
+        <formula>1</formula>
+      </calculatedViewAttribute>
+    </calculatedViewAttributes>
+    <input node="DM-Cleasing::WYT3_QAS"/>
+  </calculationView>
+</calculationViews>
+
+<logicalModel id="Projection_1">
+  <attributes>
+    <attribute id="MANDT" order="1" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Mandante"/>
+      <keyMapping columnObjectName="Projection_1" columnName="MANDT"/>
+    </attribute>
+    <attribute id="LIFNR" order="2" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Número de cuenta del proveedor o acreedor"/>
+      <keyMapping columnObjectName="Projection_1" columnName="LIFNR"/>
+    </attribute>
+    <attribute id="EKORG" order="3" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Organización de compras"/>
+      <keyMapping columnObjectName="Projection_1" columnName="EKORG"/>
+    </attribute>
+    <attribute id="LTSNR" order="4" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Surtido parcial de proveedor"/>
+      <keyMapping columnObjectName="Projection_1" columnName="LTSNR"/>
+    </attribute>
+    <attribute id="WERKS" order="5" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Centro"/>
+      <keyMapping columnObjectName="Projection_1" columnName="WERKS"/>
+    </attribute>
+    <attribute id="PARVW" order="6" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Función de interlocutor"/>
+      <keyMapping columnObjectName="Projection_1" columnName="PARVW"/>
+    </attribute>
+    <attribute id="PARZA" order="7" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Contador de interlocutor"/>
+      <keyMapping columnObjectName="Projection_1" columnName="PARZA"/>
+    </attribute>
+    <attribute id="ERNAM" order="8" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Nombre del responsable que ha añadido el objeto"/>
+      <keyMapping columnObjectName="Projection_1" columnName="ERNAM"/>
+    </attribute>
+    <attribute id="ERDAT" order="9" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Fecha de creación del registro"/>
+      <keyMapping columnObjectName="Projection_1" columnName="ERDAT"/>
+    </attribute>
+    <attribute id="LIFN2" order="10" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Referencia a otro proveedor"/>
+      <keyMapping columnObjectName="Projection_1" columnName="LIFN2"/>
+    </attribute>
+    <attribute id="DEFPA" order="11" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Interlocutor por defecto"/>
+      <keyMapping columnObjectName="Projection_1" columnName="DEFPA"/>
+    </attribute>
+    <attribute id="PERNR" order="12" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Número de personal"/>
+      <keyMapping columnObjectName="Projection_1" columnName="PERNR"/>
+    </attribute>
+    <attribute id="PARNR" order="13" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Número de la persona de contacto"/>
+      <keyMapping columnObjectName="Projection_1" columnName="PARNR"/>
+    </attribute>
+  </attributes>
+  <calculatedAttributes/>
+  <baseMeasures>
+    <measure id="COUNT" order="14" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="COUNT"/>
+      <measureMapping columnObjectName="Projection_1" columnName="COUNT"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+  </baseMeasures>
+  <calculatedMeasures/>
+  <restrictedMeasures/>
+  <localDimensions/>
+</logicalModel>
+<layout>
+  <shapes>
+    <shape expanded="true" modelObjectName="Output" modelObjectNameSpace="MeasureGroup">
+      <upperLeftCorner x="40" y="85"/>
+    </shape>
+    
+  
+    <shape expanded="true" modelObjectName="Projection_1" modelObjectNameSpace="CalculationView">
+      <upperLeftCorner x="77" y="195"/>
+      <rectangleSize height="30" width="206"/>
+    </shape>
+  </shapes>
+</layout>
+</Calculation:scenario>

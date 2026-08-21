@@ -1,0 +1,199 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Calculation:scenario xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:Calculation="http://www.sap.com/ndb/BiModelCalculation.ecore" id="DM-Cleasing.tablas_sap_qas::CV_QMUR" applyPrivilegeType="NONE" dataCategory="CUBE" schemaVersion="3.0" hierarchyGeneration="SQL" outputViewType="Aggregation" cacheInvalidationPeriod="NONE" enforceSqlExecution="true" application="BAS">
+<descriptions defaultDescription="CV_QMUR"/>
+<localVariables/>
+<variableMappings/>
+<dataSources>
+  <DataSource id="DM-Cleasing::QMUR_QAS">
+    <resourceUri>DM-Cleasing::QMUR_QAS</resourceUri>
+  </DataSource>
+</dataSources>
+<snapshotProcedures/>
+<calculationViews>
+  <calculationView xsi:type="Calculation:ProjectionView" id="Projection_1">
+    <viewAttributes>
+      <viewAttribute id="MANDT"/>
+      <viewAttribute id="QMNUM"/>
+      <viewAttribute id="FENUM"/>
+      <viewAttribute id="URNUM"/>
+      <viewAttribute id="ERNAM"/>
+      <viewAttribute id="ERDAT"/>
+      <viewAttribute id="AENAM"/>
+      <viewAttribute id="AEDAT"/>
+      <viewAttribute id="URTXT"/>
+      <viewAttribute id="URKAT"/>
+      <viewAttribute id="URGRP"/>
+      <viewAttribute id="URCOD"/>
+      <viewAttribute id="URVER"/>
+      <viewAttribute id="INDTX"/>
+      <viewAttribute id="KZMLA"/>
+      <viewAttribute id="ERZEIT"/>
+      <viewAttribute id="AEZEIT"/>
+      <viewAttribute id="VUKAT"/>
+      <viewAttribute id="VUGRP"/>
+      <viewAttribute id="VUCOD"/>
+      <viewAttribute id="PARVW"/>
+      <viewAttribute id="PARNR"/>
+      <viewAttribute id="BAUTL"/>
+      <viewAttribute id="URMENGE"/>
+      <viewAttribute id="URMGEIN"/>
+      <viewAttribute id="KZLOESCH"/>
+      <viewAttribute id="QURNUM"/>
+      <viewAttribute id="AUTKZ"/>
+      <viewAttribute id="INVOLVPERC"/>
+    </viewAttributes>
+    <calculatedViewAttributes>
+      <calculatedViewAttribute id="COUNT" datatype="BIGINT" expressionLanguage="SQL">
+        <formula>1</formula>
+      </calculatedViewAttribute>
+    </calculatedViewAttributes>
+    <input node="DM-Cleasing::QMUR_QAS"/>
+  </calculationView>
+</calculationViews>
+
+<logicalModel id="Projection_1">
+  <attributes>
+    <attribute id="MANDT" order="1" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="MANDT"/>
+      <keyMapping columnObjectName="Projection_1" columnName="MANDT"/>
+    </attribute>
+    <attribute id="QMNUM" order="2" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="QMNUM"/>
+      <keyMapping columnObjectName="Projection_1" columnName="QMNUM"/>
+    </attribute>
+    <attribute id="FENUM" order="3" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="FENUM"/>
+      <keyMapping columnObjectName="Projection_1" columnName="FENUM"/>
+    </attribute>
+    <attribute id="URNUM" order="4" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="URNUM"/>
+      <keyMapping columnObjectName="Projection_1" columnName="URNUM"/>
+    </attribute>
+    <attribute id="ERNAM" order="5" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="ERNAM"/>
+      <keyMapping columnObjectName="Projection_1" columnName="ERNAM"/>
+    </attribute>
+    <attribute id="ERDAT" order="6" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="ERDAT"/>
+      <keyMapping columnObjectName="Projection_1" columnName="ERDAT"/>
+    </attribute>
+    <attribute id="AENAM" order="7" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="AENAM"/>
+      <keyMapping columnObjectName="Projection_1" columnName="AENAM"/>
+    </attribute>
+    <attribute id="AEDAT" order="8" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="AEDAT"/>
+      <keyMapping columnObjectName="Projection_1" columnName="AEDAT"/>
+    </attribute>
+    <attribute id="URTXT" order="9" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="URTXT"/>
+      <keyMapping columnObjectName="Projection_1" columnName="URTXT"/>
+    </attribute>
+    <attribute id="URKAT" order="10" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="URKAT"/>
+      <keyMapping columnObjectName="Projection_1" columnName="URKAT"/>
+    </attribute>
+    <attribute id="URGRP" order="11" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="URGRP"/>
+      <keyMapping columnObjectName="Projection_1" columnName="URGRP"/>
+    </attribute>
+    <attribute id="URCOD" order="12" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="URCOD"/>
+      <keyMapping columnObjectName="Projection_1" columnName="URCOD"/>
+    </attribute>
+    <attribute id="URVER" order="13" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="URVER"/>
+      <keyMapping columnObjectName="Projection_1" columnName="URVER"/>
+    </attribute>
+    <attribute id="INDTX" order="14" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="INDTX"/>
+      <keyMapping columnObjectName="Projection_1" columnName="INDTX"/>
+    </attribute>
+    <attribute id="KZMLA" order="15" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="KZMLA"/>
+      <keyMapping columnObjectName="Projection_1" columnName="KZMLA"/>
+    </attribute>
+    <attribute id="ERZEIT" order="16" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="ERZEIT"/>
+      <keyMapping columnObjectName="Projection_1" columnName="ERZEIT"/>
+    </attribute>
+    <attribute id="AEZEIT" order="17" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="AEZEIT"/>
+      <keyMapping columnObjectName="Projection_1" columnName="AEZEIT"/>
+    </attribute>
+    <attribute id="VUKAT" order="18" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="VUKAT"/>
+      <keyMapping columnObjectName="Projection_1" columnName="VUKAT"/>
+    </attribute>
+    <attribute id="VUGRP" order="19" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="VUGRP"/>
+      <keyMapping columnObjectName="Projection_1" columnName="VUGRP"/>
+    </attribute>
+    <attribute id="VUCOD" order="20" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="VUCOD"/>
+      <keyMapping columnObjectName="Projection_1" columnName="VUCOD"/>
+    </attribute>
+    <attribute id="PARVW" order="21" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="PARVW"/>
+      <keyMapping columnObjectName="Projection_1" columnName="PARVW"/>
+    </attribute>
+    <attribute id="PARNR" order="22" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="PARNR"/>
+      <keyMapping columnObjectName="Projection_1" columnName="PARNR"/>
+    </attribute>
+    <attribute id="BAUTL" order="23" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="BAUTL"/>
+      <keyMapping columnObjectName="Projection_1" columnName="BAUTL"/>
+    </attribute>
+    <attribute id="URMGEIN" order="25" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="URMGEIN"/>
+      <keyMapping columnObjectName="Projection_1" columnName="URMGEIN"/>
+    </attribute>
+    <attribute id="KZLOESCH" order="26" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="KZLOESCH"/>
+      <keyMapping columnObjectName="Projection_1" columnName="KZLOESCH"/>
+    </attribute>
+    <attribute id="QURNUM" order="27" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="QURNUM"/>
+      <keyMapping columnObjectName="Projection_1" columnName="QURNUM"/>
+    </attribute>
+    <attribute id="AUTKZ" order="28" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="AUTKZ"/>
+      <keyMapping columnObjectName="Projection_1" columnName="AUTKZ"/>
+    </attribute>
+    <attribute id="INVOLVPERC" order="29" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="INVOLVPERC"/>
+      <keyMapping columnObjectName="Projection_1" columnName="INVOLVPERC"/>
+    </attribute>
+  </attributes>
+  <calculatedAttributes/>
+  <baseMeasures>
+    <measure id="URMENGE" order="24" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="URMENGE"/>
+      <measureMapping columnObjectName="Projection_1" columnName="URMENGE"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+    <measure id="COUNT" order="30" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="COUNT"/>
+      <measureMapping columnObjectName="Projection_1" columnName="COUNT"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+  </baseMeasures>
+  <calculatedMeasures/>
+  <restrictedMeasures/>
+  <localDimensions/>
+</logicalModel>
+<layout>
+  <shapes>
+    <shape expanded="true" modelObjectName="Output" modelObjectNameSpace="MeasureGroup">
+      <upperLeftCorner x="40" y="85"/>
+    </shape>
+    
+  
+    <shape expanded="true" modelObjectName="Projection_1" modelObjectNameSpace="CalculationView">
+      <upperLeftCorner x="100" y="198"/>
+      <rectangleSize height="30" width="160"/>
+    </shape>
+  </shapes>
+</layout>
+</Calculation:scenario>

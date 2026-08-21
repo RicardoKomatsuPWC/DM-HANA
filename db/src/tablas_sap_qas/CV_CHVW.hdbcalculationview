@@ -1,0 +1,244 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Calculation:scenario xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:Calculation="http://www.sap.com/ndb/BiModelCalculation.ecore" id="DM-Cleasing.tablas_sap_qas::CV_CHVW" applyPrivilegeType="NONE" dataCategory="CUBE" schemaVersion="3.0" hierarchyGeneration="SQL" outputViewType="Aggregation" cacheInvalidationPeriod="NONE" enforceSqlExecution="true" application="BAS">
+<descriptions defaultDescription="CV_CHVW"/>
+<localVariables/>
+<variableMappings/>
+<dataSources>
+  <DataSource id="DM-Cleasing::CHVW_QAS">
+    <resourceUri>DM-Cleasing::CHVW_QAS</resourceUri>
+  </DataSource>
+</dataSources>
+<snapshotProcedures/>
+<calculationViews>
+  <calculationView xsi:type="Calculation:ProjectionView" id="Projection_1">
+    <viewAttributes>
+      <viewAttribute id="MANDT"/>
+      <viewAttribute id="XZUGA"/>
+      <viewAttribute id="WERKS"/>
+      <viewAttribute id="MATNR"/>
+      <viewAttribute id="CHARG"/>
+      <viewAttribute id="AUFNR"/>
+      <viewAttribute id="AUFPS"/>
+      <viewAttribute id="EBELN"/>
+      <viewAttribute id="EBELP"/>
+      <viewAttribute id="KDAUF"/>
+      <viewAttribute id="KDPOS"/>
+      <viewAttribute id="MBLNR"/>
+      <viewAttribute id="MJAHR"/>
+      <viewAttribute id="ZEILE"/>
+      <viewAttribute id="BUDAT"/>
+      <viewAttribute id="SHKZG"/>
+      <viewAttribute id="BWART"/>
+      <viewAttribute id="XSTBW"/>
+      <viewAttribute id="KZBEW"/>
+      <viewAttribute id="SOBKZ"/>
+      <viewAttribute id="MENGE"/>
+      <viewAttribute id="MEINS"/>
+      <viewAttribute id="ZUSCH"/>
+      <viewAttribute id="ZUSTD"/>
+      <viewAttribute id="VERAB"/>
+      <viewAttribute id="VFDAT"/>
+      <viewAttribute id="UMWRK"/>
+      <viewAttribute id="UMMAT"/>
+      <viewAttribute id="UMCHA"/>
+      <viewAttribute id="LIFNR"/>
+      <viewAttribute id="LICHA"/>
+      <viewAttribute id="KUNNR"/>
+      <viewAttribute id="PSTYP"/>
+      <viewAttribute id="AUTYP"/>
+      <viewAttribute id="VBELN"/>
+      <viewAttribute id="POSNR"/>
+      <viewAttribute id="DUMMY"/>
+      <viewAttribute id="MILL_OC_AUFNR_O"/>
+    </viewAttributes>
+    <calculatedViewAttributes>
+      <calculatedViewAttribute id="COUNT" datatype="BIGINT" expressionLanguage="SQL">
+        <formula>1</formula>
+      </calculatedViewAttribute>
+    </calculatedViewAttributes>
+    <input node="DM-Cleasing::CHVW_QAS"/>
+  </calculationView>
+</calculationViews>
+
+<logicalModel id="Projection_1">
+  <attributes>
+    <attribute id="MANDT" order="1" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Mandante"/>
+      <keyMapping columnObjectName="Projection_1" columnName="MANDT"/>
+    </attribute>
+    <attribute id="XZUGA" order="2" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Sin entrada"/>
+      <keyMapping columnObjectName="Projection_1" columnName="XZUGA"/>
+    </attribute>
+    <attribute id="WERKS" order="3" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Centro"/>
+      <keyMapping columnObjectName="Projection_1" columnName="WERKS"/>
+    </attribute>
+    <attribute id="MATNR" order="4" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Número de material"/>
+      <keyMapping columnObjectName="Projection_1" columnName="MATNR"/>
+    </attribute>
+    <attribute id="CHARG" order="5" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Número de lote"/>
+      <keyMapping columnObjectName="Projection_1" columnName="CHARG"/>
+    </attribute>
+    <attribute id="AUFNR" order="6" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Número de orden"/>
+      <keyMapping columnObjectName="Projection_1" columnName="AUFNR"/>
+    </attribute>
+    <attribute id="AUFPS" order="7" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Número de posición de orden"/>
+      <keyMapping columnObjectName="Projection_1" columnName="AUFPS"/>
+    </attribute>
+    <attribute id="EBELN" order="8" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Número del documento de compras"/>
+      <keyMapping columnObjectName="Projection_1" columnName="EBELN"/>
+    </attribute>
+    <attribute id="EBELP" order="9" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Número de posición del documento de compras"/>
+      <keyMapping columnObjectName="Projection_1" columnName="EBELP"/>
+    </attribute>
+    <attribute id="KDAUF" order="10" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Número del pedido de cliente"/>
+      <keyMapping columnObjectName="Projection_1" columnName="KDAUF"/>
+    </attribute>
+    <attribute id="KDPOS" order="11" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Número de posición en el pedido de cliente"/>
+      <keyMapping columnObjectName="Projection_1" columnName="KDPOS"/>
+    </attribute>
+    <attribute id="MBLNR" order="12" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Número de documento material"/>
+      <keyMapping columnObjectName="Projection_1" columnName="MBLNR"/>
+    </attribute>
+    <attribute id="MJAHR" order="13" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Ejercicio del documento de material"/>
+      <keyMapping columnObjectName="Projection_1" columnName="MJAHR"/>
+    </attribute>
+    <attribute id="ZEILE" order="14" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Posición en documento de material"/>
+      <keyMapping columnObjectName="Projection_1" columnName="ZEILE"/>
+    </attribute>
+    <attribute id="BUDAT" order="15" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Fecha de contabilización en el documento"/>
+      <keyMapping columnObjectName="Projection_1" columnName="BUDAT"/>
+    </attribute>
+    <attribute id="SHKZG" order="16" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Indicador debe/haber"/>
+      <keyMapping columnObjectName="Projection_1" columnName="SHKZG"/>
+    </attribute>
+    <attribute id="BWART" order="17" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Clase de movimiento (gestión stocks)"/>
+      <keyMapping columnObjectName="Projection_1" columnName="BWART"/>
+    </attribute>
+    <attribute id="XSTBW" order="18" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Clase movimiento anulación"/>
+      <keyMapping columnObjectName="Projection_1" columnName="XSTBW"/>
+    </attribute>
+    <attribute id="KZBEW" order="19" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Indicador de movimiento"/>
+      <keyMapping columnObjectName="Projection_1" columnName="KZBEW"/>
+    </attribute>
+    <attribute id="SOBKZ" order="20" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Indicador de stock especial"/>
+      <keyMapping columnObjectName="Projection_1" columnName="SOBKZ"/>
+    </attribute>
+    <attribute id="MEINS" order="22" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Unidad de medida base"/>
+      <keyMapping columnObjectName="Projection_1" columnName="MEINS"/>
+    </attribute>
+    <attribute id="ZUSCH" order="23" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Clave de estado de lote"/>
+      <keyMapping columnObjectName="Projection_1" columnName="ZUSCH"/>
+    </attribute>
+    <attribute id="ZUSTD" order="24" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Lote en stock no libre"/>
+      <keyMapping columnObjectName="Projection_1" columnName="ZUSTD"/>
+    </attribute>
+    <attribute id="VERAB" order="25" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Fecha de disponibilidad"/>
+      <keyMapping columnObjectName="Projection_1" columnName="VERAB"/>
+    </attribute>
+    <attribute id="VFDAT" order="26" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Fecha de caducidad o fecha preferente de consumo"/>
+      <keyMapping columnObjectName="Projection_1" columnName="VFDAT"/>
+    </attribute>
+    <attribute id="UMWRK" order="27" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Centro receptor/emisor"/>
+      <keyMapping columnObjectName="Projection_1" columnName="UMWRK"/>
+    </attribute>
+    <attribute id="UMMAT" order="28" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Material receptor/emisor"/>
+      <keyMapping columnObjectName="Projection_1" columnName="UMMAT"/>
+    </attribute>
+    <attribute id="UMCHA" order="29" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Lote receptor/emisor"/>
+      <keyMapping columnObjectName="Projection_1" columnName="UMCHA"/>
+    </attribute>
+    <attribute id="LIFNR" order="30" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Número de cuenta del proveedor o acreedor"/>
+      <keyMapping columnObjectName="Projection_1" columnName="LIFNR"/>
+    </attribute>
+    <attribute id="LICHA" order="31" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Número de lote de proveedor"/>
+      <keyMapping columnObjectName="Projection_1" columnName="LICHA"/>
+    </attribute>
+    <attribute id="KUNNR" order="32" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Nº de cliente 1"/>
+      <keyMapping columnObjectName="Projection_1" columnName="KUNNR"/>
+    </attribute>
+    <attribute id="PSTYP" order="33" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Tipo de posición del documento de compras"/>
+      <keyMapping columnObjectName="Projection_1" columnName="PSTYP"/>
+    </attribute>
+    <attribute id="AUTYP" order="34" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Tipo de orden"/>
+      <keyMapping columnObjectName="Projection_1" columnName="AUTYP"/>
+    </attribute>
+    <attribute id="VBELN" order="35" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Entrega"/>
+      <keyMapping columnObjectName="Projection_1" columnName="VBELN"/>
+    </attribute>
+    <attribute id="POSNR" order="36" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Posición de entrega"/>
+      <keyMapping columnObjectName="Projection_1" columnName="POSNR"/>
+    </attribute>
+    <attribute id="DUMMY" order="37" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Función ficticia de long.1"/>
+      <keyMapping columnObjectName="Projection_1" columnName="DUMMY"/>
+    </attribute>
+    <attribute id="MILL_OC_AUFNR_O" order="38" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Número de orden de la orden agrupada"/>
+      <keyMapping columnObjectName="Projection_1" columnName="MILL_OC_AUFNR_O"/>
+    </attribute>
+  </attributes>
+  <calculatedAttributes/>
+  <baseMeasures>
+    <measure id="MENGE" order="21" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="Cantidad"/>
+      <measureMapping columnObjectName="Projection_1" columnName="MENGE"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+    <measure id="COUNT" order="39" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="COUNT"/>
+      <measureMapping columnObjectName="Projection_1" columnName="COUNT"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+  </baseMeasures>
+  <calculatedMeasures/>
+  <restrictedMeasures/>
+  <localDimensions/>
+</logicalModel>
+<layout>
+  <shapes>
+    <shape expanded="true" modelObjectName="Output" modelObjectNameSpace="MeasureGroup">
+      <upperLeftCorner x="40" y="85"/>
+    </shape>
+    
+  
+    <shape expanded="true" modelObjectName="Projection_1" modelObjectNameSpace="CalculationView">
+      <upperLeftCorner x="78" y="222"/>
+      <rectangleSize height="30" width="203"/>
+    </shape>
+  </shapes>
+</layout>
+</Calculation:scenario>

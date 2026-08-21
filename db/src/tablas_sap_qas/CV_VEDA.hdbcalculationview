@@ -1,0 +1,188 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Calculation:scenario xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:Calculation="http://www.sap.com/ndb/BiModelCalculation.ecore" id="DM-Cleasing.tablas_sap_qas::CV_VEDA" applyPrivilegeType="NONE" dataCategory="CUBE" schemaVersion="3.0" hierarchyGeneration="SQL" outputViewType="Aggregation" cacheInvalidationPeriod="NONE" enforceSqlExecution="true" application="BAS">
+<descriptions defaultDescription="CV_VEDA"/>
+<localVariables/>
+<variableMappings/>
+<dataSources>
+  <DataSource id="DM-Cleasing::VEDA_QAS">
+    <resourceUri>DM-Cleasing::VEDA_QAS</resourceUri>
+  </DataSource>
+</dataSources>
+<snapshotProcedures/>
+<calculationViews>
+  <calculationView xsi:type="Calculation:ProjectionView" id="Projection_1">
+    <viewAttributes>
+      <viewAttribute id="MANDT"/>
+      <viewAttribute id="VBELN"/>
+      <viewAttribute id="VPOSN"/>
+      <viewAttribute id="VLAUFZ"/>
+      <viewAttribute id="VLAUEZ"/>
+      <viewAttribute id="VLAUFK"/>
+      <viewAttribute id="VINSDAT"/>
+      <viewAttribute id="VABNDAT"/>
+      <viewAttribute id="VBEGDAT"/>
+      <viewAttribute id="VUNTDAT"/>
+      <viewAttribute id="VKUESCH"/>
+      <viewAttribute id="VAKTSCH"/>
+      <viewAttribute id="VEINDAT"/>
+      <viewAttribute id="VWUNDAT"/>
+      <viewAttribute id="VKUEPAR"/>
+      <viewAttribute id="VKUEGRU"/>
+      <viewAttribute id="VENDDAT"/>
+      <viewAttribute id="VBELKUE"/>
+      <viewAttribute id="VBEDKUE"/>
+      <viewAttribute id="VBEGREG"/>
+      <viewAttribute id="VVORZEIT"/>
+      <viewAttribute id="VVOREIN"/>
+      <viewAttribute id="VDEMDAT"/>
+      <viewAttribute id="VASDA"/>
+      <viewAttribute id="WIMID"/>
+      <viewAttribute id="VASDR"/>
+      <viewAttribute id="VENDREG"/>
+    </viewAttributes>
+    <calculatedViewAttributes>
+      <calculatedViewAttribute id="COUNT" datatype="BIGINT" expressionLanguage="SQL">
+        <formula>1</formula>
+      </calculatedViewAttribute>
+    </calculatedViewAttributes>
+    <input node="DM-Cleasing::VEDA_QAS"/>
+  </calculationView>
+</calculationViews>
+
+<logicalModel id="Projection_1">
+  <attributes>
+    <attribute id="MANDT" order="1" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="MANDT"/>
+      <keyMapping columnObjectName="Projection_1" columnName="MANDT"/>
+    </attribute>
+    <attribute id="VBELN" order="2" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="VBELN"/>
+      <keyMapping columnObjectName="Projection_1" columnName="VBELN"/>
+    </attribute>
+    <attribute id="VPOSN" order="3" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="VPOSN"/>
+      <keyMapping columnObjectName="Projection_1" columnName="VPOSN"/>
+    </attribute>
+    <attribute id="VLAUFZ" order="4" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="VLAUFZ"/>
+      <keyMapping columnObjectName="Projection_1" columnName="VLAUFZ"/>
+    </attribute>
+    <attribute id="VLAUEZ" order="5" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="VLAUEZ"/>
+      <keyMapping columnObjectName="Projection_1" columnName="VLAUEZ"/>
+    </attribute>
+    <attribute id="VLAUFK" order="6" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="VLAUFK"/>
+      <keyMapping columnObjectName="Projection_1" columnName="VLAUFK"/>
+    </attribute>
+    <attribute id="VINSDAT" order="7" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="VINSDAT"/>
+      <keyMapping columnObjectName="Projection_1" columnName="VINSDAT"/>
+    </attribute>
+    <attribute id="VABNDAT" order="8" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="VABNDAT"/>
+      <keyMapping columnObjectName="Projection_1" columnName="VABNDAT"/>
+    </attribute>
+    <attribute id="VBEGDAT" order="9" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="VBEGDAT"/>
+      <keyMapping columnObjectName="Projection_1" columnName="VBEGDAT"/>
+    </attribute>
+    <attribute id="VUNTDAT" order="10" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="VUNTDAT"/>
+      <keyMapping columnObjectName="Projection_1" columnName="VUNTDAT"/>
+    </attribute>
+    <attribute id="VKUESCH" order="11" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="VKUESCH"/>
+      <keyMapping columnObjectName="Projection_1" columnName="VKUESCH"/>
+    </attribute>
+    <attribute id="VAKTSCH" order="12" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="VAKTSCH"/>
+      <keyMapping columnObjectName="Projection_1" columnName="VAKTSCH"/>
+    </attribute>
+    <attribute id="VEINDAT" order="13" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="VEINDAT"/>
+      <keyMapping columnObjectName="Projection_1" columnName="VEINDAT"/>
+    </attribute>
+    <attribute id="VWUNDAT" order="14" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="VWUNDAT"/>
+      <keyMapping columnObjectName="Projection_1" columnName="VWUNDAT"/>
+    </attribute>
+    <attribute id="VKUEPAR" order="15" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="VKUEPAR"/>
+      <keyMapping columnObjectName="Projection_1" columnName="VKUEPAR"/>
+    </attribute>
+    <attribute id="VKUEGRU" order="16" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="VKUEGRU"/>
+      <keyMapping columnObjectName="Projection_1" columnName="VKUEGRU"/>
+    </attribute>
+    <attribute id="VENDDAT" order="17" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="VENDDAT"/>
+      <keyMapping columnObjectName="Projection_1" columnName="VENDDAT"/>
+    </attribute>
+    <attribute id="VBELKUE" order="18" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="VBELKUE"/>
+      <keyMapping columnObjectName="Projection_1" columnName="VBELKUE"/>
+    </attribute>
+    <attribute id="VBEDKUE" order="19" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="VBEDKUE"/>
+      <keyMapping columnObjectName="Projection_1" columnName="VBEDKUE"/>
+    </attribute>
+    <attribute id="VBEGREG" order="20" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="VBEGREG"/>
+      <keyMapping columnObjectName="Projection_1" columnName="VBEGREG"/>
+    </attribute>
+    <attribute id="VVORZEIT" order="21" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="VVORZEIT"/>
+      <keyMapping columnObjectName="Projection_1" columnName="VVORZEIT"/>
+    </attribute>
+    <attribute id="VVOREIN" order="22" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="VVOREIN"/>
+      <keyMapping columnObjectName="Projection_1" columnName="VVOREIN"/>
+    </attribute>
+    <attribute id="VDEMDAT" order="23" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="VDEMDAT"/>
+      <keyMapping columnObjectName="Projection_1" columnName="VDEMDAT"/>
+    </attribute>
+    <attribute id="VASDA" order="24" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="VASDA"/>
+      <keyMapping columnObjectName="Projection_1" columnName="VASDA"/>
+    </attribute>
+    <attribute id="WIMID" order="25" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="WIMID"/>
+      <keyMapping columnObjectName="Projection_1" columnName="WIMID"/>
+    </attribute>
+    <attribute id="VASDR" order="26" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="VASDR"/>
+      <keyMapping columnObjectName="Projection_1" columnName="VASDR"/>
+    </attribute>
+    <attribute id="VENDREG" order="27" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="VENDREG"/>
+      <keyMapping columnObjectName="Projection_1" columnName="VENDREG"/>
+    </attribute>
+  </attributes>
+  <calculatedAttributes/>
+  <baseMeasures>
+    <measure id="COUNT" order="28" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="COUNT"/>
+      <measureMapping columnObjectName="Projection_1" columnName="COUNT"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+  </baseMeasures>
+  <calculatedMeasures/>
+  <restrictedMeasures/>
+  <localDimensions/>
+</logicalModel>
+<layout>
+  <shapes>
+    <shape expanded="true" modelObjectName="Output" modelObjectNameSpace="MeasureGroup">
+      <upperLeftCorner x="40" y="85"/>
+    </shape>
+    
+  
+    <shape expanded="true" modelObjectName="Projection_1" modelObjectNameSpace="CalculationView">
+      <upperLeftCorner x="61" y="199"/>
+      <rectangleSize height="30" width="204"/>
+    </shape>
+  </shapes>
+</layout>
+</Calculation:scenario>

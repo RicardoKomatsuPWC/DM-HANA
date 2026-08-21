@@ -1,0 +1,233 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Calculation:scenario xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:Calculation="http://www.sap.com/ndb/BiModelCalculation.ecore" id="DM-Cleasing.tablas_sap_qas::CV_QPMZ" applyPrivilegeType="NONE" dataCategory="CUBE" schemaVersion="3.0" hierarchyGeneration="SQL" outputViewType="Aggregation" cacheInvalidationPeriod="NONE" enforceSqlExecution="true" application="BAS">
+<descriptions defaultDescription="CV"/>
+<localVariables/>
+<variableMappings/>
+<dataSources>
+  <DataSource id="DM-Cleasing::QPMZ_QAS">
+    <resourceUri>DM-Cleasing::QPMZ_QAS</resourceUri>
+  </DataSource>
+</dataSources>
+<snapshotProcedures/>
+<calculationViews>
+  <calculationView xsi:type="Calculation:ProjectionView" id="Projection_1">
+    <viewAttributes>
+      <viewAttribute id="MANDT"/>
+      <viewAttribute id="ZAEHLER"/>
+      <viewAttribute id="MKMNR"/>
+      <viewAttribute id="VERSION"/>
+      <viewAttribute id="WERKPM"/>
+      <viewAttribute id="PMETHODE"/>
+      <viewAttribute id="VERSPM"/>
+      <viewAttribute id="WERKMK"/>
+      <viewAttribute id="GUELTIGAB"/>
+      <viewAttribute id="ANONR"/>
+      <viewAttribute id="KATAB1"/>
+      <viewAttribute id="KATALGART1"/>
+      <viewAttribute id="AUSWMENGE1"/>
+      <viewAttribute id="VERSION1"/>
+      <viewAttribute id="AUSWMGWRK1"/>
+      <viewAttribute id="KATAB2"/>
+      <viewAttribute id="KATALGART2"/>
+      <viewAttribute id="AUSWMENGE2"/>
+      <viewAttribute id="VERSION2"/>
+      <viewAttribute id="AUSWMGWRK2"/>
+      <viewAttribute id="KATAB3"/>
+      <viewAttribute id="KATALGART3"/>
+      <viewAttribute id="AUSWMENGE3"/>
+      <viewAttribute id="VERSION3"/>
+      <viewAttribute id="AUSWMGWRK3"/>
+      <viewAttribute id="KATAB4"/>
+      <viewAttribute id="KATALGART4"/>
+      <viewAttribute id="AUSWMENGE4"/>
+      <viewAttribute id="VERSION4"/>
+      <viewAttribute id="AUSWMGWRK4"/>
+      <viewAttribute id="KATAB5"/>
+      <viewAttribute id="KATALGART5"/>
+      <viewAttribute id="AUSWMENGE5"/>
+      <viewAttribute id="VERSION5"/>
+      <viewAttribute id="AUSWMGWRK5"/>
+      <viewAttribute id="GELOESCHT"/>
+    </viewAttributes>
+    <calculatedViewAttributes>
+      <calculatedViewAttribute id="COUNT" datatype="BIGINT" expressionLanguage="SQL">
+        <formula>1</formula>
+      </calculatedViewAttribute>
+    </calculatedViewAttributes>
+    <input node="DM-Cleasing::QPMZ_QAS"/>
+  </calculationView>
+</calculationViews>
+
+<logicalModel id="Projection_1">
+  <attributes>
+    <attribute id="MANDT" order="1" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Mandante"/>
+      <keyMapping columnObjectName="Projection_1" columnName="MANDT"/>
+    </attribute>
+    <attribute id="ZAEHLER" order="2" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Centro de caract.insp.maestra"/>
+      <keyMapping columnObjectName="Projection_1" columnName="ZAEHLER"/>
+    </attribute>
+    <attribute id="MKMNR" order="3" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Car.inspección maestras"/>
+      <keyMapping columnObjectName="Projection_1" columnName="MKMNR"/>
+    </attribute>
+    <attribute id="VERSION" order="4" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Número versión de caract.insp.maestra"/>
+      <keyMapping columnObjectName="Projection_1" columnName="VERSION"/>
+    </attribute>
+    <attribute id="WERKPM" order="5" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Centro del método de inspección"/>
+      <keyMapping columnObjectName="Projection_1" columnName="WERKPM"/>
+    </attribute>
+    <attribute id="PMETHODE" order="6" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Método de inspección"/>
+      <keyMapping columnObjectName="Projection_1" columnName="PMETHODE"/>
+    </attribute>
+    <attribute id="VERSPM" order="7" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Número de versión del método de inspección"/>
+      <keyMapping columnObjectName="Projection_1" columnName="VERSPM"/>
+    </attribute>
+    <attribute id="WERKMK" order="8" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Centro"/>
+      <keyMapping columnObjectName="Projection_1" columnName="WERKMK"/>
+    </attribute>
+    <attribute id="GUELTIGAB" order="9" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Fecha inicio validez"/>
+      <keyMapping columnObjectName="Projection_1" columnName="GUELTIGAB"/>
+    </attribute>
+    <attribute id="ANONR" order="10" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Posición"/>
+      <keyMapping columnObjectName="Projection_1" columnName="ANONR"/>
+    </attribute>
+    <attribute id="KATAB1" order="11" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="La entr.catálogo es un conj.selec."/>
+      <keyMapping columnObjectName="Projection_1" columnName="KATAB1"/>
+    </attribute>
+    <attribute id="KATALGART1" order="12" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Cl.catálogo de gr.códigos o conj.selec.asignado"/>
+      <keyMapping columnObjectName="Projection_1" columnName="KATALGART1"/>
+    </attribute>
+    <attribute id="AUSWMENGE1" order="13" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Gr.código o conjunto de selección asignado"/>
+      <keyMapping columnObjectName="Projection_1" columnName="AUSWMENGE1"/>
+    </attribute>
+    <attribute id="VERSION1" order="14" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Número de versión"/>
+      <keyMapping columnObjectName="Projection_1" columnName="VERSION1"/>
+    </attribute>
+    <attribute id="AUSWMGWRK1" order="15" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Centro del conjunto de selección asignado"/>
+      <keyMapping columnObjectName="Projection_1" columnName="AUSWMGWRK1"/>
+    </attribute>
+    <attribute id="KATAB2" order="16" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="La entr.catálogo es un conj.selec."/>
+      <keyMapping columnObjectName="Projection_1" columnName="KATAB2"/>
+    </attribute>
+    <attribute id="KATALGART2" order="17" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Cl.catálogo de gr.códigos o conj.selec.asignado"/>
+      <keyMapping columnObjectName="Projection_1" columnName="KATALGART2"/>
+    </attribute>
+    <attribute id="AUSWMENGE2" order="18" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Gr.código o conjunto de selección asignado"/>
+      <keyMapping columnObjectName="Projection_1" columnName="AUSWMENGE2"/>
+    </attribute>
+    <attribute id="VERSION2" order="19" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Número de versión"/>
+      <keyMapping columnObjectName="Projection_1" columnName="VERSION2"/>
+    </attribute>
+    <attribute id="AUSWMGWRK2" order="20" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Centro del conjunto de selección asignado"/>
+      <keyMapping columnObjectName="Projection_1" columnName="AUSWMGWRK2"/>
+    </attribute>
+    <attribute id="KATAB3" order="21" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="La entr.catálogo es un conj.selec."/>
+      <keyMapping columnObjectName="Projection_1" columnName="KATAB3"/>
+    </attribute>
+    <attribute id="KATALGART3" order="22" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Cl.catálogo de gr.códigos o conj.selec.asignado"/>
+      <keyMapping columnObjectName="Projection_1" columnName="KATALGART3"/>
+    </attribute>
+    <attribute id="AUSWMENGE3" order="23" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Gr.código o conjunto de selección asignado"/>
+      <keyMapping columnObjectName="Projection_1" columnName="AUSWMENGE3"/>
+    </attribute>
+    <attribute id="VERSION3" order="24" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Número de versión"/>
+      <keyMapping columnObjectName="Projection_1" columnName="VERSION3"/>
+    </attribute>
+    <attribute id="AUSWMGWRK3" order="25" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Centro del conjunto de selección asignado"/>
+      <keyMapping columnObjectName="Projection_1" columnName="AUSWMGWRK3"/>
+    </attribute>
+    <attribute id="KATAB4" order="26" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="La entr.catálogo es un conj.selec."/>
+      <keyMapping columnObjectName="Projection_1" columnName="KATAB4"/>
+    </attribute>
+    <attribute id="KATALGART4" order="27" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Cl.catálogo de gr.códigos o conj.selec.asignado"/>
+      <keyMapping columnObjectName="Projection_1" columnName="KATALGART4"/>
+    </attribute>
+    <attribute id="AUSWMENGE4" order="28" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Gr.código o conjunto de selección asignado"/>
+      <keyMapping columnObjectName="Projection_1" columnName="AUSWMENGE4"/>
+    </attribute>
+    <attribute id="VERSION4" order="29" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Número de versión"/>
+      <keyMapping columnObjectName="Projection_1" columnName="VERSION4"/>
+    </attribute>
+    <attribute id="AUSWMGWRK4" order="30" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Centro del conjunto de selección asignado"/>
+      <keyMapping columnObjectName="Projection_1" columnName="AUSWMGWRK4"/>
+    </attribute>
+    <attribute id="KATAB5" order="31" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="La entr.catálogo es un conj.selec."/>
+      <keyMapping columnObjectName="Projection_1" columnName="KATAB5"/>
+    </attribute>
+    <attribute id="KATALGART5" order="32" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Cl.catálogo de gr.códigos o conj.selec.asignado"/>
+      <keyMapping columnObjectName="Projection_1" columnName="KATALGART5"/>
+    </attribute>
+    <attribute id="AUSWMENGE5" order="33" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Gr.código o conjunto de selección asignado"/>
+      <keyMapping columnObjectName="Projection_1" columnName="AUSWMENGE5"/>
+    </attribute>
+    <attribute id="VERSION5" order="34" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Número de versión"/>
+      <keyMapping columnObjectName="Projection_1" columnName="VERSION5"/>
+    </attribute>
+    <attribute id="AUSWMGWRK5" order="35" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Centro del conjunto de selección asignado"/>
+      <keyMapping columnObjectName="Projection_1" columnName="AUSWMGWRK5"/>
+    </attribute>
+    <attribute id="GELOESCHT" order="36" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Registro de datos borrado"/>
+      <keyMapping columnObjectName="Projection_1" columnName="GELOESCHT"/>
+    </attribute>
+  </attributes>
+  <calculatedAttributes/>
+  <baseMeasures>
+    <measure id="COUNT" order="37" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="COUNT"/>
+      <measureMapping columnObjectName="Projection_1" columnName="COUNT"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+  </baseMeasures>
+  <calculatedMeasures/>
+  <restrictedMeasures/>
+  <localDimensions/>
+</logicalModel>
+<layout>
+  <shapes>
+    <shape expanded="true" modelObjectName="Output" modelObjectNameSpace="MeasureGroup">
+      <upperLeftCorner x="40" y="85"/>
+    </shape>
+    
+  
+    <shape expanded="true" modelObjectName="Projection_1" modelObjectNameSpace="CalculationView">
+      <upperLeftCorner x="100" y="186"/>
+      <rectangleSize height="30" width="160"/>
+    </shape>
+  </shapes>
+</layout>
+</Calculation:scenario>

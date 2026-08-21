@@ -1,0 +1,108 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Calculation:scenario xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:Calculation="http://www.sap.com/ndb/BiModelCalculation.ecore" id="DM-Cleasing.tablas_sap_qas::CV_KNB5" applyPrivilegeType="NONE" dataCategory="CUBE" schemaVersion="3.0" hierarchyGeneration="SQL" outputViewType="Aggregation" cacheInvalidationPeriod="NONE" enforceSqlExecution="true" application="BAS">
+<descriptions defaultDescription="CV_KNB5"/>
+<localVariables/>
+<variableMappings/>
+<dataSources>
+  <DataSource id="DM-Cleasing::KNB5_QAS">
+    <resourceUri>DM-Cleasing::KNB5_QAS</resourceUri>
+  </DataSource>
+</dataSources>
+<snapshotProcedures/>
+<calculationViews>
+  <calculationView xsi:type="Calculation:ProjectionView" id="Projection_1">
+    <viewAttributes>
+      <viewAttribute id="MANDT"/>
+      <viewAttribute id="KUNNR"/>
+      <viewAttribute id="BUKRS"/>
+      <viewAttribute id="MABER"/>
+      <viewAttribute id="MAHNA"/>
+      <viewAttribute id="MANSP"/>
+      <viewAttribute id="MADAT"/>
+      <viewAttribute id="MAHNS"/>
+      <viewAttribute id="KNRMA"/>
+      <viewAttribute id="GMVDT"/>
+      <viewAttribute id="BUSAB"/>
+    </viewAttributes>
+    <calculatedViewAttributes>
+      <calculatedViewAttribute id="COUNT" datatype="BIGINT" expressionLanguage="SQL">
+        <formula>1</formula>
+      </calculatedViewAttribute>
+    </calculatedViewAttributes>
+    <input node="DM-Cleasing::KNB5_QAS"/>
+  </calculationView>
+</calculationViews>
+
+<logicalModel id="Projection_1">
+  <attributes>
+    <attribute id="MANDT" order="1" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Mandante"/>
+      <keyMapping columnObjectName="Projection_1" columnName="MANDT"/>
+    </attribute>
+    <attribute id="KUNNR" order="2" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Nº de cliente 1"/>
+      <keyMapping columnObjectName="Projection_1" columnName="KUNNR"/>
+    </attribute>
+    <attribute id="BUKRS" order="3" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Sociedad"/>
+      <keyMapping columnObjectName="Projection_1" columnName="BUKRS"/>
+    </attribute>
+    <attribute id="MABER" order="4" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Área de reclamación"/>
+      <keyMapping columnObjectName="Projection_1" columnName="MABER"/>
+    </attribute>
+    <attribute id="MAHNA" order="5" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Procedimiento de reclamación"/>
+      <keyMapping columnObjectName="Projection_1" columnName="MAHNA"/>
+    </attribute>
+    <attribute id="MANSP" order="6" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Bloqueo de reclamación"/>
+      <keyMapping columnObjectName="Projection_1" columnName="MANSP"/>
+    </attribute>
+    <attribute id="MADAT" order="7" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Fecha de la última reclamación"/>
+      <keyMapping columnObjectName="Projection_1" columnName="MADAT"/>
+    </attribute>
+    <attribute id="MAHNS" order="8" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Nivel de reclamación"/>
+      <keyMapping columnObjectName="Projection_1" columnName="MAHNS"/>
+    </attribute>
+    <attribute id="KNRMA" order="9" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Número de cuenta del receptor de la reclamación"/>
+      <keyMapping columnObjectName="Projection_1" columnName="KNRMA"/>
+    </attribute>
+    <attribute id="GMVDT" order="10" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Fecha del procedimiento de reclamación judicial"/>
+      <keyMapping columnObjectName="Projection_1" columnName="GMVDT"/>
+    </attribute>
+    <attribute id="BUSAB" order="11" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Responsable de la reclamación"/>
+      <keyMapping columnObjectName="Projection_1" columnName="BUSAB"/>
+    </attribute>
+  </attributes>
+  <calculatedAttributes/>
+  <baseMeasures>
+    <measure id="COUNT" order="12" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="COUNT"/>
+      <measureMapping columnObjectName="Projection_1" columnName="COUNT"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+  </baseMeasures>
+  <calculatedMeasures/>
+  <restrictedMeasures/>
+  <localDimensions/>
+</logicalModel>
+<layout>
+  <shapes>
+    <shape expanded="true" modelObjectName="Output" modelObjectNameSpace="MeasureGroup">
+      <upperLeftCorner x="40" y="85"/>
+    </shape>
+    
+  
+    <shape expanded="true" modelObjectName="Projection_1" modelObjectNameSpace="CalculationView">
+      <upperLeftCorner x="83" y="203"/>
+      <rectangleSize height="30" width="194"/>
+    </shape>
+  </shapes>
+</layout>
+</Calculation:scenario>

@@ -1,0 +1,390 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Calculation:scenario xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:Calculation="http://www.sap.com/ndb/BiModelCalculation.ecore" id="DM-Cleasing.tablas_sap_qas::CV_MHIS" applyPrivilegeType="NONE" dataCategory="CUBE" schemaVersion="3.0" hierarchyGeneration="SQL" outputViewType="Aggregation" cacheInvalidationPeriod="NONE" enforceSqlExecution="true" application="BAS">
+<descriptions defaultDescription="CV_MHIS"/>
+<localVariables/>
+<variableMappings/>
+<dataSources>
+  <DataSource id="DM-Cleasing::MHIS_QAS">
+    <resourceUri>DM-Cleasing::MHIS_QAS</resourceUri>
+  </DataSource>
+</dataSources>
+<snapshotProcedures/>
+<calculationViews>
+  <calculationView xsi:type="Calculation:ProjectionView" id="Projection_1">
+    <viewAttributes>
+      <viewAttribute id="MANDT"/>
+      <viewAttribute id="WARPL"/>
+      <viewAttribute id="ABNUM"/>
+      <viewAttribute id="ZAEHL"/>
+      <viewAttribute id="NPLDA"/>
+      <viewAttribute id="TERMA"/>
+      <viewAttribute id="STADT"/>
+      <viewAttribute id="LRMDT"/>
+      <viewAttribute id="OFFZE"/>
+      <viewAttribute id="OFFZO"/>
+      <viewAttribute id="ABRUD"/>
+      <viewAttribute id="ABRNA"/>
+      <viewAttribute id="SFAKT"/>
+      <viewAttribute id="TERMK"/>
+      <viewAttribute id="VERSCH"/>
+      <viewAttribute id="TOLER"/>
+      <viewAttribute id="KNNRM"/>
+      <viewAttribute id="KNPRM"/>
+      <viewAttribute id="NPLDO"/>
+      <viewAttribute id="NPLDZ"/>
+      <viewAttribute id="MANDA"/>
+      <viewAttribute id="OFFLE"/>
+      <viewAttribute id="OFFLO"/>
+      <viewAttribute id="KNAUT"/>
+      <viewAttribute id="KNASR"/>
+      <viewAttribute id="TSABR"/>
+      <viewAttribute id="TSVBT"/>
+      <viewAttribute id="TSENQ"/>
+      <viewAttribute id="TSENM"/>
+      <viewAttribute id="HORDA"/>
+      <viewAttribute id="TSTAT"/>
+      <viewAttribute id="FIXDU"/>
+      <viewAttribute id="FIXDA"/>
+      <viewAttribute id="VGNUM"/>
+      <viewAttribute id="ZYKZT"/>
+      <viewAttribute id="ZYKLS"/>
+      <viewAttribute id="PUFFP"/>
+      <viewAttribute id="PUFFN"/>
+      <viewAttribute id="SZAEH"/>
+      <viewAttribute id="RZAEH"/>
+      <viewAttribute id="NZAEH"/>
+      <viewAttribute id="USERMOD"/>
+      <viewAttribute id="DEMAND_ID"/>
+      <viewAttribute id="DEMAND_NO"/>
+      <viewAttribute id="REVISION_NO"/>
+      <viewAttribute id="REV_PLANT"/>
+      <viewAttribute id="ADPOINT"/>
+      <viewAttribute id="ADANDOR"/>
+      <viewAttribute id="ADTGOON"/>
+      <viewAttribute id="ADCYCLE"/>
+      <viewAttribute id="ADUNIT"/>
+      <viewAttribute id="ADOFFSET"/>
+      <viewAttribute id="ADNZAEH"/>
+      <viewAttribute id="ADSTTIME"/>
+      <viewAttribute id="ADCONFTIME"/>
+      <viewAttribute id="CYCLESEQIND"/>
+      <viewAttribute id="ADEXTSTARTDATE"/>
+      <viewAttribute id="ADEXTSTARTTIME"/>
+      <viewAttribute id="ADSYSTARTDATE"/>
+      <viewAttribute id="ADSYSTARTTIME"/>
+      <viewAttribute id="ADOBJECT"/>
+      <viewAttribute id="SETREPEATIND"/>
+      <viewAttribute id="IND_MPLA_API"/>
+      <viewAttribute id="DUE_DATE_TIME"/>
+    </viewAttributes>
+    <calculatedViewAttributes>
+      <calculatedViewAttribute id="COUNT" datatype="BIGINT" expressionLanguage="SQL">
+        <formula>1</formula>
+      </calculatedViewAttribute>
+    </calculatedViewAttributes>
+    <input node="DM-Cleasing::MHIS_QAS"/>
+  </calculationView>
+</calculationViews>
+
+<logicalModel id="Projection_1">
+  <attributes>
+    <attribute id="MANDT" order="1" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Mandante"/>
+      <keyMapping columnObjectName="Projection_1" columnName="MANDT"/>
+    </attribute>
+    <attribute id="WARPL" order="2" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Plan mantenimiento preventivo"/>
+      <keyMapping columnObjectName="Projection_1" columnName="WARPL"/>
+    </attribute>
+    <attribute id="ZAEHL" order="4" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Número de paquete de mantenimiento"/>
+      <keyMapping columnObjectName="Projection_1" columnName="ZAEHL"/>
+    </attribute>
+    <attribute id="NPLDA" order="5" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Siguiente fecha prevista"/>
+      <keyMapping columnObjectName="Projection_1" columnName="NPLDA"/>
+    </attribute>
+    <attribute id="TERMA" order="6" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Clase de programación"/>
+      <keyMapping columnObjectName="Projection_1" columnName="TERMA"/>
+    </attribute>
+    <attribute id="STADT" order="7" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Fecha inicio"/>
+      <keyMapping columnObjectName="Projection_1" columnName="STADT"/>
+    </attribute>
+    <attribute id="LRMDT" order="8" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Fecha de la última conclusión en plan de mantenimiento"/>
+      <keyMapping columnObjectName="Projection_1" columnName="LRMDT"/>
+    </attribute>
+    <attribute id="ABRUD" order="11" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Fecha de la última toma"/>
+      <keyMapping columnObjectName="Projection_1" columnName="ABRUD"/>
+    </attribute>
+    <attribute id="ABRNA" order="12" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Nombre del responsable de la toma"/>
+      <keyMapping columnObjectName="Projection_1" columnName="ABRNA"/>
+    </attribute>
+    <attribute id="TERMK" order="14" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Indicador de programación"/>
+      <keyMapping columnObjectName="Projection_1" columnName="TERMK"/>
+    </attribute>
+    <attribute id="VERSCH" order="15" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Factor de decalaje en conclusión retrasada"/>
+      <keyMapping columnObjectName="Projection_1" columnName="VERSCH"/>
+    </attribute>
+    <attribute id="TOLER" order="16" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Tolerancia en conclusión atrasada (%)"/>
+      <keyMapping columnObjectName="Projection_1" columnName="TOLER"/>
+    </attribute>
+    <attribute id="KNNRM" order="17" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Ind. conexión Y/O plan de contador múltiple"/>
+      <keyMapping columnObjectName="Projection_1" columnName="KNNRM"/>
+    </attribute>
+    <attribute id="KNPRM" order="18" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Indicador valor de contador planif. fijado manualmente"/>
+      <keyMapping columnObjectName="Projection_1" columnName="KNPRM"/>
+    </attribute>
+    <attribute id="NPLDO" order="19" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Última fecha prevista"/>
+      <keyMapping columnObjectName="Projection_1" columnName="NPLDO"/>
+    </attribute>
+    <attribute id="NPLDZ" order="20" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Conclusión para predecesor"/>
+      <keyMapping columnObjectName="Projection_1" columnName="NPLDZ"/>
+    </attribute>
+    <attribute id="MANDA" order="21" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Fecha para toma manual"/>
+      <keyMapping columnObjectName="Projection_1" columnName="MANDA"/>
+    </attribute>
+    <attribute id="KNAUT" order="24" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Reserva"/>
+      <keyMapping columnObjectName="Projection_1" columnName="KNAUT"/>
+    </attribute>
+    <attribute id="KNASR" order="25" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Indicador ciclo pral.(plan MT múltiple) --&gt; utilizac.interna"/>
+      <keyMapping columnObjectName="Projection_1" columnName="KNASR"/>
+    </attribute>
+    <attribute id="TSABR" order="26" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Status de programación: plazo previsto llamado"/>
+      <keyMapping columnObjectName="Projection_1" columnName="TSABR"/>
+    </attribute>
+    <attribute id="TSVBT" order="27" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Status de programación : toma pendiente"/>
+      <keyMapping columnObjectName="Projection_1" columnName="TSVBT"/>
+    </attribute>
+    <attribute id="TSENQ" order="28" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Status de programación: espera al horizonte de toma"/>
+      <keyMapping columnObjectName="Projection_1" columnName="TSENQ"/>
+    </attribute>
+    <attribute id="TSENM" order="29" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Status de programación: detención manual"/>
+      <keyMapping columnObjectName="Projection_1" columnName="TSENM"/>
+    </attribute>
+    <attribute id="HORDA" order="30" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Fecha de toma"/>
+      <keyMapping columnObjectName="Projection_1" columnName="HORDA"/>
+    </attribute>
+    <attribute id="TSTAT" order="31" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Status de programación"/>
+      <keyMapping columnObjectName="Projection_1" columnName="TSTAT"/>
+    </attribute>
+    <attribute id="FIXDU" order="32" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Fijado/Omitido por"/>
+      <keyMapping columnObjectName="Projection_1" columnName="FIXDU"/>
+    </attribute>
+    <attribute id="FIXDA" order="33" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="fijado/omitido el"/>
+      <keyMapping columnObjectName="Projection_1" columnName="FIXDA"/>
+    </attribute>
+    <attribute id="PUFFP" order="37" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Holgura de adelanto en días"/>
+      <keyMapping columnObjectName="Projection_1" columnName="PUFFP"/>
+    </attribute>
+    <attribute id="PUFFN" order="38" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Holgura para retraso en días"/>
+      <keyMapping columnObjectName="Projection_1" columnName="PUFFN"/>
+    </attribute>
+    <attribute id="USERMOD" order="42" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Fecha determinada por usuario"/>
+      <keyMapping columnObjectName="Projection_1" columnName="USERMOD"/>
+    </attribute>
+    <attribute id="DEMAND_ID" order="43" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="ID de las necesidades"/>
+      <keyMapping columnObjectName="Projection_1" columnName="DEMAND_ID"/>
+    </attribute>
+    <attribute id="DEMAND_NO" order="44" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Número de necesidad APO"/>
+      <keyMapping columnObjectName="Projection_1" columnName="DEMAND_NO"/>
+    </attribute>
+    <attribute id="REVISION_NO" order="45" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Revisión de mantenimiento y servicio cliente"/>
+      <keyMapping columnObjectName="Projection_1" columnName="REVISION_NO"/>
+    </attribute>
+    <attribute id="REV_PLANT" order="46" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Centro de planificación del mantenimiento"/>
+      <keyMapping columnObjectName="Projection_1" columnName="REV_PLANT"/>
+    </attribute>
+    <attribute id="ADPOINT" order="47" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Punto de medida"/>
+      <keyMapping columnObjectName="Projection_1" columnName="ADPOINT"/>
+    </attribute>
+    <attribute id="ADANDOR" order="48" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Indicador para una conexión O (OR) o bien Y (AND)"/>
+      <keyMapping columnObjectName="Projection_1" columnName="ADANDOR"/>
+    </attribute>
+    <attribute id="ADTGOON" order="49" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Nueva activación de la programación al alcanzar el adelanto"/>
+      <keyMapping columnObjectName="Projection_1" columnName="ADTGOON"/>
+    </attribute>
+    <attribute id="ADUNIT" order="51" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Unidad para la ejecución de medidas mantenimiento"/>
+      <keyMapping columnObjectName="Projection_1" columnName="ADUNIT"/>
+    </attribute>
+    <attribute id="ADSTTIME" order="54" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Hora inicio de programación"/>
+      <keyMapping columnObjectName="Projection_1" columnName="ADSTTIME"/>
+    </attribute>
+    <attribute id="ADCONFTIME" order="55" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Hora de última ejecución de plan mantenimiento"/>
+      <keyMapping columnObjectName="Projection_1" columnName="ADCONFTIME"/>
+    </attribute>
+    <attribute id="CYCLESEQIND" order="56" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Secuencia set ciclo"/>
+      <keyMapping columnObjectName="Projection_1" columnName="CYCLESEQIND"/>
+    </attribute>
+    <attribute id="ADEXTSTARTDATE" order="57" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Fecha inicio pl.mantenimiento fijada extern."/>
+      <keyMapping columnObjectName="Projection_1" columnName="ADEXTSTARTDATE"/>
+    </attribute>
+    <attribute id="ADEXTSTARTTIME" order="58" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Hora inicio plan mantenim.fijada extern."/>
+      <keyMapping columnObjectName="Projection_1" columnName="ADEXTSTARTTIME"/>
+    </attribute>
+    <attribute id="ADSYSTARTDATE" order="59" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Fe.sistema p.inicio plan mantenimiento"/>
+      <keyMapping columnObjectName="Projection_1" columnName="ADSYSTARTDATE"/>
+    </attribute>
+    <attribute id="ADSYSTARTTIME" order="60" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Hora sistema p.inicio plan manten."/>
+      <keyMapping columnObjectName="Projection_1" columnName="ADSYSTARTTIME"/>
+    </attribute>
+    <attribute id="ADOBJECT" order="61" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Número de objeto"/>
+      <keyMapping columnObjectName="Projection_1" columnName="ADOBJECT"/>
+    </attribute>
+    <attribute id="SETREPEATIND" order="62" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Factor repetición p.sec.set ciclo"/>
+      <keyMapping columnObjectName="Projection_1" columnName="SETREPEATIND"/>
+    </attribute>
+    <attribute id="IND_MPLA_API" order="63" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="IND_MPLA_API"/>
+      <keyMapping columnObjectName="Projection_1" columnName="IND_MPLA_API"/>
+    </attribute>
+    <attribute id="DUE_DATE_TIME" order="64" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Hora inicio de programación"/>
+      <keyMapping columnObjectName="Projection_1" columnName="DUE_DATE_TIME"/>
+    </attribute>
+  </attributes>
+  <calculatedAttributes/>
+  <baseMeasures>
+    <measure id="ABNUM" order="3" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="Número de la toma del plan de mantenimiento"/>
+      <measureMapping columnObjectName="Projection_1" columnName="ABNUM"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+    <measure id="OFFZE" order="9" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="Offset en el ciclo actual"/>
+      <measureMapping columnObjectName="Projection_1" columnName="OFFZE"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+    <measure id="OFFZO" order="10" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="Offset del predecesor"/>
+      <measureMapping columnObjectName="Projection_1" columnName="OFFZO"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+    <measure id="SFAKT" order="13" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="Factor de dilatación"/>
+      <measureMapping columnObjectName="Projection_1" columnName="SFAKT"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+    <measure id="OFFLE" order="22" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="Actividad anual estimada"/>
+      <measureMapping columnObjectName="Projection_1" columnName="OFFLE"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+    <measure id="OFFLO" order="23" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="Desplazamiento considerado"/>
+      <measureMapping columnObjectName="Projection_1" columnName="OFFLO"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+    <measure id="VGNUM" order="34" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="Toma precedente para plan de mantenimiento preventivo"/>
+      <measureMapping columnObjectName="Projection_1" columnName="VGNUM"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+    <measure id="ZYKZT" order="35" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="Ciclo / Offset de un paquete de mantenimiento"/>
+      <measureMapping columnObjectName="Projection_1" columnName="ZYKZT"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+    <measure id="ZYKLS" order="36" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="Ciclo de un paquete mantenimiento en toma"/>
+      <measureMapping columnObjectName="Projection_1" columnName="ZYKLS"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+    <measure id="SZAEH" order="39" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="Valor inicial de contador"/>
+      <measureMapping columnObjectName="Projection_1" columnName="SZAEH"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+    <measure id="RZAEH" order="40" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="Valor de contador para notificación"/>
+      <measureMapping columnObjectName="Projection_1" columnName="RZAEH"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+    <measure id="NZAEH" order="41" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="Siguiente valor planificado de contador"/>
+      <measureMapping columnObjectName="Projection_1" columnName="NZAEH"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+    <measure id="ADCYCLE" order="50" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="Ciclo / Offset de un paquete de mantenimiento"/>
+      <measureMapping columnObjectName="Projection_1" columnName="ADCYCLE"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+    <measure id="ADOFFSET" order="52" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="Offset inicial de un paquete mant. dependiente del tiempo"/>
+      <measureMapping columnObjectName="Projection_1" columnName="ADOFFSET"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+    <measure id="ADNZAEH" order="53" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="Siguiente valor planificado de contador"/>
+      <measureMapping columnObjectName="Projection_1" columnName="ADNZAEH"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+    <measure id="COUNT" order="65" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="COUNT"/>
+      <measureMapping columnObjectName="Projection_1" columnName="COUNT"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+  </baseMeasures>
+  <calculatedMeasures/>
+  <restrictedMeasures/>
+  <localDimensions/>
+</logicalModel>
+<layout>
+  <shapes>
+    <shape expanded="true" modelObjectName="Output" modelObjectNameSpace="MeasureGroup">
+      <upperLeftCorner x="100" y="105"/>
+    
+      <rectangleSize width="160"/>
+    </shape>
+    
+  
+    <shape expanded="true" modelObjectName="Projection_1" modelObjectNameSpace="CalculationView">
+      <upperLeftCorner x="100" y="191"/>
+      <rectangleSize height="30" width="160"/>
+    </shape>
+  </shapes>
+</layout>
+</Calculation:scenario>

@@ -1,0 +1,147 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Calculation:scenario xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:Calculation="http://www.sap.com/ndb/BiModelCalculation.ecore" id="DM-Cleasing.tablas_sap_qas::CV_T351" applyPrivilegeType="NONE" dataCategory="CUBE" schemaVersion="3.0" hierarchyGeneration="SQL" outputViewType="Aggregation" cacheInvalidationPeriod="NONE" enforceSqlExecution="true" application="BAS">
+<descriptions defaultDescription="CV_T351"/>
+<localVariables/>
+<variableMappings/>
+<dataSources>
+  <DataSource id="DM-Cleasing::T351_QAS">
+    <resourceUri>DM-Cleasing::T351_QAS</resourceUri>
+  </DataSource>
+</dataSources>
+<snapshotProcedures/>
+<calculationViews>
+  <calculationView xsi:type="Calculation:ProjectionView" id="Projection_1">
+    <viewAttributes>
+      <viewAttribute id="MANDT"/>
+      <viewAttribute id="STRAT"/>
+      <viewAttribute id="ZEIEH"/>
+      <viewAttribute id="LEIEH"/>
+      <viewAttribute id="ZYK1G"/>
+      <viewAttribute id="ZYK2G"/>
+      <viewAttribute id="ZYK1K"/>
+      <viewAttribute id="ZYK2K"/>
+      <viewAttribute id="ANZP1"/>
+      <viewAttribute id="ANZP2"/>
+      <viewAttribute id="TOLE1"/>
+      <viewAttribute id="TOLE2"/>
+      <viewAttribute id="VERS1"/>
+      <viewAttribute id="VERS2"/>
+      <viewAttribute id="TERMK"/>
+      <viewAttribute id="HORIZ"/>
+      <viewAttribute id="HORIZ_QUALIFIER"/>
+      <viewAttribute id="FABKL"/>
+    </viewAttributes>
+    <calculatedViewAttributes>
+      <calculatedViewAttribute id="COUNT" datatype="BIGINT" expressionLanguage="SQL">
+        <formula>1</formula>
+      </calculatedViewAttribute>
+    </calculatedViewAttributes>
+    <input node="DM-Cleasing::T351_QAS"/>
+  </calculationView>
+</calculationViews>
+
+<logicalModel id="Projection_1">
+  <attributes>
+    <attribute id="MANDT" order="1" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="MANDT"/>
+      <keyMapping columnObjectName="Projection_1" columnName="MANDT"/>
+    </attribute>
+    <attribute id="STRAT" order="2" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="STRAT"/>
+      <keyMapping columnObjectName="Projection_1" columnName="STRAT"/>
+    </attribute>
+    <attribute id="ZEIEH" order="3" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="ZEIEH"/>
+      <keyMapping columnObjectName="Projection_1" columnName="ZEIEH"/>
+    </attribute>
+    <attribute id="LEIEH" order="4" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="LEIEH"/>
+      <keyMapping columnObjectName="Projection_1" columnName="LEIEH"/>
+    </attribute>
+    <attribute id="ANZP1" order="9" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="ANZP1"/>
+      <keyMapping columnObjectName="Projection_1" columnName="ANZP1"/>
+    </attribute>
+    <attribute id="ANZP2" order="10" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="ANZP2"/>
+      <keyMapping columnObjectName="Projection_1" columnName="ANZP2"/>
+    </attribute>
+    <attribute id="TOLE1" order="11" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="TOLE1"/>
+      <keyMapping columnObjectName="Projection_1" columnName="TOLE1"/>
+    </attribute>
+    <attribute id="TOLE2" order="12" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="TOLE2"/>
+      <keyMapping columnObjectName="Projection_1" columnName="TOLE2"/>
+    </attribute>
+    <attribute id="VERS1" order="13" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="VERS1"/>
+      <keyMapping columnObjectName="Projection_1" columnName="VERS1"/>
+    </attribute>
+    <attribute id="VERS2" order="14" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="VERS2"/>
+      <keyMapping columnObjectName="Projection_1" columnName="VERS2"/>
+    </attribute>
+    <attribute id="TERMK" order="15" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="TERMK"/>
+      <keyMapping columnObjectName="Projection_1" columnName="TERMK"/>
+    </attribute>
+    <attribute id="HORIZ" order="16" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="HORIZ"/>
+      <keyMapping columnObjectName="Projection_1" columnName="HORIZ"/>
+    </attribute>
+    <attribute id="HORIZ_QUALIFIER" order="17" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="HORIZ_QUALIFIER"/>
+      <keyMapping columnObjectName="Projection_1" columnName="HORIZ_QUALIFIER"/>
+    </attribute>
+    <attribute id="FABKL" order="18" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="FABKL"/>
+      <keyMapping columnObjectName="Projection_1" columnName="FABKL"/>
+    </attribute>
+  </attributes>
+  <calculatedAttributes/>
+  <baseMeasures>
+    <measure id="ZYK1G" order="5" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="ZYK1G"/>
+      <measureMapping columnObjectName="Projection_1" columnName="ZYK1G"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+    <measure id="ZYK2G" order="6" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="ZYK2G"/>
+      <measureMapping columnObjectName="Projection_1" columnName="ZYK2G"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+    <measure id="ZYK1K" order="7" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="ZYK1K"/>
+      <measureMapping columnObjectName="Projection_1" columnName="ZYK1K"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+    <measure id="ZYK2K" order="8" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="ZYK2K"/>
+      <measureMapping columnObjectName="Projection_1" columnName="ZYK2K"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+    <measure id="COUNT" order="19" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="COUNT"/>
+      <measureMapping columnObjectName="Projection_1" columnName="COUNT"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+  </baseMeasures>
+  <calculatedMeasures/>
+  <restrictedMeasures/>
+  <localDimensions/>
+</logicalModel>
+<layout>
+  <shapes>
+    <shape expanded="true" modelObjectName="Output" modelObjectNameSpace="MeasureGroup">
+      <upperLeftCorner x="40" y="85"/>
+    </shape>
+    
+  
+    <shape expanded="true" modelObjectName="Projection_1" modelObjectNameSpace="CalculationView">
+      <upperLeftCorner x="100" y="181"/>
+      <rectangleSize height="30" width="160"/>
+    </shape>
+  </shapes>
+</layout>
+</Calculation:scenario>

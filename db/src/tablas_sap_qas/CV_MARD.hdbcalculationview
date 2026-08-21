@@ -1,0 +1,324 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Calculation:scenario xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:Calculation="http://www.sap.com/ndb/BiModelCalculation.ecore" id="DM-Cleasing.tablas_sap_qas::CV_MARD" applyPrivilegeType="NONE" dataCategory="CUBE" schemaVersion="3.0" hierarchyGeneration="SQL" outputViewType="Aggregation" cacheInvalidationPeriod="NONE" enforceSqlExecution="true" application="BAS">
+<descriptions defaultDescription="CV_MARD"/>
+<localVariables/>
+<variableMappings/>
+<dataSources>
+  <DataSource id="DM-Cleasing::MARD_QAS">
+    <resourceUri>DM-Cleasing::MARD_QAS</resourceUri>
+  </DataSource>
+</dataSources>
+<snapshotProcedures/>
+<calculationViews>
+  <calculationView xsi:type="Calculation:ProjectionView" id="Projection_1">
+    <viewAttributes>
+      <viewAttribute id="MANDT"/>
+      <viewAttribute id="MATNR"/>
+      <viewAttribute id="WERKS"/>
+      <viewAttribute id="LGORT"/>
+      <viewAttribute id="PSTAT"/>
+      <viewAttribute id="LVORM"/>
+      <viewAttribute id="LFGJA"/>
+      <viewAttribute id="LFMON"/>
+      <viewAttribute id="SPERR"/>
+      <viewAttribute id="LABST"/>
+      <viewAttribute id="UMLME"/>
+      <viewAttribute id="INSME"/>
+      <viewAttribute id="EINME"/>
+      <viewAttribute id="SPEME"/>
+      <viewAttribute id="RETME"/>
+      <viewAttribute id="VMLAB"/>
+      <viewAttribute id="VMUML"/>
+      <viewAttribute id="VMINS"/>
+      <viewAttribute id="VMEIN"/>
+      <viewAttribute id="VMSPE"/>
+      <viewAttribute id="VMRET"/>
+      <viewAttribute id="KZILL"/>
+      <viewAttribute id="KZILQ"/>
+      <viewAttribute id="KZILE"/>
+      <viewAttribute id="KZILS"/>
+      <viewAttribute id="KZVLL"/>
+      <viewAttribute id="KZVLQ"/>
+      <viewAttribute id="KZVLE"/>
+      <viewAttribute id="KZVLS"/>
+      <viewAttribute id="DISKZ"/>
+      <viewAttribute id="LSOBS"/>
+      <viewAttribute id="LMINB"/>
+      <viewAttribute id="LBSTF"/>
+      <viewAttribute id="HERKL"/>
+      <viewAttribute id="EXPPG"/>
+      <viewAttribute id="EXVER"/>
+      <viewAttribute id="LGPBE"/>
+      <viewAttribute id="KLABS"/>
+      <viewAttribute id="KINSM"/>
+      <viewAttribute id="KEINM"/>
+      <viewAttribute id="KSPEM"/>
+      <viewAttribute id="DLINL"/>
+      <viewAttribute id="PRCTL"/>
+      <viewAttribute id="ERSDA"/>
+      <viewAttribute id="VKLAB"/>
+      <viewAttribute id="VKUML"/>
+      <viewAttribute id="LWMKB"/>
+      <viewAttribute id="BSKRF"/>
+      <viewAttribute id="MDRUE"/>
+      <viewAttribute id="MDJIN"/>
+    </viewAttributes>
+    <calculatedViewAttributes>
+      <calculatedViewAttribute id="COUNT" datatype="BIGINT" expressionLanguage="SQL">
+        <formula>1</formula>
+      </calculatedViewAttribute>
+    </calculatedViewAttributes>
+    <input node="DM-Cleasing::MARD_QAS"/>
+  </calculationView>
+</calculationViews>
+
+<logicalModel id="Projection_1">
+  <attributes>
+    <attribute id="MANDT" order="1" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="MANDT"/>
+      <keyMapping columnObjectName="Projection_1" columnName="MANDT"/>
+    </attribute>
+    <attribute id="MATNR" order="2" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="MATNR"/>
+      <keyMapping columnObjectName="Projection_1" columnName="MATNR"/>
+    </attribute>
+    <attribute id="WERKS" order="3" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="WERKS"/>
+      <keyMapping columnObjectName="Projection_1" columnName="WERKS"/>
+    </attribute>
+    <attribute id="LGORT" order="4" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="LGORT"/>
+      <keyMapping columnObjectName="Projection_1" columnName="LGORT"/>
+    </attribute>
+    <attribute id="PSTAT" order="5" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="PSTAT"/>
+      <keyMapping columnObjectName="Projection_1" columnName="PSTAT"/>
+    </attribute>
+    <attribute id="LVORM" order="6" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="LVORM"/>
+      <keyMapping columnObjectName="Projection_1" columnName="LVORM"/>
+    </attribute>
+    <attribute id="LFGJA" order="7" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="LFGJA"/>
+      <keyMapping columnObjectName="Projection_1" columnName="LFGJA"/>
+    </attribute>
+    <attribute id="LFMON" order="8" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="LFMON"/>
+      <keyMapping columnObjectName="Projection_1" columnName="LFMON"/>
+    </attribute>
+    <attribute id="SPERR" order="9" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="SPERR"/>
+      <keyMapping columnObjectName="Projection_1" columnName="SPERR"/>
+    </attribute>
+    <attribute id="KZILL" order="22" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="KZILL"/>
+      <keyMapping columnObjectName="Projection_1" columnName="KZILL"/>
+    </attribute>
+    <attribute id="KZILQ" order="23" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="KZILQ"/>
+      <keyMapping columnObjectName="Projection_1" columnName="KZILQ"/>
+    </attribute>
+    <attribute id="KZILE" order="24" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="KZILE"/>
+      <keyMapping columnObjectName="Projection_1" columnName="KZILE"/>
+    </attribute>
+    <attribute id="KZILS" order="25" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="KZILS"/>
+      <keyMapping columnObjectName="Projection_1" columnName="KZILS"/>
+    </attribute>
+    <attribute id="KZVLL" order="26" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="KZVLL"/>
+      <keyMapping columnObjectName="Projection_1" columnName="KZVLL"/>
+    </attribute>
+    <attribute id="KZVLQ" order="27" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="KZVLQ"/>
+      <keyMapping columnObjectName="Projection_1" columnName="KZVLQ"/>
+    </attribute>
+    <attribute id="KZVLE" order="28" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="KZVLE"/>
+      <keyMapping columnObjectName="Projection_1" columnName="KZVLE"/>
+    </attribute>
+    <attribute id="KZVLS" order="29" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="KZVLS"/>
+      <keyMapping columnObjectName="Projection_1" columnName="KZVLS"/>
+    </attribute>
+    <attribute id="DISKZ" order="30" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="DISKZ"/>
+      <keyMapping columnObjectName="Projection_1" columnName="DISKZ"/>
+    </attribute>
+    <attribute id="LSOBS" order="31" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="LSOBS"/>
+      <keyMapping columnObjectName="Projection_1" columnName="LSOBS"/>
+    </attribute>
+    <attribute id="HERKL" order="34" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="HERKL"/>
+      <keyMapping columnObjectName="Projection_1" columnName="HERKL"/>
+    </attribute>
+    <attribute id="EXPPG" order="35" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="EXPPG"/>
+      <keyMapping columnObjectName="Projection_1" columnName="EXPPG"/>
+    </attribute>
+    <attribute id="EXVER" order="36" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="EXVER"/>
+      <keyMapping columnObjectName="Projection_1" columnName="EXVER"/>
+    </attribute>
+    <attribute id="LGPBE" order="37" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="LGPBE"/>
+      <keyMapping columnObjectName="Projection_1" columnName="LGPBE"/>
+    </attribute>
+    <attribute id="DLINL" order="42" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="DLINL"/>
+      <keyMapping columnObjectName="Projection_1" columnName="DLINL"/>
+    </attribute>
+    <attribute id="PRCTL" order="43" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="PRCTL"/>
+      <keyMapping columnObjectName="Projection_1" columnName="PRCTL"/>
+    </attribute>
+    <attribute id="ERSDA" order="44" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="ERSDA"/>
+      <keyMapping columnObjectName="Projection_1" columnName="ERSDA"/>
+    </attribute>
+    <attribute id="LWMKB" order="47" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="LWMKB"/>
+      <keyMapping columnObjectName="Projection_1" columnName="LWMKB"/>
+    </attribute>
+    <attribute id="MDRUE" order="49" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="MDRUE"/>
+      <keyMapping columnObjectName="Projection_1" columnName="MDRUE"/>
+    </attribute>
+    <attribute id="MDJIN" order="50" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="MDJIN"/>
+      <keyMapping columnObjectName="Projection_1" columnName="MDJIN"/>
+    </attribute>
+  </attributes>
+  <calculatedAttributes/>
+  <baseMeasures>
+    <measure id="LABST" order="10" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="LABST"/>
+      <measureMapping columnObjectName="Projection_1" columnName="LABST"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+    <measure id="UMLME" order="11" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="UMLME"/>
+      <measureMapping columnObjectName="Projection_1" columnName="UMLME"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+    <measure id="INSME" order="12" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="INSME"/>
+      <measureMapping columnObjectName="Projection_1" columnName="INSME"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+    <measure id="EINME" order="13" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="EINME"/>
+      <measureMapping columnObjectName="Projection_1" columnName="EINME"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+    <measure id="SPEME" order="14" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="SPEME"/>
+      <measureMapping columnObjectName="Projection_1" columnName="SPEME"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+    <measure id="RETME" order="15" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="RETME"/>
+      <measureMapping columnObjectName="Projection_1" columnName="RETME"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+    <measure id="VMLAB" order="16" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="VMLAB"/>
+      <measureMapping columnObjectName="Projection_1" columnName="VMLAB"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+    <measure id="VMUML" order="17" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="VMUML"/>
+      <measureMapping columnObjectName="Projection_1" columnName="VMUML"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+    <measure id="VMINS" order="18" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="VMINS"/>
+      <measureMapping columnObjectName="Projection_1" columnName="VMINS"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+    <measure id="VMEIN" order="19" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="VMEIN"/>
+      <measureMapping columnObjectName="Projection_1" columnName="VMEIN"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+    <measure id="VMSPE" order="20" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="VMSPE"/>
+      <measureMapping columnObjectName="Projection_1" columnName="VMSPE"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+    <measure id="VMRET" order="21" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="VMRET"/>
+      <measureMapping columnObjectName="Projection_1" columnName="VMRET"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+    <measure id="LMINB" order="32" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="LMINB"/>
+      <measureMapping columnObjectName="Projection_1" columnName="LMINB"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+    <measure id="LBSTF" order="33" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="LBSTF"/>
+      <measureMapping columnObjectName="Projection_1" columnName="LBSTF"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+    <measure id="KLABS" order="38" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="KLABS"/>
+      <measureMapping columnObjectName="Projection_1" columnName="KLABS"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+    <measure id="KINSM" order="39" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="KINSM"/>
+      <measureMapping columnObjectName="Projection_1" columnName="KINSM"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+    <measure id="KEINM" order="40" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="KEINM"/>
+      <measureMapping columnObjectName="Projection_1" columnName="KEINM"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+    <measure id="KSPEM" order="41" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="KSPEM"/>
+      <measureMapping columnObjectName="Projection_1" columnName="KSPEM"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+    <measure id="VKLAB" order="45" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="VKLAB"/>
+      <measureMapping columnObjectName="Projection_1" columnName="VKLAB"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+    <measure id="VKUML" order="46" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="VKUML"/>
+      <measureMapping columnObjectName="Projection_1" columnName="VKUML"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+    <measure id="BSKRF" order="48" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="BSKRF"/>
+      <measureMapping columnObjectName="Projection_1" columnName="BSKRF"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+    <measure id="COUNT" order="51" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="COUNT"/>
+      <measureMapping columnObjectName="Projection_1" columnName="COUNT"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+  </baseMeasures>
+  <calculatedMeasures/>
+  <restrictedMeasures/>
+  <localDimensions/>
+</logicalModel>
+<layout>
+  <shapes>
+    <shape expanded="true" modelObjectName="Output" modelObjectNameSpace="MeasureGroup">
+      <upperLeftCorner x="40" y="85"/>
+    </shape>
+    
+  
+    <shape expanded="true" modelObjectName="Projection_1" modelObjectNameSpace="CalculationView">
+      <upperLeftCorner x="100" y="196"/>
+      <rectangleSize height="30" width="160"/>
+    </shape>
+  </shapes>
+</layout>
+</Calculation:scenario>

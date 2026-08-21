@@ -1,0 +1,177 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Calculation:scenario xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:Calculation="http://www.sap.com/ndb/BiModelCalculation.ecore" id="DM-Cleasing.tablas_sap_qas::CV_ANEP" applyPrivilegeType="NONE" dataCategory="CUBE" schemaVersion="3.0" hierarchyGeneration="SQL" outputViewType="Aggregation" cacheInvalidationPeriod="NONE" enforceSqlExecution="true" application="BAS">
+<descriptions defaultDescription="CV_ANEP"/>
+<localVariables/>
+<variableMappings/>
+<dataSources>
+  <DataSource id="DM-Cleasing::ANEP_QAS">
+    <resourceUri>DM-Cleasing::ANEP_QAS</resourceUri>
+  </DataSource>
+</dataSources>
+<snapshotProcedures/>
+<calculationViews>
+  <calculationView xsi:type="Calculation:ProjectionView" id="Projection_1">
+    <viewAttributes>
+      <viewAttribute id="MANDT"/>
+      <viewAttribute id="BUKRS"/>
+      <viewAttribute id="ANLN1"/>
+      <viewAttribute id="ANLN2"/>
+      <viewAttribute id="GJAHR"/>
+      <viewAttribute id="LNRAN"/>
+      <viewAttribute id="AFABE"/>
+      <viewAttribute id="ZUJHR"/>
+      <viewAttribute id="ZUCOD"/>
+      <viewAttribute id="PERAF"/>
+      <viewAttribute id="BELNR"/>
+      <viewAttribute id="BUZEI"/>
+      <viewAttribute id="BZDAT"/>
+      <viewAttribute id="BWASL"/>
+      <viewAttribute id="XAFAR"/>
+      <viewAttribute id="ANBTR"/>
+      <viewAttribute id="NAFAB"/>
+      <viewAttribute id="SAFAB"/>
+      <viewAttribute id="ZINSB"/>
+      <viewAttribute id="XANTW"/>
+      <viewAttribute id="XAWBT"/>
+      <viewAttribute id="LNSAN"/>
+      <viewAttribute id="ANUPD"/>
+      <viewAttribute id="AUGLN"/>
+    </viewAttributes>
+    <calculatedViewAttributes>
+      <calculatedViewAttribute id="COUNT" datatype="BIGINT" expressionLanguage="SQL">
+        <formula>1</formula>
+      </calculatedViewAttribute>
+    </calculatedViewAttributes>
+    <input node="DM-Cleasing::ANEP_QAS"/>
+  </calculationView>
+</calculationViews>
+
+<logicalModel id="Projection_1">
+  <attributes>
+    <attribute id="MANDT" order="1" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Mandante"/>
+      <keyMapping columnObjectName="Projection_1" columnName="MANDT"/>
+    </attribute>
+    <attribute id="BUKRS" order="2" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Sociedad"/>
+      <keyMapping columnObjectName="Projection_1" columnName="BUKRS"/>
+    </attribute>
+    <attribute id="ANLN1" order="3" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Número principal de activo fijo"/>
+      <keyMapping columnObjectName="Projection_1" columnName="ANLN1"/>
+    </attribute>
+    <attribute id="ANLN2" order="4" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Subnúmero de activo fijo"/>
+      <keyMapping columnObjectName="Projection_1" columnName="ANLN2"/>
+    </attribute>
+    <attribute id="GJAHR" order="5" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Ejercicio"/>
+      <keyMapping columnObjectName="Projection_1" columnName="GJAHR"/>
+    </attribute>
+    <attribute id="LNRAN" order="6" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Nº actual de partida individual de activo fijo en ejercicio"/>
+      <keyMapping columnObjectName="Projection_1" columnName="LNRAN"/>
+    </attribute>
+    <attribute id="AFABE" order="7" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Área de valoración real"/>
+      <keyMapping columnObjectName="Projection_1" columnName="AFABE"/>
+    </attribute>
+    <attribute id="ZUJHR" order="8" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Ejercicio de alta del inmovilizado (sin uso actual.)"/>
+      <keyMapping columnObjectName="Projection_1" columnName="ZUJHR"/>
+    </attribute>
+    <attribute id="ZUCOD" order="9" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Subdivisión de las altas de un inmovilizado (sin uso actual)"/>
+      <keyMapping columnObjectName="Projection_1" columnName="ZUCOD"/>
+    </attribute>
+    <attribute id="PERAF" order="10" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Período del cálculo de la amortización"/>
+      <keyMapping columnObjectName="Projection_1" columnName="PERAF"/>
+    </attribute>
+    <attribute id="BELNR" order="11" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Número de un documento contable"/>
+      <keyMapping columnObjectName="Projection_1" columnName="BELNR"/>
+    </attribute>
+    <attribute id="BUZEI" order="12" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Número del apunte contable dentro del documento contable"/>
+      <keyMapping columnObjectName="Projection_1" columnName="BUZEI"/>
+    </attribute>
+    <attribute id="BZDAT" order="13" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Fecha de referencia"/>
+      <keyMapping columnObjectName="Projection_1" columnName="BZDAT"/>
+    </attribute>
+    <attribute id="BWASL" order="14" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Clase de movimiento activos fijos"/>
+      <keyMapping columnObjectName="Projection_1" columnName="BWASL"/>
+    </attribute>
+    <attribute id="XAFAR" order="15" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Indicador: Amortización incorrecta"/>
+      <keyMapping columnObjectName="Projection_1" columnName="XAFAR"/>
+    </attribute>
+    <attribute id="XANTW" order="20" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Indicador: Valores proporcionales asociados"/>
+      <keyMapping columnObjectName="Projection_1" columnName="XANTW"/>
+    </attribute>
+    <attribute id="XAWBT" order="21" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Indicador: Importe de contabilización alternativo registrado"/>
+      <keyMapping columnObjectName="Projection_1" columnName="XAWBT"/>
+    </attribute>
+    <attribute id="LNSAN" order="22" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Nº consec. de la partida indiv. de anulación de inmovilizado"/>
+      <keyMapping columnObjectName="Projection_1" columnName="LNSAN"/>
+    </attribute>
+    <attribute id="ANUPD" order="23" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Indicador: Clase de modificación de la tabla"/>
+      <keyMapping columnObjectName="Projection_1" columnName="ANUPD"/>
+    </attribute>
+    <attribute id="AUGLN" order="24" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Nº consecutivo de partida individual de compensación"/>
+      <keyMapping columnObjectName="Projection_1" columnName="AUGLN"/>
+    </attribute>
+  </attributes>
+  <calculatedAttributes/>
+  <baseMeasures>
+    <measure id="ANBTR" order="16" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="Importe de contabilización"/>
+      <measureMapping columnObjectName="Projection_1" columnName="ANBTR"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+    <measure id="NAFAB" order="17" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="Amortización normal de movimiento"/>
+      <measureMapping columnObjectName="Projection_1" columnName="NAFAB"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+    <measure id="SAFAB" order="18" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="Amortización especial de movimiento"/>
+      <measureMapping columnObjectName="Projection_1" columnName="SAFAB"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+    <measure id="ZINSB" order="19" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="Intereses sobre movimientos"/>
+      <measureMapping columnObjectName="Projection_1" columnName="ZINSB"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+    <measure id="COUNT" order="25" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="COUNT"/>
+      <measureMapping columnObjectName="Projection_1" columnName="COUNT"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+  </baseMeasures>
+  <calculatedMeasures/>
+  <restrictedMeasures/>
+  <localDimensions/>
+</logicalModel>
+<layout>
+  <shapes>
+    <shape expanded="true" modelObjectName="Output" modelObjectNameSpace="MeasureGroup">
+      <upperLeftCorner x="40" y="85"/>
+    </shape>
+    
+  
+    <shape expanded="true" modelObjectName="Projection_1" modelObjectNameSpace="CalculationView">
+      <upperLeftCorner x="100" y="216"/>
+      <rectangleSize height="30" width="160"/>
+    </shape>
+  </shapes>
+</layout>
+</Calculation:scenario>

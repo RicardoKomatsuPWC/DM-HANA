@@ -1,0 +1,123 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Calculation:scenario xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:Calculation="http://www.sap.com/ndb/BiModelCalculation.ecore" id="DM-Cleasing.tablas_sap_qas::CV_KNBK" applyPrivilegeType="NONE" dataCategory="CUBE" schemaVersion="3.0" hierarchyGeneration="SQL" outputViewType="Aggregation" cacheInvalidationPeriod="NONE" enforceSqlExecution="true" application="BAS">
+<descriptions defaultDescription="CV_KNBK"/>
+<localVariables/>
+<variableMappings/>
+<dataSources>
+  <DataSource id="DM-Cleasing::KNBK_QAS">
+    <resourceUri>DM-Cleasing::KNBK_QAS</resourceUri>
+  </DataSource>
+</dataSources>
+<snapshotProcedures/>
+<calculationViews>
+  <calculationView xsi:type="Calculation:ProjectionView" id="Projection_1">
+    <viewAttributes>
+      <viewAttribute id="MANDT"/>
+      <viewAttribute id="KUNNR"/>
+      <viewAttribute id="BANKS"/>
+      <viewAttribute id="BANKL"/>
+      <viewAttribute id="BANKN"/>
+      <viewAttribute id="BKONT"/>
+      <viewAttribute id="BVTYP"/>
+      <viewAttribute id="XEZER"/>
+      <viewAttribute id="BKREF"/>
+      <viewAttribute id="KOINH"/>
+      <viewAttribute id="EBPP_ACCNAME"/>
+      <viewAttribute id="EBPP_BVSTATUS"/>
+      <viewAttribute id="KOVON"/>
+      <viewAttribute id="KOBIS"/>
+    </viewAttributes>
+    <calculatedViewAttributes>
+      <calculatedViewAttribute id="COUNT" datatype="BIGINT" expressionLanguage="SQL">
+        <formula>1</formula>
+      </calculatedViewAttribute>
+    </calculatedViewAttributes>
+    <input node="DM-Cleasing::KNBK_QAS"/>
+  </calculationView>
+</calculationViews>
+
+<logicalModel id="Projection_1">
+  <attributes>
+    <attribute id="MANDT" order="1" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Mandante"/>
+      <keyMapping columnObjectName="Projection_1" columnName="MANDT"/>
+    </attribute>
+    <attribute id="KUNNR" order="2" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Nº de cliente 1"/>
+      <keyMapping columnObjectName="Projection_1" columnName="KUNNR"/>
+    </attribute>
+    <attribute id="BANKS" order="3" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Clave de país del banco"/>
+      <keyMapping columnObjectName="Projection_1" columnName="BANKS"/>
+    </attribute>
+    <attribute id="BANKL" order="4" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Clave de banco"/>
+      <keyMapping columnObjectName="Projection_1" columnName="BANKL"/>
+    </attribute>
+    <attribute id="BANKN" order="5" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Nº cuenta bancaria"/>
+      <keyMapping columnObjectName="Projection_1" columnName="BANKN"/>
+    </attribute>
+    <attribute id="BKONT" order="6" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Clave de control de bancos"/>
+      <keyMapping columnObjectName="Projection_1" columnName="BKONT"/>
+    </attribute>
+    <attribute id="BVTYP" order="7" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Tipo de banco interlocutor"/>
+      <keyMapping columnObjectName="Projection_1" columnName="BVTYP"/>
+    </attribute>
+    <attribute id="XEZER" order="8" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Indicador: ¿Existe autorización para domiciliación?"/>
+      <keyMapping columnObjectName="Projection_1" columnName="XEZER"/>
+    </attribute>
+    <attribute id="BKREF" order="9" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Referencia para el banco/cuenta"/>
+      <keyMapping columnObjectName="Projection_1" columnName="BKREF"/>
+    </attribute>
+    <attribute id="KOINH" order="10" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Titular de la cuenta"/>
+      <keyMapping columnObjectName="Projection_1" columnName="KOINH"/>
+    </attribute>
+    <attribute id="EBPP_ACCNAME" order="11" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Nombre de libre asignación p.datos bancarios"/>
+      <keyMapping columnObjectName="Projection_1" columnName="EBPP_ACCNAME"/>
+    </attribute>
+    <attribute id="EBPP_BVSTATUS" order="12" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Status de datos bancarios en EBPP"/>
+      <keyMapping columnObjectName="Projection_1" columnName="EBPP_BVSTATUS"/>
+    </attribute>
+    <attribute id="KOVON" order="13" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Inic.validez datos banc."/>
+      <keyMapping columnObjectName="Projection_1" columnName="KOVON"/>
+    </attribute>
+    <attribute id="KOBIS" order="14" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Datos bancarios válidos hasta"/>
+      <keyMapping columnObjectName="Projection_1" columnName="KOBIS"/>
+    </attribute>
+  </attributes>
+  <calculatedAttributes/>
+  <baseMeasures>
+    <measure id="COUNT" order="15" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="COUNT"/>
+      <measureMapping columnObjectName="Projection_1" columnName="COUNT"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+  </baseMeasures>
+  <calculatedMeasures/>
+  <restrictedMeasures/>
+  <localDimensions/>
+</logicalModel>
+<layout>
+  <shapes>
+    <shape expanded="true" modelObjectName="Output" modelObjectNameSpace="MeasureGroup">
+      <upperLeftCorner x="40" y="85"/>
+    </shape>
+    
+  
+    <shape expanded="true" modelObjectName="Projection_1" modelObjectNameSpace="CalculationView">
+      <upperLeftCorner x="100" y="189"/>
+      <rectangleSize height="30" width="160"/>
+    </shape>
+  </shapes>
+</layout>
+</Calculation:scenario>

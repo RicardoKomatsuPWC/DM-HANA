@@ -1,0 +1,208 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Calculation:scenario xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:Calculation="http://www.sap.com/ndb/BiModelCalculation.ecore" id="DM-Cleasing.tablas_sap_qas::CV_CAWN" applyPrivilegeType="NONE" dataCategory="CUBE" schemaVersion="3.0" hierarchyGeneration="SQL" outputViewType="Aggregation" cacheInvalidationPeriod="NONE" enforceSqlExecution="true" application="BAS">
+<descriptions defaultDescription="CV_CAWN"/>
+<localVariables/>
+<variableMappings/>
+<dataSources>
+  <DataSource id="DM-Cleasing::CAWN_QAS">
+    <resourceUri>DM-Cleasing::CAWN_QAS</resourceUri>
+  </DataSource>
+</dataSources>
+<snapshotProcedures/>
+<calculationViews>
+  <calculationView xsi:type="Calculation:ProjectionView" id="Projection_1">
+    <viewAttributes>
+      <viewAttribute id="MANDT"/>
+      <viewAttribute id="ATINN"/>
+      <viewAttribute id="ATZHL"/>
+      <viewAttribute id="ADZHL"/>
+      <viewAttribute id="ATWRT"/>
+      <viewAttribute id="ATFLV"/>
+      <viewAttribute id="ATFLB"/>
+      <viewAttribute id="ATCOD"/>
+      <viewAttribute id="ATSTD"/>
+      <viewAttribute id="ATAWE"/>
+      <viewAttribute id="ATAW1"/>
+      <viewAttribute id="ATIDN"/>
+      <viewAttribute id="SPRAS"/>
+      <viewAttribute id="TXTNR"/>
+      <viewAttribute id="DATUV"/>
+      <viewAttribute id="TECHV"/>
+      <viewAttribute id="AENNR"/>
+      <viewAttribute id="LKENZ"/>
+      <viewAttribute id="DOKAR"/>
+      <viewAttribute id="DOKNR"/>
+      <viewAttribute id="DOKVR"/>
+      <viewAttribute id="DOKTL"/>
+      <viewAttribute id="ATZHH"/>
+      <viewAttribute id="KNOBJ"/>
+      <viewAttribute id="ATWHI"/>
+      <viewAttribute id="ATTLV"/>
+      <viewAttribute id="ATTLB"/>
+      <viewAttribute id="ATPRZ"/>
+      <viewAttribute id="ATINC"/>
+      <viewAttribute id="ATVPL"/>
+    </viewAttributes>
+    <calculatedViewAttributes>
+      <calculatedViewAttribute id="COUNT" datatype="BIGINT" expressionLanguage="SQL">
+        <formula>1</formula>
+      </calculatedViewAttribute>
+    </calculatedViewAttributes>
+    <input node="DM-Cleasing::CAWN_QAS"/>
+  </calculationView>
+</calculationViews>
+
+<logicalModel id="Projection_1">
+  <attributes>
+    <attribute id="MANDT" order="1" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Mandante"/>
+      <keyMapping columnObjectName="Projection_1" columnName="MANDT"/>
+    </attribute>
+    <attribute id="ATINN" order="2" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Característica interna"/>
+      <keyMapping columnObjectName="Projection_1" columnName="ATINN"/>
+    </attribute>
+    <attribute id="ATZHL" order="3" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Contador interno"/>
+      <keyMapping columnObjectName="Projection_1" columnName="ATZHL"/>
+    </attribute>
+    <attribute id="ADZHL" order="4" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Contador interno p.archivo objetos por servicio modific."/>
+      <keyMapping columnObjectName="Projection_1" columnName="ADZHL"/>
+    </attribute>
+    <attribute id="ATWRT" order="5" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Valor de la característica"/>
+      <keyMapping columnObjectName="Projection_1" columnName="ATWRT"/>
+    </attribute>
+    <attribute id="ATCOD" order="8" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Código para relación de valores"/>
+      <keyMapping columnObjectName="Projection_1" columnName="ATCOD"/>
+    </attribute>
+    <attribute id="ATSTD" order="9" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Valor de propuesta"/>
+      <keyMapping columnObjectName="Projection_1" columnName="ATSTD"/>
+    </attribute>
+    <attribute id="ATAWE" order="10" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Unidad de medida"/>
+      <keyMapping columnObjectName="Projection_1" columnName="ATAWE"/>
+    </attribute>
+    <attribute id="ATAW1" order="11" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Unidad de medida"/>
+      <keyMapping columnObjectName="Projection_1" columnName="ATAW1"/>
+    </attribute>
+    <attribute id="ATIDN" order="12" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Identificación de objeto"/>
+      <keyMapping columnObjectName="Projection_1" columnName="ATIDN"/>
+    </attribute>
+    <attribute id="SPRAS" order="13" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Clave de idioma"/>
+      <keyMapping columnObjectName="Projection_1" columnName="SPRAS"/>
+    </attribute>
+    <attribute id="TXTNR" order="14" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Número del texto correspondiente"/>
+      <keyMapping columnObjectName="Projection_1" columnName="TXTNR"/>
+    </attribute>
+    <attribute id="DATUV" order="15" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Fecha inicio validez"/>
+      <keyMapping columnObjectName="Projection_1" columnName="DATUV"/>
+    </attribute>
+    <attribute id="TECHV" order="16" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Estado técnico desde"/>
+      <keyMapping columnObjectName="Projection_1" columnName="TECHV"/>
+    </attribute>
+    <attribute id="AENNR" order="17" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Número de modificación"/>
+      <keyMapping columnObjectName="Projection_1" columnName="AENNR"/>
+    </attribute>
+    <attribute id="LKENZ" order="18" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Indicador de borrado"/>
+      <keyMapping columnObjectName="Projection_1" columnName="LKENZ"/>
+    </attribute>
+    <attribute id="DOKAR" order="19" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Clase de documento"/>
+      <keyMapping columnObjectName="Projection_1" columnName="DOKAR"/>
+    </attribute>
+    <attribute id="DOKNR" order="20" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Número de documento"/>
+      <keyMapping columnObjectName="Projection_1" columnName="DOKNR"/>
+    </attribute>
+    <attribute id="DOKVR" order="21" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Versión documento"/>
+      <keyMapping columnObjectName="Projection_1" columnName="DOKVR"/>
+    </attribute>
+    <attribute id="DOKTL" order="22" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Documento parcial"/>
+      <keyMapping columnObjectName="Projection_1" columnName="DOKTL"/>
+    </attribute>
+    <attribute id="ATZHH" order="23" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Contador interno para jerarquía de valores"/>
+      <keyMapping columnObjectName="Projection_1" columnName="ATZHH"/>
+    </attribute>
+    <attribute id="KNOBJ" order="24" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Número de objeto con módulo de relaciones asignado"/>
+      <keyMapping columnObjectName="Projection_1" columnName="KNOBJ"/>
+    </attribute>
+    <attribute id="ATWHI" order="25" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Indicador para valores subordinados existentes"/>
+      <keyMapping columnObjectName="Projection_1" columnName="ATWHI"/>
+    </attribute>
+    <attribute id="ATPRZ" order="28" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Indicador para indicación de tolerancia en porcentaje"/>
+      <keyMapping columnObjectName="Projection_1" columnName="ATPRZ"/>
+    </attribute>
+    <attribute id="ATVPL" order="30" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Característica relevante para preplanificación"/>
+      <keyMapping columnObjectName="Projection_1" columnName="ATVPL"/>
+    </attribute>
+  </attributes>
+  <calculatedAttributes/>
+  <baseMeasures>
+    <measure id="ATFLV" order="6" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="Valor de coma flotante interno de"/>
+      <measureMapping columnObjectName="Projection_1" columnName="ATFLV"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+    <measure id="ATFLB" order="7" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="Valor de coma flotante interno a"/>
+      <measureMapping columnObjectName="Projection_1" columnName="ATFLB"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+    <measure id="ATTLV" order="26" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="Tolerancia de"/>
+      <measureMapping columnObjectName="Projection_1" columnName="ATTLV"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+    <measure id="ATTLB" order="27" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="Tolerancia a"/>
+      <measureMapping columnObjectName="Projection_1" columnName="ATTLB"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+    <measure id="ATINC" order="29" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="Incremento en una indicación de intervalo"/>
+      <measureMapping columnObjectName="Projection_1" columnName="ATINC"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+    <measure id="COUNT" order="31" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="COUNT"/>
+      <measureMapping columnObjectName="Projection_1" columnName="COUNT"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+  </baseMeasures>
+  <calculatedMeasures/>
+  <restrictedMeasures/>
+  <localDimensions/>
+</logicalModel>
+<layout>
+  <shapes>
+    <shape expanded="true" modelObjectName="Output" modelObjectNameSpace="MeasureGroup">
+      <upperLeftCorner x="40" y="85"/>
+    </shape>
+    
+  
+    <shape expanded="true" modelObjectName="Projection_1" modelObjectNameSpace="CalculationView">
+      <upperLeftCorner x="72" y="222"/>
+      <rectangleSize height="30" width="215"/>
+    </shape>
+  </shapes>
+</layout>
+</Calculation:scenario>

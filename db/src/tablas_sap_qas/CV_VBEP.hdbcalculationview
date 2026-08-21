@@ -1,0 +1,423 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Calculation:scenario xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:Calculation="http://www.sap.com/ndb/BiModelCalculation.ecore" id="DM-Cleasing.tablas_sap_qas::CV_VBEP" applyPrivilegeType="NONE" dataCategory="CUBE" schemaVersion="3.0" hierarchyGeneration="SQL" outputViewType="Aggregation" cacheInvalidationPeriod="NONE" enforceSqlExecution="true" application="BAS">
+<descriptions defaultDescription="CV_VBEP"/>
+<localVariables/>
+<variableMappings/>
+<dataSources>
+  <DataSource id="DM-Cleasing::VBEP_QAS">
+    <resourceUri>DM-Cleasing::VBEP_QAS</resourceUri>
+  </DataSource>
+</dataSources>
+<snapshotProcedures/>
+<calculationViews>
+  <calculationView xsi:type="Calculation:ProjectionView" id="Projection_1">
+    <viewAttributes>
+      <viewAttribute id="MANDT"/>
+      <viewAttribute id="VBELN"/>
+      <viewAttribute id="POSNR"/>
+      <viewAttribute id="ETENR"/>
+      <viewAttribute id="ETTYP"/>
+      <viewAttribute id="LFREL"/>
+      <viewAttribute id="EDATU"/>
+      <viewAttribute id="EZEIT"/>
+      <viewAttribute id="WMENG"/>
+      <viewAttribute id="BMENG"/>
+      <viewAttribute id="VRKME"/>
+      <viewAttribute id="LMENG"/>
+      <viewAttribute id="MEINS"/>
+      <viewAttribute id="BDDAT"/>
+      <viewAttribute id="BDART"/>
+      <viewAttribute id="PLART"/>
+      <viewAttribute id="VBELE"/>
+      <viewAttribute id="POSNE"/>
+      <viewAttribute id="ETENE"/>
+      <viewAttribute id="RSDAT"/>
+      <viewAttribute id="IDNNR"/>
+      <viewAttribute id="BANFN"/>
+      <viewAttribute id="BSART"/>
+      <viewAttribute id="BSTYP"/>
+      <viewAttribute id="WEPOS"/>
+      <viewAttribute id="REPOS"/>
+      <viewAttribute id="LRGDT"/>
+      <viewAttribute id="PRGRS"/>
+      <viewAttribute id="TDDAT"/>
+      <viewAttribute id="MBDAT"/>
+      <viewAttribute id="LDDAT"/>
+      <viewAttribute id="WADAT"/>
+      <viewAttribute id="CMENG"/>
+      <viewAttribute id="LIFSP"/>
+      <viewAttribute id="GRSTR"/>
+      <viewAttribute id="ABART"/>
+      <viewAttribute id="ABRUF"/>
+      <viewAttribute id="ROMS1"/>
+      <viewAttribute id="ROMS2"/>
+      <viewAttribute id="ROMS3"/>
+      <viewAttribute id="ROMEI"/>
+      <viewAttribute id="RFORM"/>
+      <viewAttribute id="UMVKZ"/>
+      <viewAttribute id="UMVKN"/>
+      <viewAttribute id="VERFP"/>
+      <viewAttribute id="BWART"/>
+      <viewAttribute id="BNFPO"/>
+      <viewAttribute id="ETART"/>
+      <viewAttribute id="AUFNR"/>
+      <viewAttribute id="PLNUM"/>
+      <viewAttribute id="SERNR"/>
+      <viewAttribute id="AESKD"/>
+      <viewAttribute id="ABGES"/>
+      <viewAttribute id="MBUHR"/>
+      <viewAttribute id="TDUHR"/>
+      <viewAttribute id="LDUHR"/>
+      <viewAttribute id="WAUHR"/>
+      <viewAttribute id="AULWE"/>
+      <viewAttribute id="HANDOVERDATE"/>
+      <viewAttribute id="HANDOVERTIME"/>
+      <viewAttribute id="SEL"/>
+      <viewAttribute id="CCI"/>
+      <viewAttribute id="SEN"/>
+      <viewAttribute id="PSEL"/>
+      <viewAttribute id="PCCI"/>
+      <viewAttribute id="PSEN"/>
+      <viewAttribute id="DNO"/>
+      <viewAttribute id="SHM"/>
+      <viewAttribute id="SMB"/>
+      <viewAttribute id="ECC"/>
+      <viewAttribute id="PLC"/>
+      <viewAttribute id="MBDAT_DRS"/>
+    </viewAttributes>
+    <calculatedViewAttributes>
+      <calculatedViewAttribute id="COUNT" datatype="BIGINT" expressionLanguage="SQL">
+        <formula>1</formula>
+      </calculatedViewAttribute>
+    </calculatedViewAttributes>
+    <input node="DM-Cleasing::VBEP_QAS"/>
+  </calculationView>
+</calculationViews>
+
+<logicalModel id="Projection_1">
+  <attributes>
+    <attribute id="MANDT" order="1" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="MANDT"/>
+      <keyMapping columnObjectName="Projection_1" columnName="MANDT"/>
+    </attribute>
+    <attribute id="VBELN" order="2" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="VBELN"/>
+      <keyMapping columnObjectName="Projection_1" columnName="VBELN"/>
+    </attribute>
+    <attribute id="POSNR" order="3" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="POSNR"/>
+      <keyMapping columnObjectName="Projection_1" columnName="POSNR"/>
+    </attribute>
+    <attribute id="ETENR" order="4" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="ETENR"/>
+      <keyMapping columnObjectName="Projection_1" columnName="ETENR"/>
+    </attribute>
+    <attribute id="ETTYP" order="5" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="ETTYP"/>
+      <keyMapping columnObjectName="Projection_1" columnName="ETTYP"/>
+    </attribute>
+    <attribute id="LFREL" order="6" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="LFREL"/>
+      <keyMapping columnObjectName="Projection_1" columnName="LFREL"/>
+    </attribute>
+    <attribute id="EDATU" order="7" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="EDATU"/>
+      <keyMapping columnObjectName="Projection_1" columnName="EDATU"/>
+    </attribute>
+    <attribute id="EZEIT" order="8" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="EZEIT"/>
+      <keyMapping columnObjectName="Projection_1" columnName="EZEIT"/>
+    </attribute>
+    <attribute id="VRKME" order="11" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="VRKME"/>
+      <keyMapping columnObjectName="Projection_1" columnName="VRKME"/>
+    </attribute>
+    <attribute id="MEINS" order="13" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="MEINS"/>
+      <keyMapping columnObjectName="Projection_1" columnName="MEINS"/>
+    </attribute>
+    <attribute id="BDDAT" order="14" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="BDDAT"/>
+      <keyMapping columnObjectName="Projection_1" columnName="BDDAT"/>
+    </attribute>
+    <attribute id="BDART" order="15" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="BDART"/>
+      <keyMapping columnObjectName="Projection_1" columnName="BDART"/>
+    </attribute>
+    <attribute id="PLART" order="16" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="PLART"/>
+      <keyMapping columnObjectName="Projection_1" columnName="PLART"/>
+    </attribute>
+    <attribute id="VBELE" order="17" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="VBELE"/>
+      <keyMapping columnObjectName="Projection_1" columnName="VBELE"/>
+    </attribute>
+    <attribute id="POSNE" order="18" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="POSNE"/>
+      <keyMapping columnObjectName="Projection_1" columnName="POSNE"/>
+    </attribute>
+    <attribute id="ETENE" order="19" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="ETENE"/>
+      <keyMapping columnObjectName="Projection_1" columnName="ETENE"/>
+    </attribute>
+    <attribute id="RSDAT" order="20" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="RSDAT"/>
+      <keyMapping columnObjectName="Projection_1" columnName="RSDAT"/>
+    </attribute>
+    <attribute id="IDNNR" order="21" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="IDNNR"/>
+      <keyMapping columnObjectName="Projection_1" columnName="IDNNR"/>
+    </attribute>
+    <attribute id="BANFN" order="22" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="BANFN"/>
+      <keyMapping columnObjectName="Projection_1" columnName="BANFN"/>
+    </attribute>
+    <attribute id="BSART" order="23" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="BSART"/>
+      <keyMapping columnObjectName="Projection_1" columnName="BSART"/>
+    </attribute>
+    <attribute id="BSTYP" order="24" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="BSTYP"/>
+      <keyMapping columnObjectName="Projection_1" columnName="BSTYP"/>
+    </attribute>
+    <attribute id="WEPOS" order="25" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="WEPOS"/>
+      <keyMapping columnObjectName="Projection_1" columnName="WEPOS"/>
+    </attribute>
+    <attribute id="REPOS" order="26" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="REPOS"/>
+      <keyMapping columnObjectName="Projection_1" columnName="REPOS"/>
+    </attribute>
+    <attribute id="LRGDT" order="27" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="LRGDT"/>
+      <keyMapping columnObjectName="Projection_1" columnName="LRGDT"/>
+    </attribute>
+    <attribute id="PRGRS" order="28" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="PRGRS"/>
+      <keyMapping columnObjectName="Projection_1" columnName="PRGRS"/>
+    </attribute>
+    <attribute id="TDDAT" order="29" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="TDDAT"/>
+      <keyMapping columnObjectName="Projection_1" columnName="TDDAT"/>
+    </attribute>
+    <attribute id="MBDAT" order="30" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="MBDAT"/>
+      <keyMapping columnObjectName="Projection_1" columnName="MBDAT"/>
+    </attribute>
+    <attribute id="LDDAT" order="31" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="LDDAT"/>
+      <keyMapping columnObjectName="Projection_1" columnName="LDDAT"/>
+    </attribute>
+    <attribute id="WADAT" order="32" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="WADAT"/>
+      <keyMapping columnObjectName="Projection_1" columnName="WADAT"/>
+    </attribute>
+    <attribute id="LIFSP" order="34" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="LIFSP"/>
+      <keyMapping columnObjectName="Projection_1" columnName="LIFSP"/>
+    </attribute>
+    <attribute id="GRSTR" order="35" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="GRSTR"/>
+      <keyMapping columnObjectName="Projection_1" columnName="GRSTR"/>
+    </attribute>
+    <attribute id="ABART" order="36" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="ABART"/>
+      <keyMapping columnObjectName="Projection_1" columnName="ABART"/>
+    </attribute>
+    <attribute id="ABRUF" order="37" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="ABRUF"/>
+      <keyMapping columnObjectName="Projection_1" columnName="ABRUF"/>
+    </attribute>
+    <attribute id="ROMEI" order="41" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="ROMEI"/>
+      <keyMapping columnObjectName="Projection_1" columnName="ROMEI"/>
+    </attribute>
+    <attribute id="RFORM" order="42" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="RFORM"/>
+      <keyMapping columnObjectName="Projection_1" columnName="RFORM"/>
+    </attribute>
+    <attribute id="VERFP" order="45" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="VERFP"/>
+      <keyMapping columnObjectName="Projection_1" columnName="VERFP"/>
+    </attribute>
+    <attribute id="BWART" order="46" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="BWART"/>
+      <keyMapping columnObjectName="Projection_1" columnName="BWART"/>
+    </attribute>
+    <attribute id="BNFPO" order="47" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="BNFPO"/>
+      <keyMapping columnObjectName="Projection_1" columnName="BNFPO"/>
+    </attribute>
+    <attribute id="ETART" order="48" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="ETART"/>
+      <keyMapping columnObjectName="Projection_1" columnName="ETART"/>
+    </attribute>
+    <attribute id="AUFNR" order="49" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="AUFNR"/>
+      <keyMapping columnObjectName="Projection_1" columnName="AUFNR"/>
+    </attribute>
+    <attribute id="PLNUM" order="50" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="PLNUM"/>
+      <keyMapping columnObjectName="Projection_1" columnName="PLNUM"/>
+    </attribute>
+    <attribute id="SERNR" order="51" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="SERNR"/>
+      <keyMapping columnObjectName="Projection_1" columnName="SERNR"/>
+    </attribute>
+    <attribute id="AESKD" order="52" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="AESKD"/>
+      <keyMapping columnObjectName="Projection_1" columnName="AESKD"/>
+    </attribute>
+    <attribute id="MBUHR" order="54" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="MBUHR"/>
+      <keyMapping columnObjectName="Projection_1" columnName="MBUHR"/>
+    </attribute>
+    <attribute id="TDUHR" order="55" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="TDUHR"/>
+      <keyMapping columnObjectName="Projection_1" columnName="TDUHR"/>
+    </attribute>
+    <attribute id="LDUHR" order="56" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="LDUHR"/>
+      <keyMapping columnObjectName="Projection_1" columnName="LDUHR"/>
+    </attribute>
+    <attribute id="WAUHR" order="57" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="WAUHR"/>
+      <keyMapping columnObjectName="Projection_1" columnName="WAUHR"/>
+    </attribute>
+    <attribute id="AULWE" order="58" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="AULWE"/>
+      <keyMapping columnObjectName="Projection_1" columnName="AULWE"/>
+    </attribute>
+    <attribute id="HANDOVERDATE" order="59" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="HANDOVERDATE"/>
+      <keyMapping columnObjectName="Projection_1" columnName="HANDOVERDATE"/>
+    </attribute>
+    <attribute id="HANDOVERTIME" order="60" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="HANDOVERTIME"/>
+      <keyMapping columnObjectName="Projection_1" columnName="HANDOVERTIME"/>
+    </attribute>
+    <attribute id="SEL" order="61" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="SEL"/>
+      <keyMapping columnObjectName="Projection_1" columnName="SEL"/>
+    </attribute>
+    <attribute id="CCI" order="62" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="CCI"/>
+      <keyMapping columnObjectName="Projection_1" columnName="CCI"/>
+    </attribute>
+    <attribute id="SEN" order="63" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="SEN"/>
+      <keyMapping columnObjectName="Projection_1" columnName="SEN"/>
+    </attribute>
+    <attribute id="PSEL" order="64" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="PSEL"/>
+      <keyMapping columnObjectName="Projection_1" columnName="PSEL"/>
+    </attribute>
+    <attribute id="PCCI" order="65" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="PCCI"/>
+      <keyMapping columnObjectName="Projection_1" columnName="PCCI"/>
+    </attribute>
+    <attribute id="PSEN" order="66" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="PSEN"/>
+      <keyMapping columnObjectName="Projection_1" columnName="PSEN"/>
+    </attribute>
+    <attribute id="DNO" order="67" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="DNO"/>
+      <keyMapping columnObjectName="Projection_1" columnName="DNO"/>
+    </attribute>
+    <attribute id="SHM" order="68" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="SHM"/>
+      <keyMapping columnObjectName="Projection_1" columnName="SHM"/>
+    </attribute>
+    <attribute id="SMB" order="69" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="SMB"/>
+      <keyMapping columnObjectName="Projection_1" columnName="SMB"/>
+    </attribute>
+    <attribute id="ECC" order="70" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="ECC"/>
+      <keyMapping columnObjectName="Projection_1" columnName="ECC"/>
+    </attribute>
+    <attribute id="PLC" order="71" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="PLC"/>
+      <keyMapping columnObjectName="Projection_1" columnName="PLC"/>
+    </attribute>
+    <attribute id="MBDAT_DRS" order="72" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="MBDAT_DRS"/>
+      <keyMapping columnObjectName="Projection_1" columnName="MBDAT_DRS"/>
+    </attribute>
+  </attributes>
+  <calculatedAttributes/>
+  <baseMeasures>
+    <measure id="WMENG" order="9" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="WMENG"/>
+      <measureMapping columnObjectName="Projection_1" columnName="WMENG"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+    <measure id="BMENG" order="10" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="BMENG"/>
+      <measureMapping columnObjectName="Projection_1" columnName="BMENG"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+    <measure id="LMENG" order="12" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="LMENG"/>
+      <measureMapping columnObjectName="Projection_1" columnName="LMENG"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+    <measure id="CMENG" order="33" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="CMENG"/>
+      <measureMapping columnObjectName="Projection_1" columnName="CMENG"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+    <measure id="ROMS1" order="38" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="ROMS1"/>
+      <measureMapping columnObjectName="Projection_1" columnName="ROMS1"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+    <measure id="ROMS2" order="39" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="ROMS2"/>
+      <measureMapping columnObjectName="Projection_1" columnName="ROMS2"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+    <measure id="ROMS3" order="40" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="ROMS3"/>
+      <measureMapping columnObjectName="Projection_1" columnName="ROMS3"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+    <measure id="UMVKZ" order="43" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="UMVKZ"/>
+      <measureMapping columnObjectName="Projection_1" columnName="UMVKZ"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+    <measure id="UMVKN" order="44" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="UMVKN"/>
+      <measureMapping columnObjectName="Projection_1" columnName="UMVKN"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+    <measure id="ABGES" order="53" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="ABGES"/>
+      <measureMapping columnObjectName="Projection_1" columnName="ABGES"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+    <measure id="COUNT" order="73" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="COUNT"/>
+      <measureMapping columnObjectName="Projection_1" columnName="COUNT"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+  </baseMeasures>
+  <calculatedMeasures/>
+  <restrictedMeasures/>
+  <localDimensions/>
+</logicalModel>
+<layout>
+  <shapes>
+    <shape expanded="true" modelObjectName="Output" modelObjectNameSpace="MeasureGroup">
+      <upperLeftCorner x="40" y="85"/>
+    </shape>
+    
+  
+    <shape expanded="true" modelObjectName="Projection_1" modelObjectNameSpace="CalculationView">
+      <upperLeftCorner x="100" y="201"/>
+      <rectangleSize height="30" width="228"/>
+    </shape>
+  </shapes>
+</layout>
+</Calculation:scenario>

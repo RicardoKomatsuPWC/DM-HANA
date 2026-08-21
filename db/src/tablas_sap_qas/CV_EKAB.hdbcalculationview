@@ -1,0 +1,156 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Calculation:scenario xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:Calculation="http://www.sap.com/ndb/BiModelCalculation.ecore" id="DM-Cleasing.tablas_sap_qas::CV_EKAB" applyPrivilegeType="NONE" dataCategory="CUBE" schemaVersion="3.0" hierarchyGeneration="SQL" outputViewType="Aggregation" cacheInvalidationPeriod="NONE" enforceSqlExecution="true" application="BAS">
+<descriptions defaultDescription="CV_EKAB"/>
+<localVariables/>
+<variableMappings/>
+<dataSources>
+  <DataSource id="DM-Cleasing::EKAB_QAS">
+    <resourceUri>DM-Cleasing::EKAB_QAS</resourceUri>
+  </DataSource>
+</dataSources>
+<snapshotProcedures/>
+<calculationViews>
+  <calculationView xsi:type="Calculation:ProjectionView" id="Projection_1">
+    <viewAttributes>
+      <viewAttribute id="MANDT"/>
+      <viewAttribute id="KONNR"/>
+      <viewAttribute id="KTPNR"/>
+      <viewAttribute id="EBELN"/>
+      <viewAttribute id="EBELP"/>
+      <viewAttribute id="BEDAT"/>
+      <viewAttribute id="MENGE"/>
+      <viewAttribute id="MEINS"/>
+      <viewAttribute id="NETWR"/>
+      <viewAttribute id="WAERS"/>
+      <viewAttribute id="WKURS"/>
+      <viewAttribute id="LOEKZ"/>
+      <viewAttribute id="EBELD"/>
+      <viewAttribute id="LOGSY"/>
+      <viewAttribute id="BUKRS"/>
+      <viewAttribute id="WERKS"/>
+      <viewAttribute id="EKORG"/>
+      <viewAttribute id="AEDAT"/>
+      <viewAttribute id="BSTYP"/>
+      <viewAttribute id="MEMORYTYPE"/>
+    </viewAttributes>
+    <calculatedViewAttributes>
+      <calculatedViewAttribute id="COUNT" datatype="BIGINT" expressionLanguage="SQL">
+        <formula>1</formula>
+      </calculatedViewAttribute>
+    </calculatedViewAttributes>
+    <input node="DM-Cleasing::EKAB_QAS"/>
+  </calculationView>
+</calculationViews>
+
+<logicalModel id="Projection_1">
+  <attributes>
+    <attribute id="MANDT" order="1" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Mandante"/>
+      <keyMapping columnObjectName="Projection_1" columnName="MANDT"/>
+    </attribute>
+    <attribute id="KONNR" order="2" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Número del contrato superior"/>
+      <keyMapping columnObjectName="Projection_1" columnName="KONNR"/>
+    </attribute>
+    <attribute id="KTPNR" order="3" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Número de posición del contrato superior"/>
+      <keyMapping columnObjectName="Projection_1" columnName="KTPNR"/>
+    </attribute>
+    <attribute id="EBELN" order="4" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Número del documento de compras"/>
+      <keyMapping columnObjectName="Projection_1" columnName="EBELN"/>
+    </attribute>
+    <attribute id="EBELP" order="5" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Número de posición del documento de compras"/>
+      <keyMapping columnObjectName="Projection_1" columnName="EBELP"/>
+    </attribute>
+    <attribute id="BEDAT" order="6" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Fecha de pedido"/>
+      <keyMapping columnObjectName="Projection_1" columnName="BEDAT"/>
+    </attribute>
+    <attribute id="MEINS" order="8" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Unidad de medida de pedido"/>
+      <keyMapping columnObjectName="Projection_1" columnName="MEINS"/>
+    </attribute>
+    <attribute id="WAERS" order="10" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Clave de moneda"/>
+      <keyMapping columnObjectName="Projection_1" columnName="WAERS"/>
+    </attribute>
+    <attribute id="LOEKZ" order="12" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Indicador de borrado en el documento de compras"/>
+      <keyMapping columnObjectName="Projection_1" columnName="LOEKZ"/>
+    </attribute>
+    <attribute id="EBELD" order="13" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Número de pedido en sistema decentral"/>
+      <keyMapping columnObjectName="Projection_1" columnName="EBELD"/>
+    </attribute>
+    <attribute id="LOGSY" order="14" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Sistema lógico"/>
+      <keyMapping columnObjectName="Projection_1" columnName="LOGSY"/>
+    </attribute>
+    <attribute id="BUKRS" order="15" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Sociedad"/>
+      <keyMapping columnObjectName="Projection_1" columnName="BUKRS"/>
+    </attribute>
+    <attribute id="WERKS" order="16" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Centro"/>
+      <keyMapping columnObjectName="Projection_1" columnName="WERKS"/>
+    </attribute>
+    <attribute id="EKORG" order="17" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Organización de compras"/>
+      <keyMapping columnObjectName="Projection_1" columnName="EKORG"/>
+    </attribute>
+    <attribute id="AEDAT" order="18" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Fecha última modificación"/>
+      <keyMapping columnObjectName="Projection_1" columnName="AEDAT"/>
+    </attribute>
+    <attribute id="BSTYP" order="19" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Tipo de documento de compras"/>
+      <keyMapping columnObjectName="Projection_1" columnName="BSTYP"/>
+    </attribute>
+    <attribute id="MEMORYTYPE" order="20" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="MEMORYTYPE"/>
+      <keyMapping columnObjectName="Projection_1" columnName="MEMORYTYPE"/>
+    </attribute>
+  </attributes>
+  <calculatedAttributes/>
+  <baseMeasures>
+    <measure id="MENGE" order="7" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="Cantidad de pedido"/>
+      <measureMapping columnObjectName="Projection_1" columnName="MENGE"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+    <measure id="NETWR" order="9" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="Valor neto de pedido en moneda de pedido"/>
+      <measureMapping columnObjectName="Projection_1" columnName="NETWR"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+    <measure id="WKURS" order="11" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="Tipo de cambio de moneda"/>
+      <measureMapping columnObjectName="Projection_1" columnName="WKURS"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+    <measure id="COUNT" order="21" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="COUNT"/>
+      <measureMapping columnObjectName="Projection_1" columnName="COUNT"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+  </baseMeasures>
+  <calculatedMeasures/>
+  <restrictedMeasures/>
+  <localDimensions/>
+</logicalModel>
+<layout>
+  <shapes>
+    <shape expanded="true" modelObjectName="Output" modelObjectNameSpace="MeasureGroup">
+      <upperLeftCorner x="40" y="85"/>
+    </shape>
+    
+  
+    <shape expanded="true" modelObjectName="Projection_1" modelObjectNameSpace="CalculationView">
+      <upperLeftCorner x="88" y="204"/>
+      <rectangleSize height="30" width="184"/>
+    </shape>
+  </shapes>
+</layout>
+</Calculation:scenario>
