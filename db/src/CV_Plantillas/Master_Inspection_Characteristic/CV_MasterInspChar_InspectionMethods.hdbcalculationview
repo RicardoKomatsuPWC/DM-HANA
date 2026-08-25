@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Calculation:scenario xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:Calculation="http://www.sap.com/ndb/BiModelCalculation.ecore" id="DM-Cleasing.CV_Plantillas.Master_Inspection_Characteristic::CV_MasterInspChar_InspectionMethods" applyPrivilegeType="NONE" dataCategory="CUBE" schemaVersion="3.0" hierarchyGeneration="SQL" outputViewType="Aggregation" cacheInvalidationPeriod="NONE" enforceSqlExecution="true" application="BAS">
+<descriptions defaultDescription="CV_MasterInspChar_InspectionMethods"/>
+<localVariables/>
+<variableMappings/>
+<dataSources>
+  <DataSource id="DM-Cleasing.tablas_sap_qas::CV_QPMZ">
+    <resourceUri>DM-Cleasing.tablas_sap_qas::CV_QPMZ</resourceUri>
+  </DataSource>
+</dataSources>
+<snapshotProcedures/>
+<calculationViews>
+  <calculationView xsi:type="Calculation:ProjectionView" id="Projection_InspecMethods">
+    <viewAttributes>
+      <viewAttribute id="MANDT"/>
+      <viewAttribute id="ZAEHLER"/>
+      <viewAttribute id="MKMNR"/>
+      <viewAttribute id="WERKPM"/>
+      <viewAttribute id="PMETHODE"/>
+      <viewAttribute id="VERSPM"/>
+      <viewAttribute id="ANONR"/>
+      <viewAttribute id="KATAB1"/>
+      <viewAttribute id="KATALGART1"/>
+      <viewAttribute id="AUSWMENGE1"/>
+      <viewAttribute id="AUSWMGWRK1"/>
+    
+      <viewAttribute id="COUNT"/>
+    </viewAttributes>
+    <calculatedViewAttributes/>
+    <input node="DM-Cleasing.tablas_sap_qas::CV_QPMZ"/>
+  </calculationView>
+</calculationViews>
+
+<logicalModel id="Projection_InspecMethods">
+  <attributes>
+    <attribute id="MANDT" order="1" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Mandante"/>
+      <keyMapping columnObjectName="Projection_InspecMethods" columnName="MANDT"/>
+    </attribute>
+    <attribute id="ZAEHLER" order="2" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Centro de caract.insp.maestra"/>
+      <keyMapping columnObjectName="Projection_InspecMethods" columnName="ZAEHLER"/>
+    </attribute>
+    <attribute id="MKMNR" order="3" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Car.inspección maestras"/>
+      <keyMapping columnObjectName="Projection_InspecMethods" columnName="MKMNR"/>
+    </attribute>
+    <attribute id="WERKPM" order="4" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Centro del método de inspección"/>
+      <keyMapping columnObjectName="Projection_InspecMethods" columnName="WERKPM"/>
+    </attribute>
+    <attribute id="PMETHODE" order="5" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Método de inspección"/>
+      <keyMapping columnObjectName="Projection_InspecMethods" columnName="PMETHODE"/>
+    </attribute>
+    <attribute id="VERSPM" order="6" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Número de versión del método de inspección"/>
+      <keyMapping columnObjectName="Projection_InspecMethods" columnName="VERSPM"/>
+    </attribute>
+    <attribute id="ANONR" order="7" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Posición"/>
+      <keyMapping columnObjectName="Projection_InspecMethods" columnName="ANONR"/>
+    </attribute>
+    <attribute id="KATAB1" order="8" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="La entr.catálogo es un conj.selec."/>
+      <keyMapping columnObjectName="Projection_InspecMethods" columnName="KATAB1"/>
+    </attribute>
+    <attribute id="KATALGART1" order="9" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Cl.catálogo de gr.códigos o conj.selec.asignado"/>
+      <keyMapping columnObjectName="Projection_InspecMethods" columnName="KATALGART1"/>
+    </attribute>
+    <attribute id="AUSWMENGE1" order="10" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Gr.código o conjunto de selección asignado"/>
+      <keyMapping columnObjectName="Projection_InspecMethods" columnName="AUSWMENGE1"/>
+    </attribute>
+    <attribute id="AUSWMGWRK1" order="11" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Centro del conjunto de selección asignado"/>
+      <keyMapping columnObjectName="Projection_InspecMethods" columnName="AUSWMGWRK1"/>
+    </attribute>
+  </attributes>
+  <calculatedAttributes/>
+  <baseMeasures>
+    <measure id="COUNT" order="12" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="COUNT"/>
+      <measureMapping columnObjectName="Projection_InspecMethods" columnName="COUNT"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+  </baseMeasures>
+  <calculatedMeasures/>
+  <restrictedMeasures/>
+  <localDimensions/>
+</logicalModel>
+<layout>
+  <shapes>
+    <shape expanded="true" modelObjectName="Output" modelObjectNameSpace="MeasureGroup">
+      <upperLeftCorner x="40" y="85"/>
+    </shape>
+    
+  
+    <shape expanded="true" modelObjectName="Projection_InspecMethods" modelObjectNameSpace="CalculationView">
+      <upperLeftCorner x="-33" y="213"/>
+      <rectangleSize height="30" width="302"/>
+    </shape>
+  </shapes>
+</layout>
+</Calculation:scenario>

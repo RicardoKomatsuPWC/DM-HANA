@@ -1,0 +1,239 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Calculation:scenario xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:Calculation="http://www.sap.com/ndb/BiModelCalculation.ecore" id="DM-Cleasing.CV_Plantillas.Quality_Info_Record::CV_QuaityInfoRecord_Master" applyPrivilegeType="NONE" dataCategory="CUBE" schemaVersion="3.0" hierarchyGeneration="SQL" outputViewType="Aggregation" cacheInvalidationPeriod="NONE" enforceSqlExecution="true" application="BAS">
+<descriptions defaultDescription="CV_QuaityInfoRecord_Ma"/>
+<localVariables/>
+<variableMappings/>
+<dataSources>
+  <DataSource id="DM-Cleasing.CV_Plantillas.Quality_Info_Record::CV_QualityInfoRecord_HeaderData">
+    <resourceUri>DM-Cleasing.CV_Plantillas.Quality_Info_Record::CV_QualityInfoRecord_HeaderData</resourceUri>
+  </DataSource>
+  <DataSource id="DM-Cleasing.CV_Plantillas.Quality_Info_Record::CV_QualityInfoRecord_DetailedDescription">
+    <resourceUri>DM-Cleasing.CV_Plantillas.Quality_Info_Record::CV_QualityInfoRecord_DetailedDescription</resourceUri>
+  </DataSource>
+</dataSources>
+<snapshotProcedures/>
+<calculationViews>
+  <calculationView xsi:type="Calculation:ProjectionView" id="Projection_HeaderData">
+    <viewAttributes>
+      <viewAttribute id="COUNT"/>
+      <viewAttribute id="MANDT"/>
+      <viewAttribute id="MATNR"/>
+      <viewAttribute id="WERK"/>
+      <viewAttribute id="LIEFERANT"/>
+      <viewAttribute id="REVLV"/>
+      <viewAttribute id="FREI_DAT"/>
+      <viewAttribute id="FREI_MNG"/>
+      <viewAttribute id="SPERRGRUND"/>
+      <viewAttribute id="SPERRFKT"/>
+      <viewAttribute id="FREI_MGKZ"/>
+      <viewAttribute id="NOINSP"/>
+    </viewAttributes>
+    <calculatedViewAttributes/>
+    <input node="DM-Cleasing.CV_Plantillas.Quality_Info_Record::CV_QualityInfoRecord_HeaderData"/>
+  </calculationView>
+  <calculationView xsi:type="Calculation:ProjectionView" id="Projection_DetailedDescription">
+    <viewAttributes>
+      <viewAttribute id="MANDT"/>
+      <viewAttribute id="COUNT"/>
+      <viewAttribute id="MATNR"/>
+      <viewAttribute id="WERK"/>
+      <viewAttribute id="LIEFERANT"/>
+      <viewAttribute id="REVLV"/>
+      <viewAttribute id="SPRAS"/>
+      <viewAttribute id="LTEXTKZ"/>
+    </viewAttributes>
+    <calculatedViewAttributes/>
+    <input node="DM-Cleasing.CV_Plantillas.Quality_Info_Record::CV_QualityInfoRecord_DetailedDescription"/>
+  </calculationView>
+  <calculationView xsi:type="Calculation:JoinView" id="Join_1" cardinality="C1_1" joinType="leftOuter">
+    <viewAttributes>
+      <viewAttribute id="COUNT" aggregationType="sum"/>
+      <viewAttribute id="MANDT"/>
+      <viewAttribute id="MATNR"/>
+      <viewAttribute id="WERK"/>
+      <viewAttribute id="LIEFERANT"/>
+      <viewAttribute id="REVLV"/>
+      <viewAttribute id="FREI_DAT"/>
+      <viewAttribute id="FREI_MNG" aggregationType="sum"/>
+      <viewAttribute id="SPERRGRUND"/>
+      <viewAttribute id="SPERRFKT"/>
+      <viewAttribute id="FREI_MGKZ"/>
+      <viewAttribute id="NOINSP"/>
+      <viewAttribute id="MANDT_DD"/>
+      <viewAttribute id="COUNT_DD" aggregationType="sum"/>
+      <viewAttribute id="MATNR_DD"/>
+      <viewAttribute id="WERK_DD"/>
+      <viewAttribute id="LIEFERANT_DD"/>
+      <viewAttribute id="REVLV_DD"/>
+      <viewAttribute id="SPRAS_DD"/>
+      <viewAttribute id="LTEXTKZ_DD"/>
+      <viewAttribute hidden="true" id="JOIN$MANDT$MANDT"/>
+      <viewAttribute hidden="true" id="JOIN$WERK$WERK"/>
+      <viewAttribute hidden="true" id="JOIN$LIEFERANT$LIEFERANT"/>
+      <viewAttribute hidden="true" id="JOIN$REVLV$REVLV"/>
+    </viewAttributes>
+    <calculatedViewAttributes/>
+    <input node="Projection_HeaderData">
+      <mapping xsi:type="Calculation:AttributeMapping" target="COUNT" source="COUNT"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="MANDT" source="MANDT"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="MATNR" source="MATNR"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="WERK" source="WERK"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="LIEFERANT" source="LIEFERANT"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="REVLV" source="REVLV"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="FREI_DAT" source="FREI_DAT"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="FREI_MNG" source="FREI_MNG"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="SPERRGRUND" source="SPERRGRUND"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="SPERRFKT" source="SPERRFKT"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="FREI_MGKZ" source="FREI_MGKZ"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="NOINSP" source="NOINSP"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="JOIN$MANDT$MANDT" source="MANDT"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="JOIN$WERK$WERK" source="WERK"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="JOIN$LIEFERANT$LIEFERANT" source="LIEFERANT"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="JOIN$REVLV$REVLV" source="REVLV"/>
+    </input>
+    <input node="Projection_DetailedDescription">
+      <mapping xsi:type="Calculation:AttributeMapping" target="MANDT_DD" source="MANDT"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="COUNT_DD" source="COUNT"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="MATNR_DD" source="MATNR"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="WERK_DD" source="WERK"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="LIEFERANT_DD" source="LIEFERANT"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="REVLV_DD" source="REVLV"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="SPRAS_DD" source="SPRAS"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="LTEXTKZ_DD" source="LTEXTKZ"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="JOIN$MANDT$MANDT" source="MANDT"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="JOIN$WERK$WERK" source="WERK"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="JOIN$LIEFERANT$LIEFERANT" source="LIEFERANT"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="JOIN$REVLV$REVLV" source="REVLV"/>
+    </input>
+    <joinAttribute name="JOIN$MANDT$MANDT"/>
+    <joinAttribute name="JOIN$WERK$WERK"/>
+    <joinAttribute name="JOIN$LIEFERANT$LIEFERANT"/>
+    <joinAttribute name="JOIN$REVLV$REVLV"/>
+  </calculationView>
+</calculationViews>
+
+<logicalModel id="Join_1">
+  <attributes>
+    <attribute id="MANDT" order="2" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Mandante"/>
+      <keyMapping columnObjectName="Join_1" columnName="MANDT"/>
+    </attribute>
+    <attribute id="MATNR" order="3" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Número de material"/>
+      <keyMapping columnObjectName="Join_1" columnName="MATNR"/>
+    </attribute>
+    <attribute id="WERK" order="4" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Centro"/>
+      <keyMapping columnObjectName="Join_1" columnName="WERK"/>
+    </attribute>
+    <attribute id="LIEFERANT" order="5" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Número de cuenta del proveedor"/>
+      <keyMapping columnObjectName="Join_1" columnName="LIEFERANT"/>
+    </attribute>
+    <attribute id="REVLV" order="6" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Estado de revisión"/>
+      <keyMapping columnObjectName="Join_1" columnName="REVLV"/>
+    </attribute>
+    <attribute id="FREI_DAT" order="7" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Fecha hasta la cual es válida la liberación"/>
+      <keyMapping columnObjectName="Join_1" columnName="FREI_DAT"/>
+    </attribute>
+    <attribute id="SPERRGRUND" order="9" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Motivo de bloqueo"/>
+      <keyMapping columnObjectName="Join_1" columnName="SPERRGRUND"/>
+    </attribute>
+    <attribute id="SPERRFKT" order="10" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Función bloqueada"/>
+      <keyMapping columnObjectName="Join_1" columnName="SPERRFKT"/>
+    </attribute>
+    <attribute id="FREI_MGKZ" order="11" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Cantidad liberada activa"/>
+      <keyMapping columnObjectName="Join_1" columnName="FREI_MGKZ"/>
+    </attribute>
+    <attribute id="NOINSP" order="12" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Control de inspección en el registro info de calidad"/>
+      <keyMapping columnObjectName="Join_1" columnName="NOINSP"/>
+    </attribute>
+    <attribute id="MANDT_DD" order="13" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="MANDT_DD"/>
+      <keyMapping columnObjectName="Join_1" columnName="MANDT_DD"/>
+    </attribute>
+    <attribute id="MATNR_DD" order="15" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="MATNR_DD"/>
+      <keyMapping columnObjectName="Join_1" columnName="MATNR_DD"/>
+    </attribute>
+    <attribute id="WERK_DD" order="16" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="WERK_DD"/>
+      <keyMapping columnObjectName="Join_1" columnName="WERK_DD"/>
+    </attribute>
+    <attribute id="LIEFERANT_DD" order="17" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="LIEFERANT_DD"/>
+      <keyMapping columnObjectName="Join_1" columnName="LIEFERANT_DD"/>
+    </attribute>
+    <attribute id="REVLV_DD" order="18" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="REVLV_DD"/>
+      <keyMapping columnObjectName="Join_1" columnName="REVLV_DD"/>
+    </attribute>
+    <attribute id="SPRAS_DD" order="19" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="SPRAS_DD"/>
+      <keyMapping columnObjectName="Join_1" columnName="SPRAS_DD"/>
+    </attribute>
+    <attribute id="LTEXTKZ_DD" order="20" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="LTEXTKZ_DD"/>
+      <keyMapping columnObjectName="Join_1" columnName="LTEXTKZ_DD"/>
+    </attribute>
+  </attributes>
+  <calculatedAttributes/>
+  <baseMeasures>
+    <measure id="COUNT" order="1" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="COUNT"/>
+      <measureMapping columnObjectName="Join_1" columnName="COUNT"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+    <measure id="FREI_MNG" order="8" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="Cantidad liberada para el material"/>
+      <measureMapping columnObjectName="Join_1" columnName="FREI_MNG"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+    <measure id="COUNT_DD" order="14" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="COUNT_DD"/>
+      <measureMapping columnObjectName="Join_1" columnName="COUNT_DD"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+  </baseMeasures>
+  <calculatedMeasures/>
+  <restrictedMeasures/>
+  <localDimensions/>
+</logicalModel>
+<layout>
+  <shapes>
+    <shape expanded="true" modelObjectName="Output" modelObjectNameSpace="MeasureGroup">
+      <upperLeftCorner x="100" y="105"/>
+    
+      <rectangleSize width="160"/>
+    </shape>
+    
+  
+    <shape expanded="true" modelObjectName="Projection_HeaderData" modelObjectNameSpace="CalculationView">
+      <upperLeftCorner x="-78" y="333"/>
+      <rectangleSize height="30" width="222"/>
+    </shape>
+    <shape expanded="true" modelObjectName="Projection_DetailedDescription" modelObjectNameSpace="CalculationView">
+      <upperLeftCorner x="220" y="328"/>
+      <rectangleSize height="30" width="258"/>
+    </shape>
+    <shape expanded="true" modelObjectName="Join_1" modelObjectNameSpace="CalculationView">
+      <upperLeftCorner x="100" y="193"/>
+      <rectangleSize height="30" width="160"/>
+    </shape>
+    <shape modelObjectName="Projection_HeaderData" modelObjectNameSpace="Join_1" modelObjectType="JoinNodeInput">
+      <upperLeftCorner x="100" y="25"/>
+      <rectangleSize width="196"/>
+    </shape>
+    <shape modelObjectName="Projection_DetailedDescription" modelObjectNameSpace="Join_1" modelObjectType="JoinNodeInput">
+      <upperLeftCorner x="346" y="25"/>
+      <rectangleSize width="242"/>
+    </shape>
+  </shapes>
+</layout>
+</Calculation:scenario>

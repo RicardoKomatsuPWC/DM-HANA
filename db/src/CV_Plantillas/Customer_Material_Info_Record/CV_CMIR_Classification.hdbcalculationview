@@ -1,0 +1,145 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Calculation:scenario xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:Calculation="http://www.sap.com/ndb/BiModelCalculation.ecore" id="DM-Cleasing.CV_Plantillas.Customer_Material_Info_Record::CV_CMIR_Classification" applyPrivilegeType="NONE" dataCategory="CUBE" schemaVersion="3.0" hierarchyGeneration="SQL" outputViewType="Aggregation" cacheInvalidationPeriod="NONE" enforceSqlExecution="true" application="BAS">
+<descriptions defaultDescription="CV_CMIR_General_Data"/>
+<localVariables/>
+<variableMappings/>
+<dataSources>
+  <DataSource id="DM-Cleasing.tablas_sap_qas::CV_KSSK">
+    <resourceUri>DM-Cleasing.tablas_sap_qas::CV_KSSK</resourceUri>
+  </DataSource>
+  <DataSource id="DM-Cleasing.tablas_sap_qas::CV_KLAH">
+    <resourceUri>DM-Cleasing.tablas_sap_qas::CV_KLAH</resourceUri>
+  </DataSource>
+</dataSources>
+<snapshotProcedures/>
+<calculationViews>
+  <calculationView xsi:type="Calculation:ProjectionView" id="Projection_KSSK">
+    <viewAttributes>
+      <viewAttribute id="MANDT"/>
+      <viewAttribute id="STATU"/>
+      <viewAttribute id="STDCL"/>
+      <viewAttribute id="COUNT"/>
+    
+      <viewAttribute id="CLINT"/>
+      <viewAttribute id="OBJEK"/>
+    </viewAttributes>
+    <calculatedViewAttributes/>
+    <input node="DM-Cleasing.tablas_sap_qas::CV_KSSK"/>
+  </calculationView>
+  <calculationView xsi:type="Calculation:ProjectionView" id="Projection_KLAH">
+    <viewAttributes>
+      <viewAttribute id="KNOBJ"/>
+      <viewAttribute id="MANDT"/>
+      <viewAttribute id="COUNT"/>
+    
+      <viewAttribute id="CLASS"/>
+      <viewAttribute id="CLINT"/>
+    </viewAttributes>
+    <calculatedViewAttributes/>
+    <input node="DM-Cleasing.tablas_sap_qas::CV_KLAH"/>
+  </calculationView>
+  <calculationView xsi:type="Calculation:JoinView" id="Join_1" cardinality="CN_N" joinType="leftOuter">
+    <viewAttributes>
+      <viewAttribute id="MANDT"/>
+      <viewAttribute id="STATU"/>
+      <viewAttribute id="STDCL"/>
+      <viewAttribute id="COUNT" aggregationType="sum"/>
+      <viewAttribute id="CLINT"/>
+      <viewAttribute id="KNOBJ"/>
+      <viewAttribute id="CLASS"/>
+      <viewAttribute id="OBJEK"/>
+      <viewAttribute hidden="true" id="JOIN$CLINT$CLINT"/>
+    </viewAttributes>
+    <calculatedViewAttributes/>
+    <input node="Projection_KSSK">
+      <mapping xsi:type="Calculation:AttributeMapping" target="MANDT" source="MANDT"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="STATU" source="STATU"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="STDCL" source="STDCL"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="COUNT" source="COUNT"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="CLINT" source="CLINT"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="OBJEK" source="OBJEK"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="JOIN$CLINT$CLINT" source="CLINT"/>
+    </input>
+    <input node="Projection_KLAH">
+      <mapping xsi:type="Calculation:AttributeMapping" target="KNOBJ" source="KNOBJ"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="CLASS" source="CLASS"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="JOIN$CLINT$CLINT" source="CLINT"/>
+    </input>
+    <joinAttribute name="JOIN$CLINT$CLINT"/>
+  </calculationView>
+</calculationViews>
+
+<logicalModel id="Join_1">
+  <attributes>
+    <attribute id="MANDT" order="1" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="MANDT"/>
+      <keyMapping columnObjectName="Join_1" columnName="MANDT"/>
+    </attribute>
+    <attribute id="STATU" order="2" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="STATU"/>
+      <keyMapping columnObjectName="Join_1" columnName="STATU"/>
+    </attribute>
+    <attribute id="STDCL" order="3" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="STDCL"/>
+      <keyMapping columnObjectName="Join_1" columnName="STDCL"/>
+    </attribute>
+    <attribute id="CLINT" order="5" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Número de clase interno"/>
+      <keyMapping columnObjectName="Join_1" columnName="CLINT"/>
+    </attribute>
+    <attribute id="KNOBJ" order="6" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="KNOBJ"/>
+      <keyMapping columnObjectName="Join_1" columnName="KNOBJ"/>
+    </attribute>
+    <attribute id="CLASS" order="7" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="N° de clase"/>
+      <keyMapping columnObjectName="Join_1" columnName="CLASS"/>
+    </attribute>
+  
+    <attribute id="OBJEK" order="8" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Clave del objeto a clasificar"/>
+      <keyMapping columnObjectName="Join_1" columnName="OBJEK"/>
+    </attribute>
+  </attributes>
+  <calculatedAttributes/>
+  <baseMeasures>
+    <measure id="COUNT" order="4" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="COUNT"/>
+      <measureMapping columnObjectName="Join_1" columnName="COUNT"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+  </baseMeasures>
+  <calculatedMeasures/>
+  <restrictedMeasures/>
+  <localDimensions/>
+</logicalModel>
+<layout>
+  <shapes>
+    <shape expanded="true" modelObjectName="Output" modelObjectNameSpace="MeasureGroup">
+      <upperLeftCorner x="40" y="85"/>
+    </shape>
+    <shape expanded="true" modelObjectName="Projection_KSSK" modelObjectNameSpace="CalculationView">
+      <upperLeftCorner x="-29" y="331"/>
+      <rectangleSize height="30" width="160"/>
+    </shape>
+    <shape expanded="true" modelObjectName="Projection_KLAH" modelObjectNameSpace="CalculationView">
+      <upperLeftCorner x="221" y="329"/>
+      <rectangleSize height="30" width="160"/>
+    </shape>
+  
+    
+  
+    <shape expanded="true" modelObjectName="Join_1" modelObjectNameSpace="CalculationView">
+      <upperLeftCorner x="100" y="192"/>
+      <rectangleSize height="30" width="160"/>
+    </shape>
+    <shape modelObjectName="Projection_KSSK" modelObjectNameSpace="Join_1" modelObjectType="JoinNodeInput">
+      <upperLeftCorner x="18" y="30"/>
+      <rectangleSize width="162"/>
+    </shape>
+    <shape modelObjectName="Projection_KLAH" modelObjectNameSpace="Join_1" modelObjectType="JoinNodeInput">
+      <upperLeftCorner x="320" y="30"/>
+      <rectangleSize width="162"/>
+    </shape></shapes>
+</layout>
+</Calculation:scenario>

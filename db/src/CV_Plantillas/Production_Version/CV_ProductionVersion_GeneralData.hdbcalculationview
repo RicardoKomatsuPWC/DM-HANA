@@ -1,0 +1,177 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Calculation:scenario xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:Calculation="http://www.sap.com/ndb/BiModelCalculation.ecore" id="DM-Cleasing.CV_Plantillas.Production_Version::CV_ProductionVersion_GeneralData" applyPrivilegeType="NONE" dataCategory="CUBE" schemaVersion="3.0" hierarchyGeneration="SQL" outputViewType="Aggregation" cacheInvalidationPeriod="NONE" enforceSqlExecution="true" application="BAS">
+<descriptions defaultDescription="CV_ProductionVersion_GeneralData"/>
+<localVariables/>
+<variableMappings/>
+<dataSources>
+  <DataSource id="DM-Cleasing.tablas_sap_qas::CV_MKAL">
+    <resourceUri>DM-Cleasing.tablas_sap_qas::CV_MKAL</resourceUri>
+  </DataSource>
+</dataSources>
+<snapshotProcedures/>
+<calculationViews>
+  <calculationView xsi:type="Calculation:ProjectionView" id="Projection_Generaldata">
+    <viewAttributes>
+      <viewAttribute id="MANDT"/>
+      <viewAttribute id="COUNT"/>
+      <viewAttribute id="MATNR"/>
+      <viewAttribute id="WERKS"/>
+      <viewAttribute id="VERID"/>
+      <viewAttribute id="TEXT1"/>
+      <viewAttribute id="ADATU"/>
+      <viewAttribute id="BDATU"/>
+      <viewAttribute id="MKSP"/>
+      <viewAttribute id="BSTMI"/>
+      <viewAttribute id="BSTMA"/>
+      <viewAttribute id="PLNTY"/>
+      <viewAttribute id="PLNNR"/>
+      <viewAttribute id="ALNAL"/>
+      <viewAttribute id="STLAL"/>
+      <viewAttribute id="STLAN"/>
+      <viewAttribute id="CSPLT"/>
+      <viewAttribute id="SERKZ"/>
+      <viewAttribute id="MDV01"/>
+      <viewAttribute id="MDV02"/>
+      <viewAttribute id="MATKO"/>
+      <viewAttribute id="VERTO"/>
+      <viewAttribute id="ELPRO"/>
+      <viewAttribute id="ALORT"/>
+      <viewAttribute id="UCMAT"/>
+      <viewAttribute id="PRVBE"/>
+    </viewAttributes>
+    <calculatedViewAttributes/>
+    <input node="DM-Cleasing.tablas_sap_qas::CV_MKAL"/>
+  </calculationView>
+</calculationViews>
+
+<logicalModel id="Projection_Generaldata">
+  <attributes>
+    <attribute id="MANDT" order="1" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="MANDT"/>
+      <keyMapping columnObjectName="Projection_Generaldata" columnName="MANDT"/>
+    </attribute>
+    <attribute id="MATNR" order="3" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="MATNR"/>
+      <keyMapping columnObjectName="Projection_Generaldata" columnName="MATNR"/>
+    </attribute>
+    <attribute id="WERKS" order="4" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="WERKS"/>
+      <keyMapping columnObjectName="Projection_Generaldata" columnName="WERKS"/>
+    </attribute>
+    <attribute id="VERID" order="5" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="VERID"/>
+      <keyMapping columnObjectName="Projection_Generaldata" columnName="VERID"/>
+    </attribute>
+    <attribute id="TEXT1" order="6" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="TEXT1"/>
+      <keyMapping columnObjectName="Projection_Generaldata" columnName="TEXT1"/>
+    </attribute>
+    <attribute id="ADATU" order="7" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="ADATU"/>
+      <keyMapping columnObjectName="Projection_Generaldata" columnName="ADATU"/>
+    </attribute>
+    <attribute id="BDATU" order="8" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="BDATU"/>
+      <keyMapping columnObjectName="Projection_Generaldata" columnName="BDATU"/>
+    </attribute>
+    <attribute id="MKSP" order="9" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="MKSP"/>
+      <keyMapping columnObjectName="Projection_Generaldata" columnName="MKSP"/>
+    </attribute>
+    <attribute id="PLNTY" order="12" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="PLNTY"/>
+      <keyMapping columnObjectName="Projection_Generaldata" columnName="PLNTY"/>
+    </attribute>
+    <attribute id="PLNNR" order="13" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="PLNNR"/>
+      <keyMapping columnObjectName="Projection_Generaldata" columnName="PLNNR"/>
+    </attribute>
+    <attribute id="ALNAL" order="14" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="ALNAL"/>
+      <keyMapping columnObjectName="Projection_Generaldata" columnName="ALNAL"/>
+    </attribute>
+    <attribute id="STLAL" order="15" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="STLAL"/>
+      <keyMapping columnObjectName="Projection_Generaldata" columnName="STLAL"/>
+    </attribute>
+    <attribute id="STLAN" order="16" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="STLAN"/>
+      <keyMapping columnObjectName="Projection_Generaldata" columnName="STLAN"/>
+    </attribute>
+    <attribute id="CSPLT" order="17" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="CSPLT"/>
+      <keyMapping columnObjectName="Projection_Generaldata" columnName="CSPLT"/>
+    </attribute>
+    <attribute id="SERKZ" order="18" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="SERKZ"/>
+      <keyMapping columnObjectName="Projection_Generaldata" columnName="SERKZ"/>
+    </attribute>
+    <attribute id="MDV01" order="19" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="MDV01"/>
+      <keyMapping columnObjectName="Projection_Generaldata" columnName="MDV01"/>
+    </attribute>
+    <attribute id="MDV02" order="20" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="MDV02"/>
+      <keyMapping columnObjectName="Projection_Generaldata" columnName="MDV02"/>
+    </attribute>
+    <attribute id="MATKO" order="21" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="MATKO"/>
+      <keyMapping columnObjectName="Projection_Generaldata" columnName="MATKO"/>
+    </attribute>
+    <attribute id="VERTO" order="22" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="VERTO"/>
+      <keyMapping columnObjectName="Projection_Generaldata" columnName="VERTO"/>
+    </attribute>
+    <attribute id="ELPRO" order="23" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="ELPRO"/>
+      <keyMapping columnObjectName="Projection_Generaldata" columnName="ELPRO"/>
+    </attribute>
+    <attribute id="ALORT" order="24" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="ALORT"/>
+      <keyMapping columnObjectName="Projection_Generaldata" columnName="ALORT"/>
+    </attribute>
+    <attribute id="UCMAT" order="25" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="UCMAT"/>
+      <keyMapping columnObjectName="Projection_Generaldata" columnName="UCMAT"/>
+    </attribute>
+    <attribute id="PRVBE" order="26" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="PRVBE"/>
+      <keyMapping columnObjectName="Projection_Generaldata" columnName="PRVBE"/>
+    </attribute>
+  </attributes>
+  <calculatedAttributes/>
+  <baseMeasures>
+    <measure id="COUNT" order="2" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="COUNT"/>
+      <measureMapping columnObjectName="Projection_Generaldata" columnName="COUNT"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+    <measure id="BSTMI" order="10" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="BSTMI"/>
+      <measureMapping columnObjectName="Projection_Generaldata" columnName="BSTMI"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+    <measure id="BSTMA" order="11" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="BSTMA"/>
+      <measureMapping columnObjectName="Projection_Generaldata" columnName="BSTMA"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+  </baseMeasures>
+  <calculatedMeasures/>
+  <restrictedMeasures/>
+  <localDimensions/>
+</logicalModel>
+<layout>
+  <shapes>
+    <shape expanded="true" modelObjectName="Output" modelObjectNameSpace="MeasureGroup">
+      <upperLeftCorner x="40" y="85"/>
+    </shape>
+    
+  
+    <shape expanded="true" modelObjectName="Projection_Generaldata" modelObjectNameSpace="CalculationView">
+      <upperLeftCorner x="23" y="228"/>
+      <rectangleSize height="30" width="314"/>
+    </shape>
+  </shapes>
+</layout>
+</Calculation:scenario>

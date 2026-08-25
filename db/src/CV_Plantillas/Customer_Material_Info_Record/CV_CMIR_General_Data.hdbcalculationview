@@ -1,0 +1,144 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Calculation:scenario xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:Calculation="http://www.sap.com/ndb/BiModelCalculation.ecore" id="DM-Cleasing.CV_Plantillas.Customer_Material_Info_Record::CV_CMIR_General_Data" applyPrivilegeType="NONE" dataCategory="CUBE" schemaVersion="3.0" hierarchyGeneration="SQL" outputViewType="Aggregation" cacheInvalidationPeriod="NONE" enforceSqlExecution="true" application="BAS">
+<descriptions defaultDescription="CV_CMIR_General_Data"/>
+<localVariables/>
+<variableMappings/>
+<dataSources>
+  <DataSource id="DM-Cleasing.tablas_sap_qas::CV_KNMT">
+    <resourceUri>DM-Cleasing.tablas_sap_qas::CV_KNMT</resourceUri>
+  </DataSource>
+</dataSources>
+<snapshotProcedures/>
+<calculationViews>
+  <calculationView xsi:type="Calculation:ProjectionView" id="Projection_KNMT">
+    <viewAttributes>
+      <viewAttribute id="MANDT"/>
+      <viewAttribute id="VKORG"/>
+      <viewAttribute id="VTWEG"/>
+      <viewAttribute id="KUNNR"/>
+      <viewAttribute id="MATNR"/>
+      <viewAttribute id="KDMAT"/>
+      <viewAttribute id="POSTX"/>
+      <viewAttribute id="SORTL"/>
+      <viewAttribute id="WERKS"/>
+      <viewAttribute id="LPRIO"/>
+      <viewAttribute id="MINLF"/>
+      <viewAttribute id="KZTLF"/>
+      <viewAttribute id="ANTLF"/>
+      <viewAttribute id="UNTTO"/>
+      <viewAttribute id="UEBTO"/>
+      <viewAttribute id="UEBTK"/>
+      <viewAttribute id="MEINS"/>
+      <viewAttribute id="VWPOS"/>
+      <viewAttribute id="COUNT"/>
+    </viewAttributes>
+    <calculatedViewAttributes/>
+    <input node="DM-Cleasing.tablas_sap_qas::CV_KNMT"/>
+  </calculationView>
+</calculationViews>
+
+<logicalModel id="Projection_KNMT">
+  <attributes>
+    <attribute id="MANDT" order="1" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Mandante"/>
+      <keyMapping columnObjectName="Projection_KNMT" columnName="MANDT"/>
+    </attribute>
+    <attribute id="VKORG" order="2" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Organización de ventas"/>
+      <keyMapping columnObjectName="Projection_KNMT" columnName="VKORG"/>
+    </attribute>
+    <attribute id="VTWEG" order="3" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Canal de distribución"/>
+      <keyMapping columnObjectName="Projection_KNMT" columnName="VTWEG"/>
+    </attribute>
+    <attribute id="KUNNR" order="4" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Número de cliente"/>
+      <keyMapping columnObjectName="Projection_KNMT" columnName="KUNNR"/>
+    </attribute>
+    <attribute id="MATNR" order="5" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Número de material"/>
+      <keyMapping columnObjectName="Projection_KNMT" columnName="MATNR"/>
+    </attribute>
+    <attribute id="KDMAT" order="6" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Número de material del cliente"/>
+      <keyMapping columnObjectName="Projection_KNMT" columnName="KDMAT"/>
+    </attribute>
+    <attribute id="POSTX" order="7" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Texto breve del material de cliente"/>
+      <keyMapping columnObjectName="Projection_KNMT" columnName="POSTX"/>
+    </attribute>
+    <attribute id="SORTL" order="8" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Campo de clasificación"/>
+      <keyMapping columnObjectName="Projection_KNMT" columnName="SORTL"/>
+    </attribute>
+    <attribute id="WERKS" order="9" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Centro (propio o externo)"/>
+      <keyMapping columnObjectName="Projection_KNMT" columnName="WERKS"/>
+    </attribute>
+    <attribute id="LPRIO" order="10" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Prioridad de entrega"/>
+      <keyMapping columnObjectName="Projection_KNMT" columnName="LPRIO"/>
+    </attribute>
+    <attribute id="KZTLF" order="12" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Entrega parcial a nivel de posición"/>
+      <keyMapping columnObjectName="Projection_KNMT" columnName="KZTLF"/>
+    </attribute>
+    <attribute id="UEBTK" order="16" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Se permite el exceso de suministro ilimitado"/>
+      <keyMapping columnObjectName="Projection_KNMT" columnName="UEBTK"/>
+    </attribute>
+    <attribute id="MEINS" order="17" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Unidad de medida base"/>
+      <keyMapping columnObjectName="Projection_KNMT" columnName="MEINS"/>
+    </attribute>
+    <attribute id="VWPOS" order="18" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Utilizaciión de posición"/>
+      <keyMapping columnObjectName="Projection_KNMT" columnName="VWPOS"/>
+    </attribute>
+  </attributes>
+  <calculatedAttributes/>
+  <baseMeasures>
+    <measure id="MINLF" order="11" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="Cantidad mínima de entrega en tratamiento de nota de entrega"/>
+      <measureMapping columnObjectName="Projection_KNMT" columnName="MINLF"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+    <measure id="ANTLF" order="13" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="Cantidad máxima de entregas parciales permitidas p/posición"/>
+      <measureMapping columnObjectName="Projection_KNMT" columnName="ANTLF"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+    <measure id="UNTTO" order="14" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="Límite de tolerancia p.entrega incompleta"/>
+      <measureMapping columnObjectName="Projection_KNMT" columnName="UNTTO"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+    <measure id="UEBTO" order="15" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="Límite de tolerancia para el exceso de suministro"/>
+      <measureMapping columnObjectName="Projection_KNMT" columnName="UEBTO"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+    <measure id="COUNT" order="19" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="COUNT"/>
+      <measureMapping columnObjectName="Projection_KNMT" columnName="COUNT"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+  </baseMeasures>
+  <calculatedMeasures/>
+  <restrictedMeasures/>
+  <localDimensions/>
+</logicalModel>
+<layout>
+  <shapes>
+    <shape expanded="true" modelObjectName="Output" modelObjectNameSpace="MeasureGroup">
+      <upperLeftCorner x="40" y="85"/>
+    </shape>
+    
+  
+    <shape expanded="true" modelObjectName="Projection_KNMT" modelObjectNameSpace="CalculationView">
+      <upperLeftCorner x="100" y="227"/>
+      <rectangleSize height="30" width="160"/>
+    </shape>
+  </shapes>
+</layout>
+</Calculation:scenario>

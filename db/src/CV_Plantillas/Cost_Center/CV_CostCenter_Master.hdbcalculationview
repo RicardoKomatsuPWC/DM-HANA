@@ -1,0 +1,246 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Calculation:scenario xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:Calculation="http://www.sap.com/ndb/BiModelCalculation.ecore" id="DM-Cleasing.CV_Plantillas.Cost_Center::CV_CostCenter_Master" applyPrivilegeType="NONE" dataCategory="CUBE" schemaVersion="3.0" hierarchyGeneration="SQL" outputViewType="Aggregation" cacheInvalidationPeriod="NONE" enforceSqlExecution="true" application="BAS">
+<descriptions defaultDescription="CV_CostCenter_Master"/>
+<localVariables/>
+<variableMappings/>
+<dataSources>
+  <DataSource id="DM-Cleasing.tablas_sap_qas::CV_CSKS">
+    <resourceUri>DM-Cleasing.tablas_sap_qas::CV_CSKS</resourceUri>
+  </DataSource>
+</dataSources>
+<snapshotProcedures/>
+<calculationViews>
+  <calculationView xsi:type="Calculation:ProjectionView" id="Projection_CSKS">
+    <viewAttributes>
+      <viewAttribute id="MANDT"/>
+      <viewAttribute id="KOSTL"/>
+      <viewAttribute id="DATBI"/>
+      <viewAttribute id="DATAB"/>
+      <viewAttribute id="KOSAR"/>
+      <viewAttribute id="VERAK_USER"/>
+      <viewAttribute id="VERAK"/>
+      <viewAttribute id="ABTEI"/>
+      <viewAttribute id="KHINR"/>
+      <viewAttribute id="BUKRS"/>
+      <viewAttribute id="PRCTR"/>
+      <viewAttribute id="FUNC_AREA"/>
+      <viewAttribute id="MGEFL"/>
+      <viewAttribute id="BKZKP"/>
+      <viewAttribute id="BKZKS"/>
+      <viewAttribute id="BKZER"/>
+      <viewAttribute id="BKZOB"/>
+      <viewAttribute id="NKOST"/>
+      <viewAttribute id="ANRED"/>
+      <viewAttribute id="NAME1"/>
+      <viewAttribute id="STRAS"/>
+      <viewAttribute id="ORT01"/>
+      <viewAttribute id="PSTLZ"/>
+      <viewAttribute id="ORT02"/>
+      <viewAttribute id="LAND1"/>
+      <viewAttribute id="REGIO"/>
+      <viewAttribute id="TXJCD"/>
+      <viewAttribute id="PFACH"/>
+      <viewAttribute id="PSTL2"/>
+      <viewAttribute id="SPRAS"/>
+      <viewAttribute id="TELF1"/>
+      <viewAttribute id="TELFX"/>
+      <viewAttribute id="DRNAM"/>
+      <viewAttribute id="VNAME"/>
+      <viewAttribute id="RECID"/>
+      <viewAttribute id="ETYPE"/>
+      <viewAttribute id="JV_OTYPE"/>
+      <viewAttribute id="JV_JIBCL"/>
+      <viewAttribute id="JV_JIBSA"/>
+    
+      <viewAttribute id="COUNT"/>
+    </viewAttributes>
+    <calculatedViewAttributes/>
+    <input node="DM-Cleasing.tablas_sap_qas::CV_CSKS"/>
+  </calculationView>
+</calculationViews>
+
+<logicalModel id="Projection_CSKS">
+  <attributes>
+    <attribute id="MANDT" order="1" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Mandante"/>
+      <keyMapping columnObjectName="Projection_CSKS" columnName="MANDT"/>
+    </attribute>
+    <attribute id="KOSTL" order="2" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Centro de coste"/>
+      <keyMapping columnObjectName="Projection_CSKS" columnName="KOSTL"/>
+    </attribute>
+    <attribute id="DATBI" order="3" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Fecha fin validez"/>
+      <keyMapping columnObjectName="Projection_CSKS" columnName="DATBI"/>
+    </attribute>
+    <attribute id="DATAB" order="4" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Fecha inicio validez"/>
+      <keyMapping columnObjectName="Projection_CSKS" columnName="DATAB"/>
+    </attribute>
+    <attribute id="KOSAR" order="5" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Clase del centro de coste"/>
+      <keyMapping columnObjectName="Projection_CSKS" columnName="KOSAR"/>
+    </attribute>
+    <attribute id="VERAK_USER" order="6" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Usuario responsable"/>
+      <keyMapping columnObjectName="Projection_CSKS" columnName="VERAK_USER"/>
+    </attribute>
+    <attribute id="VERAK" order="7" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Responsable"/>
+      <keyMapping columnObjectName="Projection_CSKS" columnName="VERAK"/>
+    </attribute>
+    <attribute id="ABTEI" order="8" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Departamento"/>
+      <keyMapping columnObjectName="Projection_CSKS" columnName="ABTEI"/>
+    </attribute>
+    <attribute id="KHINR" order="9" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Área jerarquía estándar"/>
+      <keyMapping columnObjectName="Projection_CSKS" columnName="KHINR"/>
+    </attribute>
+    <attribute id="BUKRS" order="10" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Sociedad"/>
+      <keyMapping columnObjectName="Projection_CSKS" columnName="BUKRS"/>
+    </attribute>
+    <attribute id="PRCTR" order="11" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Centro de beneficio"/>
+      <keyMapping columnObjectName="Projection_CSKS" columnName="PRCTR"/>
+    </attribute>
+    <attribute id="FUNC_AREA" order="12" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Área funcional"/>
+      <keyMapping columnObjectName="Projection_CSKS" columnName="FUNC_AREA"/>
+    </attribute>
+    <attribute id="MGEFL" order="13" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Indicador para gestionar volúmenes de consumo"/>
+      <keyMapping columnObjectName="Projection_CSKS" columnName="MGEFL"/>
+    </attribute>
+    <attribute id="BKZKP" order="14" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="In. de bloqueo para contabilizaciones reales primarias"/>
+      <keyMapping columnObjectName="Projection_CSKS" columnName="BKZKP"/>
+    </attribute>
+    <attribute id="BKZKS" order="15" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="In. de bloqueo de contabilizaciones reales secundarias"/>
+      <keyMapping columnObjectName="Projection_CSKS" columnName="BKZKS"/>
+    </attribute>
+    <attribute id="BKZER" order="16" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Indicador de bloqueo para contabilizaciones de ingresos"/>
+      <keyMapping columnObjectName="Projection_CSKS" columnName="BKZER"/>
+    </attribute>
+    <attribute id="BKZOB" order="17" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Indicador de bloqueo para la actualización de comprometidos"/>
+      <keyMapping columnObjectName="Projection_CSKS" columnName="BKZOB"/>
+    </attribute>
+    <attribute id="NKOST" order="18" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Centro de coste sucesor"/>
+      <keyMapping columnObjectName="Projection_CSKS" columnName="NKOST"/>
+    </attribute>
+    <attribute id="ANRED" order="19" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Tratamiento"/>
+      <keyMapping columnObjectName="Projection_CSKS" columnName="ANRED"/>
+    </attribute>
+    <attribute id="NAME1" order="20" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Nombre 1"/>
+      <keyMapping columnObjectName="Projection_CSKS" columnName="NAME1"/>
+    </attribute>
+    <attribute id="STRAS" order="21" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Calle y nº"/>
+      <keyMapping columnObjectName="Projection_CSKS" columnName="STRAS"/>
+    </attribute>
+    <attribute id="ORT01" order="22" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Población"/>
+      <keyMapping columnObjectName="Projection_CSKS" columnName="ORT01"/>
+    </attribute>
+    <attribute id="PSTLZ" order="23" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Código postal"/>
+      <keyMapping columnObjectName="Projection_CSKS" columnName="PSTLZ"/>
+    </attribute>
+    <attribute id="ORT02" order="24" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Distrito"/>
+      <keyMapping columnObjectName="Projection_CSKS" columnName="ORT02"/>
+    </attribute>
+    <attribute id="LAND1" order="25" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Clave de país"/>
+      <keyMapping columnObjectName="Projection_CSKS" columnName="LAND1"/>
+    </attribute>
+    <attribute id="REGIO" order="26" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Región (Estado federal, &quot;land&quot;, provincia, región)"/>
+      <keyMapping columnObjectName="Projection_CSKS" columnName="REGIO"/>
+    </attribute>
+    <attribute id="TXJCD" order="27" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Domicilio fiscal"/>
+      <keyMapping columnObjectName="Projection_CSKS" columnName="TXJCD"/>
+    </attribute>
+    <attribute id="PFACH" order="28" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Apartado"/>
+      <keyMapping columnObjectName="Projection_CSKS" columnName="PFACH"/>
+    </attribute>
+    <attribute id="PSTL2" order="29" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Código postal del apartado"/>
+      <keyMapping columnObjectName="Projection_CSKS" columnName="PSTL2"/>
+    </attribute>
+    <attribute id="SPRAS" order="30" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Clave de idioma"/>
+      <keyMapping columnObjectName="Projection_CSKS" columnName="SPRAS"/>
+    </attribute>
+    <attribute id="TELF1" order="31" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="1º número de teléfono"/>
+      <keyMapping columnObjectName="Projection_CSKS" columnName="TELF1"/>
+    </attribute>
+    <attribute id="TELFX" order="32" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Nº telefax"/>
+      <keyMapping columnObjectName="Projection_CSKS" columnName="TELFX"/>
+    </attribute>
+    <attribute id="DRNAM" order="33" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Nombre de impresora para el informe del centro de coste"/>
+      <keyMapping columnObjectName="Projection_CSKS" columnName="DRNAM"/>
+    </attribute>
+    <attribute id="VNAME" order="34" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Joint Venture"/>
+      <keyMapping columnObjectName="Projection_CSKS" columnName="VNAME"/>
+    </attribute>
+    <attribute id="RECID" order="35" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Tipo de coste"/>
+      <keyMapping columnObjectName="Projection_CSKS" columnName="RECID"/>
+    </attribute>
+    <attribute id="ETYPE" order="36" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Clase de participación"/>
+      <keyMapping columnObjectName="Projection_CSKS" columnName="ETYPE"/>
+    </attribute>
+    <attribute id="JV_OTYPE" order="37" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Tipo de objeto Joint Venture"/>
+      <keyMapping columnObjectName="Projection_CSKS" columnName="JV_OTYPE"/>
+    </attribute>
+    <attribute id="JV_JIBCL" order="38" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Clase JIB/JIBE"/>
+      <keyMapping columnObjectName="Projection_CSKS" columnName="JV_JIBCL"/>
+    </attribute>
+    <attribute id="JV_JIBSA" order="39" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Subclase A JIB/JIBE"/>
+      <keyMapping columnObjectName="Projection_CSKS" columnName="JV_JIBSA"/>
+    </attribute>
+  </attributes>
+  <calculatedAttributes/>
+  <baseMeasures>
+    <measure id="COUNT" order="40" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="COUNT"/>
+      <measureMapping columnObjectName="Projection_CSKS" columnName="COUNT"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+  </baseMeasures>
+  <calculatedMeasures/>
+  <restrictedMeasures/>
+  <localDimensions/>
+</logicalModel>
+<layout>
+  <shapes>
+    <shape expanded="true" modelObjectName="Output" modelObjectNameSpace="MeasureGroup">
+      <upperLeftCorner x="40" y="85"/>
+    </shape>
+    
+  
+    <shape expanded="true" modelObjectName="Projection_CSKS" modelObjectNameSpace="CalculationView">
+      <upperLeftCorner x="100" y="204"/>
+      <rectangleSize height="30" width="160"/>
+    </shape>
+  </shapes>
+</layout>
+</Calculation:scenario>

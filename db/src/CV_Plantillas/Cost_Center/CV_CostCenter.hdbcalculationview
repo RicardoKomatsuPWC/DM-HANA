@@ -1,0 +1,410 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Calculation:scenario xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:Calculation="http://www.sap.com/ndb/BiModelCalculation.ecore" id="DM-Cleasing.CV_Plantillas.Cost_Center::CV_CostCenter" applyPrivilegeType="NONE" dataCategory="CUBE" schemaVersion="3.0" hierarchyGeneration="SQL" outputViewType="Aggregation" cacheInvalidationPeriod="NONE" enforceSqlExecution="true" application="BAS">
+<descriptions defaultDescription="CV_CostCenter"/>
+<localVariables/>
+<variableMappings/>
+<dataSources>
+  <DataSource id="DM-Cleasing.CV_Plantillas.Cost_Center::CV_CostCenter_Master">
+    <resourceUri>DM-Cleasing.CV_Plantillas.Cost_Center::CV_CostCenter_Master</resourceUri>
+  </DataSource>
+  <DataSource id="DM-Cleasing.CV_Plantillas.Cost_Center::CV_CostCenter_Translation">
+    <resourceUri>DM-Cleasing.CV_Plantillas.Cost_Center::CV_CostCenter_Translation</resourceUri>
+  </DataSource>
+</dataSources>
+<snapshotProcedures/>
+<calculationViews>
+  <calculationView xsi:type="Calculation:ProjectionView" id="Projection_1">
+    <viewAttributes>
+      <viewAttribute id="MANDT"/>
+      <viewAttribute id="KOSTL"/>
+      <viewAttribute id="DATBI"/>
+      <viewAttribute id="DATAB"/>
+      <viewAttribute id="KOSAR"/>
+      <viewAttribute id="VERAK_USER"/>
+      <viewAttribute id="VERAK"/>
+      <viewAttribute id="ABTEI"/>
+      <viewAttribute id="KHINR"/>
+      <viewAttribute id="BUKRS"/>
+      <viewAttribute id="PRCTR"/>
+      <viewAttribute id="FUNC_AREA"/>
+      <viewAttribute id="MGEFL"/>
+      <viewAttribute id="BKZKP"/>
+      <viewAttribute id="BKZKS"/>
+      <viewAttribute id="BKZER"/>
+      <viewAttribute id="BKZOB"/>
+      <viewAttribute id="NKOST"/>
+      <viewAttribute id="ANRED"/>
+      <viewAttribute id="NAME1"/>
+      <viewAttribute id="STRAS"/>
+      <viewAttribute id="ORT01"/>
+      <viewAttribute id="PSTLZ"/>
+      <viewAttribute id="ORT02"/>
+      <viewAttribute id="LAND1"/>
+      <viewAttribute id="REGIO"/>
+      <viewAttribute id="TXJCD"/>
+      <viewAttribute id="PFACH"/>
+      <viewAttribute id="PSTL2"/>
+      <viewAttribute id="SPRAS"/>
+      <viewAttribute id="TELF1"/>
+      <viewAttribute id="TELFX"/>
+      <viewAttribute id="DRNAM"/>
+      <viewAttribute id="VNAME"/>
+      <viewAttribute id="RECID"/>
+      <viewAttribute id="ETYPE"/>
+      <viewAttribute id="JV_OTYPE"/>
+      <viewAttribute id="JV_JIBCL"/>
+      <viewAttribute id="JV_JIBSA"/>
+      <viewAttribute id="COUNT"/>
+    </viewAttributes>
+    <calculatedViewAttributes/>
+    <input node="DM-Cleasing.CV_Plantillas.Cost_Center::CV_CostCenter_Master"/>
+  </calculationView>
+  <calculationView xsi:type="Calculation:ProjectionView" id="Projection_2">
+    <viewAttributes>
+      <viewAttribute id="MANDT"/>
+      <viewAttribute id="KOSTL"/>
+      <viewAttribute id="DATBI"/>
+      <viewAttribute id="SPRAS"/>
+      <viewAttribute id="KTEXT"/>
+      <viewAttribute id="LTEXT"/>
+      <viewAttribute id="COUNT"/>
+    </viewAttributes>
+    <calculatedViewAttributes/>
+    <input node="DM-Cleasing.CV_Plantillas.Cost_Center::CV_CostCenter_Translation"/>
+  </calculationView>
+  <calculationView xsi:type="Calculation:JoinView" id="Join_1">
+    <viewAttributes>
+      <viewAttribute id="MANDT"/>
+      <viewAttribute id="KOSTL"/>
+      <viewAttribute id="DATBI"/>
+      <viewAttribute id="SPRAS"/>
+      <viewAttribute id="KTEXT"/>
+      <viewAttribute id="LTEXT"/>
+      <viewAttribute id="COUNT" aggregationType="sum"/>
+      <viewAttribute id="MANDT_1"/>
+      <viewAttribute id="KOSTL_1"/>
+      <viewAttribute id="DATBI_1"/>
+      <viewAttribute id="DATAB"/>
+      <viewAttribute id="KOSAR"/>
+      <viewAttribute id="VERAK_USER"/>
+      <viewAttribute id="VERAK"/>
+      <viewAttribute id="ABTEI"/>
+      <viewAttribute id="KHINR"/>
+      <viewAttribute id="BUKRS"/>
+      <viewAttribute id="PRCTR"/>
+      <viewAttribute id="FUNC_AREA"/>
+      <viewAttribute id="MGEFL"/>
+      <viewAttribute id="BKZKP"/>
+      <viewAttribute id="BKZKS"/>
+      <viewAttribute id="BKZER"/>
+      <viewAttribute id="BKZOB"/>
+      <viewAttribute id="NKOST"/>
+      <viewAttribute id="ANRED"/>
+      <viewAttribute id="NAME1"/>
+      <viewAttribute id="STRAS"/>
+      <viewAttribute id="ORT01"/>
+      <viewAttribute id="PSTLZ"/>
+      <viewAttribute id="ORT02"/>
+      <viewAttribute id="LAND1"/>
+      <viewAttribute id="REGIO"/>
+      <viewAttribute id="TXJCD"/>
+      <viewAttribute id="PFACH"/>
+      <viewAttribute id="PSTL2"/>
+      <viewAttribute id="SPRAS_1"/>
+      <viewAttribute id="TELF1"/>
+      <viewAttribute id="TELFX"/>
+      <viewAttribute id="DRNAM"/>
+      <viewAttribute id="VNAME"/>
+      <viewAttribute id="RECID"/>
+      <viewAttribute id="ETYPE"/>
+      <viewAttribute id="JV_OTYPE"/>
+      <viewAttribute id="JV_JIBCL"/>
+      <viewAttribute id="JV_JIBSA"/>
+      <viewAttribute id="COUNT_1" aggregationType="sum"/>
+    </viewAttributes>
+    <calculatedViewAttributes/>
+    <input node="Projection_2">
+      <mapping xsi:type="Calculation:AttributeMapping" target="MANDT" source="MANDT"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="KOSTL" source="KOSTL"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="DATBI" source="DATBI"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="SPRAS" source="SPRAS"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="KTEXT" source="KTEXT"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="LTEXT" source="LTEXT"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="COUNT" source="COUNT"/>
+    </input>
+    <input node="Projection_1">
+      <mapping xsi:type="Calculation:AttributeMapping" target="MANDT_1" source="MANDT"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="KOSTL_1" source="KOSTL"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="DATBI_1" source="DATBI"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="DATAB" source="DATAB"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="KOSAR" source="KOSAR"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="VERAK_USER" source="VERAK_USER"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="VERAK" source="VERAK"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="ABTEI" source="ABTEI"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="KHINR" source="KHINR"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="BUKRS" source="BUKRS"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="PRCTR" source="PRCTR"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="FUNC_AREA" source="FUNC_AREA"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="MGEFL" source="MGEFL"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="BKZKP" source="BKZKP"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="BKZKS" source="BKZKS"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="BKZER" source="BKZER"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="BKZOB" source="BKZOB"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="NKOST" source="NKOST"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="ANRED" source="ANRED"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="NAME1" source="NAME1"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="STRAS" source="STRAS"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="ORT01" source="ORT01"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="PSTLZ" source="PSTLZ"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="ORT02" source="ORT02"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="LAND1" source="LAND1"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="REGIO" source="REGIO"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="TXJCD" source="TXJCD"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="PFACH" source="PFACH"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="PSTL2" source="PSTL2"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="SPRAS_1" source="SPRAS"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="TELF1" source="TELF1"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="TELFX" source="TELFX"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="DRNAM" source="DRNAM"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="VNAME" source="VNAME"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="RECID" source="RECID"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="ETYPE" source="ETYPE"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="JV_OTYPE" source="JV_OTYPE"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="JV_JIBCL" source="JV_JIBCL"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="JV_JIBSA" source="JV_JIBSA"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="COUNT_1" source="COUNT"/>
+    </input>
+  </calculationView>
+</calculationViews>
+
+<logicalModel id="Join_1">
+  <attributes>
+    <attribute id="MANDT" order="1" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="MANDT"/>
+      <keyMapping columnObjectName="Join_1" columnName="MANDT"/>
+    </attribute>
+    <attribute id="KOSTL" order="2" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="KOSTL"/>
+      <keyMapping columnObjectName="Join_1" columnName="KOSTL"/>
+    </attribute>
+    <attribute id="DATBI" order="3" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="DATBI"/>
+      <keyMapping columnObjectName="Join_1" columnName="DATBI"/>
+    </attribute>
+    <attribute id="SPRAS" order="4" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="SPRAS"/>
+      <keyMapping columnObjectName="Join_1" columnName="SPRAS"/>
+    </attribute>
+    <attribute id="KTEXT" order="5" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="KTEXT"/>
+      <keyMapping columnObjectName="Join_1" columnName="KTEXT"/>
+    </attribute>
+    <attribute id="LTEXT" order="6" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="LTEXT"/>
+      <keyMapping columnObjectName="Join_1" columnName="LTEXT"/>
+    </attribute>
+    <attribute id="MANDT_1" order="8" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="MANDT_1"/>
+      <keyMapping columnObjectName="Join_1" columnName="MANDT_1"/>
+    </attribute>
+    <attribute id="KOSTL_1" order="9" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="KOSTL_1"/>
+      <keyMapping columnObjectName="Join_1" columnName="KOSTL_1"/>
+    </attribute>
+    <attribute id="DATBI_1" order="10" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="DATBI_1"/>
+      <keyMapping columnObjectName="Join_1" columnName="DATBI_1"/>
+    </attribute>
+    <attribute id="DATAB" order="11" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="DATAB"/>
+      <keyMapping columnObjectName="Join_1" columnName="DATAB"/>
+    </attribute>
+    <attribute id="KOSAR" order="12" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="KOSAR"/>
+      <keyMapping columnObjectName="Join_1" columnName="KOSAR"/>
+    </attribute>
+    <attribute id="VERAK_USER" order="13" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="VERAK_USER"/>
+      <keyMapping columnObjectName="Join_1" columnName="VERAK_USER"/>
+    </attribute>
+    <attribute id="VERAK" order="14" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="VERAK"/>
+      <keyMapping columnObjectName="Join_1" columnName="VERAK"/>
+    </attribute>
+    <attribute id="ABTEI" order="15" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="ABTEI"/>
+      <keyMapping columnObjectName="Join_1" columnName="ABTEI"/>
+    </attribute>
+    <attribute id="KHINR" order="16" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="KHINR"/>
+      <keyMapping columnObjectName="Join_1" columnName="KHINR"/>
+    </attribute>
+    <attribute id="BUKRS" order="17" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="BUKRS"/>
+      <keyMapping columnObjectName="Join_1" columnName="BUKRS"/>
+    </attribute>
+    <attribute id="PRCTR" order="18" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="PRCTR"/>
+      <keyMapping columnObjectName="Join_1" columnName="PRCTR"/>
+    </attribute>
+    <attribute id="FUNC_AREA" order="19" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="FUNC_AREA"/>
+      <keyMapping columnObjectName="Join_1" columnName="FUNC_AREA"/>
+    </attribute>
+    <attribute id="MGEFL" order="20" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="MGEFL"/>
+      <keyMapping columnObjectName="Join_1" columnName="MGEFL"/>
+    </attribute>
+    <attribute id="BKZKP" order="21" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="BKZKP"/>
+      <keyMapping columnObjectName="Join_1" columnName="BKZKP"/>
+    </attribute>
+    <attribute id="BKZKS" order="22" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="BKZKS"/>
+      <keyMapping columnObjectName="Join_1" columnName="BKZKS"/>
+    </attribute>
+    <attribute id="BKZER" order="23" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="BKZER"/>
+      <keyMapping columnObjectName="Join_1" columnName="BKZER"/>
+    </attribute>
+    <attribute id="BKZOB" order="24" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="BKZOB"/>
+      <keyMapping columnObjectName="Join_1" columnName="BKZOB"/>
+    </attribute>
+    <attribute id="NKOST" order="25" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="NKOST"/>
+      <keyMapping columnObjectName="Join_1" columnName="NKOST"/>
+    </attribute>
+    <attribute id="ANRED" order="26" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="ANRED"/>
+      <keyMapping columnObjectName="Join_1" columnName="ANRED"/>
+    </attribute>
+    <attribute id="NAME1" order="27" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="NAME1"/>
+      <keyMapping columnObjectName="Join_1" columnName="NAME1"/>
+    </attribute>
+    <attribute id="STRAS" order="28" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="STRAS"/>
+      <keyMapping columnObjectName="Join_1" columnName="STRAS"/>
+    </attribute>
+    <attribute id="ORT01" order="29" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="ORT01"/>
+      <keyMapping columnObjectName="Join_1" columnName="ORT01"/>
+    </attribute>
+    <attribute id="PSTLZ" order="30" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="PSTLZ"/>
+      <keyMapping columnObjectName="Join_1" columnName="PSTLZ"/>
+    </attribute>
+    <attribute id="ORT02" order="31" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="ORT02"/>
+      <keyMapping columnObjectName="Join_1" columnName="ORT02"/>
+    </attribute>
+    <attribute id="LAND1" order="32" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="LAND1"/>
+      <keyMapping columnObjectName="Join_1" columnName="LAND1"/>
+    </attribute>
+    <attribute id="REGIO" order="33" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="REGIO"/>
+      <keyMapping columnObjectName="Join_1" columnName="REGIO"/>
+    </attribute>
+    <attribute id="TXJCD" order="34" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="TXJCD"/>
+      <keyMapping columnObjectName="Join_1" columnName="TXJCD"/>
+    </attribute>
+    <attribute id="PFACH" order="35" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="PFACH"/>
+      <keyMapping columnObjectName="Join_1" columnName="PFACH"/>
+    </attribute>
+    <attribute id="PSTL2" order="36" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="PSTL2"/>
+      <keyMapping columnObjectName="Join_1" columnName="PSTL2"/>
+    </attribute>
+    <attribute id="SPRAS_1" order="37" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="SPRAS_1"/>
+      <keyMapping columnObjectName="Join_1" columnName="SPRAS_1"/>
+    </attribute>
+    <attribute id="TELF1" order="38" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="TELF1"/>
+      <keyMapping columnObjectName="Join_1" columnName="TELF1"/>
+    </attribute>
+    <attribute id="TELFX" order="39" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="TELFX"/>
+      <keyMapping columnObjectName="Join_1" columnName="TELFX"/>
+    </attribute>
+    <attribute id="DRNAM" order="40" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="DRNAM"/>
+      <keyMapping columnObjectName="Join_1" columnName="DRNAM"/>
+    </attribute>
+    <attribute id="VNAME" order="41" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="VNAME"/>
+      <keyMapping columnObjectName="Join_1" columnName="VNAME"/>
+    </attribute>
+    <attribute id="RECID" order="42" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="RECID"/>
+      <keyMapping columnObjectName="Join_1" columnName="RECID"/>
+    </attribute>
+    <attribute id="ETYPE" order="43" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="ETYPE"/>
+      <keyMapping columnObjectName="Join_1" columnName="ETYPE"/>
+    </attribute>
+    <attribute id="JV_OTYPE" order="44" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="JV_OTYPE"/>
+      <keyMapping columnObjectName="Join_1" columnName="JV_OTYPE"/>
+    </attribute>
+    <attribute id="JV_JIBCL" order="45" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="JV_JIBCL"/>
+      <keyMapping columnObjectName="Join_1" columnName="JV_JIBCL"/>
+    </attribute>
+    <attribute id="JV_JIBSA" order="46" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="JV_JIBSA"/>
+      <keyMapping columnObjectName="Join_1" columnName="JV_JIBSA"/>
+    </attribute>
+  </attributes>
+  <calculatedAttributes/>
+  <baseMeasures>
+    <measure id="COUNT" order="7" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="COUNT"/>
+      <measureMapping columnObjectName="Join_1" columnName="COUNT"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+    <measure id="COUNT_1" order="47" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="COUNT_1"/>
+      <measureMapping columnObjectName="Join_1" columnName="COUNT_1"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+  </baseMeasures>
+  <calculatedMeasures/>
+  <restrictedMeasures/>
+  <localDimensions/>
+</logicalModel>
+<layout>
+  <shapes>
+    <shape expanded="true" modelObjectName="Output" modelObjectNameSpace="MeasureGroup">
+      <upperLeftCorner x="40" y="85"/>
+    </shape>
+    <shape expanded="true" modelObjectName="Projection_1" modelObjectNameSpace="CalculationView">
+      <upperLeftCorner x="224" y="307"/>
+      <rectangleSize height="30" width="160"/>
+    </shape>
+  
+    <shape expanded="true" modelObjectName="Projection_2" modelObjectNameSpace="CalculationView">
+      <upperLeftCorner x="-40" y="307"/>
+      <rectangleSize height="30" width="160"/>
+    </shape>
+  
+    
+  
+    <shape expanded="true" modelObjectName="Join_1" modelObjectNameSpace="CalculationView">
+      <upperLeftCorner x="100" y="205"/>
+      <rectangleSize height="30" width="160"/>
+    </shape>
+    <shape modelObjectName="Projection_2" modelObjectNameSpace="Join_1" modelObjectType="JoinNodeInput">
+      <upperLeftCorner x="20" y="30"/>
+      <rectangleSize width="250"/>
+    </shape>
+    <shape modelObjectName="Projection_1" modelObjectNameSpace="Join_1" modelObjectType="JoinNodeInput">
+      <upperLeftCorner x="320" y="30"/>
+      <rectangleSize width="250"/>
+    </shape></shapes>
+</layout>
+</Calculation:scenario>

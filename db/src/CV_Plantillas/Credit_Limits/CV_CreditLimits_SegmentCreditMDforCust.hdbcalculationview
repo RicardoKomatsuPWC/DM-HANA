@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Calculation:scenario xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:Calculation="http://www.sap.com/ndb/BiModelCalculation.ecore" id="DM-Cleasing.CV_Plantillas.Credit_Limits::CV_CreditLimits_SegmentCreditMDforCust" applyPrivilegeType="NONE" dataCategory="CUBE" schemaVersion="3.0" hierarchyGeneration="SQL" outputViewType="Aggregation" cacheInvalidationPeriod="NONE" enforceSqlExecution="true" application="BAS">
+<descriptions defaultDescription="CV_CreditLimits_SegmentCreditMDforCust"/>
+<localVariables/>
+<variableMappings/>
+<dataSources>
+  <DataSource id="DM-Cleasing.tablas_sap_qas::CV_KNKK">
+    <resourceUri>DM-Cleasing.tablas_sap_qas::CV_KNKK</resourceUri>
+  </DataSource>
+</dataSources>
+<snapshotProcedures/>
+<calculationViews>
+  <calculationView xsi:type="Calculation:ProjectionView" id="Projection_KNKK">
+    <viewAttributes>
+      <viewAttribute id="KUNNR"/>
+      <viewAttribute id="MANDT"/>
+      <viewAttribute id="KKBER"/>
+      <viewAttribute id="KLIMK"/>
+      <viewAttribute id="DTREV"/>
+      <viewAttribute id="CRBLB"/>
+      <viewAttribute id="NXTRV"/>
+      <viewAttribute id="COUNT"/>
+    </viewAttributes>
+    <calculatedViewAttributes/>
+    <input node="DM-Cleasing.tablas_sap_qas::CV_KNKK"/>
+  </calculationView>
+</calculationViews>
+
+<logicalModel id="Projection_KNKK">
+  <attributes>
+    <attribute id="KUNNR" order="1" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Nº de cliente 1"/>
+      <keyMapping columnObjectName="Projection_KNKK" columnName="KUNNR"/>
+    </attribute>
+    <attribute id="MANDT" order="2" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Mandante"/>
+      <keyMapping columnObjectName="Projection_KNKK" columnName="MANDT"/>
+    </attribute>
+    <attribute id="KKBER" order="3" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Área de control de créditos"/>
+      <keyMapping columnObjectName="Projection_KNKK" columnName="KKBER"/>
+    </attribute>
+    <attribute id="DTREV" order="5" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Última revisión (interna)"/>
+      <keyMapping columnObjectName="Projection_KNKK" columnName="DTREV"/>
+    </attribute>
+    <attribute id="CRBLB" order="6" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Indicador: Bloqueado por la gestión de créditos"/>
+      <keyMapping columnObjectName="Projection_KNKK" columnName="CRBLB"/>
+    </attribute>
+    <attribute id="NXTRV" order="7" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Próxima verificación"/>
+      <keyMapping columnObjectName="Projection_KNKK" columnName="NXTRV"/>
+    </attribute>
+  </attributes>
+  <calculatedAttributes/>
+  <baseMeasures>
+    <measure id="KLIMK" order="4" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="Límite de crédito del cliente"/>
+      <measureMapping columnObjectName="Projection_KNKK" columnName="KLIMK"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+    <measure id="COUNT" order="8" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="COUNT"/>
+      <measureMapping columnObjectName="Projection_KNKK" columnName="COUNT"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+  </baseMeasures>
+  <calculatedMeasures/>
+  <restrictedMeasures/>
+  <localDimensions/>
+</logicalModel>
+<layout>
+  <shapes>
+    <shape expanded="true" modelObjectName="Output" modelObjectNameSpace="MeasureGroup">
+      <upperLeftCorner x="40" y="85"/>
+    </shape>
+    
+  
+    <shape expanded="true" modelObjectName="Projection_KNKK" modelObjectNameSpace="CalculationView">
+      <upperLeftCorner x="100" y="222"/>
+      <rectangleSize height="30" width="160"/>
+    </shape>
+  </shapes>
+</layout>
+</Calculation:scenario>

@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Calculation:scenario xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:Calculation="http://www.sap.com/ndb/BiModelCalculation.ecore" id="DM-Cleasing.CV_Plantillas.Master_Inspection_Characteristic::CV_MasterInspChar_MICShortTexts" applyPrivilegeType="NONE" dataCategory="CUBE" schemaVersion="3.0" hierarchyGeneration="SQL" outputViewType="Aggregation" cacheInvalidationPeriod="NONE" enforceSqlExecution="true" application="BAS">
+<descriptions defaultDescription="CV_MasterInspChar_MICShortTexts"/>
+<localVariables/>
+<variableMappings/>
+<dataSources>
+  <DataSource id="DM-Cleasing.tablas_sap_qas::CV_QPMT">
+    <resourceUri>DM-Cleasing.tablas_sap_qas::CV_QPMT</resourceUri>
+  </DataSource>
+</dataSources>
+<snapshotProcedures/>
+<calculationViews>
+  <calculationView xsi:type="Calculation:ProjectionView" id="Projection_ShortText">
+    <viewAttributes>
+      <viewAttribute id="MANDT"/>
+      <viewAttribute id="ZAEHLER"/>
+      <viewAttribute id="MKMNR"/>
+      <viewAttribute id="SPRACHE"/>
+      <viewAttribute id="GUELTIGAB"/>
+      <viewAttribute id="KURZTEXT"/>
+      <viewAttribute id="COUNT"/>
+    </viewAttributes>
+    <calculatedViewAttributes/>
+    <input node="DM-Cleasing.tablas_sap_qas::CV_QPMT"/>
+  </calculationView>
+</calculationViews>
+
+<logicalModel id="Projection_ShortText">
+  <attributes>
+    <attribute id="MANDT" order="1" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="MANDT"/>
+      <keyMapping columnObjectName="Projection_ShortText" columnName="MANDT"/>
+    </attribute>
+    <attribute id="ZAEHLER" order="2" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="ZAEHLER"/>
+      <keyMapping columnObjectName="Projection_ShortText" columnName="ZAEHLER"/>
+    </attribute>
+    <attribute id="MKMNR" order="3" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="MKMNR"/>
+      <keyMapping columnObjectName="Projection_ShortText" columnName="MKMNR"/>
+    </attribute>
+    <attribute id="SPRACHE" order="4" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="SPRACHE"/>
+      <keyMapping columnObjectName="Projection_ShortText" columnName="SPRACHE"/>
+    </attribute>
+    <attribute id="GUELTIGAB" order="5" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="GUELTIGAB"/>
+      <keyMapping columnObjectName="Projection_ShortText" columnName="GUELTIGAB"/>
+    </attribute>
+    <attribute id="KURZTEXT" order="6" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="KURZTEXT"/>
+      <keyMapping columnObjectName="Projection_ShortText" columnName="KURZTEXT"/>
+    </attribute>
+  </attributes>
+  <calculatedAttributes/>
+  <baseMeasures>
+    <measure id="COUNT" order="7" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="COUNT"/>
+      <measureMapping columnObjectName="Projection_ShortText" columnName="COUNT"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+  </baseMeasures>
+  <calculatedMeasures/>
+  <restrictedMeasures/>
+  <localDimensions/>
+</logicalModel>
+<layout>
+  <shapes>
+    <shape expanded="true" modelObjectName="Output" modelObjectNameSpace="MeasureGroup">
+      <upperLeftCorner x="40" y="85"/>
+    </shape>
+    
+  
+    <shape expanded="true" modelObjectName="Projection_ShortText" modelObjectNameSpace="CalculationView">
+      <upperLeftCorner x="63" y="198"/>
+      <rectangleSize height="30" width="234"/>
+    </shape>
+  </shapes>
+</layout>
+</Calculation:scenario>

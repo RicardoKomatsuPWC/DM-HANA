@@ -1,0 +1,188 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Calculation:scenario xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:Calculation="http://www.sap.com/ndb/BiModelCalculation.ecore" id="DM-Cleasing.CV_Plantillas.Activity_Type::CV_ActivityType_ActivityMaster" applyPrivilegeType="NONE" dataCategory="CUBE" schemaVersion="3.0" hierarchyGeneration="SQL" outputViewType="Aggregation" cacheInvalidationPeriod="NONE" enforceSqlExecution="true" application="BAS">
+<descriptions defaultDescription="CV_ActivityType_ActivityMaster"/>
+<localVariables/>
+<variableMappings/>
+<dataSources>
+  <DataSource id="DM-Cleasing.tablas_sap_qas::CV_CSLA">
+    <resourceUri>DM-Cleasing.tablas_sap_qas::CV_CSLA</resourceUri>
+  </DataSource>
+  <DataSource id="DM-Cleasing.tablas_sap_qas::CV_CSLT">
+    <resourceUri>DM-Cleasing.tablas_sap_qas::CV_CSLT</resourceUri>
+  </DataSource>
+</dataSources>
+<snapshotProcedures/>
+<calculationViews>
+  <calculationView xsi:type="Calculation:ProjectionView" id="Projection_CSLA">
+    <viewAttributes>
+      <viewAttribute id="MANDT"/>
+      <viewAttribute id="LSTAR"/>
+      <viewAttribute id="DATAB"/>
+      <viewAttribute id="DATBI"/>
+      <viewAttribute id="LEINH"/>
+      <viewAttribute id="LATYP"/>
+      <viewAttribute id="KSTTY"/>
+      <viewAttribute id="AUSEH"/>
+      <viewAttribute id="AUSFK"/>
+      <viewAttribute id="VKSTA"/>
+      <viewAttribute id="SPRKZ"/>
+      <viewAttribute id="TARKZ"/>
+      <viewAttribute id="TARKZ_I"/>
+    </viewAttributes>
+    <calculatedViewAttributes/>
+    <input node="DM-Cleasing.tablas_sap_qas::CV_CSLA"/>
+  </calculationView>
+  <calculationView xsi:type="Calculation:ProjectionView" id="Projection_CSLT">
+    <viewAttributes>
+      <viewAttribute id="LTEXT"/>
+    
+      <viewAttribute id="SPRAS"/>
+      <viewAttribute id="MANDT"/>
+    </viewAttributes>
+    <calculatedViewAttributes/>
+    <input node="DM-Cleasing.tablas_sap_qas::CV_CSLT"/>
+  </calculationView>
+  <calculationView xsi:type="Calculation:JoinView" id="Join_1">
+    <viewAttributes>
+      <viewAttribute id="MANDT"/>
+      <viewAttribute id="LSTAR"/>
+      <viewAttribute id="DATAB"/>
+      <viewAttribute id="DATBI"/>
+      <viewAttribute id="LEINH"/>
+      <viewAttribute id="LATYP"/>
+      <viewAttribute id="KSTTY"/>
+      <viewAttribute id="AUSEH"/>
+      <viewAttribute id="AUSFK" aggregationType="sum"/>
+      <viewAttribute id="VKSTA"/>
+      <viewAttribute id="SPRKZ"/>
+      <viewAttribute id="TARKZ"/>
+      <viewAttribute id="TARKZ_I"/>
+      <viewAttribute id="LTEXT"/>
+    
+      <viewAttribute id="SPRAS"/>
+    </viewAttributes>
+    <calculatedViewAttributes/>
+    <input node="Projection_CSLA">
+      <mapping xsi:type="Calculation:AttributeMapping" target="MANDT" source="MANDT"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="LSTAR" source="LSTAR"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="DATAB" source="DATAB"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="DATBI" source="DATBI"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="LEINH" source="LEINH"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="LATYP" source="LATYP"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="KSTTY" source="KSTTY"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="AUSEH" source="AUSEH"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="AUSFK" source="AUSFK"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="VKSTA" source="VKSTA"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="SPRKZ" source="SPRKZ"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="TARKZ" source="TARKZ"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="TARKZ_I" source="TARKZ_I"/>
+    </input>
+    <input node="Projection_CSLT">
+      <mapping xsi:type="Calculation:AttributeMapping" target="LTEXT" source="LTEXT"/>
+    
+      <mapping xsi:type="Calculation:AttributeMapping" target="SPRAS" source="SPRAS"/>
+    </input>
+  </calculationView>
+</calculationViews>
+
+<logicalModel id="Join_1">
+  <attributes>
+    <attribute id="MANDT" order="1" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="MANDT"/>
+      <keyMapping columnObjectName="Join_1" columnName="MANDT"/>
+    </attribute>
+    <attribute id="LSTAR" order="2" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="LSTAR"/>
+      <keyMapping columnObjectName="Join_1" columnName="LSTAR"/>
+    </attribute>
+    <attribute id="DATAB" order="3" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="DATAB"/>
+      <keyMapping columnObjectName="Join_1" columnName="DATAB"/>
+    </attribute>
+    <attribute id="DATBI" order="4" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="DATBI"/>
+      <keyMapping columnObjectName="Join_1" columnName="DATBI"/>
+    </attribute>
+    <attribute id="LEINH" order="5" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="LEINH"/>
+      <keyMapping columnObjectName="Join_1" columnName="LEINH"/>
+    </attribute>
+    <attribute id="LATYP" order="6" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="LATYP"/>
+      <keyMapping columnObjectName="Join_1" columnName="LATYP"/>
+    </attribute>
+    <attribute id="KSTTY" order="7" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="KSTTY"/>
+      <keyMapping columnObjectName="Join_1" columnName="KSTTY"/>
+    </attribute>
+    <attribute id="AUSEH" order="8" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="AUSEH"/>
+      <keyMapping columnObjectName="Join_1" columnName="AUSEH"/>
+    </attribute>
+    <attribute id="VKSTA" order="10" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="VKSTA"/>
+      <keyMapping columnObjectName="Join_1" columnName="VKSTA"/>
+    </attribute>
+    <attribute id="SPRKZ" order="11" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="SPRKZ"/>
+      <keyMapping columnObjectName="Join_1" columnName="SPRKZ"/>
+    </attribute>
+    <attribute id="TARKZ" order="12" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="TARKZ"/>
+      <keyMapping columnObjectName="Join_1" columnName="TARKZ"/>
+    </attribute>
+    <attribute id="TARKZ_I" order="13" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="TARKZ_I"/>
+      <keyMapping columnObjectName="Join_1" columnName="TARKZ_I"/>
+    </attribute>
+    <attribute id="LTEXT" order="14" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="LTEXT"/>
+      <keyMapping columnObjectName="Join_1" columnName="LTEXT"/>
+    </attribute>
+    <attribute id="SPRAS" order="15" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Clave de idioma"/>
+      <keyMapping columnObjectName="Join_1" columnName="SPRAS"/>
+    </attribute>
+  </attributes>
+  <calculatedAttributes/>
+  <baseMeasures>
+    <measure id="AUSFK" order="9" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="AUSFK"/>
+      <measureMapping columnObjectName="Join_1" columnName="AUSFK"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+  </baseMeasures>
+  <calculatedMeasures/>
+  <restrictedMeasures/>
+  <localDimensions/>
+</logicalModel>
+<layout>
+  <shapes>
+    <shape expanded="true" modelObjectName="Output" modelObjectNameSpace="MeasureGroup">
+      <upperLeftCorner x="40" y="85"/>
+    </shape>
+    
+  
+    <shape expanded="true" modelObjectName="Projection_CSLA" modelObjectNameSpace="CalculationView">
+      <upperLeftCorner x="-49" y="325"/>
+      <rectangleSize height="30" width="160"/>
+    </shape>
+    <shape expanded="true" modelObjectName="Projection_CSLT" modelObjectNameSpace="CalculationView">
+      <upperLeftCorner x="276" y="325"/>
+      <rectangleSize height="30" width="160"/>
+    </shape>
+    <shape expanded="true" modelObjectName="Join_1" modelObjectNameSpace="CalculationView">
+      <upperLeftCorner x="100" y="192"/>
+      <rectangleSize height="30" width="160"/>
+    </shape>
+    <shape modelObjectName="Projection_CSLA" modelObjectNameSpace="Join_1" modelObjectType="JoinNodeInput">
+      <upperLeftCorner x="20" y="30"/>
+      <rectangleSize width="162"/>
+    </shape>
+    <shape modelObjectName="Projection_CSLT" modelObjectNameSpace="Join_1" modelObjectType="JoinNodeInput">
+      <upperLeftCorner x="320" y="30"/>
+      <rectangleSize width="159"/>
+    </shape>
+  </shapes>
+</layout>
+</Calculation:scenario>

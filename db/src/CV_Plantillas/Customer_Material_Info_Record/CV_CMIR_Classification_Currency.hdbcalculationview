@@ -1,0 +1,196 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Calculation:scenario xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:Calculation="http://www.sap.com/ndb/BiModelCalculation.ecore" id="DM-Cleasing.CV_Plantillas.Customer_Material_Info_Record::CV_CMIR_Classification_Currency" applyPrivilegeType="NONE" dataCategory="CUBE" schemaVersion="3.0" hierarchyGeneration="SQL" outputViewType="Aggregation" cacheInvalidationPeriod="NONE" enforceSqlExecution="true" application="BAS">
+<descriptions defaultDescription="CV_CMIR_General_Data"/>
+<localVariables/>
+<variableMappings/>
+<dataSources>
+  <DataSource id="DM-Cleasing.tablas_sap_qas::CV_AUSP">
+    <resourceUri>DM-Cleasing.tablas_sap_qas::CV_AUSP</resourceUri>
+  </DataSource>
+  <DataSource id="DM-Cleasing.tablas_sap_qas::CV_CABN">
+    <resourceUri>DM-Cleasing.tablas_sap_qas::CV_CABN</resourceUri>
+  </DataSource>
+  <DataSource id="DM-Cleasing.tablas_sap_qas::CV_CABNT">
+    <resourceUri>DM-Cleasing.tablas_sap_qas::CV_CABNT</resourceUri>
+  </DataSource>
+</dataSources>
+<snapshotProcedures/>
+<calculationViews>
+  <calculationView xsi:type="Calculation:ProjectionView" id="Projection_AUSP">
+    <viewAttributes>
+      <viewAttribute id="ATCOD"/>
+      <viewAttribute id="ATFLB"/>
+      <viewAttribute id="ATFLV"/>
+      <viewAttribute id="ATZHL"/>
+    
+      <viewAttribute id="ATINN"/>
+      <viewAttribute id="MANDT"/>
+      <viewAttribute id="COUNT"/>
+    </viewAttributes>
+    <calculatedViewAttributes/>
+    <input node="DM-Cleasing.tablas_sap_qas::CV_AUSP"/>
+  </calculationView>
+  <calculationView xsi:type="Calculation:ProjectionView" id="Projection_CABN">
+    <viewAttributes>
+      <viewAttribute id="ATINN"/>
+      <viewAttribute id="ATNAM"/>
+    </viewAttributes>
+    <calculatedViewAttributes/>
+    <input node="DM-Cleasing.tablas_sap_qas::CV_CABN"/>
+  </calculationView>
+  <calculationView xsi:type="Calculation:ProjectionView" id="Projection_CABNT">
+    <viewAttributes>
+      <viewAttribute id="ATBEZ"/>
+      <viewAttribute id="ATINN"/>
+      <viewAttribute id="SPRAS"/>
+    </viewAttributes>
+    <calculatedViewAttributes/>
+    <input node="DM-Cleasing.tablas_sap_qas::CV_CABNT"/>
+  </calculationView>
+  <calculationView xsi:type="Calculation:JoinView" id="Join_1_1" cardinality="CN_N" joinType="leftOuter" multiJoinNode="Join_1" multiJoinCentralTable="Projection_AUSP" multiJoinOrder="Outside In">
+    <viewAttributes>
+      <viewAttribute id="ATNAM"/>
+      <viewAttribute id="SPRAS"/>
+      <viewAttribute id="ATBEZ"/>
+      <viewAttribute id="ATINN"/>
+      <viewAttribute hidden="true" id="JOIN$ATINN$ATINN"/>
+    </viewAttributes>
+    <calculatedViewAttributes/>
+    <input node="Projection_CABN">
+      <mapping xsi:type="Calculation:AttributeMapping" target="ATNAM" source="ATNAM"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="ATINN" source="ATINN"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="JOIN$ATINN$ATINN" source="ATINN"/>
+    </input>
+    <input node="Projection_CABNT">
+      <mapping xsi:type="Calculation:AttributeMapping" target="SPRAS" source="SPRAS"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="ATBEZ" source="ATBEZ"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="JOIN$ATINN$ATINN" source="ATINN"/>
+    </input>
+    <joinAttribute name="JOIN$ATINN$ATINN"/>
+  </calculationView>
+  <calculationView xsi:type="Calculation:JoinView" id="Join_1_2" cardinality="CN_N" joinType="leftOuter" multiJoinNode="Join_1" multiJoinCentralTable="Projection_AUSP" multiJoinOrder="Outside In">
+    <viewAttributes>
+      <viewAttribute id="ATNAM"/>
+      <viewAttribute id="SPRAS"/>
+      <viewAttribute id="ATBEZ"/>
+      <viewAttribute id="ATINN"/>
+      <viewAttribute id="ATCOD"/>
+      <viewAttribute id="ATFLB" aggregationType="sum"/>
+      <viewAttribute id="ATFLV" aggregationType="sum"/>
+      <viewAttribute id="ATZHL"/>
+      <viewAttribute id="MANDT"/>
+      <viewAttribute id="COUNT" aggregationType="sum"/>
+      <viewAttribute hidden="true" id="JOIN$ATINN$ATINN"/>
+    </viewAttributes>
+    <calculatedViewAttributes/>
+    <input node="Projection_AUSP">
+      <mapping xsi:type="Calculation:AttributeMapping" target="ATCOD" source="ATCOD"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="ATFLB" source="ATFLB"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="ATFLV" source="ATFLV"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="ATZHL" source="ATZHL"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="ATINN" source="ATINN"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="MANDT" source="MANDT"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="COUNT" source="COUNT"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="JOIN$ATINN$ATINN" source="ATINN"/>
+    </input>
+    <input node="Join_1_1">
+      <mapping xsi:type="Calculation:AttributeMapping" target="ATNAM" source="ATNAM"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="SPRAS" source="SPRAS"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="ATBEZ" source="ATBEZ"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="JOIN$ATINN$ATINN" source="ATINN"/>
+    </input>
+    <joinAttribute name="JOIN$ATINN$ATINN"/>
+  </calculationView>
+</calculationViews>
+
+<logicalModel id="Join_1_2">
+  <attributes>
+    <attribute id="ATCOD" order="1" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="ATCOD"/>
+      <keyMapping columnObjectName="Join_1_2" columnName="ATCOD"/>
+    </attribute>
+    <attribute id="ATZHL" order="4" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="ATZHL"/>
+      <keyMapping columnObjectName="Join_1_2" columnName="ATZHL"/>
+    </attribute>
+    <attribute id="ATINN" order="5" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Característica interna"/>
+      <keyMapping columnObjectName="Join_1_2" columnName="ATINN"/>
+    </attribute>
+    <attribute id="MANDT" order="6" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Mandante"/>
+      <keyMapping columnObjectName="Join_1_2" columnName="MANDT"/>
+    </attribute>
+    <attribute id="ATNAM" order="8" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="ATNAM"/>
+      <keyMapping columnObjectName="Join_1_2" columnName="ATNAM"/>
+    </attribute>
+    <attribute id="SPRAS" order="9" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Clave de idioma"/>
+      <keyMapping columnObjectName="Join_1_2" columnName="SPRAS"/>
+    </attribute>
+    <attribute id="ATBEZ" order="10" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Denominación de la característica"/>
+      <keyMapping columnObjectName="Join_1_2" columnName="ATBEZ"/>
+    </attribute>
+  </attributes>
+  <calculatedAttributes/>
+  <baseMeasures>
+    <measure id="ATFLB" order="2" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="ATFLB"/>
+      <measureMapping columnObjectName="Join_1_2" columnName="ATFLB"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+    <measure id="ATFLV" order="3" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="ATFLV"/>
+      <measureMapping columnObjectName="Join_1_2" columnName="ATFLV"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+    <measure id="COUNT" order="7" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="COUNT"/>
+      <measureMapping columnObjectName="Join_1_2" columnName="COUNT"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+  </baseMeasures>
+  <calculatedMeasures/>
+  <restrictedMeasures/>
+  <localDimensions/>
+</logicalModel>
+<layout>
+  <shapes>
+    <shape expanded="true" modelObjectName="Output" modelObjectNameSpace="MeasureGroup">
+      <upperLeftCorner x="40" y="85"/>
+    </shape>
+    
+  
+    <shape expanded="true" modelObjectName="Projection_AUSP" modelObjectNameSpace="CalculationView">
+      <upperLeftCorner x="-87" y="380"/>
+      <rectangleSize height="30" width="160"/>
+    </shape>
+    <shape expanded="true" modelObjectName="Projection_CABN" modelObjectNameSpace="CalculationView">
+      <upperLeftCorner x="95" y="380"/>
+      <rectangleSize height="30" width="160"/>
+    </shape>
+    <shape expanded="true" modelObjectName="Projection_CABNT" modelObjectNameSpace="CalculationView">
+      <upperLeftCorner x="276" y="380"/>
+      <rectangleSize height="30" width="160"/>
+    </shape>
+    <shape expanded="true" modelObjectName="Join_1" modelObjectNameSpace="CalculationView">
+      <upperLeftCorner x="100" y="196"/>
+      <rectangleSize height="30" width="160"/>
+    </shape>
+    <shape modelObjectName="Projection_AUSP" modelObjectNameSpace="Join_1" modelObjectType="JoinNodeInput" multiJoinViewNodeName="Join_1">
+      <upperLeftCorner x="20" y="30"/>
+      <rectangleSize width="162"/>
+    </shape>
+    <shape modelObjectName="Projection_CABN" modelObjectNameSpace="Join_1" modelObjectType="JoinNodeInput" multiJoinViewNodeName="Join_1">
+      <upperLeftCorner x="320" y="30"/>
+      <rectangleSize width="164"/>
+    </shape>
+    <shape modelObjectName="Projection_CABNT" modelObjectNameSpace="Join_1" modelObjectType="JoinNodeInput" multiJoinViewNodeName="Join_1">
+      <upperLeftCorner x="620" y="30"/>
+      <rectangleSize width="171"/>
+    </shape>
+  </shapes>
+</layout>
+</Calculation:scenario>

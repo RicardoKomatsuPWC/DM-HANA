@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Calculation:scenario xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:Calculation="http://www.sap.com/ndb/BiModelCalculation.ecore" id="DM-Cleasing.CV_Plantillas.Quality_Info_Record::CV_QualityInfoRecord_DetailedDescription" applyPrivilegeType="NONE" dataCategory="CUBE" schemaVersion="3.0" hierarchyGeneration="SQL" outputViewType="Aggregation" cacheInvalidationPeriod="NONE" enforceSqlExecution="true" application="BAS">
+<descriptions defaultDescription="CV_QualityInfoRecord_DetailedDescription"/>
+<localVariables/>
+<variableMappings/>
+<dataSources>
+  <DataSource id="DM-Cleasing.tablas_sap_qas::CV_QINF">
+    <resourceUri>DM-Cleasing.tablas_sap_qas::CV_QINF</resourceUri>
+  </DataSource>
+</dataSources>
+<snapshotProcedures/>
+<calculationViews>
+  <calculationView xsi:type="Calculation:ProjectionView" id="Projection_DetailedDescription">
+    <viewAttributes>
+      <viewAttribute id="MANDT"/>
+      <viewAttribute id="COUNT"/>
+      <viewAttribute id="MATNR"/>
+      <viewAttribute id="WERK"/>
+      <viewAttribute id="LIEFERANT"/>
+      <viewAttribute id="REVLV"/>
+      <viewAttribute id="SPRAS"/>
+      <viewAttribute id="LTEXTKZ"/>
+    </viewAttributes>
+    <calculatedViewAttributes/>
+    <input node="DM-Cleasing.tablas_sap_qas::CV_QINF"/>
+  </calculationView>
+</calculationViews>
+
+<logicalModel id="Projection_DetailedDescription">
+  <attributes>
+    <attribute id="MANDT" order="1" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Mandante"/>
+      <keyMapping columnObjectName="Projection_DetailedDescription" columnName="MANDT"/>
+    </attribute>
+    <attribute id="MATNR" order="3" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Número de material"/>
+      <keyMapping columnObjectName="Projection_DetailedDescription" columnName="MATNR"/>
+    </attribute>
+    <attribute id="WERK" order="4" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Centro"/>
+      <keyMapping columnObjectName="Projection_DetailedDescription" columnName="WERK"/>
+    </attribute>
+    <attribute id="LIEFERANT" order="5" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Número de cuenta del proveedor"/>
+      <keyMapping columnObjectName="Projection_DetailedDescription" columnName="LIEFERANT"/>
+    </attribute>
+    <attribute id="REVLV" order="6" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Estado de revisión"/>
+      <keyMapping columnObjectName="Projection_DetailedDescription" columnName="REVLV"/>
+    </attribute>
+    <attribute id="SPRAS" order="7" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Clave de idioma"/>
+      <keyMapping columnObjectName="Projection_DetailedDescription" columnName="SPRAS"/>
+    </attribute>
+    <attribute id="LTEXTKZ" order="8" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Existe txt.expl.p.caract.plan inspección"/>
+      <keyMapping columnObjectName="Projection_DetailedDescription" columnName="LTEXTKZ"/>
+    </attribute>
+  </attributes>
+  <calculatedAttributes/>
+  <baseMeasures>
+    <measure id="COUNT" order="2" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="COUNT"/>
+      <measureMapping columnObjectName="Projection_DetailedDescription" columnName="COUNT"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+  </baseMeasures>
+  <calculatedMeasures/>
+  <restrictedMeasures/>
+  <localDimensions/>
+</logicalModel>
+<layout>
+  <shapes>
+    <shape expanded="true" modelObjectName="Output" modelObjectNameSpace="MeasureGroup">
+      <upperLeftCorner x="40" y="85"/>
+    </shape>
+    
+  
+    <shape expanded="true" modelObjectName="Projection_DetailedDescription" modelObjectNameSpace="CalculationView">
+      <upperLeftCorner x="41" y="236"/>
+      <rectangleSize height="30" width="278"/>
+    </shape>
+  </shapes>
+</layout>
+</Calculation:scenario>

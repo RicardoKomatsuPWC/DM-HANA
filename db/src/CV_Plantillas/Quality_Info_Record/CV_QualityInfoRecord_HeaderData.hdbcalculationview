@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Calculation:scenario xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:Calculation="http://www.sap.com/ndb/BiModelCalculation.ecore" id="DM-Cleasing.CV_Plantillas.Quality_Info_Record::CV_QualityInfoRecord_HeaderData" applyPrivilegeType="NONE" dataCategory="CUBE" schemaVersion="3.0" hierarchyGeneration="SQL" outputViewType="Aggregation" cacheInvalidationPeriod="NONE" enforceSqlExecution="true" application="BAS">
+<descriptions defaultDescription="CV_QualityInfoRecord_HeaderData"/>
+<localVariables/>
+<variableMappings/>
+<dataSources>
+  <DataSource id="DM-Cleasing.tablas_sap_qas::CV_QINF">
+    <resourceUri>DM-Cleasing.tablas_sap_qas::CV_QINF</resourceUri>
+  </DataSource>
+</dataSources>
+<snapshotProcedures/>
+<calculationViews>
+  <calculationView xsi:type="Calculation:ProjectionView" id="Projection_HeaderData">
+    <viewAttributes>
+      <viewAttribute id="COUNT"/>
+      <viewAttribute id="MANDT"/>
+      <viewAttribute id="MATNR"/>
+      <viewAttribute id="WERK"/>
+      <viewAttribute id="LIEFERANT"/>
+      <viewAttribute id="REVLV"/>
+      <viewAttribute id="FREI_DAT"/>
+      <viewAttribute id="FREI_MNG"/>
+      <viewAttribute id="SPERRGRUND"/>
+      <viewAttribute id="SPERRFKT"/>
+      <viewAttribute id="FREI_MGKZ"/>
+      <viewAttribute id="NOINSP"/>
+    </viewAttributes>
+    <calculatedViewAttributes/>
+    <input node="DM-Cleasing.tablas_sap_qas::CV_QINF"/>
+  </calculationView>
+</calculationViews>
+
+<logicalModel id="Projection_HeaderData">
+  <attributes>
+    <attribute id="MANDT" order="2" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Mandante"/>
+      <keyMapping columnObjectName="Projection_HeaderData" columnName="MANDT"/>
+    </attribute>
+    <attribute id="MATNR" order="3" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Número de material"/>
+      <keyMapping columnObjectName="Projection_HeaderData" columnName="MATNR"/>
+    </attribute>
+    <attribute id="WERK" order="4" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Centro"/>
+      <keyMapping columnObjectName="Projection_HeaderData" columnName="WERK"/>
+    </attribute>
+    <attribute id="LIEFERANT" order="5" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Número de cuenta del proveedor"/>
+      <keyMapping columnObjectName="Projection_HeaderData" columnName="LIEFERANT"/>
+    </attribute>
+    <attribute id="REVLV" order="6" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Estado de revisión"/>
+      <keyMapping columnObjectName="Projection_HeaderData" columnName="REVLV"/>
+    </attribute>
+    <attribute id="FREI_DAT" order="7" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Fecha hasta la cual es válida la liberación"/>
+      <keyMapping columnObjectName="Projection_HeaderData" columnName="FREI_DAT"/>
+    </attribute>
+    <attribute id="SPERRGRUND" order="9" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Motivo de bloqueo"/>
+      <keyMapping columnObjectName="Projection_HeaderData" columnName="SPERRGRUND"/>
+    </attribute>
+    <attribute id="SPERRFKT" order="10" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Función bloqueada"/>
+      <keyMapping columnObjectName="Projection_HeaderData" columnName="SPERRFKT"/>
+    </attribute>
+    <attribute id="FREI_MGKZ" order="11" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Cantidad liberada activa"/>
+      <keyMapping columnObjectName="Projection_HeaderData" columnName="FREI_MGKZ"/>
+    </attribute>
+    <attribute id="NOINSP" order="12" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Control de inspección en el registro info de calidad"/>
+      <keyMapping columnObjectName="Projection_HeaderData" columnName="NOINSP"/>
+    </attribute>
+  </attributes>
+  <calculatedAttributes/>
+  <baseMeasures>
+    <measure id="COUNT" order="1" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="COUNT"/>
+      <measureMapping columnObjectName="Projection_HeaderData" columnName="COUNT"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+    <measure id="FREI_MNG" order="8" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="Cantidad liberada para el material"/>
+      <measureMapping columnObjectName="Projection_HeaderData" columnName="FREI_MNG"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+  </baseMeasures>
+  <calculatedMeasures/>
+  <restrictedMeasures/>
+  <localDimensions/>
+</logicalModel>
+<layout>
+  <shapes>
+    <shape expanded="true" modelObjectName="Output" modelObjectNameSpace="MeasureGroup">
+      <upperLeftCorner x="40" y="85"/>
+    </shape>
+    
+  
+    <shape expanded="true" modelObjectName="Projection_HeaderData" modelObjectNameSpace="CalculationView">
+      <upperLeftCorner x="48" y="211"/>
+      <rectangleSize height="30" width="263"/>
+    </shape>
+  </shapes>
+</layout>
+</Calculation:scenario>

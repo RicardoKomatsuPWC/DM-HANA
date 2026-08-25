@@ -1,0 +1,128 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Calculation:scenario xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:Calculation="http://www.sap.com/ndb/BiModelCalculation.ecore" id="DM-Cleasing.CV_Plantillas.Credit_Limits::CV_CreditLimits_ProfileCreditMDforCust" applyPrivilegeType="NONE" dataCategory="CUBE" schemaVersion="3.0" hierarchyGeneration="SQL" outputViewType="Aggregation" cacheInvalidationPeriod="NONE" enforceSqlExecution="true" application="BAS">
+<descriptions defaultDescription="CV_CreditLimits_ProfileCreditMDforCust"/>
+<localVariables/>
+<variableMappings/>
+<dataSources>
+  <DataSource id="DM-Cleasing.tablas_sap_qas::CV_KNKA">
+    <resourceUri>DM-Cleasing.tablas_sap_qas::CV_KNKA</resourceUri>
+  </DataSource>
+  <DataSource id="DM-Cleasing.tablas_sap_qas::CV_KNKK">
+    <resourceUri>DM-Cleasing.tablas_sap_qas::CV_KNKK</resourceUri>
+  </DataSource>
+</dataSources>
+<snapshotProcedures/>
+<calculationViews>
+  <calculationView xsi:type="Calculation:ProjectionView" id="Projection_KNKA">
+    <viewAttributes>
+      <viewAttribute id="KUNNR"/>
+      <viewAttribute id="MANDT"/>
+      <viewAttribute id="COUNT"/>
+    </viewAttributes>
+    <calculatedViewAttributes/>
+    <input node="DM-Cleasing.tablas_sap_qas::CV_KNKA"/>
+  </calculationView>
+  <calculationView xsi:type="Calculation:ProjectionView" id="Projection_KNKK">
+    <viewAttributes>
+      <viewAttribute id="MANDT"/>
+      <viewAttribute id="UEDAT"/>
+      <viewAttribute id="CTLPC"/>
+      <viewAttribute id="GRUPP"/>
+    </viewAttributes>
+    <calculatedViewAttributes/>
+    <input node="DM-Cleasing.tablas_sap_qas::CV_KNKK"/>
+  </calculationView>
+  <calculationView xsi:type="Calculation:JoinView" id="Join_1">
+    <viewAttributes>
+      <viewAttribute id="KUNNR"/>
+      <viewAttribute id="MANDT"/>
+      <viewAttribute id="COUNT" aggregationType="sum"/>
+      <viewAttribute id="MANDT_1"/>
+      <viewAttribute id="UEDAT"/>
+      <viewAttribute id="CTLPC"/>
+      <viewAttribute id="GRUPP"/>
+    </viewAttributes>
+    <calculatedViewAttributes/>
+    <input node="Projection_KNKA">
+      <mapping xsi:type="Calculation:AttributeMapping" target="KUNNR" source="KUNNR"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="MANDT" source="MANDT"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="COUNT" source="COUNT"/>
+    </input>
+    <input node="Projection_KNKK">
+      <mapping xsi:type="Calculation:AttributeMapping" target="MANDT_1" source="MANDT"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="UEDAT" source="UEDAT"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="CTLPC" source="CTLPC"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="GRUPP" source="GRUPP"/>
+    </input>
+  </calculationView>
+</calculationViews>
+
+<logicalModel id="Join_1">
+  <attributes>
+    <attribute id="KUNNR" order="1" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Nº de cliente 1"/>
+      <keyMapping columnObjectName="Join_1" columnName="KUNNR"/>
+    </attribute>
+    <attribute id="MANDT" order="2" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Mandante"/>
+      <keyMapping columnObjectName="Join_1" columnName="MANDT"/>
+    </attribute>
+    <attribute id="MANDT_1" order="4" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="MANDT_1"/>
+      <keyMapping columnObjectName="Join_1" columnName="MANDT_1"/>
+    </attribute>
+    <attribute id="UEDAT" order="5" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="UEDAT"/>
+      <keyMapping columnObjectName="Join_1" columnName="UEDAT"/>
+    </attribute>
+    <attribute id="CTLPC" order="6" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="CTLPC"/>
+      <keyMapping columnObjectName="Join_1" columnName="CTLPC"/>
+    </attribute>
+    <attribute id="GRUPP" order="7" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="GRUPP"/>
+      <keyMapping columnObjectName="Join_1" columnName="GRUPP"/>
+    </attribute>
+  </attributes>
+  <calculatedAttributes/>
+  <baseMeasures>
+    <measure id="COUNT" order="3" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="COUNT"/>
+      <measureMapping columnObjectName="Join_1" columnName="COUNT"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+  </baseMeasures>
+  <calculatedMeasures/>
+  <restrictedMeasures/>
+  <localDimensions/>
+</logicalModel>
+<layout>
+  <shapes>
+    <shape expanded="true" modelObjectName="Output" modelObjectNameSpace="MeasureGroup">
+      <upperLeftCorner x="40" y="85"/>
+    </shape>
+    
+  
+    <shape expanded="true" modelObjectName="Projection_KNKA" modelObjectNameSpace="CalculationView">
+      <upperLeftCorner x="-71" y="202"/>
+      <rectangleSize height="30" width="160"/>
+    </shape>
+    <shape expanded="true" modelObjectName="Projection_KNKK" modelObjectNameSpace="CalculationView">
+      <upperLeftCorner x="244" y="204"/>
+      <rectangleSize height="30" width="160"/>
+    </shape>
+    <shape expanded="true" modelObjectName="Join_1" modelObjectNameSpace="CalculationView">
+      <upperLeftCorner x="102" y="184"/>
+      <rectangleSize height="30" width="160"/>
+    </shape>
+    <shape modelObjectName="Projection_KNKA" modelObjectNameSpace="Join_1" modelObjectType="JoinNodeInput">
+      <upperLeftCorner x="20" y="30"/>
+      <rectangleSize width="164.013671875"/>
+    </shape>
+    <shape modelObjectName="Projection_KNKK" modelObjectNameSpace="Join_1" modelObjectType="JoinNodeInput">
+      <upperLeftCorner x="320" y="30"/>
+      <rectangleSize width="164.013671875"/>
+    </shape>
+  </shapes>
+</layout>
+</Calculation:scenario>
