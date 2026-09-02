@@ -187,7 +187,7 @@
     
   
     <shape expanded="true" modelObjectName="Projection_ProfitCenter" modelObjectNameSpace="CalculationView">
-      <upperLeftCorner x="-35" y="236"/>
+      <upperLeftCorner x="-152" y="243"/>
       <rectangleSize height="30" width="341"/>
     </shape>
   </shapes>

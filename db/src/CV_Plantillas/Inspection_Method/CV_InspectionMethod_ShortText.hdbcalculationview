@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Calculation:scenario xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:Calculation="http://www.sap.com/ndb/BiModelCalculation.ecore" id="DM-Cleasing.CV_Plantillas.Inspection_Method::CV_InspectionMethod_ShortText" applyPrivilegeType="NONE" dataCategory="CUBE" schemaVersion="3.0" hierarchyGeneration="SQL" outputViewType="Aggregation" cacheInvalidationPeriod="NONE" enforceSqlExecution="true" application="BAS">
+<descriptions defaultDescription="CV_InspectionMethod_ShortText"/>
+<localVariables/>
+<variableMappings/>
+<dataSources>
+  <DataSource id="DM-Cleasing.tablas_sap_qas::CV_QMTT">
+    <resourceUri>DM-Cleasing.tablas_sap_qas::CV_QMTT</resourceUri>
+  </DataSource>
+</dataSources>
+<snapshotProcedures/>
+<calculationViews>
+  <calculationView xsi:type="Calculation:ProjectionView" id="P_QMTT">
+    <viewAttributes>
+      <viewAttribute id="MANDT"/>
+      <viewAttribute id="COUNT"/>
+      <viewAttribute id="WERKS"/>
+      <viewAttribute id="PMTNR"/>
+      <viewAttribute id="SPRACHE"/>
+      <viewAttribute id="GUELTIGAB"/>
+      <viewAttribute id="KURZTEXT"/>
+    </viewAttributes>
+    <calculatedViewAttributes/>
+    <input node="DM-Cleasing.tablas_sap_qas::CV_QMTT"/>
+  </calculationView>
+</calculationViews>
+
+<logicalModel id="P_QMTT">
+  <attributes>
+    <attribute id="MANDT" order="1" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="MANDT"/>
+      <keyMapping columnObjectName="P_QMTT" columnName="MANDT"/>
+    </attribute>
+    <attribute id="WERKS" order="3" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="WERKS"/>
+      <keyMapping columnObjectName="P_QMTT" columnName="WERKS"/>
+    </attribute>
+    <attribute id="PMTNR" order="4" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="PMTNR"/>
+      <keyMapping columnObjectName="P_QMTT" columnName="PMTNR"/>
+    </attribute>
+    <attribute id="SPRACHE" order="5" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="SPRACHE"/>
+      <keyMapping columnObjectName="P_QMTT" columnName="SPRACHE"/>
+    </attribute>
+    <attribute id="GUELTIGAB" order="6" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="GUELTIGAB"/>
+      <keyMapping columnObjectName="P_QMTT" columnName="GUELTIGAB"/>
+    </attribute>
+    <attribute id="KURZTEXT" order="7" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="KURZTEXT"/>
+      <keyMapping columnObjectName="P_QMTT" columnName="KURZTEXT"/>
+    </attribute>
+  </attributes>
+  <calculatedAttributes/>
+  <baseMeasures>
+    <measure id="COUNT" order="2" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="COUNT"/>
+      <measureMapping columnObjectName="P_QMTT" columnName="COUNT"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+  </baseMeasures>
+  <calculatedMeasures/>
+  <restrictedMeasures/>
+  <localDimensions/>
+</logicalModel>
+<layout>
+  <shapes>
+    <shape expanded="true" modelObjectName="Output" modelObjectNameSpace="MeasureGroup">
+      <upperLeftCorner x="100" y="105"/>
+    
+      <rectangleSize width="160"/>
+    </shape>
+    
+  
+    <shape expanded="true" modelObjectName="P_QMTT" modelObjectNameSpace="CalculationView">
+      <upperLeftCorner x="66" y="233"/>
+      <rectangleSize height="30" width="227"/>
+    </shape>
+  </shapes>
+</layout>
+</Calculation:scenario>

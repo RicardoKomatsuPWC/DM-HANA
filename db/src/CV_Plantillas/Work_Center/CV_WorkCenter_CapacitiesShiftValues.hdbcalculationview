@@ -1,0 +1,239 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Calculation:scenario xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:Calculation="http://www.sap.com/ndb/BiModelCalculation.ecore" id="DM-Cleasing.CV_Plantillas.Work_Center::CV_WorkCenter_CapacitiesShiftValues" applyPrivilegeType="NONE" dataCategory="CUBE" schemaVersion="3.0" hierarchyGeneration="SQL" outputViewType="Aggregation" cacheInvalidationPeriod="NONE" enforceSqlExecution="true" application="BAS">
+<descriptions defaultDescription="CV_WorkCenter_CapacitiesShiftValues"/>
+<localVariables/>
+<variableMappings/>
+<dataSources>
+  <DataSource id="DM-Cleasing.tablas_sap_qas::CV_CRHD">
+    <resourceUri>DM-Cleasing.tablas_sap_qas::CV_CRHD</resourceUri>
+  </DataSource>
+  <DataSource id="DM-Cleasing.tablas_sap_qas::CV_KAKO">
+    <resourceUri>DM-Cleasing.tablas_sap_qas::CV_KAKO</resourceUri>
+  </DataSource>
+  <DataSource id="DM-Cleasing.tablas_sap_qas::CV_CRCA">
+    <resourceUri>DM-Cleasing.tablas_sap_qas::CV_CRCA</resourceUri>
+  </DataSource>
+</dataSources>
+<snapshotProcedures/>
+<calculationViews>
+  <calculationView xsi:type="Calculation:ProjectionView" id="Projection_1">
+    <viewAttributes>
+      <viewAttribute id="MANDT"/>
+      <viewAttribute id="OBJID"/>
+      <viewAttribute id="COUNT"/>
+      <viewAttribute id="ARBPL"/>
+      <viewAttribute id="WERKS"/>
+      <viewAttribute id="KAPID"/>
+      <viewAttribute id="OBJTY"/>
+    </viewAttributes>
+    <calculatedViewAttributes/>
+    <input node="DM-Cleasing.tablas_sap_qas::CV_CRHD"/>
+  </calculationView>
+  <calculationView xsi:type="Calculation:ProjectionView" id="Projection_2">
+    <viewAttributes>
+      <viewAttribute id="MANDT"/>
+      <viewAttribute id="COUNT"/>
+      <viewAttribute id="KAPID"/>
+      <viewAttribute id="VERSA"/>
+      <viewAttribute id="BEGZT"/>
+      <viewAttribute id="ENDZT"/>
+      <viewAttribute id="PAUSE"/>
+      <viewAttribute id="NGRAD"/>
+    </viewAttributes>
+    <calculatedViewAttributes/>
+    <input node="DM-Cleasing.tablas_sap_qas::CV_KAKO"/>
+  </calculationView>
+  <calculationView xsi:type="Calculation:ProjectionView" id="Projection_3">
+    <viewAttributes>
+      <viewAttribute id="KAPID"/>
+      <viewAttribute id="MANDT"/>
+      <viewAttribute id="COUNT"/>
+      <viewAttribute id="CANUM"/>
+      <viewAttribute id="OBJID"/>
+      <viewAttribute id="OBJTY"/>
+    </viewAttributes>
+    <calculatedViewAttributes/>
+    <input node="DM-Cleasing.tablas_sap_qas::CV_CRCA"/>
+  </calculationView>
+  <calculationView xsi:type="Calculation:JoinView" id="Join_1" cardinality="CN_1" joinType="leftOuter">
+    <viewAttributes>
+      <viewAttribute id="ARBPL"/>
+      <viewAttribute id="WERKS"/>
+      <viewAttribute id="KAPID"/>
+      <viewAttribute id="MANDT"/>
+      <viewAttribute id="COUNT" aggregationType="sum"/>
+      <viewAttribute id="CANUM"/>
+      <viewAttribute id="OBJID"/>
+      <viewAttribute id="OBJTY"/>
+      <viewAttribute hidden="true" id="JOIN$OBJTY$OBJTY"/>
+    </viewAttributes>
+    <calculatedViewAttributes/>
+    <input node="Projection_3">
+      <mapping xsi:type="Calculation:AttributeMapping" target="KAPID" source="KAPID"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="MANDT" source="MANDT"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="COUNT" source="COUNT"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="CANUM" source="CANUM"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="OBJID" source="OBJID"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="OBJTY" source="OBJTY"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="JOIN$OBJTY$OBJTY" source="OBJTY"/>
+    </input>
+    <input node="Projection_1">
+      <mapping xsi:type="Calculation:AttributeMapping" target="ARBPL" source="ARBPL"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="WERKS" source="WERKS"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="JOIN$OBJTY$OBJTY" source="OBJTY"/>
+    </input>
+    <joinAttribute name="JOIN$OBJTY$OBJTY"/>
+  </calculationView>
+  <calculationView xsi:type="Calculation:JoinView" id="Join_2" cardinality="CN_1" joinType="leftOuter">
+    <viewAttributes>
+      <viewAttribute id="ARBPL"/>
+      <viewAttribute id="WERKS"/>
+      <viewAttribute id="KAPID"/>
+      <viewAttribute id="MANDT"/>
+      <viewAttribute id="COUNT" aggregationType="sum"/>
+      <viewAttribute id="CANUM"/>
+      <viewAttribute id="OBJID"/>
+      <viewAttribute id="OBJTY"/>
+      <viewAttribute id="VERSA"/>
+      <viewAttribute id="NGRAD"/>
+      <viewAttribute id="BEGZT" aggregationType="sum"/>
+      <viewAttribute id="ENDZT" aggregationType="sum"/>
+      <viewAttribute id="PAUSE" aggregationType="sum"/>
+      <viewAttribute hidden="true" id="JOIN$KAPID$KAPID"/>
+    </viewAttributes>
+    <calculatedViewAttributes/>
+    <input node="Join_1">
+      <mapping xsi:type="Calculation:AttributeMapping" target="ARBPL" source="ARBPL"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="WERKS" source="WERKS"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="KAPID" source="KAPID"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="MANDT" source="MANDT"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="COUNT" source="COUNT"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="CANUM" source="CANUM"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="OBJID" source="OBJID"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="OBJTY" source="OBJTY"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="JOIN$KAPID$KAPID" source="KAPID"/>
+    </input>
+    <input node="Projection_2">
+      <mapping xsi:type="Calculation:AttributeMapping" target="VERSA" source="VERSA"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="NGRAD" source="NGRAD"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="BEGZT" source="BEGZT"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="ENDZT" source="ENDZT"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="PAUSE" source="PAUSE"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="JOIN$KAPID$KAPID" source="KAPID"/>
+    </input>
+    <joinAttribute name="JOIN$KAPID$KAPID"/>
+  </calculationView>
+</calculationViews>
+
+<logicalModel id="Join_2">
+  <attributes>
+    <attribute id="ARBPL" order="1" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Puesto de trabajo"/>
+      <keyMapping columnObjectName="Join_2" columnName="ARBPL"/>
+    </attribute>
+    <attribute id="WERKS" order="2" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Centro"/>
+      <keyMapping columnObjectName="Join_2" columnName="WERKS"/>
+    </attribute>
+    <attribute id="KAPID" order="3" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="ID de la capacidad"/>
+      <keyMapping columnObjectName="Join_2" columnName="KAPID"/>
+    </attribute>
+    <attribute id="MANDT" order="4" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Mandante"/>
+      <keyMapping columnObjectName="Join_2" columnName="MANDT"/>
+    </attribute>
+    <attribute id="CANUM" order="6" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Número de asignación de capacidad"/>
+      <keyMapping columnObjectName="Join_2" columnName="CANUM"/>
+    </attribute>
+    <attribute id="OBJID" order="7" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Recursos empleados identificación de objeto"/>
+      <keyMapping columnObjectName="Join_2" columnName="OBJID"/>
+    </attribute>
+    <attribute id="OBJTY" order="8" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="CIM Tipo de objeto del recurso"/>
+      <keyMapping columnObjectName="Join_2" columnName="OBJTY"/>
+    </attribute>
+    <attribute id="VERSA" order="9" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Versión activa de la oferta de capacidad"/>
+      <keyMapping columnObjectName="Join_2" columnName="VERSA"/>
+    </attribute>
+    <attribute id="NGRAD" order="10" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Grado de utilización en porcentaje"/>
+      <keyMapping columnObjectName="Join_2" columnName="NGRAD"/>
+    </attribute>
+  </attributes>
+  <calculatedAttributes/>
+  <baseMeasures>
+    <measure id="COUNT" order="5" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="COUNT"/>
+      <measureMapping columnObjectName="Join_2" columnName="COUNT"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+    <measure id="BEGZT" order="11" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="Hora de inicio en segundos (interno)"/>
+      <measureMapping columnObjectName="Join_2" columnName="BEGZT"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+    <measure id="ENDZT" order="12" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="Hora de fin en segundos (interno)"/>
+      <measureMapping columnObjectName="Join_2" columnName="ENDZT"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+    <measure id="PAUSE" order="13" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="Tiempo de pausa acumulado en segundos (interno)"/>
+      <measureMapping columnObjectName="Join_2" columnName="PAUSE"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+  </baseMeasures>
+  <calculatedMeasures/>
+  <restrictedMeasures/>
+  <localDimensions/>
+</logicalModel>
+<layout>
+  <shapes>
+    <shape expanded="true" modelObjectName="Output" modelObjectNameSpace="MeasureGroup">
+      <upperLeftCorner x="40" y="85"/>
+    </shape>
+    <shape expanded="true" modelObjectName="Projection_1" modelObjectNameSpace="CalculationView">
+      <upperLeftCorner x="43" y="500"/>
+      <rectangleSize height="30" width="160"/>
+    </shape>
+    <shape expanded="true" modelObjectName="Projection_2" modelObjectNameSpace="CalculationView">
+      <upperLeftCorner x="229" y="321"/>
+      <rectangleSize height="30" width="160"/>
+    </shape>
+    <shape expanded="true" modelObjectName="Projection_3" modelObjectNameSpace="CalculationView">
+      <upperLeftCorner x="-157" y="500"/>
+      <rectangleSize height="30" width="160"/>
+    </shape>
+    
+  
+    <shape expanded="true" modelObjectName="Join_1" modelObjectNameSpace="CalculationView">
+      <upperLeftCorner x="-60" y="321"/>
+      <rectangleSize height="30" width="160"/>
+    </shape>
+    <shape modelObjectName="Projection_3" modelObjectNameSpace="Join_1" modelObjectType="JoinNodeInput">
+      <upperLeftCorner x="20" y="30"/>
+      <rectangleSize width="250"/>
+    </shape>
+    <shape modelObjectName="Projection_1" modelObjectNameSpace="Join_1" modelObjectType="JoinNodeInput">
+      <upperLeftCorner x="320" y="30"/>
+      <rectangleSize width="250"/>
+    </shape>
+    <shape expanded="true" modelObjectName="Join_2" modelObjectNameSpace="CalculationView">
+      <upperLeftCorner x="100" y="196"/>
+      <rectangleSize height="30" width="160"/>
+    </shape>
+    <shape modelObjectName="Join_1" modelObjectNameSpace="Join_2" modelObjectType="JoinNodeInput">
+      <upperLeftCorner x="20" y="30"/>
+      <rectangleSize width="250"/>
+    </shape>
+    <shape modelObjectName="Projection_2" modelObjectNameSpace="Join_2" modelObjectType="JoinNodeInput">
+      <upperLeftCorner x="320" y="30"/>
+      <rectangleSize width="250"/>
+    </shape>
+  </shapes>
+</layout>
+</Calculation:scenario>

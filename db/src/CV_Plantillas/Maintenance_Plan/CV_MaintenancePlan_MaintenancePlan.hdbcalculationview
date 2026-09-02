@@ -1,0 +1,405 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Calculation:scenario xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:Calculation="http://www.sap.com/ndb/BiModelCalculation.ecore" id="DM-Cleasing.CV_Plantillas.Maintenance_Plan::CV_MaintenancePlan_MaintenancePlan" applyPrivilegeType="NONE" dataCategory="CUBE" schemaVersion="3.0" hierarchyGeneration="SQL" outputViewType="Aggregation" cacheInvalidationPeriod="NONE" enforceSqlExecution="true" application="BAS">
+<descriptions defaultDescription="CV_MaintenancePlan_Maintenance"/>
+<localVariables/>
+<variableMappings/>
+<dataSources>
+  <DataSource id="DM-Cleasing.tablas_sap_qas::CV_MPLA">
+    <resourceUri>DM-Cleasing.tablas_sap_qas::CV_MPLA</resourceUri>
+  </DataSource>
+  <DataSource id="DM-Cleasing.tablas_sap_qas::CV_MHIS">
+    <resourceUri>DM-Cleasing.tablas_sap_qas::CV_MHIS</resourceUri>
+  </DataSource>
+  <DataSource id="DM-Cleasing.tablas_sap_qas::CV_T351">
+    <resourceUri>DM-Cleasing.tablas_sap_qas::CV_T351</resourceUri>
+  </DataSource>
+</dataSources>
+<snapshotProcedures/>
+<calculationViews>
+  <calculationView xsi:type="Calculation:ProjectionView" id="P_MPLA">
+    <viewAttributes>
+      <viewAttribute id="MANDT"/>
+      <viewAttribute id="COUNT"/>
+      <viewAttribute id="WARPL"/>
+      <viewAttribute id="ERKNZ"/>
+      <viewAttribute id="MPTYP"/>
+      <viewAttribute id="STRAT"/>
+      <viewAttribute id="WPTXT"/>
+      <viewAttribute id="VSPOS"/>
+      <viewAttribute id="TOPOS"/>
+      <viewAttribute id="VSNEG"/>
+      <viewAttribute id="TONEG"/>
+      <viewAttribute id="SFAKT"/>
+      <viewAttribute id="HORIZ"/>
+      <viewAttribute id="HORIZ_DAYS"/>
+      <viewAttribute id="HORIZ_QUALIFIER"/>
+      <viewAttribute id="ABRHO"/>
+      <viewAttribute id="HUNIT"/>
+      <viewAttribute id="CALL_CONFIRM"/>
+      <viewAttribute id="STADT"/>
+      <viewAttribute id="STICH"/>
+      <viewAttribute id="SZAEH"/>
+      <viewAttribute id="PLAN_SORT"/>
+      <viewAttribute id="BEGRU"/>
+    </viewAttributes>
+    <calculatedViewAttributes/>
+    <input node="DM-Cleasing.tablas_sap_qas::CV_MPLA"/>
+  </calculationView>
+  <calculationView xsi:type="Calculation:ProjectionView" id="P_MHIS">
+    <viewAttributes>
+      <viewAttribute id="MANDT"/>
+      <viewAttribute id="COUNT"/>
+      <viewAttribute id="WARPL"/>
+      <viewAttribute id="TERMA"/>
+      <viewAttribute id="KNPRM"/>
+      <viewAttribute id="OFFZE"/>
+      <viewAttribute id="OFFZO"/>
+      <viewAttribute id="KNNRM"/>
+    </viewAttributes>
+    <calculatedViewAttributes/>
+    <input node="DM-Cleasing.tablas_sap_qas::CV_MHIS"/>
+  </calculationView>
+  <calculationView xsi:type="Calculation:ProjectionView" id="P_T351">
+    <viewAttributes>
+      <viewAttribute id="MANDT"/>
+      <viewAttribute id="COUNT"/>
+      <viewAttribute id="STRAT"/>
+      <viewAttribute id="ZYK1G"/>
+      <viewAttribute id="ZYK1K"/>
+      <viewAttribute id="ZEIEH"/>
+    </viewAttributes>
+    <calculatedViewAttributes/>
+    <input node="DM-Cleasing.tablas_sap_qas::CV_T351"/>
+  </calculationView>
+  <calculationView xsi:type="Calculation:JoinView" id="Join_1" cardinality="C1_N" joinType="leftOuter">
+    <viewAttributes>
+      <viewAttribute id="MANDT"/>
+      <viewAttribute id="COUNT" aggregationType="sum"/>
+      <viewAttribute id="WARPL"/>
+      <viewAttribute id="ERKNZ"/>
+      <viewAttribute id="MPTYP"/>
+      <viewAttribute id="STRAT"/>
+      <viewAttribute id="WPTXT"/>
+      <viewAttribute id="VSPOS"/>
+      <viewAttribute id="TOPOS"/>
+      <viewAttribute id="VSNEG"/>
+      <viewAttribute id="TONEG"/>
+      <viewAttribute id="SFAKT" aggregationType="sum"/>
+      <viewAttribute id="HORIZ"/>
+      <viewAttribute id="HORIZ_DAYS"/>
+      <viewAttribute id="HORIZ_QUALIFIER"/>
+      <viewAttribute id="ABRHO"/>
+      <viewAttribute id="HUNIT"/>
+      <viewAttribute id="CALL_CONFIRM"/>
+      <viewAttribute id="STADT"/>
+      <viewAttribute id="STICH"/>
+      <viewAttribute id="SZAEH"/>
+      <viewAttribute id="PLAN_SORT"/>
+      <viewAttribute id="BEGRU"/>
+      <viewAttribute id="TERMA"/>
+      <viewAttribute id="KNPRM"/>
+      <viewAttribute id="OFFZE" aggregationType="sum"/>
+      <viewAttribute id="OFFZO" aggregationType="sum"/>
+      <viewAttribute id="KNNRM"/>
+      <viewAttribute hidden="true" id="JOIN$WARPL$WARPL"/>
+    </viewAttributes>
+    <calculatedViewAttributes/>
+    <input node="P_MPLA">
+      <mapping xsi:type="Calculation:AttributeMapping" target="MANDT" source="MANDT"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="COUNT" source="COUNT"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="WARPL" source="WARPL"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="ERKNZ" source="ERKNZ"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="MPTYP" source="MPTYP"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="STRAT" source="STRAT"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="WPTXT" source="WPTXT"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="VSPOS" source="VSPOS"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="TOPOS" source="TOPOS"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="VSNEG" source="VSNEG"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="TONEG" source="TONEG"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="SFAKT" source="SFAKT"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="HORIZ" source="HORIZ"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="HORIZ_DAYS" source="HORIZ_DAYS"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="HORIZ_QUALIFIER" source="HORIZ_QUALIFIER"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="ABRHO" source="ABRHO"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="HUNIT" source="HUNIT"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="CALL_CONFIRM" source="CALL_CONFIRM"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="STADT" source="STADT"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="STICH" source="STICH"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="SZAEH" source="SZAEH"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="PLAN_SORT" source="PLAN_SORT"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="BEGRU" source="BEGRU"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="JOIN$WARPL$WARPL" source="WARPL"/>
+    </input>
+    <input node="P_MHIS">
+      <mapping xsi:type="Calculation:AttributeMapping" target="TERMA" source="TERMA"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="KNPRM" source="KNPRM"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="OFFZE" source="OFFZE"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="OFFZO" source="OFFZO"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="KNNRM" source="KNNRM"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="JOIN$WARPL$WARPL" source="WARPL"/>
+    </input>
+    <joinAttribute name="JOIN$WARPL$WARPL"/>
+  </calculationView>
+  <calculationView xsi:type="Calculation:JoinView" id="Join_2" cardinality="C1_N" joinType="inner">
+    <viewAttributes>
+      <viewAttribute id="MANDT"/>
+      <viewAttribute id="COUNT" aggregationType="sum"/>
+      <viewAttribute id="WARPL"/>
+      <viewAttribute id="ERKNZ"/>
+      <viewAttribute id="MPTYP"/>
+      <viewAttribute id="STRAT"/>
+      <viewAttribute id="WPTXT"/>
+      <viewAttribute id="VSPOS"/>
+      <viewAttribute id="TOPOS"/>
+      <viewAttribute id="VSNEG"/>
+      <viewAttribute id="TONEG"/>
+      <viewAttribute id="SFAKT" aggregationType="sum"/>
+      <viewAttribute id="HORIZ"/>
+      <viewAttribute id="HORIZ_DAYS"/>
+      <viewAttribute id="HORIZ_QUALIFIER"/>
+      <viewAttribute id="ABRHO"/>
+      <viewAttribute id="HUNIT"/>
+      <viewAttribute id="CALL_CONFIRM"/>
+      <viewAttribute id="STADT"/>
+      <viewAttribute id="STICH"/>
+      <viewAttribute id="SZAEH"/>
+      <viewAttribute id="PLAN_SORT"/>
+      <viewAttribute id="BEGRU"/>
+      <viewAttribute id="TERMA"/>
+      <viewAttribute id="KNPRM"/>
+      <viewAttribute id="OFFZE" aggregationType="sum"/>
+      <viewAttribute id="OFFZO" aggregationType="sum"/>
+      <viewAttribute id="KNNRM"/>
+      <viewAttribute id="ZYK1G" aggregationType="sum"/>
+      <viewAttribute id="ZYK1K" aggregationType="sum"/>
+      <viewAttribute id="ZEIEH"/>
+      <viewAttribute hidden="true" id="JOIN$STRAT$STRAT"/>
+    </viewAttributes>
+    <calculatedViewAttributes/>
+    <input node="P_T351">
+      <mapping xsi:type="Calculation:AttributeMapping" target="ZYK1G" source="ZYK1G"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="ZYK1K" source="ZYK1K"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="ZEIEH" source="ZEIEH"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="JOIN$STRAT$STRAT" source="STRAT"/>
+    </input>
+    <input node="Join_1">
+      <mapping xsi:type="Calculation:AttributeMapping" target="MANDT" source="MANDT"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="COUNT" source="COUNT"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="WARPL" source="WARPL"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="ERKNZ" source="ERKNZ"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="MPTYP" source="MPTYP"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="STRAT" source="STRAT"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="WPTXT" source="WPTXT"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="VSPOS" source="VSPOS"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="TOPOS" source="TOPOS"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="VSNEG" source="VSNEG"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="TONEG" source="TONEG"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="SFAKT" source="SFAKT"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="HORIZ" source="HORIZ"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="HORIZ_DAYS" source="HORIZ_DAYS"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="HORIZ_QUALIFIER" source="HORIZ_QUALIFIER"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="ABRHO" source="ABRHO"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="HUNIT" source="HUNIT"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="CALL_CONFIRM" source="CALL_CONFIRM"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="STADT" source="STADT"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="STICH" source="STICH"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="SZAEH" source="SZAEH"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="PLAN_SORT" source="PLAN_SORT"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="BEGRU" source="BEGRU"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="TERMA" source="TERMA"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="KNPRM" source="KNPRM"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="OFFZE" source="OFFZE"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="OFFZO" source="OFFZO"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="KNNRM" source="KNNRM"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="JOIN$STRAT$STRAT" source="STRAT"/>
+    </input>
+    <joinAttribute name="JOIN$STRAT$STRAT"/>
+  </calculationView>
+</calculationViews>
+
+<logicalModel id="Join_2">
+  <attributes>
+    <attribute id="MANDT" order="1" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="MANDT"/>
+      <keyMapping columnObjectName="Join_2" columnName="MANDT"/>
+    </attribute>
+    <attribute id="WARPL" order="3" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="WARPL"/>
+      <keyMapping columnObjectName="Join_2" columnName="WARPL"/>
+    </attribute>
+    <attribute id="ERKNZ" order="4" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="ERKNZ"/>
+      <keyMapping columnObjectName="Join_2" columnName="ERKNZ"/>
+    </attribute>
+    <attribute id="MPTYP" order="5" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="MPTYP"/>
+      <keyMapping columnObjectName="Join_2" columnName="MPTYP"/>
+    </attribute>
+    <attribute id="STRAT" order="6" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="STRAT"/>
+      <keyMapping columnObjectName="Join_2" columnName="STRAT"/>
+    </attribute>
+    <attribute id="WPTXT" order="7" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="WPTXT"/>
+      <keyMapping columnObjectName="Join_2" columnName="WPTXT"/>
+    </attribute>
+    <attribute id="VSPOS" order="8" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="VSPOS"/>
+      <keyMapping columnObjectName="Join_2" columnName="VSPOS"/>
+    </attribute>
+    <attribute id="TOPOS" order="9" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="TOPOS"/>
+      <keyMapping columnObjectName="Join_2" columnName="TOPOS"/>
+    </attribute>
+    <attribute id="VSNEG" order="10" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="VSNEG"/>
+      <keyMapping columnObjectName="Join_2" columnName="VSNEG"/>
+    </attribute>
+    <attribute id="TONEG" order="11" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="TONEG"/>
+      <keyMapping columnObjectName="Join_2" columnName="TONEG"/>
+    </attribute>
+    <attribute id="HORIZ" order="13" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="HORIZ"/>
+      <keyMapping columnObjectName="Join_2" columnName="HORIZ"/>
+    </attribute>
+    <attribute id="HORIZ_DAYS" order="14" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="HORIZ_DAYS"/>
+      <keyMapping columnObjectName="Join_2" columnName="HORIZ_DAYS"/>
+    </attribute>
+    <attribute id="HORIZ_QUALIFIER" order="15" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="HORIZ_QUALIFIER"/>
+      <keyMapping columnObjectName="Join_2" columnName="HORIZ_QUALIFIER"/>
+    </attribute>
+    <attribute id="ABRHO" order="16" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="ABRHO"/>
+      <keyMapping columnObjectName="Join_2" columnName="ABRHO"/>
+    </attribute>
+    <attribute id="HUNIT" order="17" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="HUNIT"/>
+      <keyMapping columnObjectName="Join_2" columnName="HUNIT"/>
+    </attribute>
+    <attribute id="CALL_CONFIRM" order="18" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="CALL_CONFIRM"/>
+      <keyMapping columnObjectName="Join_2" columnName="CALL_CONFIRM"/>
+    </attribute>
+    <attribute id="STADT" order="19" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="STADT"/>
+      <keyMapping columnObjectName="Join_2" columnName="STADT"/>
+    </attribute>
+    <attribute id="STICH" order="20" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="STICH"/>
+      <keyMapping columnObjectName="Join_2" columnName="STICH"/>
+    </attribute>
+    <attribute id="SZAEH" order="21" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="SZAEH"/>
+      <keyMapping columnObjectName="Join_2" columnName="SZAEH"/>
+    </attribute>
+    <attribute id="PLAN_SORT" order="22" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="PLAN_SORT"/>
+      <keyMapping columnObjectName="Join_2" columnName="PLAN_SORT"/>
+    </attribute>
+    <attribute id="BEGRU" order="23" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="BEGRU"/>
+      <keyMapping columnObjectName="Join_2" columnName="BEGRU"/>
+    </attribute>
+    <attribute id="TERMA" order="24" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="TERMA"/>
+      <keyMapping columnObjectName="Join_2" columnName="TERMA"/>
+    </attribute>
+    <attribute id="KNPRM" order="25" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="KNPRM"/>
+      <keyMapping columnObjectName="Join_2" columnName="KNPRM"/>
+    </attribute>
+    <attribute id="KNNRM" order="28" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="KNNRM"/>
+      <keyMapping columnObjectName="Join_2" columnName="KNNRM"/>
+    </attribute>
+    <attribute id="ZEIEH" order="31" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="ZEIEH"/>
+      <keyMapping columnObjectName="Join_2" columnName="ZEIEH"/>
+    </attribute>
+  </attributes>
+  <calculatedAttributes/>
+  <baseMeasures>
+    <measure id="COUNT" order="2" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="COUNT"/>
+      <measureMapping columnObjectName="Join_2" columnName="COUNT"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+    <measure id="SFAKT" order="12" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="SFAKT"/>
+      <measureMapping columnObjectName="Join_2" columnName="SFAKT"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+    <measure id="OFFZE" order="26" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="OFFZE"/>
+      <measureMapping columnObjectName="Join_2" columnName="OFFZE"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+    <measure id="OFFZO" order="27" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="OFFZO"/>
+      <measureMapping columnObjectName="Join_2" columnName="OFFZO"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+    <measure id="ZYK1G" order="29" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="ZYK1G"/>
+      <measureMapping columnObjectName="Join_2" columnName="ZYK1G"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+    <measure id="ZYK1K" order="30" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="ZYK1K"/>
+      <measureMapping columnObjectName="Join_2" columnName="ZYK1K"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+  </baseMeasures>
+  <calculatedMeasures/>
+  <restrictedMeasures/>
+  <localDimensions/>
+</logicalModel>
+<layout>
+  <shapes>
+    <shape expanded="true" modelObjectName="Output" modelObjectNameSpace="MeasureGroup">
+      <upperLeftCorner x="40" y="85"/>
+    </shape>
+    
+  
+    <shape expanded="true" modelObjectName="P_MPLA" modelObjectNameSpace="CalculationView">
+      <upperLeftCorner x="-168" y="468"/>
+      <rectangleSize height="30" width="160"/>
+    </shape>
+    <shape expanded="true" modelObjectName="P_MHIS" modelObjectNameSpace="CalculationView">
+      <upperLeftCorner x="40" y="458"/>
+      <rectangleSize height="30" width="160"/>
+    </shape>
+    <shape expanded="true" modelObjectName="P_T351" modelObjectNameSpace="CalculationView">
+      <upperLeftCorner x="251" y="348"/>
+      <rectangleSize height="30" width="160"/>
+    </shape>
+    <shape expanded="true" modelObjectName="Join_1" modelObjectNameSpace="CalculationView">
+      <upperLeftCorner x="-56" y="324"/>
+      <rectangleSize height="30" width="160"/>
+    </shape>
+    <shape modelObjectName="P_MPLA" modelObjectNameSpace="Join_1" modelObjectType="JoinNodeInput">
+      <upperLeftCorner x="20" y="30"/>
+      <rectangleSize width="204"/>
+    </shape>
+    <shape modelObjectName="P_MHIS" modelObjectNameSpace="Join_1" modelObjectType="JoinNodeInput">
+      <upperLeftCorner x="320" y="30"/>
+      <rectangleSize width="146"/>
+    </shape>
+    <shape expanded="true" modelObjectName="Join_2" modelObjectNameSpace="CalculationView">
+      <upperLeftCorner x="129" y="194"/>
+      <rectangleSize height="30" width="160"/>
+    </shape>
+  
+    <shape modelObjectName="P_T351" modelObjectNameSpace="Join_2" modelObjectType="JoinNodeInput">
+      <upperLeftCorner x="16" y="224"/>
+      <rectangleSize width="145"/>
+    </shape>
+    <shape modelObjectName="Join_1" modelObjectNameSpace="Join_2" modelObjectType="JoinNodeInput">
+      <upperLeftCorner x="225" y="16"/>
+      <rectangleSize width="204"/>
+    </shape></shapes>
+</layout>
+</Calculation:scenario>

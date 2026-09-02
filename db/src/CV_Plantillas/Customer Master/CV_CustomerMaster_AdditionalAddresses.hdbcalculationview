@@ -1,0 +1,344 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Calculation:scenario xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:Calculation="http://www.sap.com/ndb/BiModelCalculation.ecore" id="DM-Cleasing.CV_Plantillas.Customer Master::CV_CustomerMaster_AdditionalAddresses" applyPrivilegeType="NONE" dataCategory="CUBE" schemaVersion="3.0" hierarchyGeneration="SQL" outputViewType="Aggregation" cacheInvalidationPeriod="NONE" enforceSqlExecution="true" application="BAS">
+<descriptions defaultDescription="CV_CustomerMaster_AdditionalAddresses"/>
+<localVariables/>
+<variableMappings/>
+<dataSources>
+  <DataSource id="DM-Cleasing.tablas_sap_qas::CV_KNA1">
+    <resourceUri>DM-Cleasing.tablas_sap_qas::CV_KNA1</resourceUri>
+  </DataSource>
+  <DataSource id="DM-Cleasing.tablas_sap_qas::CV_ADRC">
+    <resourceUri>DM-Cleasing.tablas_sap_qas::CV_ADRC</resourceUri>
+  </DataSource>
+</dataSources>
+<snapshotProcedures/>
+<calculationViews>
+  <calculationView xsi:type="Calculation:ProjectionView" id="P_KNA1">
+    <viewAttributes>
+      <viewAttribute id="MANDT"/>
+      <viewAttribute id="KUNNR"/>
+      <viewAttribute id="ADRNR"/>
+      <viewAttribute id="COUNT"/>
+      <viewAttribute id="TELF1"/>
+      <viewAttribute id="TELF2"/>
+      <viewAttribute id="TELFX"/>
+    </viewAttributes>
+    <calculatedViewAttributes/>
+    <input node="DM-Cleasing.tablas_sap_qas::CV_KNA1"/>
+  </calculationView>
+  <calculationView xsi:type="Calculation:ProjectionView" id="P_ADRC">
+    <viewAttributes>
+      <viewAttribute id="ADDRNUMBER"/>
+      <viewAttribute id="STREET"/>
+      <viewAttribute id="ADDRESS_ID"/>
+      <viewAttribute id="HOUSE_NUM1"/>
+      <viewAttribute id="CITY2"/>
+      <viewAttribute id="HOME_CITY"/>
+      <viewAttribute id="POST_CODE1"/>
+      <viewAttribute id="CITY1"/>
+      <viewAttribute id="COUNTRY"/>
+      <viewAttribute id="REGION"/>
+      <viewAttribute id="TIME_ZONE"/>
+      <viewAttribute id="TRANSPZONE"/>
+      <viewAttribute id="BUILDING"/>
+      <viewAttribute id="ROOMNUMBER"/>
+      <viewAttribute id="FLOOR"/>
+      <viewAttribute id="NAME_CO"/>
+      <viewAttribute id="STR_SUPPL1"/>
+      <viewAttribute id="STR_SUPPL2"/>
+      <viewAttribute id="HOUSE_NUM2"/>
+      <viewAttribute id="STR_SUPPL3"/>
+      <viewAttribute id="LOCATION"/>
+      <viewAttribute id="TAXJURCODE"/>
+      <viewAttribute id="PO_BOX"/>
+      <viewAttribute id="POST_CODE2"/>
+      <viewAttribute id="PO_BOX_LOC"/>
+      <viewAttribute id="PO_BOX_CTY"/>
+      <viewAttribute id="PO_BOX_REG"/>
+      <viewAttribute id="POST_CODE3"/>
+      <viewAttribute id="LANGU"/>
+      <viewAttribute id="FAX_NUMBER"/>
+      <viewAttribute id="COUNT"/>
+    </viewAttributes>
+    <calculatedViewAttributes/>
+    <input node="DM-Cleasing.tablas_sap_qas::CV_ADRC"/>
+  </calculationView>
+  <calculationView xsi:type="Calculation:JoinView" id="Join_1" cardinality="C1_1" joinType="leftOuter">
+    <viewAttributes>
+      <viewAttribute id="MANDT"/>
+      <viewAttribute id="COUNT" aggregationType="sum"/>
+      <viewAttribute id="KUNNR"/>
+      <viewAttribute id="ADRNR"/>
+      <viewAttribute id="TELF1"/>
+      <viewAttribute id="TELF2"/>
+      <viewAttribute id="TELFX"/>
+      <viewAttribute id="ADDRNUMBER"/>
+      <viewAttribute id="STREET"/>
+      <viewAttribute id="ADDRESS_ID"/>
+      <viewAttribute id="HOUSE_NUM1"/>
+      <viewAttribute id="CITY2"/>
+      <viewAttribute id="HOME_CITY"/>
+      <viewAttribute id="POST_CODE1"/>
+      <viewAttribute id="CITY1"/>
+      <viewAttribute id="COUNTRY"/>
+      <viewAttribute id="REGION"/>
+      <viewAttribute id="TIME_ZONE"/>
+      <viewAttribute id="TRANSPZONE"/>
+      <viewAttribute id="BUILDING"/>
+      <viewAttribute id="ROOMNUMBER"/>
+      <viewAttribute id="FLOOR"/>
+      <viewAttribute id="NAME_CO"/>
+      <viewAttribute id="STR_SUPPL1"/>
+      <viewAttribute id="STR_SUPPL2"/>
+      <viewAttribute id="HOUSE_NUM2"/>
+      <viewAttribute id="STR_SUPPL3"/>
+      <viewAttribute id="LOCATION"/>
+      <viewAttribute id="TAXJURCODE"/>
+      <viewAttribute id="PO_BOX"/>
+      <viewAttribute id="POST_CODE2"/>
+      <viewAttribute id="PO_BOX_LOC"/>
+      <viewAttribute id="PO_BOX_CTY"/>
+      <viewAttribute id="PO_BOX_REG"/>
+      <viewAttribute id="POST_CODE3"/>
+      <viewAttribute id="LANGU"/>
+      <viewAttribute id="FAX_NUMBER"/>
+      <viewAttribute hidden="true" id="JOIN$ADRNR$ADDRNUMBER"/>
+    </viewAttributes>
+    <calculatedViewAttributes/>
+    <input node="P_KNA1">
+      <mapping xsi:type="Calculation:AttributeMapping" target="MANDT" source="MANDT"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="KUNNR" source="KUNNR"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="ADRNR" source="ADRNR"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="COUNT" source="COUNT"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="TELF1" source="TELF1"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="TELF2" source="TELF2"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="TELFX" source="TELFX"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="JOIN$ADRNR$ADDRNUMBER" source="ADRNR"/>
+    </input>
+    <input node="P_ADRC">
+      <mapping xsi:type="Calculation:AttributeMapping" target="ADDRNUMBER" source="ADDRNUMBER"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="STREET" source="STREET"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="ADDRESS_ID" source="ADDRESS_ID"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="HOUSE_NUM1" source="HOUSE_NUM1"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="CITY2" source="CITY2"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="HOME_CITY" source="HOME_CITY"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="POST_CODE1" source="POST_CODE1"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="CITY1" source="CITY1"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="COUNTRY" source="COUNTRY"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="REGION" source="REGION"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="TIME_ZONE" source="TIME_ZONE"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="TRANSPZONE" source="TRANSPZONE"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="BUILDING" source="BUILDING"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="ROOMNUMBER" source="ROOMNUMBER"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="FLOOR" source="FLOOR"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="NAME_CO" source="NAME_CO"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="STR_SUPPL1" source="STR_SUPPL1"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="STR_SUPPL2" source="STR_SUPPL2"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="HOUSE_NUM2" source="HOUSE_NUM2"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="STR_SUPPL3" source="STR_SUPPL3"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="LOCATION" source="LOCATION"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="TAXJURCODE" source="TAXJURCODE"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="PO_BOX" source="PO_BOX"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="POST_CODE2" source="POST_CODE2"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="PO_BOX_LOC" source="PO_BOX_LOC"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="PO_BOX_CTY" source="PO_BOX_CTY"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="PO_BOX_REG" source="PO_BOX_REG"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="POST_CODE3" source="POST_CODE3"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="LANGU" source="LANGU"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="FAX_NUMBER" source="FAX_NUMBER"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="JOIN$ADRNR$ADDRNUMBER" source="ADDRNUMBER"/>
+    </input>
+    <joinAttribute name="JOIN$ADRNR$ADDRNUMBER"/>
+  </calculationView>
+</calculationViews>
+
+<logicalModel id="Join_1">
+  <attributes>
+    <attribute id="MANDT" order="1" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="MANDT"/>
+      <keyMapping columnObjectName="Join_1" columnName="MANDT"/>
+    </attribute>
+    <attribute id="KUNNR" order="3" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="KUNNR"/>
+      <keyMapping columnObjectName="Join_1" columnName="KUNNR"/>
+    </attribute>
+    <attribute id="ADRNR" order="4" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="ADRNR"/>
+      <keyMapping columnObjectName="Join_1" columnName="ADRNR"/>
+    </attribute>
+    <attribute id="TELF1" order="5" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="TELF1"/>
+      <keyMapping columnObjectName="Join_1" columnName="TELF1"/>
+    </attribute>
+    <attribute id="TELF2" order="6" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="TELF2"/>
+      <keyMapping columnObjectName="Join_1" columnName="TELF2"/>
+    </attribute>
+    <attribute id="TELFX" order="7" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="TELFX"/>
+      <keyMapping columnObjectName="Join_1" columnName="TELFX"/>
+    </attribute>
+    <attribute id="ADDRNUMBER" order="8" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Nº dirección"/>
+      <keyMapping columnObjectName="Join_1" columnName="ADDRNUMBER"/>
+    </attribute>
+    <attribute id="STREET" order="9" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Calle"/>
+      <keyMapping columnObjectName="Join_1" columnName="STREET"/>
+    </attribute>
+    <attribute id="ADDRESS_ID" order="10" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="ID dirección de una dirección física (no soportado)"/>
+      <keyMapping columnObjectName="Join_1" columnName="ADDRESS_ID"/>
+    </attribute>
+    <attribute id="HOUSE_NUM1" order="11" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Nº (edificio)"/>
+      <keyMapping columnObjectName="Join_1" columnName="HOUSE_NUM1"/>
+    </attribute>
+    <attribute id="CITY2" order="12" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Distrito"/>
+      <keyMapping columnObjectName="Join_1" columnName="CITY2"/>
+    </attribute>
+    <attribute id="HOME_CITY" order="13" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Lugar de residencia (diferente de población cód.postal)"/>
+      <keyMapping columnObjectName="Join_1" columnName="HOME_CITY"/>
+    </attribute>
+    <attribute id="POST_CODE1" order="14" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Código postal de la población"/>
+      <keyMapping columnObjectName="Join_1" columnName="POST_CODE1"/>
+    </attribute>
+    <attribute id="CITY1" order="15" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Población"/>
+      <keyMapping columnObjectName="Join_1" columnName="CITY1"/>
+    </attribute>
+    <attribute id="COUNTRY" order="16" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Clave de país"/>
+      <keyMapping columnObjectName="Join_1" columnName="COUNTRY"/>
+    </attribute>
+    <attribute id="REGION" order="17" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Región (Estado federal, &quot;land&quot;, provincia, región)"/>
+      <keyMapping columnObjectName="Join_1" columnName="REGION"/>
+    </attribute>
+    <attribute id="TIME_ZONE" order="18" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Huso horario de la dirección"/>
+      <keyMapping columnObjectName="Join_1" columnName="TIME_ZONE"/>
+    </attribute>
+    <attribute id="TRANSPZONE" order="19" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Zona de transporte donde se efectúan las entregas"/>
+      <keyMapping columnObjectName="Join_1" columnName="TRANSPZONE"/>
+    </attribute>
+    <attribute id="BUILDING" order="20" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Edificio (número o sigla)"/>
+      <keyMapping columnObjectName="Join_1" columnName="BUILDING"/>
+    </attribute>
+    <attribute id="ROOMNUMBER" order="21" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Número del piso, apartamento o habitación"/>
+      <keyMapping columnObjectName="Join_1" columnName="ROOMNUMBER"/>
+    </attribute>
+    <attribute id="FLOOR" order="22" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Planta del edificio"/>
+      <keyMapping columnObjectName="Join_1" columnName="FLOOR"/>
+    </attribute>
+    <attribute id="NAME_CO" order="23" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Nombre c/o"/>
+      <keyMapping columnObjectName="Join_1" columnName="NAME_CO"/>
+    </attribute>
+    <attribute id="STR_SUPPL1" order="24" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Calle 2"/>
+      <keyMapping columnObjectName="Join_1" columnName="STR_SUPPL1"/>
+    </attribute>
+    <attribute id="STR_SUPPL2" order="25" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Calle 3"/>
+      <keyMapping columnObjectName="Join_1" columnName="STR_SUPPL2"/>
+    </attribute>
+    <attribute id="HOUSE_NUM2" order="26" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Suplemento al número de casa"/>
+      <keyMapping columnObjectName="Join_1" columnName="HOUSE_NUM2"/>
+    </attribute>
+    <attribute id="STR_SUPPL3" order="27" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Calle 4"/>
+      <keyMapping columnObjectName="Join_1" columnName="STR_SUPPL3"/>
+    </attribute>
+    <attribute id="LOCATION" order="28" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Calle 5"/>
+      <keyMapping columnObjectName="Join_1" columnName="LOCATION"/>
+    </attribute>
+    <attribute id="TAXJURCODE" order="29" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Domicilio fiscal"/>
+      <keyMapping columnObjectName="Join_1" columnName="TAXJURCODE"/>
+    </attribute>
+    <attribute id="PO_BOX" order="30" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Apartado"/>
+      <keyMapping columnObjectName="Join_1" columnName="PO_BOX"/>
+    </attribute>
+    <attribute id="POST_CODE2" order="31" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Código postal del apartado"/>
+      <keyMapping columnObjectName="Join_1" columnName="POST_CODE2"/>
+    </attribute>
+    <attribute id="PO_BOX_LOC" order="32" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Población del apartado"/>
+      <keyMapping columnObjectName="Join_1" columnName="PO_BOX_LOC"/>
+    </attribute>
+    <attribute id="PO_BOX_CTY" order="33" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="País relativo al apartado de correos"/>
+      <keyMapping columnObjectName="Join_1" columnName="PO_BOX_CTY"/>
+    </attribute>
+    <attribute id="PO_BOX_REG" order="34" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Región del apartado (estado federal, land, provincia, etc.)"/>
+      <keyMapping columnObjectName="Join_1" columnName="PO_BOX_REG"/>
+    </attribute>
+    <attribute id="POST_CODE3" order="35" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Código postal de la empresa (en caso de clientes import.)"/>
+      <keyMapping columnObjectName="Join_1" columnName="POST_CODE3"/>
+    </attribute>
+    <attribute id="LANGU" order="36" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Clave de idioma"/>
+      <keyMapping columnObjectName="Join_1" columnName="LANGU"/>
+    </attribute>
+    <attribute id="FAX_NUMBER" order="37" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Primer número de fax: Prefijo + número"/>
+      <keyMapping columnObjectName="Join_1" columnName="FAX_NUMBER"/>
+    </attribute>
+  </attributes>
+  <calculatedAttributes/>
+  <baseMeasures>
+    <measure id="COUNT" order="2" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="COUNT"/>
+      <measureMapping columnObjectName="Join_1" columnName="COUNT"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+  </baseMeasures>
+  <calculatedMeasures/>
+  <restrictedMeasures/>
+  <localDimensions/>
+</logicalModel>
+<layout>
+  <shapes>
+    <shape expanded="true" modelObjectName="Output" modelObjectNameSpace="MeasureGroup">
+      <upperLeftCorner x="40" y="85"/>
+    </shape>
+    
+  
+    <shape expanded="true" modelObjectName="P_KNA1" modelObjectNameSpace="CalculationView">
+      <upperLeftCorner x="-82" y="316"/>
+      <rectangleSize height="30" width="160"/>
+    </shape>
+    <shape expanded="true" modelObjectName="P_ADRC" modelObjectNameSpace="CalculationView">
+      <upperLeftCorner x="251" y="316"/>
+      <rectangleSize height="30" width="160"/>
+    </shape>
+  
+  
+    <shape expanded="true" modelObjectName="Join_1" modelObjectNameSpace="CalculationView">
+      <upperLeftCorner x="100" y="194"/>
+      <rectangleSize height="30" width="160"/>
+    </shape>
+    <shape modelObjectName="P_KNA1" modelObjectNameSpace="Join_1" modelObjectType="JoinNodeInput">
+      <upperLeftCorner x="29" y="50"/>
+      <rectangleSize width="145"/>
+    </shape>
+    <shape modelObjectName="P_ADRC" modelObjectNameSpace="Join_1" modelObjectType="JoinNodeInput">
+      <upperLeftCorner x="320" y="30"/>
+      <rectangleSize width="187"/>
+    </shape></shapes>
+</layout>
+</Calculation:scenario>

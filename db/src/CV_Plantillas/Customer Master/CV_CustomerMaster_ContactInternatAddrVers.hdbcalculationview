@@ -1,0 +1,167 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Calculation:scenario xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:Calculation="http://www.sap.com/ndb/BiModelCalculation.ecore" id="DM-Cleasing.CV_Plantillas.Customer Master::CV_CustomerMaster_ContactInternatAddrVers" applyPrivilegeType="NONE" dataCategory="CUBE" schemaVersion="3.0" hierarchyGeneration="SQL" outputViewType="Aggregation" cacheInvalidationPeriod="NONE" enforceSqlExecution="true" application="BAS">
+<descriptions defaultDescription="CV_CustomerMaster_ContactInternatAddrVers"/>
+<localVariables/>
+<variableMappings/>
+<dataSources>
+  <DataSource id="DM-Cleasing.tablas_sap_qas::CV_KNVK">
+    <resourceUri>DM-Cleasing.tablas_sap_qas::CV_KNVK</resourceUri>
+  </DataSource>
+  <DataSource id="DM-Cleasing.tablas_sap_qas::CV_ADRC">
+    <resourceUri>DM-Cleasing.tablas_sap_qas::CV_ADRC</resourceUri>
+  </DataSource>
+</dataSources>
+<snapshotProcedures/>
+<calculationViews>
+  <calculationView xsi:type="Calculation:ProjectionView" id="Projection_KNVK">
+    <viewAttributes>
+      <viewAttribute id="MANDT"/>
+      <viewAttribute id="COUNT"/>
+      <viewAttribute id="KUNNR"/>
+      <viewAttribute id="PARNR"/>
+      <viewAttribute id="NAMEV"/>
+      <viewAttribute id="NAME1"/>
+      <viewAttribute id="ADRNP"/>
+    </viewAttributes>
+    <calculatedViewAttributes/>
+    <input node="DM-Cleasing.tablas_sap_qas::CV_KNVK"/>
+  </calculationView>
+  <calculationView xsi:type="Calculation:ProjectionView" id="Projection_ADRC">
+    <viewAttributes>
+      <viewAttribute id="NATION"/>
+      <viewAttribute id="BUILDING"/>
+      <viewAttribute id="ROOMNUMBER"/>
+      <viewAttribute id="FLOOR"/>
+      <viewAttribute id="ADDRNUMBER"/>
+    </viewAttributes>
+    <calculatedViewAttributes/>
+    <input node="DM-Cleasing.tablas_sap_qas::CV_ADRC"/>
+  </calculationView>
+  <calculationView xsi:type="Calculation:JoinView" id="Join_1" cardinality="CN_N" joinType="leftOuter">
+    <viewAttributes>
+      <viewAttribute id="MANDT"/>
+      <viewAttribute id="COUNT" aggregationType="sum"/>
+      <viewAttribute id="KUNNR"/>
+      <viewAttribute id="PARNR"/>
+      <viewAttribute id="NAMEV"/>
+      <viewAttribute id="NAME1"/>
+      <viewAttribute id="ADRNP"/>
+      <viewAttribute id="NATION"/>
+      <viewAttribute id="BUILDING"/>
+      <viewAttribute id="ROOMNUMBER"/>
+      <viewAttribute id="FLOOR"/>
+      <viewAttribute id="ADDRNUMBER"/>
+      <viewAttribute hidden="true" id="JOIN$ADRNP$ADDRNUMBER"/>
+    </viewAttributes>
+    <calculatedViewAttributes/>
+    <input node="Projection_KNVK">
+      <mapping xsi:type="Calculation:AttributeMapping" target="MANDT" source="MANDT"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="COUNT" source="COUNT"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="KUNNR" source="KUNNR"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="PARNR" source="PARNR"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="NAMEV" source="NAMEV"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="NAME1" source="NAME1"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="ADRNP" source="ADRNP"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="JOIN$ADRNP$ADDRNUMBER" source="ADRNP"/>
+    </input>
+    <input node="Projection_ADRC">
+      <mapping xsi:type="Calculation:AttributeMapping" target="NATION" source="NATION"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="BUILDING" source="BUILDING"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="ROOMNUMBER" source="ROOMNUMBER"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="FLOOR" source="FLOOR"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="ADDRNUMBER" source="ADDRNUMBER"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="JOIN$ADRNP$ADDRNUMBER" source="ADDRNUMBER"/>
+    </input>
+    <joinAttribute name="JOIN$ADRNP$ADDRNUMBER"/>
+  </calculationView>
+</calculationViews>
+
+<logicalModel id="Join_1">
+  <attributes>
+    <attribute id="MANDT" order="1" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Mandante"/>
+      <keyMapping columnObjectName="Join_1" columnName="MANDT"/>
+    </attribute>
+    <attribute id="KUNNR" order="3" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Nº de cliente 1"/>
+      <keyMapping columnObjectName="Join_1" columnName="KUNNR"/>
+    </attribute>
+    <attribute id="PARNR" order="4" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Número de la persona de contacto"/>
+      <keyMapping columnObjectName="Join_1" columnName="PARNR"/>
+    </attribute>
+    <attribute id="NAMEV" order="5" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Nombre de pila"/>
+      <keyMapping columnObjectName="Join_1" columnName="NAMEV"/>
+    </attribute>
+    <attribute id="NAME1" order="6" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Nombre 1"/>
+      <keyMapping columnObjectName="Join_1" columnName="NAME1"/>
+    </attribute>
+    <attribute id="ADRNP" order="7" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Dirección particular"/>
+      <keyMapping columnObjectName="Join_1" columnName="ADRNP"/>
+    </attribute>
+    <attribute id="NATION" order="8" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Indicadores de versión para direcciones internacionales"/>
+      <keyMapping columnObjectName="Join_1" columnName="NATION"/>
+    </attribute>
+    <attribute id="BUILDING" order="9" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Edificio (número o sigla)"/>
+      <keyMapping columnObjectName="Join_1" columnName="BUILDING"/>
+    </attribute>
+    <attribute id="ROOMNUMBER" order="10" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Número del piso, apartamento o habitación"/>
+      <keyMapping columnObjectName="Join_1" columnName="ROOMNUMBER"/>
+    </attribute>
+    <attribute id="FLOOR" order="11" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Planta del edificio"/>
+      <keyMapping columnObjectName="Join_1" columnName="FLOOR"/>
+    </attribute>
+    <attribute id="ADDRNUMBER" order="12" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Nº dirección"/>
+      <keyMapping columnObjectName="Join_1" columnName="ADDRNUMBER"/>
+    </attribute>
+  </attributes>
+  <calculatedAttributes/>
+  <baseMeasures>
+    <measure id="COUNT" order="2" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="COUNT"/>
+      <measureMapping columnObjectName="Join_1" columnName="COUNT"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+  </baseMeasures>
+  <calculatedMeasures/>
+  <restrictedMeasures/>
+  <localDimensions/>
+</logicalModel>
+<layout>
+  <shapes>
+    <shape expanded="true" modelObjectName="Output" modelObjectNameSpace="MeasureGroup">
+      <upperLeftCorner x="40" y="85"/>
+    </shape>
+    
+  
+    <shape expanded="true" modelObjectName="Projection_KNVK" modelObjectNameSpace="CalculationView">
+      <upperLeftCorner x="7" y="375"/>
+      <rectangleSize height="30" width="160"/>
+    </shape>
+    <shape expanded="true" modelObjectName="Join_1" modelObjectNameSpace="CalculationView">
+      <upperLeftCorner x="100" y="174"/>
+      <rectangleSize height="30" width="160"/>
+    </shape>
+    <shape modelObjectName="Projection_KNVK" modelObjectNameSpace="Join_1" modelObjectType="JoinNodeInput">
+      <upperLeftCorner x="20" y="30"/>
+      <rectangleSize width="163.3515625"/>
+    </shape>
+    <shape modelObjectName="Projection_ADRC" modelObjectNameSpace="Join_1" modelObjectType="JoinNodeInput">
+      <upperLeftCorner x="320" y="30"/>
+      <rectangleSize width="187.8876953125"/>
+    </shape>
+    <shape expanded="true" modelObjectName="Projection_ADRC" modelObjectNameSpace="CalculationView">
+      <upperLeftCorner x="223" y="373"/>
+      <rectangleSize height="30" width="160"/>
+    </shape>
+  </shapes>
+</layout>
+</Calculation:scenario>

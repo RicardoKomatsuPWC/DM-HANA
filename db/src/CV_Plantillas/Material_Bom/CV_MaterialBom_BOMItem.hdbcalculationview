@@ -1,0 +1,442 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Calculation:scenario xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:Calculation="http://www.sap.com/ndb/BiModelCalculation.ecore" id="DM-Cleasing.CV_Plantillas.Material_Bom::CV_MaterialBom_BOMItem" applyPrivilegeType="NONE" dataCategory="CUBE" schemaVersion="3.0" hierarchyGeneration="SQL" outputViewType="Aggregation" cacheInvalidationPeriod="NONE" enforceSqlExecution="true" application="BAS">
+<descriptions defaultDescription="CV_MaterialBom_BOMItem"/>
+<localVariables/>
+<variableMappings/>
+<dataSources>
+  <DataSource id="DM-Cleasing.tablas_sap_qas::CV_MAST">
+    <resourceUri>DM-Cleasing.tablas_sap_qas::CV_MAST</resourceUri>
+  </DataSource>
+  <DataSource id="DM-Cleasing.tablas_sap_qas::CV_STPO">
+    <resourceUri>DM-Cleasing.tablas_sap_qas::CV_STPO</resourceUri>
+  </DataSource>
+</dataSources>
+<snapshotProcedures/>
+<calculationViews>
+  <calculationView xsi:type="Calculation:ProjectionView" id="Projection_MAST">
+    <viewAttributes>
+      <viewAttribute id="MANDT"/>
+      <viewAttribute id="COUNT"/>
+      <viewAttribute id="MATNR"/>
+      <viewAttribute id="WERKS"/>
+      <viewAttribute id="STLAN"/>
+      <viewAttribute id="STLAL"/>
+      <viewAttribute id="STLNR"/>
+    </viewAttributes>
+    <calculatedViewAttributes/>
+    <input node="DM-Cleasing.tablas_sap_qas::CV_MAST"/>
+  </calculationView>
+  <calculationView xsi:type="Calculation:ProjectionView" id="Projection_STPO">
+    <viewAttributes>
+      <viewAttribute id="ITMID"/>
+      <viewAttribute id="POSNR"/>
+      <viewAttribute id="POSTP"/>
+      <viewAttribute id="IDNRK"/>
+      <viewAttribute id="SORTF"/>
+      <viewAttribute id="KLART"/>
+      <viewAttribute id="CLASS"/>
+      <viewAttribute id="POTPR"/>
+      <viewAttribute id="MENGE"/>
+      <viewAttribute id="MEINS"/>
+      <viewAttribute id="FMENG"/>
+      <viewAttribute id="AVOAU"/>
+      <viewAttribute id="AUSCH"/>
+      <viewAttribute id="NETAU"/>
+      <viewAttribute id="STKKZ"/>
+      <viewAttribute id="REKRS"/>
+      <viewAttribute id="ALPGR"/>
+      <viewAttribute id="ALPRF"/>
+      <viewAttribute id="ALPST"/>
+      <viewAttribute id="EWAHR"/>
+      <viewAttribute id="NLFZT"/>
+      <viewAttribute id="NLFZV"/>
+      <viewAttribute id="NLFMV"/>
+      <viewAttribute id="POTX1"/>
+      <viewAttribute id="POTX2"/>
+      <viewAttribute id="SANKA"/>
+      <viewAttribute id="ERSKZ"/>
+      <viewAttribute id="RVREL"/>
+      <viewAttribute id="SANKO"/>
+      <viewAttribute id="SANFE"/>
+      <viewAttribute id="SANIN"/>
+      <viewAttribute id="BEIKZ"/>
+      <viewAttribute id="SCHGT"/>
+      <viewAttribute id="LGORT"/>
+      <viewAttribute id="PRVBE"/>
+      <viewAttribute id="EKORG"/>
+      <viewAttribute id="EKGRP"/>
+      <viewAttribute id="PREIS"/>
+      <viewAttribute id="WAERS"/>
+      <viewAttribute id="PEINH"/>
+      <viewAttribute id="SAKTO"/>
+      <viewAttribute id="MATKL"/>
+      <viewAttribute id="LIFNR"/>
+      <viewAttribute id="STLNR"/>
+    </viewAttributes>
+    <calculatedViewAttributes/>
+    <input node="DM-Cleasing.tablas_sap_qas::CV_STPO"/>
+  </calculationView>
+  <calculationView xsi:type="Calculation:JoinView" id="Join_1" cardinality="CN_N" joinType="leftOuter">
+    <viewAttributes>
+      <viewAttribute id="MANDT"/>
+      <viewAttribute id="COUNT" aggregationType="sum"/>
+      <viewAttribute id="MATNR"/>
+      <viewAttribute id="WERKS"/>
+      <viewAttribute id="STLAN"/>
+      <viewAttribute id="STLAL"/>
+      <viewAttribute id="STLNR"/>
+      <viewAttribute id="ITMID"/>
+      <viewAttribute id="POSNR"/>
+      <viewAttribute id="POSTP"/>
+      <viewAttribute id="IDNRK"/>
+      <viewAttribute id="SORTF"/>
+      <viewAttribute id="KLART"/>
+      <viewAttribute id="CLASS"/>
+      <viewAttribute id="POTPR"/>
+      <viewAttribute id="MENGE" aggregationType="sum"/>
+      <viewAttribute id="MEINS"/>
+      <viewAttribute id="FMENG"/>
+      <viewAttribute id="AVOAU" aggregationType="sum"/>
+      <viewAttribute id="AUSCH" aggregationType="sum"/>
+      <viewAttribute id="NETAU"/>
+      <viewAttribute id="STKKZ"/>
+      <viewAttribute id="REKRS"/>
+      <viewAttribute id="ALPGR"/>
+      <viewAttribute id="ALPRF"/>
+      <viewAttribute id="ALPST"/>
+      <viewAttribute id="EWAHR" aggregationType="sum"/>
+      <viewAttribute id="NLFZT" aggregationType="sum"/>
+      <viewAttribute id="NLFZV" aggregationType="sum"/>
+      <viewAttribute id="NLFMV"/>
+      <viewAttribute id="POTX1"/>
+      <viewAttribute id="POTX2"/>
+      <viewAttribute id="SANKA"/>
+      <viewAttribute id="ERSKZ"/>
+      <viewAttribute id="RVREL"/>
+      <viewAttribute id="SANKO"/>
+      <viewAttribute id="SANFE"/>
+      <viewAttribute id="SANIN"/>
+      <viewAttribute id="BEIKZ"/>
+      <viewAttribute id="SCHGT"/>
+      <viewAttribute id="LGORT"/>
+      <viewAttribute id="PRVBE"/>
+      <viewAttribute id="EKORG"/>
+      <viewAttribute id="EKGRP"/>
+      <viewAttribute id="PREIS" aggregationType="sum"/>
+      <viewAttribute id="WAERS"/>
+      <viewAttribute id="PEINH" aggregationType="sum"/>
+      <viewAttribute id="SAKTO"/>
+      <viewAttribute id="MATKL"/>
+      <viewAttribute id="LIFNR"/>
+      <viewAttribute hidden="true" id="JOIN$STLNR$STLNR"/>
+    </viewAttributes>
+    <calculatedViewAttributes/>
+    <input node="Projection_MAST">
+      <mapping xsi:type="Calculation:AttributeMapping" target="MANDT" source="MANDT"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="COUNT" source="COUNT"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="MATNR" source="MATNR"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="WERKS" source="WERKS"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="STLAN" source="STLAN"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="STLAL" source="STLAL"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="STLNR" source="STLNR"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="JOIN$STLNR$STLNR" source="STLNR"/>
+    </input>
+    <input node="Projection_STPO">
+      <mapping xsi:type="Calculation:AttributeMapping" target="ITMID" source="ITMID"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="POSNR" source="POSNR"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="POSTP" source="POSTP"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="IDNRK" source="IDNRK"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="SORTF" source="SORTF"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="KLART" source="KLART"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="CLASS" source="CLASS"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="POTPR" source="POTPR"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="MENGE" source="MENGE"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="MEINS" source="MEINS"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="FMENG" source="FMENG"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="AVOAU" source="AVOAU"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="AUSCH" source="AUSCH"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="NETAU" source="NETAU"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="STKKZ" source="STKKZ"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="REKRS" source="REKRS"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="ALPGR" source="ALPGR"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="ALPRF" source="ALPRF"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="ALPST" source="ALPST"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="EWAHR" source="EWAHR"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="NLFZT" source="NLFZT"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="NLFZV" source="NLFZV"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="NLFMV" source="NLFMV"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="POTX1" source="POTX1"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="POTX2" source="POTX2"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="SANKA" source="SANKA"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="ERSKZ" source="ERSKZ"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="RVREL" source="RVREL"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="SANKO" source="SANKO"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="SANFE" source="SANFE"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="SANIN" source="SANIN"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="BEIKZ" source="BEIKZ"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="SCHGT" source="SCHGT"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="LGORT" source="LGORT"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="PRVBE" source="PRVBE"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="EKORG" source="EKORG"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="EKGRP" source="EKGRP"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="PREIS" source="PREIS"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="WAERS" source="WAERS"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="PEINH" source="PEINH"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="SAKTO" source="SAKTO"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="MATKL" source="MATKL"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="LIFNR" source="LIFNR"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="JOIN$STLNR$STLNR" source="STLNR"/>
+    </input>
+    <joinAttribute name="JOIN$STLNR$STLNR"/>
+  </calculationView>
+</calculationViews>
+
+<logicalModel id="Join_1">
+  <attributes>
+    <attribute id="MANDT" order="1" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Mandante"/>
+      <keyMapping columnObjectName="Join_1" columnName="MANDT"/>
+    </attribute>
+    <attribute id="MATNR" order="3" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Número de material"/>
+      <keyMapping columnObjectName="Join_1" columnName="MATNR"/>
+    </attribute>
+    <attribute id="WERKS" order="4" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Centro"/>
+      <keyMapping columnObjectName="Join_1" columnName="WERKS"/>
+    </attribute>
+    <attribute id="STLAN" order="5" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Utilización de la lista de materiales"/>
+      <keyMapping columnObjectName="Join_1" columnName="STLAN"/>
+    </attribute>
+    <attribute id="STLAL" order="6" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Alternativa de la lista de materiales"/>
+      <keyMapping columnObjectName="Join_1" columnName="STLAL"/>
+    </attribute>
+    <attribute id="STLNR" order="7" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Lista de materiales"/>
+      <keyMapping columnObjectName="Join_1" columnName="STLNR"/>
+    </attribute>
+    <attribute id="ITMID" order="8" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="ITMID"/>
+      <keyMapping columnObjectName="Join_1" columnName="ITMID"/>
+    </attribute>
+    <attribute id="POSNR" order="9" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="POSNR"/>
+      <keyMapping columnObjectName="Join_1" columnName="POSNR"/>
+    </attribute>
+    <attribute id="POSTP" order="10" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="POSTP"/>
+      <keyMapping columnObjectName="Join_1" columnName="POSTP"/>
+    </attribute>
+    <attribute id="IDNRK" order="11" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="IDNRK"/>
+      <keyMapping columnObjectName="Join_1" columnName="IDNRK"/>
+    </attribute>
+    <attribute id="SORTF" order="12" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="SORTF"/>
+      <keyMapping columnObjectName="Join_1" columnName="SORTF"/>
+    </attribute>
+    <attribute id="KLART" order="13" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="KLART"/>
+      <keyMapping columnObjectName="Join_1" columnName="KLART"/>
+    </attribute>
+    <attribute id="CLASS" order="14" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="CLASS"/>
+      <keyMapping columnObjectName="Join_1" columnName="CLASS"/>
+    </attribute>
+    <attribute id="POTPR" order="15" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="POTPR"/>
+      <keyMapping columnObjectName="Join_1" columnName="POTPR"/>
+    </attribute>
+    <attribute id="MEINS" order="17" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="MEINS"/>
+      <keyMapping columnObjectName="Join_1" columnName="MEINS"/>
+    </attribute>
+    <attribute id="FMENG" order="18" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="FMENG"/>
+      <keyMapping columnObjectName="Join_1" columnName="FMENG"/>
+    </attribute>
+    <attribute id="NETAU" order="21" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="NETAU"/>
+      <keyMapping columnObjectName="Join_1" columnName="NETAU"/>
+    </attribute>
+    <attribute id="STKKZ" order="22" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="STKKZ"/>
+      <keyMapping columnObjectName="Join_1" columnName="STKKZ"/>
+    </attribute>
+    <attribute id="REKRS" order="23" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="REKRS"/>
+      <keyMapping columnObjectName="Join_1" columnName="REKRS"/>
+    </attribute>
+    <attribute id="ALPGR" order="24" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="ALPGR"/>
+      <keyMapping columnObjectName="Join_1" columnName="ALPGR"/>
+    </attribute>
+    <attribute id="ALPRF" order="25" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="ALPRF"/>
+      <keyMapping columnObjectName="Join_1" columnName="ALPRF"/>
+    </attribute>
+    <attribute id="ALPST" order="26" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="ALPST"/>
+      <keyMapping columnObjectName="Join_1" columnName="ALPST"/>
+    </attribute>
+    <attribute id="NLFMV" order="30" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="NLFMV"/>
+      <keyMapping columnObjectName="Join_1" columnName="NLFMV"/>
+    </attribute>
+    <attribute id="POTX1" order="31" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="POTX1"/>
+      <keyMapping columnObjectName="Join_1" columnName="POTX1"/>
+    </attribute>
+    <attribute id="POTX2" order="32" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="POTX2"/>
+      <keyMapping columnObjectName="Join_1" columnName="POTX2"/>
+    </attribute>
+    <attribute id="SANKA" order="33" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="SANKA"/>
+      <keyMapping columnObjectName="Join_1" columnName="SANKA"/>
+    </attribute>
+    <attribute id="ERSKZ" order="34" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="ERSKZ"/>
+      <keyMapping columnObjectName="Join_1" columnName="ERSKZ"/>
+    </attribute>
+    <attribute id="RVREL" order="35" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="RVREL"/>
+      <keyMapping columnObjectName="Join_1" columnName="RVREL"/>
+    </attribute>
+    <attribute id="SANKO" order="36" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="SANKO"/>
+      <keyMapping columnObjectName="Join_1" columnName="SANKO"/>
+    </attribute>
+    <attribute id="SANFE" order="37" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="SANFE"/>
+      <keyMapping columnObjectName="Join_1" columnName="SANFE"/>
+    </attribute>
+    <attribute id="SANIN" order="38" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="SANIN"/>
+      <keyMapping columnObjectName="Join_1" columnName="SANIN"/>
+    </attribute>
+    <attribute id="BEIKZ" order="39" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="BEIKZ"/>
+      <keyMapping columnObjectName="Join_1" columnName="BEIKZ"/>
+    </attribute>
+    <attribute id="SCHGT" order="40" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="SCHGT"/>
+      <keyMapping columnObjectName="Join_1" columnName="SCHGT"/>
+    </attribute>
+    <attribute id="LGORT" order="41" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="LGORT"/>
+      <keyMapping columnObjectName="Join_1" columnName="LGORT"/>
+    </attribute>
+    <attribute id="PRVBE" order="42" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="PRVBE"/>
+      <keyMapping columnObjectName="Join_1" columnName="PRVBE"/>
+    </attribute>
+    <attribute id="EKORG" order="43" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="EKORG"/>
+      <keyMapping columnObjectName="Join_1" columnName="EKORG"/>
+    </attribute>
+    <attribute id="EKGRP" order="44" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="EKGRP"/>
+      <keyMapping columnObjectName="Join_1" columnName="EKGRP"/>
+    </attribute>
+    <attribute id="WAERS" order="46" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="WAERS"/>
+      <keyMapping columnObjectName="Join_1" columnName="WAERS"/>
+    </attribute>
+    <attribute id="SAKTO" order="48" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="SAKTO"/>
+      <keyMapping columnObjectName="Join_1" columnName="SAKTO"/>
+    </attribute>
+    <attribute id="MATKL" order="49" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="MATKL"/>
+      <keyMapping columnObjectName="Join_1" columnName="MATKL"/>
+    </attribute>
+    <attribute id="LIFNR" order="50" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="LIFNR"/>
+      <keyMapping columnObjectName="Join_1" columnName="LIFNR"/>
+    </attribute>
+  </attributes>
+  <calculatedAttributes/>
+  <baseMeasures>
+    <measure id="COUNT" order="2" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="COUNT"/>
+      <measureMapping columnObjectName="Join_1" columnName="COUNT"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+    <measure id="MENGE" order="16" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="MENGE"/>
+      <measureMapping columnObjectName="Join_1" columnName="MENGE"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+    <measure id="AVOAU" order="19" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="AVOAU"/>
+      <measureMapping columnObjectName="Join_1" columnName="AVOAU"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+    <measure id="AUSCH" order="20" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="AUSCH"/>
+      <measureMapping columnObjectName="Join_1" columnName="AUSCH"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+    <measure id="EWAHR" order="27" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="EWAHR"/>
+      <measureMapping columnObjectName="Join_1" columnName="EWAHR"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+    <measure id="NLFZT" order="28" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="NLFZT"/>
+      <measureMapping columnObjectName="Join_1" columnName="NLFZT"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+    <measure id="NLFZV" order="29" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="NLFZV"/>
+      <measureMapping columnObjectName="Join_1" columnName="NLFZV"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+    <measure id="PREIS" order="45" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="PREIS"/>
+      <measureMapping columnObjectName="Join_1" columnName="PREIS"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+    <measure id="PEINH" order="47" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="PEINH"/>
+      <measureMapping columnObjectName="Join_1" columnName="PEINH"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+  </baseMeasures>
+  <calculatedMeasures/>
+  <restrictedMeasures/>
+  <localDimensions/>
+</logicalModel>
+<layout>
+  <shapes>
+    <shape expanded="true" modelObjectName="Output" modelObjectNameSpace="MeasureGroup">
+      <upperLeftCorner x="40" y="85"/>
+    </shape>
+    
+  
+    <shape expanded="true" modelObjectName="Projection_MAST" modelObjectNameSpace="CalculationView">
+      <upperLeftCorner x="-26" y="353"/>
+      <rectangleSize height="30" width="160"/>
+    </shape>
+    <shape expanded="true" modelObjectName="Projection_STPO" modelObjectNameSpace="CalculationView">
+      <upperLeftCorner x="195" y="353"/>
+      <rectangleSize height="30" width="160"/>
+    </shape>
+    <shape expanded="true" modelObjectName="Join_1" modelObjectNameSpace="CalculationView">
+      <upperLeftCorner x="106" y="188"/>
+      <rectangleSize height="30" width="160"/>
+    </shape>
+    <shape modelObjectName="Projection_MAST" modelObjectNameSpace="Join_1" modelObjectType="JoinNodeInput">
+      <upperLeftCorner x="106" y="639"/>
+      <rectangleSize width="163"/>
+    </shape>
+    <shape modelObjectName="Projection_STPO" modelObjectNameSpace="Join_1" modelObjectType="JoinNodeInput">
+      <upperLeftCorner x="320" y="30"/>
+      <rectangleSize width="162"/>
+    </shape>
+  </shapes>
+</layout>
+</Calculation:scenario>

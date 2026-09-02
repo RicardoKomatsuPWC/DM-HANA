@@ -1,0 +1,602 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Calculation:scenario xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:Calculation="http://www.sap.com/ndb/BiModelCalculation.ecore" id="DM-Cleasing.CV_Plantillas.Product::CV_Product_BasicData" applyPrivilegeType="NONE" dataCategory="CUBE" schemaVersion="3.0" hierarchyGeneration="SQL" outputViewType="Aggregation" cacheInvalidationPeriod="NONE" enforceSqlExecution="true" application="BAS">
+<descriptions defaultDescription="CV_Product_BasicData"/>
+<localVariables/>
+<variableMappings/>
+<dataSources>
+  <DataSource id="DM-Cleasing.tablas_sap_qas::CV_MARA">
+    <resourceUri>DM-Cleasing.tablas_sap_qas::CV_MARA</resourceUri>
+  </DataSource>
+  <DataSource id="DM-Cleasing.tablas_sap_qas::CV_MAKT">
+    <resourceUri>DM-Cleasing.tablas_sap_qas::CV_MAKT</resourceUri>
+  </DataSource>
+</dataSources>
+<snapshotProcedures/>
+<calculationViews>
+  <calculationView xsi:type="Calculation:ProjectionView" id="Projection_MARA">
+    <viewAttributes>
+      <viewAttribute id="MANDT"/>
+      <viewAttribute id="MATNR"/>
+      <viewAttribute id="MTART"/>
+      <viewAttribute id="MATKL"/>
+      <viewAttribute id="MEINS"/>
+      <viewAttribute id="EAN11"/>
+      <viewAttribute id="NUMTP"/>
+      <viewAttribute id="SPART"/>
+      <viewAttribute id="BISMT"/>
+      <viewAttribute id="XCHPF"/>
+      <viewAttribute id="DATAB"/>
+      <viewAttribute id="KUNNR"/>
+      <viewAttribute id="NORMT"/>
+      <viewAttribute id="GROES"/>
+      <viewAttribute id="LABOR"/>
+      <viewAttribute id="EXTWG"/>
+      <viewAttribute id="MTPOS_MARA"/>
+      <viewAttribute id="BEGRU"/>
+      <viewAttribute id="MSTAE"/>
+      <viewAttribute id="MSTDE"/>
+      <viewAttribute id="SERLV"/>
+      <viewAttribute id="QMPUR"/>
+      <viewAttribute id="ANP"/>
+      <viewAttribute id="BRGEW"/>
+      <viewAttribute id="NTGEW"/>
+      <viewAttribute id="GEWEI"/>
+      <viewAttribute id="LAENG"/>
+      <viewAttribute id="BREIT"/>
+      <viewAttribute id="HOEHE"/>
+      <viewAttribute id="MEABM"/>
+      <viewAttribute id="VOLUM"/>
+      <viewAttribute id="VOLEH"/>
+      <viewAttribute id="KZKFG"/>
+      <viewAttribute id="BSTME"/>
+      <viewAttribute id="EKWSL"/>
+      <viewAttribute id="VABME"/>
+      <viewAttribute id="BMATN"/>
+      <viewAttribute id="MFRPN"/>
+      <viewAttribute id="MFRNR"/>
+      <viewAttribute id="MPROF"/>
+      <viewAttribute id="TRAGR"/>
+      <viewAttribute id="MSTAV"/>
+      <viewAttribute id="MSTDV"/>
+      <viewAttribute id="MAGRV"/>
+      <viewAttribute id="VHART"/>
+      <viewAttribute id="ERGEW"/>
+      <viewAttribute id="ERGEI"/>
+      <viewAttribute id="GEWTO"/>
+      <viewAttribute id="ERVOL"/>
+      <viewAttribute id="ERVOE"/>
+      <viewAttribute id="KZGVH"/>
+      <viewAttribute id="VOLTO"/>
+      <viewAttribute id="IPRKZ"/>
+      <viewAttribute id="RAUBE"/>
+      <viewAttribute id="TEMPB"/>
+      <viewAttribute id="BEHVO"/>
+      <viewAttribute id="STOFF"/>
+      <viewAttribute id="ETIAR"/>
+      <viewAttribute id="ETIFO"/>
+      <viewAttribute id="WESCH"/>
+      <viewAttribute id="XGCHP"/>
+      <viewAttribute id="MHDHB"/>
+      <viewAttribute id="MHDRZ"/>
+      <viewAttribute id="SLED_BBD"/>
+      <viewAttribute id="MHDLP"/>
+      <viewAttribute id="RDMHD"/>
+      <viewAttribute id="HNDLCODE"/>
+      <viewAttribute id="WHMATGR"/>
+      <viewAttribute id="HUTYP"/>
+    </viewAttributes>
+    <calculatedViewAttributes/>
+    <input node="DM-Cleasing.tablas_sap_qas::CV_MARA"/>
+  </calculationView>
+  <calculationView xsi:type="Calculation:ProjectionView" id="Projection_MAKT">
+    <viewAttributes>
+      <viewAttribute id="COUNT"/>
+      <viewAttribute id="SPRAS"/>
+      <viewAttribute id="MAKTX"/>
+      <viewAttribute id="MATNR"/>
+    </viewAttributes>
+    <calculatedViewAttributes/>
+    <input node="DM-Cleasing.tablas_sap_qas::CV_MAKT"/>
+  </calculationView>
+  <calculationView xsi:type="Calculation:JoinView" id="Join_1" cardinality="CN_N" joinType="leftOuter">
+    <viewAttributes>
+      <viewAttribute id="MANDT"/>
+      <viewAttribute id="MATNR"/>
+      <viewAttribute id="MTART"/>
+      <viewAttribute id="MATKL"/>
+      <viewAttribute id="MEINS"/>
+      <viewAttribute id="EAN11"/>
+      <viewAttribute id="NUMTP"/>
+      <viewAttribute id="SPART"/>
+      <viewAttribute id="BISMT"/>
+      <viewAttribute id="XCHPF"/>
+      <viewAttribute id="DATAB"/>
+      <viewAttribute id="KUNNR"/>
+      <viewAttribute id="NORMT"/>
+      <viewAttribute id="GROES"/>
+      <viewAttribute id="LABOR"/>
+      <viewAttribute id="EXTWG"/>
+      <viewAttribute id="MTPOS_MARA"/>
+      <viewAttribute id="BEGRU"/>
+      <viewAttribute id="MSTAE"/>
+      <viewAttribute id="MSTDE"/>
+      <viewAttribute id="SERLV"/>
+      <viewAttribute id="QMPUR"/>
+      <viewAttribute id="ANP"/>
+      <viewAttribute id="BRGEW" aggregationType="sum"/>
+      <viewAttribute id="NTGEW" aggregationType="sum"/>
+      <viewAttribute id="GEWEI"/>
+      <viewAttribute id="LAENG" aggregationType="sum"/>
+      <viewAttribute id="BREIT" aggregationType="sum"/>
+      <viewAttribute id="HOEHE" aggregationType="sum"/>
+      <viewAttribute id="MEABM"/>
+      <viewAttribute id="VOLUM" aggregationType="sum"/>
+      <viewAttribute id="VOLEH"/>
+      <viewAttribute id="KZKFG"/>
+      <viewAttribute id="BSTME"/>
+      <viewAttribute id="EKWSL"/>
+      <viewAttribute id="VABME"/>
+      <viewAttribute id="BMATN"/>
+      <viewAttribute id="MFRPN"/>
+      <viewAttribute id="MFRNR"/>
+      <viewAttribute id="MPROF"/>
+      <viewAttribute id="TRAGR"/>
+      <viewAttribute id="MSTAV"/>
+      <viewAttribute id="MSTDV"/>
+      <viewAttribute id="MAGRV"/>
+      <viewAttribute id="VHART"/>
+      <viewAttribute id="ERGEW" aggregationType="sum"/>
+      <viewAttribute id="ERGEI"/>
+      <viewAttribute id="GEWTO" aggregationType="sum"/>
+      <viewAttribute id="ERVOL" aggregationType="sum"/>
+      <viewAttribute id="ERVOE"/>
+      <viewAttribute id="KZGVH"/>
+      <viewAttribute id="VOLTO" aggregationType="sum"/>
+      <viewAttribute id="IPRKZ"/>
+      <viewAttribute id="RAUBE"/>
+      <viewAttribute id="TEMPB"/>
+      <viewAttribute id="BEHVO"/>
+      <viewAttribute id="STOFF"/>
+      <viewAttribute id="ETIAR"/>
+      <viewAttribute id="ETIFO"/>
+      <viewAttribute id="WESCH" aggregationType="sum"/>
+      <viewAttribute id="XGCHP"/>
+      <viewAttribute id="MHDHB" aggregationType="sum"/>
+      <viewAttribute id="MHDRZ" aggregationType="sum"/>
+      <viewAttribute id="SLED_BBD"/>
+      <viewAttribute id="MHDLP" aggregationType="sum"/>
+      <viewAttribute id="RDMHD"/>
+      <viewAttribute id="HNDLCODE"/>
+      <viewAttribute id="WHMATGR"/>
+      <viewAttribute id="HUTYP"/>
+      <viewAttribute id="COUNT" aggregationType="sum"/>
+      <viewAttribute id="SPRAS"/>
+      <viewAttribute id="MAKTX"/>
+      <viewAttribute hidden="true" id="JOIN$MATNR$MATNR"/>
+    </viewAttributes>
+    <calculatedViewAttributes/>
+    <input node="Projection_MARA">
+      <mapping xsi:type="Calculation:AttributeMapping" target="MANDT" source="MANDT"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="MATNR" source="MATNR"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="MTART" source="MTART"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="MATKL" source="MATKL"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="MEINS" source="MEINS"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="EAN11" source="EAN11"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="NUMTP" source="NUMTP"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="SPART" source="SPART"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="BISMT" source="BISMT"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="XCHPF" source="XCHPF"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="DATAB" source="DATAB"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="KUNNR" source="KUNNR"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="NORMT" source="NORMT"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="GROES" source="GROES"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="LABOR" source="LABOR"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="EXTWG" source="EXTWG"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="MTPOS_MARA" source="MTPOS_MARA"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="BEGRU" source="BEGRU"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="MSTAE" source="MSTAE"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="MSTDE" source="MSTDE"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="SERLV" source="SERLV"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="QMPUR" source="QMPUR"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="ANP" source="ANP"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="BRGEW" source="BRGEW"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="NTGEW" source="NTGEW"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="GEWEI" source="GEWEI"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="LAENG" source="LAENG"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="BREIT" source="BREIT"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="HOEHE" source="HOEHE"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="MEABM" source="MEABM"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="VOLUM" source="VOLUM"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="VOLEH" source="VOLEH"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="KZKFG" source="KZKFG"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="BSTME" source="BSTME"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="EKWSL" source="EKWSL"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="VABME" source="VABME"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="BMATN" source="BMATN"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="MFRPN" source="MFRPN"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="MFRNR" source="MFRNR"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="MPROF" source="MPROF"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="TRAGR" source="TRAGR"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="MSTAV" source="MSTAV"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="MSTDV" source="MSTDV"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="MAGRV" source="MAGRV"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="VHART" source="VHART"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="ERGEW" source="ERGEW"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="ERGEI" source="ERGEI"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="GEWTO" source="GEWTO"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="ERVOL" source="ERVOL"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="ERVOE" source="ERVOE"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="KZGVH" source="KZGVH"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="VOLTO" source="VOLTO"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="IPRKZ" source="IPRKZ"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="RAUBE" source="RAUBE"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="TEMPB" source="TEMPB"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="BEHVO" source="BEHVO"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="STOFF" source="STOFF"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="ETIAR" source="ETIAR"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="ETIFO" source="ETIFO"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="WESCH" source="WESCH"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="XGCHP" source="XGCHP"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="MHDHB" source="MHDHB"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="MHDRZ" source="MHDRZ"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="SLED_BBD" source="SLED_BBD"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="MHDLP" source="MHDLP"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="RDMHD" source="RDMHD"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="HNDLCODE" source="HNDLCODE"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="WHMATGR" source="WHMATGR"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="HUTYP" source="HUTYP"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="JOIN$MATNR$MATNR" source="MATNR"/>
+    </input>
+    <input node="Projection_MAKT">
+      <mapping xsi:type="Calculation:AttributeMapping" target="COUNT" source="COUNT"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="SPRAS" source="SPRAS"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="MAKTX" source="MAKTX"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="JOIN$MATNR$MATNR" source="MATNR"/>
+    </input>
+    <joinAttribute name="JOIN$MATNR$MATNR"/>
+  </calculationView>
+</calculationViews>
+
+<logicalModel id="Join_1">
+  <attributes>
+    <attribute id="MANDT" order="1" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="MANDT"/>
+      <keyMapping columnObjectName="Join_1" columnName="MANDT"/>
+    </attribute>
+    <attribute id="MATNR" order="2" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="MATNR"/>
+      <keyMapping columnObjectName="Join_1" columnName="MATNR"/>
+    </attribute>
+    <attribute id="MTART" order="3" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="MTART"/>
+      <keyMapping columnObjectName="Join_1" columnName="MTART"/>
+    </attribute>
+    <attribute id="MATKL" order="4" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="MATKL"/>
+      <keyMapping columnObjectName="Join_1" columnName="MATKL"/>
+    </attribute>
+    <attribute id="MEINS" order="5" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="MEINS"/>
+      <keyMapping columnObjectName="Join_1" columnName="MEINS"/>
+    </attribute>
+    <attribute id="EAN11" order="6" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="EAN11"/>
+      <keyMapping columnObjectName="Join_1" columnName="EAN11"/>
+    </attribute>
+    <attribute id="NUMTP" order="7" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="NUMTP"/>
+      <keyMapping columnObjectName="Join_1" columnName="NUMTP"/>
+    </attribute>
+    <attribute id="SPART" order="8" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="SPART"/>
+      <keyMapping columnObjectName="Join_1" columnName="SPART"/>
+    </attribute>
+    <attribute id="BISMT" order="9" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="BISMT"/>
+      <keyMapping columnObjectName="Join_1" columnName="BISMT"/>
+    </attribute>
+    <attribute id="XCHPF" order="10" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="XCHPF"/>
+      <keyMapping columnObjectName="Join_1" columnName="XCHPF"/>
+    </attribute>
+    <attribute id="DATAB" order="11" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="DATAB"/>
+      <keyMapping columnObjectName="Join_1" columnName="DATAB"/>
+    </attribute>
+    <attribute id="KUNNR" order="12" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="KUNNR"/>
+      <keyMapping columnObjectName="Join_1" columnName="KUNNR"/>
+    </attribute>
+    <attribute id="NORMT" order="13" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="NORMT"/>
+      <keyMapping columnObjectName="Join_1" columnName="NORMT"/>
+    </attribute>
+    <attribute id="GROES" order="14" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="GROES"/>
+      <keyMapping columnObjectName="Join_1" columnName="GROES"/>
+    </attribute>
+    <attribute id="LABOR" order="15" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="LABOR"/>
+      <keyMapping columnObjectName="Join_1" columnName="LABOR"/>
+    </attribute>
+    <attribute id="EXTWG" order="16" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="EXTWG"/>
+      <keyMapping columnObjectName="Join_1" columnName="EXTWG"/>
+    </attribute>
+    <attribute id="MTPOS_MARA" order="17" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="MTPOS_MARA"/>
+      <keyMapping columnObjectName="Join_1" columnName="MTPOS_MARA"/>
+    </attribute>
+    <attribute id="BEGRU" order="18" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="BEGRU"/>
+      <keyMapping columnObjectName="Join_1" columnName="BEGRU"/>
+    </attribute>
+    <attribute id="MSTAE" order="19" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="MSTAE"/>
+      <keyMapping columnObjectName="Join_1" columnName="MSTAE"/>
+    </attribute>
+    <attribute id="MSTDE" order="20" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="MSTDE"/>
+      <keyMapping columnObjectName="Join_1" columnName="MSTDE"/>
+    </attribute>
+    <attribute id="SERLV" order="21" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="SERLV"/>
+      <keyMapping columnObjectName="Join_1" columnName="SERLV"/>
+    </attribute>
+    <attribute id="QMPUR" order="22" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="QMPUR"/>
+      <keyMapping columnObjectName="Join_1" columnName="QMPUR"/>
+    </attribute>
+    <attribute id="ANP" order="23" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="ANP"/>
+      <keyMapping columnObjectName="Join_1" columnName="ANP"/>
+    </attribute>
+    <attribute id="GEWEI" order="26" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="GEWEI"/>
+      <keyMapping columnObjectName="Join_1" columnName="GEWEI"/>
+    </attribute>
+    <attribute id="MEABM" order="30" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="MEABM"/>
+      <keyMapping columnObjectName="Join_1" columnName="MEABM"/>
+    </attribute>
+    <attribute id="VOLEH" order="32" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="VOLEH"/>
+      <keyMapping columnObjectName="Join_1" columnName="VOLEH"/>
+    </attribute>
+    <attribute id="KZKFG" order="33" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="KZKFG"/>
+      <keyMapping columnObjectName="Join_1" columnName="KZKFG"/>
+    </attribute>
+    <attribute id="BSTME" order="34" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="BSTME"/>
+      <keyMapping columnObjectName="Join_1" columnName="BSTME"/>
+    </attribute>
+    <attribute id="EKWSL" order="35" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="EKWSL"/>
+      <keyMapping columnObjectName="Join_1" columnName="EKWSL"/>
+    </attribute>
+    <attribute id="VABME" order="36" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="VABME"/>
+      <keyMapping columnObjectName="Join_1" columnName="VABME"/>
+    </attribute>
+    <attribute id="BMATN" order="37" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="BMATN"/>
+      <keyMapping columnObjectName="Join_1" columnName="BMATN"/>
+    </attribute>
+    <attribute id="MFRPN" order="38" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="MFRPN"/>
+      <keyMapping columnObjectName="Join_1" columnName="MFRPN"/>
+    </attribute>
+    <attribute id="MFRNR" order="39" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="MFRNR"/>
+      <keyMapping columnObjectName="Join_1" columnName="MFRNR"/>
+    </attribute>
+    <attribute id="MPROF" order="40" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="MPROF"/>
+      <keyMapping columnObjectName="Join_1" columnName="MPROF"/>
+    </attribute>
+    <attribute id="TRAGR" order="41" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="TRAGR"/>
+      <keyMapping columnObjectName="Join_1" columnName="TRAGR"/>
+    </attribute>
+    <attribute id="MSTAV" order="42" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="MSTAV"/>
+      <keyMapping columnObjectName="Join_1" columnName="MSTAV"/>
+    </attribute>
+    <attribute id="MSTDV" order="43" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="MSTDV"/>
+      <keyMapping columnObjectName="Join_1" columnName="MSTDV"/>
+    </attribute>
+    <attribute id="MAGRV" order="44" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="MAGRV"/>
+      <keyMapping columnObjectName="Join_1" columnName="MAGRV"/>
+    </attribute>
+    <attribute id="VHART" order="45" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="VHART"/>
+      <keyMapping columnObjectName="Join_1" columnName="VHART"/>
+    </attribute>
+    <attribute id="ERGEI" order="47" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="ERGEI"/>
+      <keyMapping columnObjectName="Join_1" columnName="ERGEI"/>
+    </attribute>
+    <attribute id="ERVOE" order="50" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="ERVOE"/>
+      <keyMapping columnObjectName="Join_1" columnName="ERVOE"/>
+    </attribute>
+    <attribute id="KZGVH" order="51" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="KZGVH"/>
+      <keyMapping columnObjectName="Join_1" columnName="KZGVH"/>
+    </attribute>
+    <attribute id="IPRKZ" order="53" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="IPRKZ"/>
+      <keyMapping columnObjectName="Join_1" columnName="IPRKZ"/>
+    </attribute>
+    <attribute id="RAUBE" order="54" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="RAUBE"/>
+      <keyMapping columnObjectName="Join_1" columnName="RAUBE"/>
+    </attribute>
+    <attribute id="TEMPB" order="55" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="TEMPB"/>
+      <keyMapping columnObjectName="Join_1" columnName="TEMPB"/>
+    </attribute>
+    <attribute id="BEHVO" order="56" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="BEHVO"/>
+      <keyMapping columnObjectName="Join_1" columnName="BEHVO"/>
+    </attribute>
+    <attribute id="STOFF" order="57" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="STOFF"/>
+      <keyMapping columnObjectName="Join_1" columnName="STOFF"/>
+    </attribute>
+    <attribute id="ETIAR" order="58" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="ETIAR"/>
+      <keyMapping columnObjectName="Join_1" columnName="ETIAR"/>
+    </attribute>
+    <attribute id="ETIFO" order="59" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="ETIFO"/>
+      <keyMapping columnObjectName="Join_1" columnName="ETIFO"/>
+    </attribute>
+    <attribute id="XGCHP" order="61" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="XGCHP"/>
+      <keyMapping columnObjectName="Join_1" columnName="XGCHP"/>
+    </attribute>
+    <attribute id="SLED_BBD" order="64" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="SLED_BBD"/>
+      <keyMapping columnObjectName="Join_1" columnName="SLED_BBD"/>
+    </attribute>
+    <attribute id="RDMHD" order="66" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="RDMHD"/>
+      <keyMapping columnObjectName="Join_1" columnName="RDMHD"/>
+    </attribute>
+    <attribute id="HNDLCODE" order="67" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="HNDLCODE"/>
+      <keyMapping columnObjectName="Join_1" columnName="HNDLCODE"/>
+    </attribute>
+    <attribute id="WHMATGR" order="68" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="WHMATGR"/>
+      <keyMapping columnObjectName="Join_1" columnName="WHMATGR"/>
+    </attribute>
+    <attribute id="HUTYP" order="69" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="HUTYP"/>
+      <keyMapping columnObjectName="Join_1" columnName="HUTYP"/>
+    </attribute>
+    <attribute id="SPRAS" order="71" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="SPRAS"/>
+      <keyMapping columnObjectName="Join_1" columnName="SPRAS"/>
+    </attribute>
+    <attribute id="MAKTX" order="72" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="MAKTX"/>
+      <keyMapping columnObjectName="Join_1" columnName="MAKTX"/>
+    </attribute>
+  </attributes>
+  <calculatedAttributes/>
+  <baseMeasures>
+    <measure id="BRGEW" order="24" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="BRGEW"/>
+      <measureMapping columnObjectName="Join_1" columnName="BRGEW"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+    <measure id="NTGEW" order="25" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="NTGEW"/>
+      <measureMapping columnObjectName="Join_1" columnName="NTGEW"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+    <measure id="LAENG" order="27" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="LAENG"/>
+      <measureMapping columnObjectName="Join_1" columnName="LAENG"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+    <measure id="BREIT" order="28" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="BREIT"/>
+      <measureMapping columnObjectName="Join_1" columnName="BREIT"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+    <measure id="HOEHE" order="29" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="HOEHE"/>
+      <measureMapping columnObjectName="Join_1" columnName="HOEHE"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+    <measure id="VOLUM" order="31" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="VOLUM"/>
+      <measureMapping columnObjectName="Join_1" columnName="VOLUM"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+    <measure id="ERGEW" order="46" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="ERGEW"/>
+      <measureMapping columnObjectName="Join_1" columnName="ERGEW"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+    <measure id="GEWTO" order="48" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="GEWTO"/>
+      <measureMapping columnObjectName="Join_1" columnName="GEWTO"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+    <measure id="ERVOL" order="49" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="ERVOL"/>
+      <measureMapping columnObjectName="Join_1" columnName="ERVOL"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+    <measure id="VOLTO" order="52" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="VOLTO"/>
+      <measureMapping columnObjectName="Join_1" columnName="VOLTO"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+    <measure id="WESCH" order="60" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="WESCH"/>
+      <measureMapping columnObjectName="Join_1" columnName="WESCH"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+    <measure id="MHDHB" order="62" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="MHDHB"/>
+      <measureMapping columnObjectName="Join_1" columnName="MHDHB"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+    <measure id="MHDRZ" order="63" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="MHDRZ"/>
+      <measureMapping columnObjectName="Join_1" columnName="MHDRZ"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+    <measure id="MHDLP" order="65" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="MHDLP"/>
+      <measureMapping columnObjectName="Join_1" columnName="MHDLP"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+    <measure id="COUNT" order="70" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="COUNT"/>
+      <measureMapping columnObjectName="Join_1" columnName="COUNT"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+  </baseMeasures>
+  <calculatedMeasures/>
+  <restrictedMeasures/>
+  <localDimensions/>
+</logicalModel>
+<layout>
+  <shapes>
+    <shape expanded="true" modelObjectName="Output" modelObjectNameSpace="MeasureGroup">
+      <upperLeftCorner x="40" y="85"/>
+    </shape>
+    
+  
+    <shape expanded="true" modelObjectName="Projection_MARA" modelObjectNameSpace="CalculationView">
+      <upperLeftCorner x="-124" y="357"/>
+      <rectangleSize height="30" width="160"/>
+    </shape>
+    <shape expanded="true" modelObjectName="Projection_MAKT" modelObjectNameSpace="CalculationView">
+      <upperLeftCorner x="343" y="357"/>
+      <rectangleSize height="30" width="160"/>
+    </shape>
+    <shape expanded="true" modelObjectName="Join_1" modelObjectNameSpace="CalculationView">
+      <upperLeftCorner x="100" y="191"/>
+      <rectangleSize height="30" width="160"/>
+    </shape>
+    <shape modelObjectName="Projection_MARA" modelObjectNameSpace="Join_1" modelObjectType="JoinNodeInput">
+      <upperLeftCorner x="20" y="30"/>
+      <rectangleSize width="183"/>
+    </shape>
+    <shape modelObjectName="Projection_MAKT" modelObjectNameSpace="Join_1" modelObjectType="JoinNodeInput">
+      <upperLeftCorner x="320" y="30"/>
+      <rectangleSize width="164"/>
+    </shape>
+  </shapes>
+</layout>
+</Calculation:scenario>

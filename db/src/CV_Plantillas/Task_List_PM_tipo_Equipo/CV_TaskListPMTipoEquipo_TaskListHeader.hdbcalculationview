@@ -1,0 +1,194 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Calculation:scenario xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:Calculation="http://www.sap.com/ndb/BiModelCalculation.ecore" id="DM-Cleasing.CV_Plantillas.Task_List_PM_tipo_Equipo::CV_TaskListPMTipoEquipo_TaskListHeader" applyPrivilegeType="NONE" dataCategory="CUBE" schemaVersion="3.0" hierarchyGeneration="SQL" outputViewType="Aggregation" cacheInvalidationPeriod="NONE" enforceSqlExecution="true" application="BAS">
+<descriptions defaultDescription="CV_TaskListPMTipoEquipo_TaskListHeader"/>
+<localVariables/>
+<variableMappings/>
+<dataSources>
+  <DataSource id="DM-Cleasing.tablas_sap_qas::CV_PLKO">
+    <resourceUri>DM-Cleasing.tablas_sap_qas::CV_PLKO</resourceUri>
+  </DataSource>
+  <DataSource id="DM-Cleasing.tablas_sap_qas::CV_PLPO">
+    <resourceUri>DM-Cleasing.tablas_sap_qas::CV_PLPO</resourceUri>
+  </DataSource>
+</dataSources>
+<snapshotProcedures/>
+<calculationViews>
+  <calculationView xsi:type="Calculation:ProjectionView" id="Projection_PLKO">
+    <viewAttributes>
+      <viewAttribute id="MANDT"/>
+      <viewAttribute id="COUNT"/>
+      <viewAttribute id="ANDAT"/>
+      <viewAttribute id="DATUV"/>
+      <viewAttribute id="KTEXT"/>
+      <viewAttribute id="WERKS"/>
+      <viewAttribute id="VERWE"/>
+      <viewAttribute id="STATU"/>
+      <viewAttribute id="STRAT"/>
+      <viewAttribute id="VAGRP"/>
+      <viewAttribute id="ANLZU"/>
+      <viewAttribute id="PLNTY"/>
+      <viewAttribute id="PLNNR"/>
+    </viewAttributes>
+    <calculatedViewAttributes/>
+    <input node="DM-Cleasing.tablas_sap_qas::CV_PLKO"/>
+  </calculationView>
+  <calculationView xsi:type="Calculation:ProjectionView" id="Projection_PLPO">
+    <viewAttributes>
+      <viewAttribute id="EQUNR"/>
+      <viewAttribute id="ISTRU"/>
+      <viewAttribute id="PLNTY"/>
+      <viewAttribute id="PLNNR"/>
+    </viewAttributes>
+    <calculatedViewAttributes/>
+    <input node="DM-Cleasing.tablas_sap_qas::CV_PLPO"/>
+  </calculationView>
+  <calculationView xsi:type="Calculation:JoinView" id="Join_1" cardinality="CN_N" joinType="leftOuter">
+    <viewAttributes>
+      <viewAttribute id="MANDT"/>
+      <viewAttribute id="COUNT" aggregationType="sum"/>
+      <viewAttribute id="ANDAT"/>
+      <viewAttribute id="DATUV"/>
+      <viewAttribute id="KTEXT"/>
+      <viewAttribute id="WERKS"/>
+      <viewAttribute id="VERWE"/>
+      <viewAttribute id="STATU"/>
+      <viewAttribute id="STRAT"/>
+      <viewAttribute id="VAGRP"/>
+      <viewAttribute id="ANLZU"/>
+      <viewAttribute id="PLNTY"/>
+      <viewAttribute id="PLNNR"/>
+      <viewAttribute id="EQUNR"/>
+      <viewAttribute id="ISTRU"/>
+      <viewAttribute hidden="true" id="JOIN$PLNTY$PLNTY"/>
+      <viewAttribute hidden="true" id="JOIN$PLNNR$PLNNR"/>
+    </viewAttributes>
+    <calculatedViewAttributes/>
+    <input node="Projection_PLKO">
+      <mapping xsi:type="Calculation:AttributeMapping" target="MANDT" source="MANDT"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="COUNT" source="COUNT"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="ANDAT" source="ANDAT"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="DATUV" source="DATUV"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="KTEXT" source="KTEXT"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="WERKS" source="WERKS"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="VERWE" source="VERWE"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="STATU" source="STATU"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="STRAT" source="STRAT"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="VAGRP" source="VAGRP"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="ANLZU" source="ANLZU"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="PLNTY" source="PLNTY"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="PLNNR" source="PLNNR"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="JOIN$PLNTY$PLNTY" source="PLNTY"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="JOIN$PLNNR$PLNNR" source="PLNNR"/>
+    </input>
+    <input node="Projection_PLPO">
+      <mapping xsi:type="Calculation:AttributeMapping" target="EQUNR" source="EQUNR"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="ISTRU" source="ISTRU"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="JOIN$PLNTY$PLNTY" source="PLNTY"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="JOIN$PLNNR$PLNNR" source="PLNNR"/>
+    </input>
+    <joinAttribute name="JOIN$PLNTY$PLNTY"/>
+    <joinAttribute name="JOIN$PLNNR$PLNNR"/>
+  </calculationView>
+</calculationViews>
+
+<logicalModel id="Join_1">
+  <attributes>
+    <attribute id="MANDT" order="1" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Mandante"/>
+      <keyMapping columnObjectName="Join_1" columnName="MANDT"/>
+    </attribute>
+    <attribute id="ANDAT" order="3" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Fecha de creación registro"/>
+      <keyMapping columnObjectName="Join_1" columnName="ANDAT"/>
+    </attribute>
+    <attribute id="DATUV" order="4" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Fecha inicio validez"/>
+      <keyMapping columnObjectName="Join_1" columnName="DATUV"/>
+    </attribute>
+    <attribute id="KTEXT" order="5" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Txt.brv.HRuta"/>
+      <keyMapping columnObjectName="Join_1" columnName="KTEXT"/>
+    </attribute>
+    <attribute id="WERKS" order="6" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Centro"/>
+      <keyMapping columnObjectName="Join_1" columnName="WERKS"/>
+    </attribute>
+    <attribute id="VERWE" order="7" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Utilización de hoja de ruta"/>
+      <keyMapping columnObjectName="Join_1" columnName="VERWE"/>
+    </attribute>
+    <attribute id="STATU" order="8" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Status de hoja de ruta"/>
+      <keyMapping columnObjectName="Join_1" columnName="STATU"/>
+    </attribute>
+    <attribute id="STRAT" order="9" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Estrategia de mantenimiento"/>
+      <keyMapping columnObjectName="Join_1" columnName="STRAT"/>
+    </attribute>
+    <attribute id="VAGRP" order="10" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Grupo de planificación/Departamento responsable"/>
+      <keyMapping columnObjectName="Join_1" columnName="VAGRP"/>
+    </attribute>
+    <attribute id="ANLZU" order="11" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Estado de la instalación"/>
+      <keyMapping columnObjectName="Join_1" columnName="ANLZU"/>
+    </attribute>
+    <attribute id="PLNTY" order="12" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Tipo de hoja de ruta"/>
+      <keyMapping columnObjectName="Join_1" columnName="PLNTY"/>
+    </attribute>
+    <attribute id="PLNNR" order="13" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Clave de grupo hojas de ruta"/>
+      <keyMapping columnObjectName="Join_1" columnName="PLNNR"/>
+    </attribute>
+    <attribute id="EQUNR" order="14" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="EQUNR"/>
+      <keyMapping columnObjectName="Join_1" columnName="EQUNR"/>
+    </attribute>
+    <attribute id="ISTRU" order="15" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="ISTRU"/>
+      <keyMapping columnObjectName="Join_1" columnName="ISTRU"/>
+    </attribute>
+  </attributes>
+  <calculatedAttributes/>
+  <baseMeasures>
+    <measure id="COUNT" order="2" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="COUNT"/>
+      <measureMapping columnObjectName="Join_1" columnName="COUNT"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+  </baseMeasures>
+  <calculatedMeasures/>
+  <restrictedMeasures/>
+  <localDimensions/>
+</logicalModel>
+<layout>
+  <shapes>
+    <shape expanded="true" modelObjectName="Output" modelObjectNameSpace="MeasureGroup">
+      <upperLeftCorner x="40" y="85"/>
+    </shape>
+    
+  
+    <shape expanded="true" modelObjectName="Projection_PLKO" modelObjectNameSpace="CalculationView">
+      <upperLeftCorner x="-5" y="311"/>
+      <rectangleSize height="30" width="160"/>
+    </shape>
+    <shape expanded="true" modelObjectName="Projection_PLPO" modelObjectNameSpace="CalculationView">
+      <upperLeftCorner x="192" y="311"/>
+      <rectangleSize height="30" width="160"/>
+    </shape>
+    <shape expanded="true" modelObjectName="Join_1" modelObjectNameSpace="CalculationView">
+      <upperLeftCorner x="100" y="190"/>
+      <rectangleSize height="30" width="160"/>
+    </shape>
+    <shape modelObjectName="Projection_PLKO" modelObjectNameSpace="Join_1" modelObjectType="JoinNodeInput">
+      <upperLeftCorner x="920" y="30"/>
+      <rectangleSize width="162.68359375"/>
+    </shape>
+    <shape modelObjectName="Projection_PLPO" modelObjectNameSpace="Join_1" modelObjectType="JoinNodeInput">
+      <upperLeftCorner x="1220" y="30"/>
+      <rectangleSize width="250"/>
+    </shape>
+  </shapes>
+</layout>
+</Calculation:scenario>

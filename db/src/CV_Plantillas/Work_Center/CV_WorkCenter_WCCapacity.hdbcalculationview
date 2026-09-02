@@ -1,0 +1,460 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Calculation:scenario xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:Calculation="http://www.sap.com/ndb/BiModelCalculation.ecore" id="DM-Cleasing.CV_Plantillas.Work_Center::CV_WorkCenter_WCCapacity" applyPrivilegeType="NONE" dataCategory="CUBE" schemaVersion="3.0" hierarchyGeneration="SQL" outputViewType="Aggregation" cacheInvalidationPeriod="NONE" enforceSqlExecution="true" application="BAS">
+<descriptions defaultDescription="CV_WorkCenter_WCCapacity"/>
+<localVariables/>
+<variableMappings/>
+<dataSources>
+  <DataSource id="DM-Cleasing.tablas_sap_qas::CV_CRCA">
+    <resourceUri>DM-Cleasing.tablas_sap_qas::CV_CRCA</resourceUri>
+  </DataSource>
+  <DataSource id="DM-Cleasing.tablas_sap_qas::CV_CRHD">
+    <resourceUri>DM-Cleasing.tablas_sap_qas::CV_CRHD</resourceUri>
+  </DataSource>
+  <DataSource id="DM-Cleasing.tablas_sap_qas::CV_KAKO">
+    <resourceUri>DM-Cleasing.tablas_sap_qas::CV_KAKO</resourceUri>
+  </DataSource>
+</dataSources>
+<snapshotProcedures/>
+<calculationViews>
+  <calculationView xsi:type="Calculation:ProjectionView" id="P_CRCA">
+    <viewAttributes>
+      <viewAttribute id="MANDT"/>
+      <viewAttribute id="COUNT"/>
+      <viewAttribute id="OBJTY"/>
+      <viewAttribute id="OBJID"/>
+      <viewAttribute id="KAPID"/>
+      <viewAttribute id="CANUM"/>
+      <viewAttribute id="FORK1"/>
+      <viewAttribute id="CAP_BACKFLUSH_SU"/>
+      <viewAttribute id="FORK2"/>
+      <viewAttribute id="CAP_BACKFLUSH_PR"/>
+      <viewAttribute id="FORK3"/>
+      <viewAttribute id="CAP_BACKFLUSH_TD"/>
+      <viewAttribute id="FORKN"/>
+      <viewAttribute id="VERT1"/>
+      <viewAttribute id="VERTN"/>
+    </viewAttributes>
+    <calculatedViewAttributes/>
+    <input node="DM-Cleasing.tablas_sap_qas::CV_CRCA"/>
+  </calculationView>
+  <calculationView xsi:type="Calculation:ProjectionView" id="P_CRHD">
+    <viewAttributes>
+      <viewAttribute id="MANDT"/>
+      <viewAttribute id="COUNT"/>
+      <viewAttribute id="OBJTY"/>
+      <viewAttribute id="OBJID"/>
+      <viewAttribute id="ARBPL"/>
+      <viewAttribute id="WERKS"/>
+    </viewAttributes>
+    <calculatedViewAttributes/>
+    <input node="DM-Cleasing.tablas_sap_qas::CV_CRHD"/>
+  </calculationView>
+  <calculationView xsi:type="Calculation:ProjectionView" id="P_KAKO">
+    <viewAttributes>
+      <viewAttribute id="MANDT"/>
+      <viewAttribute id="COUNT"/>
+      <viewAttribute id="KAPAR"/>
+      <viewAttribute id="NAME"/>
+      <viewAttribute id="PLANR"/>
+      <viewAttribute id="MOSID"/>
+      <viewAttribute id="KALID"/>
+      <viewAttribute id="VERSA"/>
+      <viewAttribute id="MEINS"/>
+      <viewAttribute id="BEGZT"/>
+      <viewAttribute id="ENDZT"/>
+      <viewAttribute id="PAUSE"/>
+      <viewAttribute id="NGRAD"/>
+      <viewAttribute id="AZNOR"/>
+      <viewAttribute id="KAPEH"/>
+      <viewAttribute id="KAPTER"/>
+      <viewAttribute id="KAPAVO"/>
+      <viewAttribute id="UEBERLAST"/>
+      <viewAttribute id="KAPLPL"/>
+      <viewAttribute id="KAPID"/>
+    </viewAttributes>
+    <calculatedViewAttributes/>
+    <input node="DM-Cleasing.tablas_sap_qas::CV_KAKO"/>
+  </calculationView>
+  <calculationView xsi:type="Calculation:JoinView" id="Join_1" cardinality="CN_1" joinType="leftOuter">
+    <viewAttributes>
+      <viewAttribute id="MANDT"/>
+      <viewAttribute id="COUNT" aggregationType="sum"/>
+      <viewAttribute id="OBJTY"/>
+      <viewAttribute id="OBJID"/>
+      <viewAttribute id="KAPID"/>
+      <viewAttribute id="CANUM"/>
+      <viewAttribute id="FORK1"/>
+      <viewAttribute id="CAP_BACKFLUSH_SU"/>
+      <viewAttribute id="FORK2"/>
+      <viewAttribute id="CAP_BACKFLUSH_PR"/>
+      <viewAttribute id="FORK3"/>
+      <viewAttribute id="CAP_BACKFLUSH_TD"/>
+      <viewAttribute id="FORKN"/>
+      <viewAttribute id="VERT1"/>
+      <viewAttribute id="VERTN"/>
+      <viewAttribute id="MANDT_CRHD"/>
+      <viewAttribute id="COUNT_CRHD" aggregationType="sum"/>
+      <viewAttribute id="OBJTY_CRHD"/>
+      <viewAttribute id="OBJID_CRHD"/>
+      <viewAttribute id="ARBPL_CRHD"/>
+      <viewAttribute id="WERKS_CRHD"/>
+      <viewAttribute hidden="true" id="JOIN$OBJTY$OBJTY"/>
+      <viewAttribute hidden="true" id="JOIN$OBJID$OBJID"/>
+    </viewAttributes>
+    <calculatedViewAttributes/>
+    <input node="P_CRCA">
+      <mapping xsi:type="Calculation:AttributeMapping" target="MANDT" source="MANDT"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="COUNT" source="COUNT"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="OBJTY" source="OBJTY"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="OBJID" source="OBJID"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="KAPID" source="KAPID"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="CANUM" source="CANUM"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="FORK1" source="FORK1"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="CAP_BACKFLUSH_SU" source="CAP_BACKFLUSH_SU"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="FORK2" source="FORK2"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="CAP_BACKFLUSH_PR" source="CAP_BACKFLUSH_PR"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="FORK3" source="FORK3"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="CAP_BACKFLUSH_TD" source="CAP_BACKFLUSH_TD"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="FORKN" source="FORKN"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="VERT1" source="VERT1"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="VERTN" source="VERTN"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="JOIN$OBJTY$OBJTY" source="OBJTY"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="JOIN$OBJID$OBJID" source="OBJID"/>
+    </input>
+    <input node="P_CRHD">
+      <mapping xsi:type="Calculation:AttributeMapping" target="MANDT_CRHD" source="MANDT"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="COUNT_CRHD" source="COUNT"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="OBJTY_CRHD" source="OBJTY"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="OBJID_CRHD" source="OBJID"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="ARBPL_CRHD" source="ARBPL"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="WERKS_CRHD" source="WERKS"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="JOIN$OBJTY$OBJTY" source="OBJTY"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="JOIN$OBJID$OBJID" source="OBJID"/>
+    </input>
+    <joinAttribute name="JOIN$OBJTY$OBJTY"/>
+    <joinAttribute name="JOIN$OBJID$OBJID"/>
+  </calculationView>
+  <calculationView xsi:type="Calculation:JoinView" id="Join_2" cardinality="CN_1" joinType="leftOuter">
+    <viewAttributes>
+      <viewAttribute id="MANDT"/>
+      <viewAttribute id="COUNT" aggregationType="sum"/>
+      <viewAttribute id="OBJTY"/>
+      <viewAttribute id="OBJID"/>
+      <viewAttribute id="KAPID"/>
+      <viewAttribute id="CANUM"/>
+      <viewAttribute id="FORK1"/>
+      <viewAttribute id="CAP_BACKFLUSH_SU"/>
+      <viewAttribute id="FORK2"/>
+      <viewAttribute id="CAP_BACKFLUSH_PR"/>
+      <viewAttribute id="FORK3"/>
+      <viewAttribute id="CAP_BACKFLUSH_TD"/>
+      <viewAttribute id="FORKN"/>
+      <viewAttribute id="VERT1"/>
+      <viewAttribute id="VERTN"/>
+      <viewAttribute id="MANDT_CRHD"/>
+      <viewAttribute id="COUNT_CRHD" aggregationType="sum"/>
+      <viewAttribute id="OBJTY_CRHD"/>
+      <viewAttribute id="OBJID_CRHD"/>
+      <viewAttribute id="ARBPL_CRHD"/>
+      <viewAttribute id="WERKS_CRHD"/>
+      <viewAttribute id="MANDT_KAKO"/>
+      <viewAttribute id="COUNT_KAKO" aggregationType="sum"/>
+      <viewAttribute id="KAPAR_KAKO"/>
+      <viewAttribute id="NAME_KAKO"/>
+      <viewAttribute id="PLANR_KAKO"/>
+      <viewAttribute id="MOSID_KAKO"/>
+      <viewAttribute id="KALID_KAKO"/>
+      <viewAttribute id="VERSA_KAKO"/>
+      <viewAttribute id="MEINS_KAKO"/>
+      <viewAttribute id="BEGZT_KAKO" aggregationType="sum"/>
+      <viewAttribute id="ENDZT_KAKO" aggregationType="sum"/>
+      <viewAttribute id="PAUSE_KAKO" aggregationType="sum"/>
+      <viewAttribute id="NGRAD_KAKO"/>
+      <viewAttribute id="AZNOR_KAKO" aggregationType="sum"/>
+      <viewAttribute id="KAPEH_KAKO"/>
+      <viewAttribute id="KAPTER_KAKO"/>
+      <viewAttribute id="KAPAVO_KAKO"/>
+      <viewAttribute id="UEBERLAST_KAKO"/>
+      <viewAttribute id="KAPLPL_KAKO"/>
+      <viewAttribute id="KAPID_KAKO"/>
+      <viewAttribute hidden="true" id="JOIN$KAPID$KAPID"/>
+    </viewAttributes>
+    <calculatedViewAttributes/>
+    <input node="Join_1">
+      <mapping xsi:type="Calculation:AttributeMapping" target="MANDT" source="MANDT"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="COUNT" source="COUNT"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="OBJTY" source="OBJTY"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="OBJID" source="OBJID"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="KAPID" source="KAPID"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="CANUM" source="CANUM"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="FORK1" source="FORK1"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="CAP_BACKFLUSH_SU" source="CAP_BACKFLUSH_SU"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="FORK2" source="FORK2"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="CAP_BACKFLUSH_PR" source="CAP_BACKFLUSH_PR"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="FORK3" source="FORK3"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="CAP_BACKFLUSH_TD" source="CAP_BACKFLUSH_TD"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="FORKN" source="FORKN"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="VERT1" source="VERT1"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="VERTN" source="VERTN"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="MANDT_CRHD" source="MANDT_CRHD"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="COUNT_CRHD" source="COUNT_CRHD"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="OBJTY_CRHD" source="OBJTY_CRHD"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="OBJID_CRHD" source="OBJID_CRHD"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="ARBPL_CRHD" source="ARBPL_CRHD"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="WERKS_CRHD" source="WERKS_CRHD"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="JOIN$KAPID$KAPID" source="KAPID"/>
+    </input>
+    <input node="P_KAKO">
+      <mapping xsi:type="Calculation:AttributeMapping" target="MANDT_KAKO" source="MANDT"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="COUNT_KAKO" source="COUNT"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="KAPAR_KAKO" source="KAPAR"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="NAME_KAKO" source="NAME"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="PLANR_KAKO" source="PLANR"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="MOSID_KAKO" source="MOSID"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="KALID_KAKO" source="KALID"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="VERSA_KAKO" source="VERSA"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="MEINS_KAKO" source="MEINS"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="BEGZT_KAKO" source="BEGZT"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="ENDZT_KAKO" source="ENDZT"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="PAUSE_KAKO" source="PAUSE"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="NGRAD_KAKO" source="NGRAD"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="AZNOR_KAKO" source="AZNOR"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="KAPEH_KAKO" source="KAPEH"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="KAPTER_KAKO" source="KAPTER"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="KAPAVO_KAKO" source="KAPAVO"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="UEBERLAST_KAKO" source="UEBERLAST"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="KAPLPL_KAKO" source="KAPLPL"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="KAPID_KAKO" source="KAPID"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="JOIN$KAPID$KAPID" source="KAPID"/>
+    </input>
+    <joinAttribute name="JOIN$KAPID$KAPID"/>
+  </calculationView>
+</calculationViews>
+
+<logicalModel id="Join_2">
+  <attributes>
+    <attribute id="MANDT" order="1" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Mandante"/>
+      <keyMapping columnObjectName="Join_2" columnName="MANDT"/>
+    </attribute>
+    <attribute id="OBJTY" order="3" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="CIM Tipo de objeto del recurso"/>
+      <keyMapping columnObjectName="Join_2" columnName="OBJTY"/>
+    </attribute>
+    <attribute id="OBJID" order="4" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Recursos empleados identificación de objeto"/>
+      <keyMapping columnObjectName="Join_2" columnName="OBJID"/>
+    </attribute>
+    <attribute id="KAPID" order="5" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="ID de la capacidad"/>
+      <keyMapping columnObjectName="Join_2" columnName="KAPID"/>
+    </attribute>
+    <attribute id="CANUM" order="6" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Número de asignación de capacidad"/>
+      <keyMapping columnObjectName="Join_2" columnName="CANUM"/>
+    </attribute>
+    <attribute id="FORK1" order="7" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Fórmula de necesidad de capacidad para preparación"/>
+      <keyMapping columnObjectName="Join_2" columnName="FORK1"/>
+    </attribute>
+    <attribute id="CAP_BACKFLUSH_SU" order="8" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Control: Cálculo necesidad/duración restante tras notif."/>
+      <keyMapping columnObjectName="Join_2" columnName="CAP_BACKFLUSH_SU"/>
+    </attribute>
+    <attribute id="FORK2" order="9" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Fórmula para tratar la necesidad de capacidad"/>
+      <keyMapping columnObjectName="Join_2" columnName="FORK2"/>
+    </attribute>
+    <attribute id="CAP_BACKFLUSH_PR" order="10" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Control: Cálculo necesidad/duración restante tras notif."/>
+      <keyMapping columnObjectName="Join_2" columnName="CAP_BACKFLUSH_PR"/>
+    </attribute>
+    <attribute id="FORK3" order="11" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Fórmula de necesidad de capacidad para desmontaje"/>
+      <keyMapping columnObjectName="Join_2" columnName="FORK3"/>
+    </attribute>
+    <attribute id="CAP_BACKFLUSH_TD" order="12" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Control: Cálculo necesidad/duración restante tras notif."/>
+      <keyMapping columnObjectName="Join_2" columnName="CAP_BACKFLUSH_TD"/>
+    </attribute>
+    <attribute id="FORKN" order="13" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Fórmula necesidad de capacidad fabricación propia"/>
+      <keyMapping columnObjectName="Join_2" columnName="FORKN"/>
+    </attribute>
+    <attribute id="VERT1" order="14" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Distrib.necesidades de capacidad (orden fabr.y previsional)"/>
+      <keyMapping columnObjectName="Join_2" columnName="VERT1"/>
+    </attribute>
+    <attribute id="VERTN" order="15" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Distrib.nec.capacidad (orden manten., orden proceso, grafo)"/>
+      <keyMapping columnObjectName="Join_2" columnName="VERTN"/>
+    </attribute>
+    <attribute id="MANDT_CRHD" order="16" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="MANDT_CRHD"/>
+      <keyMapping columnObjectName="Join_2" columnName="MANDT_CRHD"/>
+    </attribute>
+    <attribute id="OBJTY_CRHD" order="18" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="OBJTY_CRHD"/>
+      <keyMapping columnObjectName="Join_2" columnName="OBJTY_CRHD"/>
+    </attribute>
+    <attribute id="OBJID_CRHD" order="19" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="OBJID_CRHD"/>
+      <keyMapping columnObjectName="Join_2" columnName="OBJID_CRHD"/>
+    </attribute>
+    <attribute id="ARBPL_CRHD" order="20" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="ARBPL_CRHD"/>
+      <keyMapping columnObjectName="Join_2" columnName="ARBPL_CRHD"/>
+    </attribute>
+    <attribute id="WERKS_CRHD" order="21" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="WERKS_CRHD"/>
+      <keyMapping columnObjectName="Join_2" columnName="WERKS_CRHD"/>
+    </attribute>
+    <attribute id="MANDT_KAKO" order="22" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="MANDT_KAKO"/>
+      <keyMapping columnObjectName="Join_2" columnName="MANDT_KAKO"/>
+    </attribute>
+    <attribute id="KAPAR_KAKO" order="24" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="KAPAR_KAKO"/>
+      <keyMapping columnObjectName="Join_2" columnName="KAPAR_KAKO"/>
+    </attribute>
+    <attribute id="NAME_KAKO" order="25" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="NAME_KAKO"/>
+      <keyMapping columnObjectName="Join_2" columnName="NAME_KAKO"/>
+    </attribute>
+    <attribute id="PLANR_KAKO" order="26" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="PLANR_KAKO"/>
+      <keyMapping columnObjectName="Join_2" columnName="PLANR_KAKO"/>
+    </attribute>
+    <attribute id="MOSID_KAKO" order="27" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="MOSID_KAKO"/>
+      <keyMapping columnObjectName="Join_2" columnName="MOSID_KAKO"/>
+    </attribute>
+    <attribute id="KALID_KAKO" order="28" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="KALID_KAKO"/>
+      <keyMapping columnObjectName="Join_2" columnName="KALID_KAKO"/>
+    </attribute>
+    <attribute id="VERSA_KAKO" order="29" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="VERSA_KAKO"/>
+      <keyMapping columnObjectName="Join_2" columnName="VERSA_KAKO"/>
+    </attribute>
+    <attribute id="MEINS_KAKO" order="30" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="MEINS_KAKO"/>
+      <keyMapping columnObjectName="Join_2" columnName="MEINS_KAKO"/>
+    </attribute>
+    <attribute id="NGRAD_KAKO" order="34" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="NGRAD_KAKO"/>
+      <keyMapping columnObjectName="Join_2" columnName="NGRAD_KAKO"/>
+    </attribute>
+    <attribute id="KAPEH_KAKO" order="36" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="KAPEH_KAKO"/>
+      <keyMapping columnObjectName="Join_2" columnName="KAPEH_KAKO"/>
+    </attribute>
+    <attribute id="KAPTER_KAKO" order="37" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="KAPTER_KAKO"/>
+      <keyMapping columnObjectName="Join_2" columnName="KAPTER_KAKO"/>
+    </attribute>
+    <attribute id="KAPAVO_KAKO" order="38" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="KAPAVO_KAKO"/>
+      <keyMapping columnObjectName="Join_2" columnName="KAPAVO_KAKO"/>
+    </attribute>
+    <attribute id="UEBERLAST_KAKO" order="39" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="UEBERLAST_KAKO"/>
+      <keyMapping columnObjectName="Join_2" columnName="UEBERLAST_KAKO"/>
+    </attribute>
+    <attribute id="KAPLPL_KAKO" order="40" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="KAPLPL_KAKO"/>
+      <keyMapping columnObjectName="Join_2" columnName="KAPLPL_KAKO"/>
+    </attribute>
+    <attribute id="KAPID_KAKO" order="41" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="KAPID_KAKO"/>
+      <keyMapping columnObjectName="Join_2" columnName="KAPID_KAKO"/>
+    </attribute>
+  </attributes>
+  <calculatedAttributes/>
+  <baseMeasures>
+    <measure id="COUNT" order="2" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="COUNT"/>
+      <measureMapping columnObjectName="Join_2" columnName="COUNT"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+    <measure id="COUNT_CRHD" order="17" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="COUNT_CRHD"/>
+      <measureMapping columnObjectName="Join_2" columnName="COUNT_CRHD"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+    <measure id="COUNT_KAKO" order="23" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="COUNT_KAKO"/>
+      <measureMapping columnObjectName="Join_2" columnName="COUNT_KAKO"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+    <measure id="BEGZT_KAKO" order="31" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="BEGZT_KAKO"/>
+      <measureMapping columnObjectName="Join_2" columnName="BEGZT_KAKO"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+    <measure id="ENDZT_KAKO" order="32" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="ENDZT_KAKO"/>
+      <measureMapping columnObjectName="Join_2" columnName="ENDZT_KAKO"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+    <measure id="PAUSE_KAKO" order="33" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="PAUSE_KAKO"/>
+      <measureMapping columnObjectName="Join_2" columnName="PAUSE_KAKO"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+    <measure id="AZNOR_KAKO" order="35" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="AZNOR_KAKO"/>
+      <measureMapping columnObjectName="Join_2" columnName="AZNOR_KAKO"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+  </baseMeasures>
+  <calculatedMeasures/>
+  <restrictedMeasures/>
+  <localDimensions/>
+</logicalModel>
+<layout>
+  <shapes>
+    <shape expanded="true" modelObjectName="Output" modelObjectNameSpace="MeasureGroup">
+      <upperLeftCorner x="40" y="85"/>
+    </shape>
+    
+  
+    <shape expanded="true" modelObjectName="P_CRCA" modelObjectNameSpace="CalculationView">
+      <upperLeftCorner x="-259" y="480"/>
+      <rectangleSize height="30" width="160"/>
+    </shape>
+    <shape expanded="true" modelObjectName="P_CRHD" modelObjectNameSpace="CalculationView">
+      <upperLeftCorner x="-39" y="480"/>
+      <rectangleSize height="30" width="160"/>
+    </shape>
+    <shape expanded="true" modelObjectName="P_KAKO" modelObjectNameSpace="CalculationView">
+      <upperLeftCorner x="92" y="330"/>
+      <rectangleSize height="30" width="160"/>
+    </shape>
+    <shape expanded="true" modelObjectName="Join_1" modelObjectNameSpace="CalculationView">
+      <upperLeftCorner x="-119" y="330"/>
+      <rectangleSize height="30" width="160"/>
+    </shape>
+    <shape modelObjectName="P_CRCA" modelObjectNameSpace="Join_1" modelObjectType="JoinNodeInput">
+      <upperLeftCorner x="7" y="18"/>
+      <rectangleSize width="222.14990234375"/>
+    </shape>
+    <shape modelObjectName="P_CRHD" modelObjectNameSpace="Join_1" modelObjectType="JoinNodeInput">
+      <upperLeftCorner x="307" y="30"/>
+      <rectangleSize width="250"/>
+    </shape>
+    <shape expanded="true" modelObjectName="Join_2" modelObjectNameSpace="CalculationView">
+      <upperLeftCorner x="-4" y="206"/>
+      <rectangleSize height="30" width="160"/>
+    </shape>
+    <shape modelObjectName="Join_1" modelObjectNameSpace="Join_2" modelObjectType="JoinNodeInput">
+      <upperLeftCorner x="20" y="30"/>
+      <rectangleSize width="250"/>
+    </shape>
+    <shape modelObjectName="P_KAKO" modelObjectNameSpace="Join_2" modelObjectType="JoinNodeInput">
+      <upperLeftCorner x="320" y="30"/>
+      <rectangleSize width="250"/>
+    </shape>
+  </shapes>
+</layout>
+</Calculation:scenario>

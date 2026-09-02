@@ -4,202 +4,318 @@
 <localVariables/>
 <variableMappings/>
 <dataSources>
-  <DataSource id="DM-Cleasing.tablas_sap_qas::CV_QINF">
-    <resourceUri>DM-Cleasing.tablas_sap_qas::CV_QINF</resourceUri>
+  <DataSource id="DM-Cleasing.tablas_sap_qas::CV_QPMK">
+    <resourceUri>DM-Cleasing.tablas_sap_qas::CV_QPMK</resourceUri>
+  </DataSource>
+  <DataSource id="DM-Cleasing.tablas_sap_qas::CV_PLMK">
+    <resourceUri>DM-Cleasing.tablas_sap_qas::CV_PLMK</resourceUri>
+  </DataSource>
+  <DataSource id="DM-Cleasing.tablas_sap_qas::CV_CABN">
+    <resourceUri>DM-Cleasing.tablas_sap_qas::CV_CABN</resourceUri>
   </DataSource>
 </dataSources>
 <snapshotProcedures/>
 <calculationViews>
-  <calculationView xsi:type="Calculation:ProjectionView" id="Projection_1">
+  <calculationView xsi:type="Calculation:ProjectionView" id="P_QPMK">
     <viewAttributes>
-      <viewAttribute id="COUNT"/>
       <viewAttribute id="MANDT"/>
-      <viewAttribute id="MATNR"/>
-      <viewAttribute id="ZAEHL"/>
-      <viewAttribute id="ERSTELLER"/>
-      <viewAttribute id="ERSTELLDAT"/>
-      <viewAttribute id="AENDERER"/>
-      <viewAttribute id="AENDERDAT"/>
-      <viewAttribute id="LIEFERANT"/>
-      <viewAttribute id="WERK"/>
-      <viewAttribute id="FREI_DAT"/>
-      <viewAttribute id="FREI_MGKZ"/>
-      <viewAttribute id="ME"/>
-      <viewAttribute id="FREI_MNG"/>
-      <viewAttribute id="BEST_MG"/>
-      <viewAttribute id="DAT_RUECK"/>
-      <viewAttribute id="SPERRGRUND"/>
-      <viewAttribute id="SPRACHE"/>
-      <viewAttribute id="SPERRFKT"/>
-      <viewAttribute id="QVVORH"/>
-      <viewAttribute id="NOINSP"/>
-      <viewAttribute id="QSSYSFAM"/>
-      <viewAttribute id="QSSYSDAT"/>
-      <viewAttribute id="VARIABNAHM"/>
-      <viewAttribute id="LTEXTKZ"/>
-      <viewAttribute id="SPRAS"/>
-      <viewAttribute id="PLOS"/>
-      <viewAttribute id="PLOS2"/>
-      <viewAttribute id="STSMA"/>
-      <viewAttribute id="OBJNR"/>
-      <viewAttribute id="NOINSPABN"/>
-      <viewAttribute id="VORLABN"/>
-      <viewAttribute id="REVLV"/>
-      <viewAttribute id="LOEKZ"/>
-      <viewAttribute id="CERTCONTROL"/>
+      <viewAttribute id="ZAEHLER"/>
+      <viewAttribute id="MKMNR"/>
+      <viewAttribute id="MERKGEW"/>
+      <viewAttribute id="STEUERKZ"/>
+      <viewAttribute id="TOLERANZUN"/>
+      <viewAttribute id="TOLUNNI"/>
+      <viewAttribute id="TOLERANZOB"/>
+      <viewAttribute id="TOLOBNI"/>
+      <viewAttribute id="SOLLWERT"/>
+      <viewAttribute id="SOLLWNI"/>
+      <viewAttribute id="ATINN"/>
+      <viewAttribute id="VERSION"/>
+    
+      <viewAttribute id="COUNT"/>
     </viewAttributes>
     <calculatedViewAttributes/>
-    <input node="DM-Cleasing.tablas_sap_qas::CV_QINF"/>
+    <input node="DM-Cleasing.tablas_sap_qas::CV_QPMK"/>
+  </calculationView>
+  <calculationView xsi:type="Calculation:ProjectionView" id="P_PLMK">
+    <viewAttributes>
+      <viewAttribute id="MANDT"/>
+      <viewAttribute id="COUNT"/>
+      <viewAttribute id="STICHPRVER"/>
+      <viewAttribute id="QPMK_REF"/>
+      <viewAttribute id="AENDERGNR"/>
+      <viewAttribute id="MKVERSION"/>
+      <viewAttribute id="QPMK_ZAEHL"/>
+    </viewAttributes>
+    <calculatedViewAttributes/>
+    <input node="DM-Cleasing.tablas_sap_qas::CV_PLMK"/>
+  </calculationView>
+  <calculationView xsi:type="Calculation:ProjectionView" id="Projection_1">
+    <viewAttributes>
+      <viewAttribute id="MANDT"/>
+      <viewAttribute id="ATINN"/>
+      <viewAttribute id="ATFOR"/>
+      <viewAttribute id="ATTOL"/>
+      <viewAttribute id="ATINT"/>
+      <viewAttribute id="MSEHI"/>
+      <viewAttribute id="ANZST"/>
+      <viewAttribute id="AENNR"/>
+      <viewAttribute id="DOKAR"/>
+      <viewAttribute id="DOKNR"/>
+      <viewAttribute id="DOKVR"/>
+      <viewAttribute id="DOKTL"/>
+    </viewAttributes>
+    <calculatedViewAttributes/>
+    <input node="DM-Cleasing.tablas_sap_qas::CV_CABN"/>
+  </calculationView>
+  <calculationView xsi:type="Calculation:JoinView" id="Join_1" cardinality="CN_N" joinType="inner">
+    <viewAttributes>
+      <viewAttribute id="MANDT"/>
+      <viewAttribute id="ZAEHLER"/>
+      <viewAttribute id="ATINN"/>
+      <viewAttribute id="MKMNR"/>
+      <viewAttribute id="MERKGEW"/>
+      <viewAttribute id="STEUERKZ"/>
+      <viewAttribute id="TOLERANZUN" aggregationType="sum"/>
+      <viewAttribute id="TOLUNNI"/>
+      <viewAttribute id="TOLERANZOB" aggregationType="sum"/>
+      <viewAttribute id="TOLOBNI"/>
+      <viewAttribute id="SOLLWERT" aggregationType="sum"/>
+      <viewAttribute id="SOLLWNI"/>
+      <viewAttribute id="MANDT_PLMK"/>
+      <viewAttribute id="COUNT_PLMK" aggregationType="sum"/>
+      <viewAttribute id="STICHPRVER_PLMK"/>
+      <viewAttribute id="QPMK_REF_PLMK"/>
+      <viewAttribute id="AENDERGNR_PLMK"/>
+      <viewAttribute hidden="true" id="JOIN$MKMNR$QPMK_REF"/>
+      <viewAttribute hidden="true" id="JOIN$ZAEHLER$QPMK_ZAEHL"/>
+      <viewAttribute hidden="true" id="JOIN$VERSION$MKVERSION"/>
+    </viewAttributes>
+    <calculatedViewAttributes/>
+    <input node="P_QPMK">
+      <mapping xsi:type="Calculation:AttributeMapping" target="MANDT" source="MANDT"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="ZAEHLER" source="ZAEHLER"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="MKMNR" source="MKMNR"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="MERKGEW" source="MERKGEW"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="STEUERKZ" source="STEUERKZ"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="TOLERANZUN" source="TOLERANZUN"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="TOLUNNI" source="TOLUNNI"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="TOLERANZOB" source="TOLERANZOB"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="TOLOBNI" source="TOLOBNI"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="SOLLWERT" source="SOLLWERT"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="SOLLWNI" source="SOLLWNI"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="ATINN" source="ATINN"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="JOIN$MKMNR$QPMK_REF" source="MKMNR"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="JOIN$ZAEHLER$QPMK_ZAEHL" source="ZAEHLER"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="JOIN$VERSION$MKVERSION" source="VERSION"/>
+    </input>
+    <input node="P_PLMK">
+      <mapping xsi:type="Calculation:AttributeMapping" target="MANDT_PLMK" source="MANDT"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="COUNT_PLMK" source="COUNT"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="STICHPRVER_PLMK" source="STICHPRVER"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="QPMK_REF_PLMK" source="QPMK_REF"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="AENDERGNR_PLMK" source="AENDERGNR"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="JOIN$MKMNR$QPMK_REF" source="QPMK_REF"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="JOIN$ZAEHLER$QPMK_ZAEHL" source="QPMK_ZAEHL"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="JOIN$VERSION$MKVERSION" source="MKVERSION"/>
+    </input>
+    <joinAttribute name="JOIN$MKMNR$QPMK_REF"/>
+    <joinAttribute name="JOIN$ZAEHLER$QPMK_ZAEHL"/>
+    <joinAttribute name="JOIN$VERSION$MKVERSION"/>
+  </calculationView>
+  <calculationView xsi:type="Calculation:JoinView" id="Join_2">
+    <viewAttributes>
+      <viewAttribute id="MANDT"/>
+      <viewAttribute id="ZAEHLER"/>
+      <viewAttribute id="ATINN"/>
+      <viewAttribute id="MKMNR"/>
+      <viewAttribute id="MERKGEW"/>
+      <viewAttribute id="STEUERKZ"/>
+      <viewAttribute id="TOLERANZUN" aggregationType="sum"/>
+      <viewAttribute id="TOLUNNI"/>
+      <viewAttribute id="TOLERANZOB" aggregationType="sum"/>
+      <viewAttribute id="TOLOBNI"/>
+      <viewAttribute id="SOLLWERT" aggregationType="sum"/>
+      <viewAttribute id="SOLLWNI"/>
+      <viewAttribute id="MANDT_PLMK"/>
+      <viewAttribute id="COUNT_PLMK" aggregationType="sum"/>
+      <viewAttribute id="STICHPRVER_PLMK"/>
+      <viewAttribute id="QPMK_REF_PLMK"/>
+      <viewAttribute id="AENDERGNR_PLMK"/>
+      <viewAttribute id="MANDT_1"/>
+      <viewAttribute id="ATINN_1"/>
+      <viewAttribute id="ATFOR"/>
+      <viewAttribute id="ATTOL"/>
+      <viewAttribute id="ATINT"/>
+      <viewAttribute id="MSEHI"/>
+      <viewAttribute id="ANZST" aggregationType="sum"/>
+      <viewAttribute id="AENNR"/>
+      <viewAttribute id="DOKAR"/>
+      <viewAttribute id="DOKNR"/>
+      <viewAttribute id="DOKVR"/>
+      <viewAttribute id="DOKTL"/>
+    </viewAttributes>
+    <calculatedViewAttributes/>
+    <input node="Projection_1">
+      <mapping xsi:type="Calculation:AttributeMapping" target="MANDT_1" source="MANDT"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="ATINN_1" source="ATINN"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="ATFOR" source="ATFOR"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="ATTOL" source="ATTOL"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="ATINT" source="ATINT"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="MSEHI" source="MSEHI"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="ANZST" source="ANZST"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="AENNR" source="AENNR"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="DOKAR" source="DOKAR"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="DOKNR" source="DOKNR"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="DOKVR" source="DOKVR"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="DOKTL" source="DOKTL"/>
+    </input>
+    <input node="Join_1">
+      <mapping xsi:type="Calculation:AttributeMapping" target="MANDT" source="MANDT"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="ZAEHLER" source="ZAEHLER"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="ATINN" source="ATINN"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="MKMNR" source="MKMNR"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="MERKGEW" source="MERKGEW"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="STEUERKZ" source="STEUERKZ"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="TOLERANZUN" source="TOLERANZUN"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="TOLUNNI" source="TOLUNNI"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="TOLERANZOB" source="TOLERANZOB"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="TOLOBNI" source="TOLOBNI"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="SOLLWERT" source="SOLLWERT"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="SOLLWNI" source="SOLLWNI"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="MANDT_PLMK" source="MANDT_PLMK"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="COUNT_PLMK" source="COUNT_PLMK"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="STICHPRVER_PLMK" source="STICHPRVER_PLMK"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="QPMK_REF_PLMK" source="QPMK_REF_PLMK"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="AENDERGNR_PLMK" source="AENDERGNR_PLMK"/>
+    </input>
   </calculationView>
 </calculationViews>
 
-<logicalModel id="Projection_1">
+<logicalModel id="Join_2">
   <attributes>
-    <attribute id="MANDT" order="2" displayAttribute="false" attributeHierarchyActive="false">
+    <attribute id="MANDT" order="1" displayAttribute="false" attributeHierarchyActive="false">
       <descriptions defaultDescription="Mandante"/>
-      <keyMapping columnObjectName="Projection_1" columnName="MANDT"/>
+      <keyMapping columnObjectName="Join_2" columnName="MANDT"/>
     </attribute>
-    <attribute id="MATNR" order="3" displayAttribute="false" attributeHierarchyActive="false">
-      <descriptions defaultDescription="Número de material"/>
-      <keyMapping columnObjectName="Projection_1" columnName="MATNR"/>
+    <attribute id="ZAEHLER" order="2" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Centro de caract.insp.maestra"/>
+      <keyMapping columnObjectName="Join_2" columnName="ZAEHLER"/>
     </attribute>
-    <attribute id="ZAEHL" order="4" displayAttribute="false" attributeHierarchyActive="false">
-      <descriptions defaultDescription="Contador interno para objetos BD"/>
-      <keyMapping columnObjectName="Projection_1" columnName="ZAEHL"/>
+    <attribute id="ATINN" order="3" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Característica interna"/>
+      <keyMapping columnObjectName="Join_2" columnName="ATINN"/>
     </attribute>
-    <attribute id="ERSTELLER" order="5" displayAttribute="false" attributeHierarchyActive="false">
-      <descriptions defaultDescription="Creador del registro info Q"/>
-      <keyMapping columnObjectName="Projection_1" columnName="ERSTELLER"/>
+    <attribute id="MKMNR" order="4" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Car.inspección maestras"/>
+      <keyMapping columnObjectName="Join_2" columnName="MKMNR"/>
     </attribute>
-    <attribute id="ERSTELLDAT" order="6" displayAttribute="false" attributeHierarchyActive="false">
-      <descriptions defaultDescription="Fecha de creación del registro info Q"/>
-      <keyMapping columnObjectName="Projection_1" columnName="ERSTELLDAT"/>
+    <attribute id="MERKGEW" order="5" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Ponderación de la característica"/>
+      <keyMapping columnObjectName="Join_2" columnName="MERKGEW"/>
     </attribute>
-    <attribute id="AENDERER" order="7" displayAttribute="false" attributeHierarchyActive="false">
-      <descriptions defaultDescription="Registro info calidad ha sido modificado por"/>
-      <keyMapping columnObjectName="Projection_1" columnName="AENDERER"/>
+    <attribute id="STEUERKZ" order="6" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Línea indicadores control para característ./caract. maestra"/>
+      <keyMapping columnObjectName="Join_2" columnName="STEUERKZ"/>
     </attribute>
-    <attribute id="AENDERDAT" order="8" displayAttribute="false" attributeHierarchyActive="false">
-      <descriptions defaultDescription="Fecha de modificación del registro info Q"/>
-      <keyMapping columnObjectName="Projection_1" columnName="AENDERDAT"/>
+    <attribute id="TOLUNNI" order="8" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Si está fijado, el valor no es inicial"/>
+      <keyMapping columnObjectName="Join_2" columnName="TOLUNNI"/>
     </attribute>
-    <attribute id="LIEFERANT" order="9" displayAttribute="false" attributeHierarchyActive="false">
-      <descriptions defaultDescription="Número de cuenta del proveedor"/>
-      <keyMapping columnObjectName="Projection_1" columnName="LIEFERANT"/>
+    <attribute id="TOLOBNI" order="10" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Si está fijado, el valor no es inicial"/>
+      <keyMapping columnObjectName="Join_2" columnName="TOLOBNI"/>
     </attribute>
-    <attribute id="WERK" order="10" displayAttribute="false" attributeHierarchyActive="false">
-      <descriptions defaultDescription="Centro"/>
-      <keyMapping columnObjectName="Projection_1" columnName="WERK"/>
+    <attribute id="SOLLWNI" order="12" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Si está fijado, el valor no es inicial"/>
+      <keyMapping columnObjectName="Join_2" columnName="SOLLWNI"/>
     </attribute>
-    <attribute id="FREI_DAT" order="11" displayAttribute="false" attributeHierarchyActive="false">
-      <descriptions defaultDescription="Fecha hasta la cual es válida la liberación"/>
-      <keyMapping columnObjectName="Projection_1" columnName="FREI_DAT"/>
+    <attribute id="MANDT_PLMK" order="13" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="MANDT_PLMK"/>
+      <keyMapping columnObjectName="Join_2" columnName="MANDT_PLMK"/>
     </attribute>
-    <attribute id="FREI_MGKZ" order="12" displayAttribute="false" attributeHierarchyActive="false">
-      <descriptions defaultDescription="Cantidad liberada activa"/>
-      <keyMapping columnObjectName="Projection_1" columnName="FREI_MGKZ"/>
+    <attribute id="STICHPRVER_PLMK" order="15" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="STICHPRVER_PLMK"/>
+      <keyMapping columnObjectName="Join_2" columnName="STICHPRVER_PLMK"/>
     </attribute>
-    <attribute id="ME" order="13" displayAttribute="false" attributeHierarchyActive="false">
-      <descriptions defaultDescription="Unidad de medida base del material"/>
-      <keyMapping columnObjectName="Projection_1" columnName="ME"/>
+    <attribute id="QPMK_REF_PLMK" order="16" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="QPMK_REF_PLMK"/>
+      <keyMapping columnObjectName="Join_2" columnName="QPMK_REF_PLMK"/>
     </attribute>
-    <attribute id="DAT_RUECK" order="16" displayAttribute="false" attributeHierarchyActive="false">
-      <descriptions defaultDescription="Fecha en la cual se ha anulado la cantidad pedida"/>
-      <keyMapping columnObjectName="Projection_1" columnName="DAT_RUECK"/>
+    <attribute id="AENDERGNR_PLMK" order="17" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="AENDERGNR_PLMK"/>
+      <keyMapping columnObjectName="Join_2" columnName="AENDERGNR_PLMK"/>
     </attribute>
-    <attribute id="SPERRGRUND" order="17" displayAttribute="false" attributeHierarchyActive="false">
-      <descriptions defaultDescription="Motivo de bloqueo"/>
-      <keyMapping columnObjectName="Projection_1" columnName="SPERRGRUND"/>
+    <attribute id="MANDT_1" order="18" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="MANDT_1"/>
+      <keyMapping columnObjectName="Join_2" columnName="MANDT_1"/>
     </attribute>
-    <attribute id="SPRACHE" order="18" displayAttribute="false" attributeHierarchyActive="false">
-      <descriptions defaultDescription="Clave de idioma"/>
-      <keyMapping columnObjectName="Projection_1" columnName="SPRACHE"/>
+    <attribute id="ATINN_1" order="19" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="ATINN_1"/>
+      <keyMapping columnObjectName="Join_2" columnName="ATINN_1"/>
     </attribute>
-    <attribute id="SPERRFKT" order="19" displayAttribute="false" attributeHierarchyActive="false">
-      <descriptions defaultDescription="Función bloqueada"/>
-      <keyMapping columnObjectName="Projection_1" columnName="SPERRFKT"/>
+    <attribute id="ATFOR" order="20" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="ATFOR"/>
+      <keyMapping columnObjectName="Join_2" columnName="ATFOR"/>
     </attribute>
-    <attribute id="QVVORH" order="20" displayAttribute="false" attributeHierarchyActive="false">
-      <descriptions defaultDescription="Existen acuerdos de calidad"/>
-      <keyMapping columnObjectName="Projection_1" columnName="QVVORH"/>
+    <attribute id="ATTOL" order="21" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="ATTOL"/>
+      <keyMapping columnObjectName="Join_2" columnName="ATTOL"/>
     </attribute>
-    <attribute id="NOINSP" order="21" displayAttribute="false" attributeHierarchyActive="false">
-      <descriptions defaultDescription="Control de inspección en el registro info de calidad"/>
-      <keyMapping columnObjectName="Projection_1" columnName="NOINSP"/>
+    <attribute id="ATINT" order="22" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="ATINT"/>
+      <keyMapping columnObjectName="Join_2" columnName="ATINT"/>
     </attribute>
-    <attribute id="QSSYSFAM" order="22" displayAttribute="false" attributeHierarchyActive="false">
-      <descriptions defaultDescription="Sist.gestión calidad del proveedor"/>
-      <keyMapping columnObjectName="Projection_1" columnName="QSSYSFAM"/>
+    <attribute id="MSEHI" order="23" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="MSEHI"/>
+      <keyMapping columnObjectName="Join_2" columnName="MSEHI"/>
     </attribute>
-    <attribute id="QSSYSDAT" order="23" displayAttribute="false" attributeHierarchyActive="false">
-      <descriptions defaultDescription="Fecha validez de la certificación"/>
-      <keyMapping columnObjectName="Projection_1" columnName="QSSYSDAT"/>
+    <attribute id="AENNR" order="25" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="AENNR"/>
+      <keyMapping columnObjectName="Join_2" columnName="AENNR"/>
     </attribute>
-    <attribute id="VARIABNAHM" order="24" displayAttribute="false" attributeHierarchyActive="false">
-      <descriptions defaultDescription="Cl.insp.origen lote insp.p.insp.recepción"/>
-      <keyMapping columnObjectName="Projection_1" columnName="VARIABNAHM"/>
+    <attribute id="DOKAR" order="26" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="DOKAR"/>
+      <keyMapping columnObjectName="Join_2" columnName="DOKAR"/>
     </attribute>
-    <attribute id="LTEXTKZ" order="25" displayAttribute="false" attributeHierarchyActive="false">
-      <descriptions defaultDescription="Existe txt.expl.p.caract.plan inspección"/>
-      <keyMapping columnObjectName="Projection_1" columnName="LTEXTKZ"/>
+    <attribute id="DOKNR" order="27" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="DOKNR"/>
+      <keyMapping columnObjectName="Join_2" columnName="DOKNR"/>
     </attribute>
-    <attribute id="SPRAS" order="26" displayAttribute="false" attributeHierarchyActive="false">
-      <descriptions defaultDescription="Clave de idioma"/>
-      <keyMapping columnObjectName="Projection_1" columnName="SPRAS"/>
+    <attribute id="DOKVR" order="28" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="DOKVR"/>
+      <keyMapping columnObjectName="Join_2" columnName="DOKVR"/>
     </attribute>
-    <attribute id="PLOS" order="27" displayAttribute="false" attributeHierarchyActive="false">
-      <descriptions defaultDescription="Número de lote-insp. en QINF en gestión de status activa"/>
-      <keyMapping columnObjectName="Projection_1" columnName="PLOS"/>
-    </attribute>
-    <attribute id="PLOS2" order="28" displayAttribute="false" attributeHierarchyActive="false">
-      <descriptions defaultDescription="Número de lote-insp. en QINF en gestión de status activa"/>
-      <keyMapping columnObjectName="Projection_1" columnName="PLOS2"/>
-    </attribute>
-    <attribute id="STSMA" order="29" displayAttribute="false" attributeHierarchyActive="false">
-      <descriptions defaultDescription="Esquema de status asignado a un registro info de calidad"/>
-      <keyMapping columnObjectName="Projection_1" columnName="STSMA"/>
-    </attribute>
-    <attribute id="OBJNR" order="30" displayAttribute="false" attributeHierarchyActive="false">
-      <descriptions defaultDescription="Número de objeto QINF en gestión status"/>
-      <keyMapping columnObjectName="Projection_1" columnName="OBJNR"/>
-    </attribute>
-    <attribute id="NOINSPABN" order="31" displayAttribute="false" attributeHierarchyActive="false">
-      <descriptions defaultDescription="Sin inspección EM, si existe lote de recepción"/>
-      <keyMapping columnObjectName="Projection_1" columnName="NOINSPABN"/>
-    </attribute>
-    <attribute id="REVLV" order="33" displayAttribute="false" attributeHierarchyActive="false">
-      <descriptions defaultDescription="Estado de revisión"/>
-      <keyMapping columnObjectName="Projection_1" columnName="REVLV"/>
-    </attribute>
-    <attribute id="LOEKZ" order="34" displayAttribute="false" attributeHierarchyActive="false">
-      <descriptions defaultDescription="Petición de borrado"/>
-      <keyMapping columnObjectName="Projection_1" columnName="LOEKZ"/>
-    </attribute>
-    <attribute id="CERTCONTROL" order="35" displayAttribute="false" attributeHierarchyActive="false">
-      <descriptions defaultDescription="Control de entrada de certificado de calidad"/>
-      <keyMapping columnObjectName="Projection_1" columnName="CERTCONTROL"/>
+    <attribute id="DOKTL" order="29" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="DOKTL"/>
+      <keyMapping columnObjectName="Join_2" columnName="DOKTL"/>
     </attribute>
   </attributes>
   <calculatedAttributes/>
   <baseMeasures>
-    <measure id="COUNT" order="1" aggregationType="sum" measureType="simple">
-      <descriptions defaultDescription="COUNT"/>
-      <measureMapping columnObjectName="Projection_1" columnName="COUNT"/>
+    <measure id="TOLERANZUN" order="7" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="Límite de tolerancia inferior"/>
+      <measureMapping columnObjectName="Join_2" columnName="TOLERANZUN"/>
       <exceptionAggregationMetadata/>
     </measure>
-    <measure id="FREI_MNG" order="14" aggregationType="sum" measureType="simple">
-      <descriptions defaultDescription="Cantidad liberada para el material"/>
-      <measureMapping columnObjectName="Projection_1" columnName="FREI_MNG"/>
+    <measure id="TOLERANZOB" order="9" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="Lím.tolerancia sup."/>
+      <measureMapping columnObjectName="Join_2" columnName="TOLERANZOB"/>
       <exceptionAggregationMetadata/>
     </measure>
-    <measure id="BEST_MG" order="15" aggregationType="sum" measureType="simple">
-      <descriptions defaultDescription="Cantidad pedida para el material"/>
-      <measureMapping columnObjectName="Projection_1" columnName="BEST_MG"/>
+    <measure id="SOLLWERT" order="11" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="Valor teórico para una característica cuantitativa"/>
+      <measureMapping columnObjectName="Join_2" columnName="SOLLWERT"/>
       <exceptionAggregationMetadata/>
     </measure>
-    <measure id="VORLABN" order="32" aggregationType="sum" measureType="simple">
-      <descriptions defaultDescription="Decalaje negativo para apertura lote en inspección recepción"/>
-      <measureMapping columnObjectName="Projection_1" columnName="VORLABN"/>
+    <measure id="COUNT_PLMK" order="14" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="COUNT_PLMK"/>
+      <measureMapping columnObjectName="Join_2" columnName="COUNT_PLMK"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+    <measure id="ANZST" order="24" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="ANZST"/>
+      <measureMapping columnObjectName="Join_2" columnName="ANZST"/>
       <exceptionAggregationMetadata/>
     </measure>
   </baseMeasures>
@@ -212,11 +328,43 @@
     <shape expanded="true" modelObjectName="Output" modelObjectNameSpace="MeasureGroup">
       <upperLeftCorner x="40" y="85"/>
     </shape>
-    
-  
+    <shape expanded="true" modelObjectName="P_QPMK" modelObjectNameSpace="CalculationView">
+      <upperLeftCorner x="-344" y="520"/>
+      <rectangleSize height="30" width="232"/>
+    </shape>
+    <shape expanded="true" modelObjectName="P_PLMK" modelObjectNameSpace="CalculationView">
+      <upperLeftCorner x="-82" y="522"/>
+      <rectangleSize height="30" width="249"/>
+    </shape>
     <shape expanded="true" modelObjectName="Projection_1" modelObjectNameSpace="CalculationView">
-      <upperLeftCorner x="147" y="228"/>
+      <upperLeftCorner x="462" y="383"/>
+      <rectangleSize height="30" width="212"/>
+    </shape>
+  
+    <shape expanded="true" modelObjectName="Join_1" modelObjectNameSpace="CalculationView">
+      <upperLeftCorner x="-107" y="287"/>
       <rectangleSize height="30" width="160"/>
-    </shape></shapes>
+    </shape>
+    <shape modelObjectName="P_QPMK" modelObjectNameSpace="Join_1" modelObjectType="JoinNodeInput">
+      <upperLeftCorner x="-54" y="4"/>
+      <rectangleSize width="180"/>
+    </shape>
+    <shape modelObjectName="P_PLMK" modelObjectNameSpace="Join_1" modelObjectType="JoinNodeInput">
+      <upperLeftCorner x="320" y="30"/>
+      <rectangleSize width="176"/>
+    </shape>
+    <shape expanded="true" modelObjectName="Join_2" modelObjectNameSpace="CalculationView">
+      <upperLeftCorner x="180" y="239"/>
+      <rectangleSize height="30" width="160"/>
+    </shape>
+    <shape modelObjectName="Projection_1" modelObjectNameSpace="Join_2" modelObjectType="JoinNodeInput">
+      <upperLeftCorner x="265" y="528"/>
+      <rectangleSize width="212"/>
+    </shape>
+    <shape modelObjectName="Join_1" modelObjectNameSpace="Join_2" modelObjectType="JoinNodeInput">
+      <upperLeftCorner x="16" y="16"/>
+      <rectangleSize width="185"/>
+    </shape>
+  </shapes>
 </layout>
 </Calculation:scenario>

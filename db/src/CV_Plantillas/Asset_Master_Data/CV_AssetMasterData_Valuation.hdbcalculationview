@@ -1,0 +1,143 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Calculation:scenario xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:Calculation="http://www.sap.com/ndb/BiModelCalculation.ecore" id="DM-Cleasing.CV_Plantillas.Asset_Master_Data::CV_AssetMasterData_Valuation" applyPrivilegeType="NONE" dataCategory="CUBE" schemaVersion="3.0" hierarchyGeneration="SQL" outputViewType="Aggregation" application="BAS" cacheInvalidationPeriod="NONE" enforceSqlExecution="true">
+<descriptions defaultDescription="CV_AssetMasterData_Origin"/>
+<localVariables/>
+<variableMappings/>
+<dataSources>
+  <DataSource id="DM-Cleasing.tablas_sap_qas::CV_ANLB">
+    <resourceUri>DM-Cleasing.tablas_sap_qas::CV_ANLB</resourceUri>
+  </DataSource>
+</dataSources>
+<snapshotProcedures/>
+<calculationViews>
+  <calculationView xsi:type="Calculation:ProjectionView" id="Projection_ANLB">
+    <viewAttributes>
+      <viewAttribute id="MANDT"/>
+      <viewAttribute id="COUNT"/>
+      <viewAttribute id="BUKRS"/>
+      <viewAttribute id="ANLN1"/>
+      <viewAttribute id="ANLN2"/>
+      <viewAttribute id="AFABE"/>
+      <viewAttribute id="XSPEB"/>
+      <viewAttribute id="XNEGA"/>
+      <viewAttribute id="AFABG"/>
+      <viewAttribute id="SAFBG"/>
+      <viewAttribute id="ZINBG"/>
+      <viewAttribute id="INBDA"/>
+      <viewAttribute id="VYEAR"/>
+      <viewAttribute id="VMNTH"/>
+      <viewAttribute id="WBIND"/>
+      <viewAttribute id="ALIND"/>
+      <viewAttribute id="NDJAR"/>
+      <viewAttribute id="NDPER"/>
+      <viewAttribute id="NDURJ"/>
+      <viewAttribute id="NDURP"/>
+    </viewAttributes>
+    <calculatedViewAttributes/>
+    <input node="DM-Cleasing.tablas_sap_qas::CV_ANLB"/>
+  </calculationView>
+</calculationViews>
+<logicalModel id="Projection_ANLB">
+  <attributes>
+    <attribute id="MANDT" order="1" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Mandante"/>
+      <keyMapping columnObjectName="Projection_ANLB" columnName="MANDT"/>
+    </attribute>
+    <attribute id="BUKRS" order="3" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Sociedad"/>
+      <keyMapping columnObjectName="Projection_ANLB" columnName="BUKRS"/>
+    </attribute>
+    <attribute id="ANLN1" order="4" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Número principal de activo fijo"/>
+      <keyMapping columnObjectName="Projection_ANLB" columnName="ANLN1"/>
+    </attribute>
+    <attribute id="ANLN2" order="5" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Subnúmero de activo fijo"/>
+      <keyMapping columnObjectName="Projection_ANLB" columnName="ANLN2"/>
+    </attribute>
+    <attribute id="AFABE" order="6" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Área de valoración real"/>
+      <keyMapping columnObjectName="Projection_ANLB" columnName="AFABE"/>
+    </attribute>
+    <attribute id="XSPEB" order="7" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Indicador: ¿cuenta bloqueada para contabilizaciones?"/>
+      <keyMapping columnObjectName="Projection_ANLB" columnName="XSPEB"/>
+    </attribute>
+    <attribute id="XNEGA" order="8" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Indicador: Valores negativos permitidos"/>
+      <keyMapping columnObjectName="Projection_ANLB" columnName="XNEGA"/>
+    </attribute>
+    <attribute id="AFABG" order="9" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Fecha de inicio del cálculo de la amortización"/>
+      <keyMapping columnObjectName="Projection_ANLB" columnName="AFABG"/>
+    </attribute>
+    <attribute id="SAFBG" order="10" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Fecha de inicio de la amortización especial"/>
+      <keyMapping columnObjectName="Projection_ANLB" columnName="SAFBG"/>
+    </attribute>
+    <attribute id="ZINBG" order="11" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Fecha de inicio del cálculo de intereses"/>
+      <keyMapping columnObjectName="Projection_ANLB" columnName="ZINBG"/>
+    </attribute>
+    <attribute id="INBDA" order="12" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Contabilidad activos fijos: fecha de preparación para func."/>
+      <keyMapping columnObjectName="Projection_ANLB" columnName="INBDA"/>
+    </attribute>
+    <attribute id="VYEAR" order="13" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Año de alta del activo fijo (posibilidad de cambio manual)"/>
+      <keyMapping columnObjectName="Projection_ANLB" columnName="VYEAR"/>
+    </attribute>
+    <attribute id="VMNTH" order="14" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Contabilidad activos fijos: mes de alta (en área valoración)"/>
+      <keyMapping columnObjectName="Projection_ANLB" columnName="VMNTH"/>
+    </attribute>
+    <attribute id="WBIND" order="15" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Serie de índices para valores de reposición"/>
+      <keyMapping columnObjectName="Projection_ANLB" columnName="WBIND"/>
+    </attribute>
+    <attribute id="ALIND" order="16" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Serie de índices para valores de reposición según edad"/>
+      <keyMapping columnObjectName="Projection_ANLB" columnName="ALIND"/>
+    </attribute>
+    <attribute id="NDJAR" order="17" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Vida útil prevista en años"/>
+      <keyMapping columnObjectName="Projection_ANLB" columnName="NDJAR"/>
+    </attribute>
+    <attribute id="NDPER" order="18" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Vida útil planificada en períodos"/>
+      <keyMapping columnObjectName="Projection_ANLB" columnName="NDPER"/>
+    </attribute>
+    <attribute id="NDURJ" order="19" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Vida útil original en años"/>
+      <keyMapping columnObjectName="Projection_ANLB" columnName="NDURJ"/>
+    </attribute>
+    <attribute id="NDURP" order="20" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Vida útil original en períodos"/>
+      <keyMapping columnObjectName="Projection_ANLB" columnName="NDURP"/>
+    </attribute>
+  </attributes>
+  <calculatedAttributes/>
+  <baseMeasures>
+    <measure id="COUNT" order="2" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="COUNT"/>
+      <measureMapping columnObjectName="Projection_ANLB" columnName="COUNT"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+  </baseMeasures>
+  <calculatedMeasures/>
+  <restrictedMeasures/>
+  <localDimensions/>
+</logicalModel>
+<layout>
+  <shapes>
+    <shape expanded="true" modelObjectName="Output" modelObjectNameSpace="MeasureGroup">
+      <upperLeftCorner x="40" y="85"/>
+    </shape>
+  
+    <shape expanded="true" modelObjectName="Projection_ANLB" modelObjectNameSpace="CalculationView">
+      <upperLeftCorner x="100" y="216"/>
+      <rectangleSize height="30" width="160"/>
+    </shape>
+  </shapes>
+</layout>
+</Calculation:scenario>

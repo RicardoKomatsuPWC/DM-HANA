@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Calculation:scenario xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:Calculation="http://www.sap.com/ndb/BiModelCalculation.ecore" id="DM-Cleasing.CV_Plantillas.Inspection_Plan::CV_InspectionPlan_MaterialAssignment" applyPrivilegeType="NONE" dataCategory="CUBE" schemaVersion="3.0" hierarchyGeneration="SQL" outputViewType="Aggregation" cacheInvalidationPeriod="NONE" enforceSqlExecution="true" application="BAS">
+<descriptions defaultDescription="CV_InspectionPlan_MaterialAssignment"/>
+<localVariables/>
+<variableMappings/>
+<dataSources>
+  <DataSource id="DM-Cleasing.tablas_sap_qas::CV_MAPL">
+    <resourceUri>DM-Cleasing.tablas_sap_qas::CV_MAPL</resourceUri>
+  </DataSource>
+</dataSources>
+<snapshotProcedures/>
+<calculationViews>
+  <calculationView xsi:type="Calculation:ProjectionView" id="P_MAPL">
+    <viewAttributes>
+      <viewAttribute id="MANDT"/>
+      <viewAttribute id="COUNT"/>
+      <viewAttribute id="PLNNR"/>
+      <viewAttribute id="PLNAL"/>
+      <viewAttribute id="MATNR"/>
+      <viewAttribute id="WERKS"/>
+      <viewAttribute id="LIFNR"/>
+      <viewAttribute id="KUNR"/>
+      <viewAttribute id="SUCHFELD"/>
+      <viewAttribute id="DATUV"/>
+    </viewAttributes>
+    <calculatedViewAttributes/>
+    <input node="DM-Cleasing.tablas_sap_qas::CV_MAPL"/>
+  </calculationView>
+</calculationViews>
+
+<logicalModel id="P_MAPL">
+  <attributes>
+    <attribute id="MANDT" order="1" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="MANDT"/>
+      <keyMapping columnObjectName="P_MAPL" columnName="MANDT"/>
+    </attribute>
+    <attribute id="PLNNR" order="3" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="PLNNR"/>
+      <keyMapping columnObjectName="P_MAPL" columnName="PLNNR"/>
+    </attribute>
+    <attribute id="PLNAL" order="4" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="PLNAL"/>
+      <keyMapping columnObjectName="P_MAPL" columnName="PLNAL"/>
+    </attribute>
+    <attribute id="MATNR" order="5" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="MATNR"/>
+      <keyMapping columnObjectName="P_MAPL" columnName="MATNR"/>
+    </attribute>
+    <attribute id="WERKS" order="6" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="WERKS"/>
+      <keyMapping columnObjectName="P_MAPL" columnName="WERKS"/>
+    </attribute>
+    <attribute id="LIFNR" order="7" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="LIFNR"/>
+      <keyMapping columnObjectName="P_MAPL" columnName="LIFNR"/>
+    </attribute>
+    <attribute id="KUNR" order="8" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="KUNR"/>
+      <keyMapping columnObjectName="P_MAPL" columnName="KUNR"/>
+    </attribute>
+    <attribute id="SUCHFELD" order="9" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="SUCHFELD"/>
+      <keyMapping columnObjectName="P_MAPL" columnName="SUCHFELD"/>
+    </attribute>
+    <attribute id="DATUV" order="10" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="DATUV"/>
+      <keyMapping columnObjectName="P_MAPL" columnName="DATUV"/>
+    </attribute>
+  </attributes>
+  <calculatedAttributes/>
+  <baseMeasures>
+    <measure id="COUNT" order="2" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="COUNT"/>
+      <measureMapping columnObjectName="P_MAPL" columnName="COUNT"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+  </baseMeasures>
+  <calculatedMeasures/>
+  <restrictedMeasures/>
+  <localDimensions/>
+</logicalModel>
+<layout>
+  <shapes>
+    <shape expanded="true" modelObjectName="Output" modelObjectNameSpace="MeasureGroup">
+      <upperLeftCorner x="40" y="85"/>
+    </shape>
+    
+  
+    <shape expanded="true" modelObjectName="P_MAPL" modelObjectNameSpace="CalculationView">
+      <upperLeftCorner x="105" y="221"/>
+      <rectangleSize height="30" width="160"/>
+    </shape>
+  </shapes>
+</layout>
+</Calculation:scenario>

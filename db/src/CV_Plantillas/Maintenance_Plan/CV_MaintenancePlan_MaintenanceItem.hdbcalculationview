@@ -1,0 +1,248 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Calculation:scenario xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:Calculation="http://www.sap.com/ndb/BiModelCalculation.ecore" id="DM-Cleasing.CV_Plantillas.Maintenance_Plan::CV_MaintenancePlan_MaintenanceItem" applyPrivilegeType="NONE" dataCategory="CUBE" schemaVersion="3.0" hierarchyGeneration="SQL" outputViewType="Aggregation" cacheInvalidationPeriod="NONE" enforceSqlExecution="true" application="BAS">
+<descriptions defaultDescription="CV_MaintenancePlan_MaintenanceItem"/>
+<localVariables/>
+<variableMappings/>
+<dataSources>
+  <DataSource id="DM-Cleasing.tablas_sap_qas::CV_MPOS">
+    <resourceUri>DM-Cleasing.tablas_sap_qas::CV_MPOS</resourceUri>
+  </DataSource>
+  <DataSource id="DM-Cleasing.tablas_sap_qas::CV_MPLA">
+    <resourceUri>DM-Cleasing.tablas_sap_qas::CV_MPLA</resourceUri>
+  </DataSource>
+</dataSources>
+<snapshotProcedures/>
+<calculationViews>
+  <calculationView xsi:type="Calculation:ProjectionView" id="P_MPOS">
+    <viewAttributes>
+      <viewAttribute id="MANDT"/>
+      <viewAttribute id="COUNT"/>
+      <viewAttribute id="WARPL"/>
+      <viewAttribute id="WPPOS"/>
+      <viewAttribute id="PSTXT"/>
+      <viewAttribute id="EQUNR"/>
+      <viewAttribute id="BAUTL"/>
+      <viewAttribute id="IWERK"/>
+      <viewAttribute id="AUART"/>
+      <viewAttribute id="QMART"/>
+      <viewAttribute id="GEWRK"/>
+      <viewAttribute id="WPGRP"/>
+      <viewAttribute id="ILART"/>
+      <viewAttribute id="GSBER"/>
+      <viewAttribute id="PRIOK"/>
+      <viewAttribute id="NO_AUFRELKZ"/>
+      <viewAttribute id="TASK_DETERMINE"/>
+      <viewAttribute id="PLNTY"/>
+      <viewAttribute id="PLNNR"/>
+      <viewAttribute id="PLNAL"/>
+      <viewAttribute id="APFKT"/>
+      <viewAttribute id="ANLZU"/>
+    </viewAttributes>
+    <calculatedViewAttributes/>
+    <input node="DM-Cleasing.tablas_sap_qas::CV_MPOS"/>
+  </calculationView>
+  <calculationView xsi:type="Calculation:ProjectionView" id="P_MPLA">
+    <viewAttributes>
+      <viewAttribute id="MANDT"/>
+      <viewAttribute id="WARPL"/>
+      <viewAttribute id="COUNT"/>
+      <viewAttribute id="TPLNR"/>
+    </viewAttributes>
+    <calculatedViewAttributes/>
+    <input node="DM-Cleasing.tablas_sap_qas::CV_MPLA"/>
+  </calculationView>
+  <calculationView xsi:type="Calculation:JoinView" id="Join_1" cardinality="CN_1" joinType="leftOuter">
+    <viewAttributes>
+      <viewAttribute id="MANDT"/>
+      <viewAttribute id="COUNT" aggregationType="sum"/>
+      <viewAttribute id="WARPL"/>
+      <viewAttribute id="WPPOS"/>
+      <viewAttribute id="PSTXT"/>
+      <viewAttribute id="EQUNR"/>
+      <viewAttribute id="BAUTL"/>
+      <viewAttribute id="IWERK"/>
+      <viewAttribute id="AUART"/>
+      <viewAttribute id="QMART"/>
+      <viewAttribute id="GEWRK"/>
+      <viewAttribute id="WPGRP"/>
+      <viewAttribute id="ILART"/>
+      <viewAttribute id="GSBER"/>
+      <viewAttribute id="PRIOK"/>
+      <viewAttribute id="NO_AUFRELKZ"/>
+      <viewAttribute id="TASK_DETERMINE"/>
+      <viewAttribute id="PLNTY"/>
+      <viewAttribute id="PLNNR"/>
+      <viewAttribute id="PLNAL"/>
+      <viewAttribute id="APFKT" aggregationType="sum"/>
+      <viewAttribute id="ANLZU"/>
+      <viewAttribute id="TPLNR"/>
+      <viewAttribute hidden="true" id="JOIN$WARPL$WARPL"/>
+    </viewAttributes>
+    <calculatedViewAttributes/>
+    <input node="P_MPOS">
+      <mapping xsi:type="Calculation:AttributeMapping" target="MANDT" source="MANDT"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="COUNT" source="COUNT"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="WARPL" source="WARPL"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="WPPOS" source="WPPOS"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="PSTXT" source="PSTXT"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="EQUNR" source="EQUNR"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="BAUTL" source="BAUTL"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="IWERK" source="IWERK"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="AUART" source="AUART"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="QMART" source="QMART"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="GEWRK" source="GEWRK"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="WPGRP" source="WPGRP"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="ILART" source="ILART"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="GSBER" source="GSBER"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="PRIOK" source="PRIOK"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="NO_AUFRELKZ" source="NO_AUFRELKZ"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="TASK_DETERMINE" source="TASK_DETERMINE"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="PLNTY" source="PLNTY"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="PLNNR" source="PLNNR"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="PLNAL" source="PLNAL"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="APFKT" source="APFKT"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="ANLZU" source="ANLZU"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="JOIN$WARPL$WARPL" source="WARPL"/>
+    </input>
+    <input node="P_MPLA">
+      <mapping xsi:type="Calculation:AttributeMapping" target="TPLNR" source="TPLNR"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="JOIN$WARPL$WARPL" source="WARPL"/>
+    </input>
+    <joinAttribute name="JOIN$WARPL$WARPL"/>
+  </calculationView>
+</calculationViews>
+
+<logicalModel id="Join_1">
+  <attributes>
+    <attribute id="MANDT" order="1" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="MANDT"/>
+      <keyMapping columnObjectName="Join_1" columnName="MANDT"/>
+    </attribute>
+    <attribute id="WARPL" order="3" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="WARPL"/>
+      <keyMapping columnObjectName="Join_1" columnName="WARPL"/>
+    </attribute>
+    <attribute id="WPPOS" order="4" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="WPPOS"/>
+      <keyMapping columnObjectName="Join_1" columnName="WPPOS"/>
+    </attribute>
+    <attribute id="PSTXT" order="5" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="PSTXT"/>
+      <keyMapping columnObjectName="Join_1" columnName="PSTXT"/>
+    </attribute>
+    <attribute id="EQUNR" order="6" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="EQUNR"/>
+      <keyMapping columnObjectName="Join_1" columnName="EQUNR"/>
+    </attribute>
+    <attribute id="BAUTL" order="7" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="BAUTL"/>
+      <keyMapping columnObjectName="Join_1" columnName="BAUTL"/>
+    </attribute>
+    <attribute id="IWERK" order="8" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="IWERK"/>
+      <keyMapping columnObjectName="Join_1" columnName="IWERK"/>
+    </attribute>
+    <attribute id="AUART" order="9" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="AUART"/>
+      <keyMapping columnObjectName="Join_1" columnName="AUART"/>
+    </attribute>
+    <attribute id="QMART" order="10" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="QMART"/>
+      <keyMapping columnObjectName="Join_1" columnName="QMART"/>
+    </attribute>
+    <attribute id="GEWRK" order="11" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="GEWRK"/>
+      <keyMapping columnObjectName="Join_1" columnName="GEWRK"/>
+    </attribute>
+    <attribute id="WPGRP" order="12" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="WPGRP"/>
+      <keyMapping columnObjectName="Join_1" columnName="WPGRP"/>
+    </attribute>
+    <attribute id="ILART" order="13" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="ILART"/>
+      <keyMapping columnObjectName="Join_1" columnName="ILART"/>
+    </attribute>
+    <attribute id="GSBER" order="14" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="GSBER"/>
+      <keyMapping columnObjectName="Join_1" columnName="GSBER"/>
+    </attribute>
+    <attribute id="PRIOK" order="15" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="PRIOK"/>
+      <keyMapping columnObjectName="Join_1" columnName="PRIOK"/>
+    </attribute>
+    <attribute id="NO_AUFRELKZ" order="16" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="NO_AUFRELKZ"/>
+      <keyMapping columnObjectName="Join_1" columnName="NO_AUFRELKZ"/>
+    </attribute>
+    <attribute id="TASK_DETERMINE" order="17" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="TASK_DETERMINE"/>
+      <keyMapping columnObjectName="Join_1" columnName="TASK_DETERMINE"/>
+    </attribute>
+    <attribute id="PLNTY" order="18" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="PLNTY"/>
+      <keyMapping columnObjectName="Join_1" columnName="PLNTY"/>
+    </attribute>
+    <attribute id="PLNNR" order="19" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="PLNNR"/>
+      <keyMapping columnObjectName="Join_1" columnName="PLNNR"/>
+    </attribute>
+    <attribute id="PLNAL" order="20" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="PLNAL"/>
+      <keyMapping columnObjectName="Join_1" columnName="PLNAL"/>
+    </attribute>
+    <attribute id="ANLZU" order="22" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="ANLZU"/>
+      <keyMapping columnObjectName="Join_1" columnName="ANLZU"/>
+    </attribute>
+    <attribute id="TPLNR" order="23" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="TPLNR"/>
+      <keyMapping columnObjectName="Join_1" columnName="TPLNR"/>
+    </attribute>
+  </attributes>
+  <calculatedAttributes/>
+  <baseMeasures>
+    <measure id="COUNT" order="2" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="COUNT"/>
+      <measureMapping columnObjectName="Join_1" columnName="COUNT"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+    <measure id="APFKT" order="21" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="APFKT"/>
+      <measureMapping columnObjectName="Join_1" columnName="APFKT"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+  </baseMeasures>
+  <calculatedMeasures/>
+  <restrictedMeasures/>
+  <localDimensions/>
+</logicalModel>
+<layout>
+  <shapes>
+    <shape expanded="true" modelObjectName="Output" modelObjectNameSpace="MeasureGroup">
+      <upperLeftCorner x="40" y="85"/>
+    </shape>
+    <shape expanded="true" modelObjectName="P_MPOS" modelObjectNameSpace="CalculationView">
+      <upperLeftCorner x="-46" y="355"/>
+      <rectangleSize height="30" width="160"/>
+    </shape>
+    <shape expanded="true" modelObjectName="P_MPLA" modelObjectNameSpace="CalculationView">
+      <upperLeftCorner x="189" y="355"/>
+      <rectangleSize height="30" width="160"/>
+    </shape>
+  
+    
+  
+    <shape expanded="true" modelObjectName="Join_1" modelObjectNameSpace="CalculationView">
+      <upperLeftCorner x="61" y="206"/>
+      <rectangleSize height="30" width="160"/>
+    </shape>
+    <shape modelObjectName="P_MPOS" modelObjectNameSpace="Join_1" modelObjectType="JoinNodeInput" multiJoinViewNodeName="Join_1">
+      <upperLeftCorner x="20" y="30"/>
+      <rectangleSize width="204"/>
+    </shape>
+    <shape modelObjectName="P_MPLA" modelObjectNameSpace="Join_1" modelObjectType="JoinNodeInput" multiJoinViewNodeName="Join_1">
+      <upperLeftCorner x="320" y="30"/>
+      <rectangleSize width="145"/>
+    </shape></shapes>
+</layout>
+</Calculation:scenario>

@@ -1,0 +1,305 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Calculation:scenario xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:Calculation="http://www.sap.com/ndb/BiModelCalculation.ecore" id="DM-Cleasing.CV_Plantillas.Material_Characteristics::CV_MaterialCharacteristics_CurrencyValueAllocation" applyPrivilegeType="NONE" dataCategory="CUBE" schemaVersion="3.0" hierarchyGeneration="SQL" outputViewType="Aggregation" cacheInvalidationPeriod="NONE" enforceSqlExecution="true" application="BAS">
+<descriptions defaultDescription="CV_MaterialCharacteristics_NumericalValueAllocation"/>
+<localVariables/>
+<variableMappings/>
+<dataSources>
+  <DataSource id="DM-Cleasing.tablas_sap_qas::CV_KSSK">
+    <resourceUri>DM-Cleasing.tablas_sap_qas::CV_KSSK</resourceUri>
+  </DataSource>
+  <DataSource id="DM-Cleasing.tablas_sap_qas::CV_KLAH">
+    <resourceUri>DM-Cleasing.tablas_sap_qas::CV_KLAH</resourceUri>
+  </DataSource>
+  <DataSource id="DM-Cleasing.tablas_sap_qas::CV_CABN">
+    <resourceUri>DM-Cleasing.tablas_sap_qas::CV_CABN</resourceUri>
+  </DataSource>
+  <DataSource id="DM-Cleasing.tablas_sap_qas::CV_AUSP">
+    <resourceUri>DM-Cleasing.tablas_sap_qas::CV_AUSP</resourceUri>
+  </DataSource>
+</dataSources>
+<snapshotProcedures/>
+<calculationViews>
+  <calculationView xsi:type="Calculation:ProjectionView" id="Projection_KSSK">
+    <viewAttributes>
+      <viewAttribute id="MANDT"/>
+      <viewAttribute id="COUNT"/>
+      <viewAttribute id="KLART"/>
+      <viewAttribute id="OBJEK"/>
+      <viewAttribute id="CLINT"/>
+    </viewAttributes>
+    <calculatedViewAttributes/>
+    <input node="DM-Cleasing.tablas_sap_qas::CV_KSSK"/>
+  </calculationView>
+  <calculationView xsi:type="Calculation:ProjectionView" id="Projection_KLAH">
+    <viewAttributes>
+      <viewAttribute id="CLASS"/>
+      <viewAttribute id="CLINT"/>
+    </viewAttributes>
+    <calculatedViewAttributes/>
+    <input node="DM-Cleasing.tablas_sap_qas::CV_KLAH"/>
+  </calculationView>
+  <calculationView xsi:type="Calculation:ProjectionView" id="Projection_CABN">
+    <viewAttributes>
+      <viewAttribute id="ATNAM"/>
+      <viewAttribute id="ATINN"/>
+      <viewAttribute id="ATFOR"/>
+    </viewAttributes>
+    <calculatedViewAttributes/>
+    <input node="DM-Cleasing.tablas_sap_qas::CV_CABN"/>
+  </calculationView>
+  <calculationView xsi:type="Calculation:ProjectionView" id="Projection_AUSP">
+    <viewAttributes>
+      <viewAttribute id="ATZHL"/>
+      <viewAttribute id="ATFLV"/>
+      <viewAttribute id="ATFLB"/>
+      <viewAttribute id="ATCOD"/>
+      <viewAttribute id="KLART"/>
+      <viewAttribute id="ATINN"/>
+      <viewAttribute id="OBJEK"/>
+    </viewAttributes>
+    <calculatedViewAttributes/>
+    <input node="DM-Cleasing.tablas_sap_qas::CV_AUSP"/>
+  </calculationView>
+  <calculationView xsi:type="Calculation:JoinView" id="Join_1" cardinality="CN_N" joinType="leftOuter">
+    <viewAttributes>
+      <viewAttribute id="ATZHL"/>
+      <viewAttribute id="ATFLV" aggregationType="sum"/>
+      <viewAttribute id="ATFLB" aggregationType="sum"/>
+      <viewAttribute id="ATCOD"/>
+      <viewAttribute id="KLART"/>
+      <viewAttribute id="ATINN"/>
+      <viewAttribute id="OBJEK"/>
+      <viewAttribute id="ATNAM"/>
+      <viewAttribute id="ATFOR"/>
+      <viewAttribute hidden="true" id="JOIN$ATINN$ATINN"/>
+    </viewAttributes>
+    <calculatedViewAttributes/>
+    <input node="Projection_AUSP">
+      <mapping xsi:type="Calculation:AttributeMapping" target="ATZHL" source="ATZHL"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="ATFLV" source="ATFLV"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="ATFLB" source="ATFLB"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="ATCOD" source="ATCOD"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="KLART" source="KLART"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="ATINN" source="ATINN"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="OBJEK" source="OBJEK"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="JOIN$ATINN$ATINN" source="ATINN"/>
+    </input>
+    <input node="Projection_CABN">
+      <mapping xsi:type="Calculation:AttributeMapping" target="ATNAM" source="ATNAM"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="ATFOR" source="ATFOR"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="JOIN$ATINN$ATINN" source="ATINN"/>
+    </input>
+    <joinAttribute name="JOIN$ATINN$ATINN"/>
+  </calculationView>
+  <calculationView xsi:type="Calculation:JoinView" id="Join_2" cardinality="CN_N" joinType="leftOuter">
+    <viewAttributes>
+      <viewAttribute id="ATZHL"/>
+      <viewAttribute id="ATFLV" aggregationType="sum"/>
+      <viewAttribute id="ATFLB" aggregationType="sum"/>
+      <viewAttribute id="ATCOD"/>
+      <viewAttribute id="KLART"/>
+      <viewAttribute id="ATINN"/>
+      <viewAttribute id="OBJEK"/>
+      <viewAttribute id="ATNAM"/>
+      <viewAttribute id="ATFOR"/>
+      <viewAttribute id="MANDT"/>
+      <viewAttribute id="COUNT" aggregationType="sum"/>
+      <viewAttribute id="CLINT"/>
+      <viewAttribute hidden="true" id="JOIN$OBJEK$OBJEK"/>
+      <viewAttribute hidden="true" id="JOIN$KLART$KLART"/>
+    </viewAttributes>
+    <calculatedViewAttributes/>
+    <input node="Join_1">
+      <mapping xsi:type="Calculation:AttributeMapping" target="ATZHL" source="ATZHL"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="ATFLV" source="ATFLV"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="ATFLB" source="ATFLB"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="ATCOD" source="ATCOD"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="KLART" source="KLART"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="ATINN" source="ATINN"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="OBJEK" source="OBJEK"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="ATNAM" source="ATNAM"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="ATFOR" source="ATFOR"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="JOIN$OBJEK$OBJEK" source="OBJEK"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="JOIN$KLART$KLART" source="KLART"/>
+    </input>
+    <input node="Projection_KSSK">
+      <mapping xsi:type="Calculation:AttributeMapping" target="MANDT" source="MANDT"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="COUNT" source="COUNT"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="CLINT" source="CLINT"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="JOIN$OBJEK$OBJEK" source="OBJEK"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="JOIN$KLART$KLART" source="KLART"/>
+    </input>
+    <joinAttribute name="JOIN$OBJEK$OBJEK"/>
+    <joinAttribute name="JOIN$KLART$KLART"/>
+  </calculationView>
+  <calculationView xsi:type="Calculation:JoinView" id="Join_3" cardinality="CN_N" joinType="inner">
+    <viewAttributes>
+      <viewAttribute id="MANDT"/>
+      <viewAttribute id="ATZHL"/>
+      <viewAttribute id="ATFLV" aggregationType="sum"/>
+      <viewAttribute id="ATFLB" aggregationType="sum"/>
+      <viewAttribute id="ATCOD"/>
+      <viewAttribute id="KLART"/>
+      <viewAttribute id="ATINN"/>
+      <viewAttribute id="OBJEK"/>
+      <viewAttribute id="ATNAM"/>
+      <viewAttribute id="ATFOR"/>
+      <viewAttribute id="COUNT" aggregationType="sum"/>
+      <viewAttribute id="CLINT"/>
+      <viewAttribute id="CLASS"/>
+      <viewAttribute hidden="true" id="JOIN$CLINT$CLINT"/>
+    </viewAttributes>
+    <calculatedViewAttributes/>
+    <input node="Join_2">
+      <mapping xsi:type="Calculation:AttributeMapping" target="MANDT" source="MANDT"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="ATZHL" source="ATZHL"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="ATFLV" source="ATFLV"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="ATFLB" source="ATFLB"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="ATCOD" source="ATCOD"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="KLART" source="KLART"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="ATINN" source="ATINN"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="OBJEK" source="OBJEK"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="ATNAM" source="ATNAM"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="ATFOR" source="ATFOR"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="COUNT" source="COUNT"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="CLINT" source="CLINT"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="JOIN$CLINT$CLINT" source="CLINT"/>
+    </input>
+    <input node="Projection_KLAH">
+      <mapping xsi:type="Calculation:AttributeMapping" target="CLASS" source="CLASS"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="JOIN$CLINT$CLINT" source="CLINT"/>
+    </input>
+    <joinAttribute name="JOIN$CLINT$CLINT"/>
+  </calculationView>
+</calculationViews>
+
+<logicalModel id="Join_3">
+  <attributes>
+    <attribute id="MANDT" order="1" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="MANDT"/>
+      <keyMapping columnObjectName="Join_3" columnName="MANDT"/>
+    </attribute>
+    <attribute id="ATZHL" order="2" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="ATZHL"/>
+      <keyMapping columnObjectName="Join_3" columnName="ATZHL"/>
+    </attribute>
+    <attribute id="ATCOD" order="5" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="ATCOD"/>
+      <keyMapping columnObjectName="Join_3" columnName="ATCOD"/>
+    </attribute>
+    <attribute id="KLART" order="6" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="KLART"/>
+      <keyMapping columnObjectName="Join_3" columnName="KLART"/>
+    </attribute>
+    <attribute id="ATINN" order="7" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="ATINN"/>
+      <keyMapping columnObjectName="Join_3" columnName="ATINN"/>
+    </attribute>
+    <attribute id="OBJEK" order="8" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="OBJEK"/>
+      <keyMapping columnObjectName="Join_3" columnName="OBJEK"/>
+    </attribute>
+    <attribute id="ATNAM" order="9" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="ATNAM"/>
+      <keyMapping columnObjectName="Join_3" columnName="ATNAM"/>
+    </attribute>
+    <attribute id="ATFOR" order="10" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="ATFOR"/>
+      <keyMapping columnObjectName="Join_3" columnName="ATFOR"/>
+    </attribute>
+    <attribute id="CLINT" order="12" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="CLINT"/>
+      <keyMapping columnObjectName="Join_3" columnName="CLINT"/>
+    </attribute>
+    <attribute id="CLASS" order="13" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="CLASS"/>
+      <keyMapping columnObjectName="Join_3" columnName="CLASS"/>
+    </attribute>
+  </attributes>
+  <calculatedAttributes/>
+  <baseMeasures>
+    <measure id="ATFLV" order="3" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="ATFLV"/>
+      <measureMapping columnObjectName="Join_3" columnName="ATFLV"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+    <measure id="ATFLB" order="4" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="ATFLB"/>
+      <measureMapping columnObjectName="Join_3" columnName="ATFLB"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+    <measure id="COUNT" order="11" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="COUNT"/>
+      <measureMapping columnObjectName="Join_3" columnName="COUNT"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+  </baseMeasures>
+  <calculatedMeasures/>
+  <restrictedMeasures/>
+  <localDimensions/>
+</logicalModel>
+<layout>
+  <shapes>
+    <shape expanded="true" modelObjectName="Output" modelObjectNameSpace="MeasureGroup">
+      <upperLeftCorner x="100" y="105"/>
+    
+      <rectangleSize width="160"/>
+    </shape>
+    
+  
+    <shape expanded="true" modelObjectName="Projection_KSSK" modelObjectNameSpace="CalculationView">
+      <upperLeftCorner x="36" y="565"/>
+      <rectangleSize height="30" width="160"/>
+    </shape>
+    <shape expanded="true" modelObjectName="Projection_KLAH" modelObjectNameSpace="CalculationView">
+      <upperLeftCorner x="141" y="406"/>
+      <rectangleSize height="30" width="160"/>
+    </shape>
+    <shape expanded="true" modelObjectName="Projection_CABN" modelObjectNameSpace="CalculationView">
+      <upperLeftCorner x="-153" y="529"/>
+      <rectangleSize height="30" width="160"/>
+    </shape>
+    <shape expanded="true" modelObjectName="Projection_AUSP" modelObjectNameSpace="CalculationView">
+      <upperLeftCorner x="-328" y="529"/>
+      <rectangleSize height="30" width="160"/>
+    </shape>
+    <shape expanded="true" modelObjectName="Join_1" modelObjectNameSpace="CalculationView">
+      <upperLeftCorner x="-162" y="549"/>
+      <rectangleSize height="30" width="160"/>
+    </shape>
+  
+    <shape modelObjectName="Projection_AUSP" modelObjectNameSpace="Join_1" modelObjectType="JoinNodeInput">
+      <upperLeftCorner x="20" y="30"/>
+      <rectangleSize width="250"/>
+    </shape>
+    <shape modelObjectName="Projection_CABN" modelObjectNameSpace="Join_1" modelObjectType="JoinNodeInput">
+      <upperLeftCorner x="320" y="30"/>
+      <rectangleSize width="250"/>
+    </shape>
+    <shape expanded="true" modelObjectName="Join_2" modelObjectNameSpace="CalculationView">
+      <upperLeftCorner x="-57" y="406"/>
+      <rectangleSize height="30" width="160"/>
+    </shape>
+    <shape modelObjectName="Join_1" modelObjectNameSpace="Join_2" modelObjectType="JoinNodeInput">
+      <upperLeftCorner x="20" y="30"/>
+      <rectangleSize width="143.68359375"/>
+    </shape>
+    <shape modelObjectName="Projection_KSSK" modelObjectNameSpace="Join_2" modelObjectType="JoinNodeInput">
+      <upperLeftCorner x="320" y="30"/>
+      <rectangleSize width="162.689453125"/>
+    </shape>
+    <shape expanded="true" modelObjectName="Join_3" modelObjectNameSpace="CalculationView">
+      <upperLeftCorner x="53" y="234"/>
+      <rectangleSize height="30" width="160"/>
+    </shape>
+    <shape modelObjectName="Join_2" modelObjectNameSpace="Join_3" modelObjectType="JoinNodeInput">
+      <upperLeftCorner x="20" y="30"/>
+      <rectangleSize width="145.10693359375"/>
+    </shape>
+    <shape modelObjectName="Projection_KLAH" modelObjectNameSpace="Join_3" modelObjectType="JoinNodeInput">
+      <upperLeftCorner x="320" y="30"/>
+      <rectangleSize width="162.677734375"/>
+    </shape>
+  </shapes>
+</layout>
+</Calculation:scenario>

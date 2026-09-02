@@ -1,0 +1,274 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Calculation:scenario xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:Calculation="http://www.sap.com/ndb/BiModelCalculation.ecore" id="DM-Cleasing.CV_Plantillas.Work_Center::CV_WorkCenter_CapacityDescription" applyPrivilegeType="NONE" dataCategory="CUBE" schemaVersion="3.0" hierarchyGeneration="SQL" outputViewType="Aggregation" cacheInvalidationPeriod="NONE" enforceSqlExecution="true" application="BAS">
+<descriptions defaultDescription="CV_WorkCenter_CapacityDescription"/>
+<localVariables/>
+<variableMappings/>
+<dataSources>
+  <DataSource id="DM-Cleasing.tablas_sap_qas::CV_CRHD">
+    <resourceUri>DM-Cleasing.tablas_sap_qas::CV_CRHD</resourceUri>
+  </DataSource>
+  <DataSource id="DM-Cleasing.tablas_sap_qas::CV_CRCA">
+    <resourceUri>DM-Cleasing.tablas_sap_qas::CV_CRCA</resourceUri>
+  </DataSource>
+  <DataSource id="DM-Cleasing.tablas_sap_qas::CV_KAKO">
+    <resourceUri>DM-Cleasing.tablas_sap_qas::CV_KAKO</resourceUri>
+  </DataSource>
+  <DataSource id="DM-Cleasing.tablas_sap_qas::CV_CRTX">
+    <resourceUri>DM-Cleasing.tablas_sap_qas::CV_CRTX</resourceUri>
+  </DataSource>
+</dataSources>
+<snapshotProcedures/>
+<calculationViews>
+  <calculationView xsi:type="Calculation:ProjectionView" id="CRHD">
+    <viewAttributes>
+      <viewAttribute id="MANDT"/>
+      <viewAttribute id="COUNT"/>
+      <viewAttribute id="OBJTY"/>
+      <viewAttribute id="OBJID"/>
+      <viewAttribute id="ARBPL"/>
+      <viewAttribute id="WERKS"/>
+      <viewAttribute id="KAPID"/>
+    </viewAttributes>
+    <calculatedViewAttributes/>
+    <input node="DM-Cleasing.tablas_sap_qas::CV_CRHD"/>
+  </calculationView>
+  <calculationView xsi:type="Calculation:ProjectionView" id="CRCA">
+    <viewAttributes>
+      <viewAttribute id="OBJTY"/>
+      <viewAttribute id="OBJID"/>
+      <viewAttribute id="MANDT"/>
+      <viewAttribute id="COUNT"/>
+      <viewAttribute id="CANUM"/>
+    </viewAttributes>
+    <calculatedViewAttributes/>
+    <input node="DM-Cleasing.tablas_sap_qas::CV_CRCA"/>
+  </calculationView>
+  <calculationView xsi:type="Calculation:ProjectionView" id="KAKO">
+    <viewAttributes>
+      <viewAttribute id="MANDT"/>
+      <viewAttribute id="COUNT"/>
+      <viewAttribute id="NAME"/>
+      <viewAttribute id="KAPID"/>
+    </viewAttributes>
+    <calculatedViewAttributes/>
+    <input node="DM-Cleasing.tablas_sap_qas::CV_KAKO"/>
+  </calculationView>
+  <calculationView xsi:type="Calculation:ProjectionView" id="CRTX">
+    <viewAttributes>
+      <viewAttribute id="OBJTY"/>
+      <viewAttribute id="OBJID"/>
+      <viewAttribute id="MANDT"/>
+      <viewAttribute id="COUNT"/>
+      <viewAttribute id="SPRAS"/>
+    </viewAttributes>
+    <calculatedViewAttributes/>
+    <input node="DM-Cleasing.tablas_sap_qas::CV_CRTX"/>
+  </calculationView>
+  <calculationView xsi:type="Calculation:JoinView" id="Join_1_1" cardinality="CN_1" joinType="leftOuter" multiJoinNode="Join_1" multiJoinCentralTable="CRHD" multiJoinOrder="Outside In">
+    <viewAttributes>
+      <viewAttribute id="MANDT"/>
+      <viewAttribute id="COUNT" aggregationType="sum"/>
+      <viewAttribute id="OBJTY"/>
+      <viewAttribute id="OBJID"/>
+      <viewAttribute id="ARBPL"/>
+      <viewAttribute id="WERKS"/>
+      <viewAttribute id="CANUM"/>
+      <viewAttribute id="KAPID"/>
+      <viewAttribute hidden="true" id="JOIN$OBJTY$OBJTY"/>
+      <viewAttribute hidden="true" id="JOIN$OBJID$OBJID"/>
+    </viewAttributes>
+    <calculatedViewAttributes/>
+    <input node="CRHD">
+      <mapping xsi:type="Calculation:AttributeMapping" target="MANDT" source="MANDT"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="COUNT" source="COUNT"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="OBJTY" source="OBJTY"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="OBJID" source="OBJID"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="ARBPL" source="ARBPL"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="WERKS" source="WERKS"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="KAPID" source="KAPID"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="JOIN$OBJTY$OBJTY" source="OBJTY"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="JOIN$OBJID$OBJID" source="OBJID"/>
+    </input>
+    <input node="CRCA">
+      <mapping xsi:type="Calculation:AttributeMapping" target="CANUM" source="CANUM"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="JOIN$OBJTY$OBJTY" source="OBJTY"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="JOIN$OBJID$OBJID" source="OBJID"/>
+    </input>
+    <joinAttribute name="JOIN$OBJTY$OBJTY"/>
+    <joinAttribute name="JOIN$OBJID$OBJID"/>
+  </calculationView>
+  <calculationView xsi:type="Calculation:JoinView" id="Join_1_2" cardinality="CN_1" joinType="leftOuter" multiJoinNode="Join_1" multiJoinCentralTable="CRHD" multiJoinOrder="Outside In">
+    <viewAttributes>
+      <viewAttribute id="MANDT"/>
+      <viewAttribute id="COUNT" aggregationType="sum"/>
+      <viewAttribute id="OBJTY"/>
+      <viewAttribute id="OBJID"/>
+      <viewAttribute id="ARBPL"/>
+      <viewAttribute id="WERKS"/>
+      <viewAttribute id="CANUM"/>
+      <viewAttribute id="SPRAS"/>
+      <viewAttribute id="KAPID"/>
+      <viewAttribute hidden="true" id="JOIN$OBJTY$OBJTY"/>
+      <viewAttribute hidden="true" id="JOIN$OBJID$OBJID"/>
+    </viewAttributes>
+    <calculatedViewAttributes/>
+    <input node="Join_1_1">
+      <mapping xsi:type="Calculation:AttributeMapping" target="MANDT" source="MANDT"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="COUNT" source="COUNT"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="OBJTY" source="OBJTY"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="OBJID" source="OBJID"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="ARBPL" source="ARBPL"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="WERKS" source="WERKS"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="CANUM" source="CANUM"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="KAPID" source="KAPID"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="JOIN$OBJTY$OBJTY" source="OBJTY"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="JOIN$OBJID$OBJID" source="OBJID"/>
+    </input>
+    <input node="CRTX">
+      <mapping xsi:type="Calculation:AttributeMapping" target="SPRAS" source="SPRAS"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="JOIN$OBJTY$OBJTY" source="OBJTY"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="JOIN$OBJID$OBJID" source="OBJID"/>
+    </input>
+    <joinAttribute name="JOIN$OBJTY$OBJTY"/>
+    <joinAttribute name="JOIN$OBJID$OBJID"/>
+  </calculationView>
+  <calculationView xsi:type="Calculation:JoinView" id="Join_2" cardinality="CN_1" joinType="leftOuter">
+    <viewAttributes>
+      <viewAttribute id="MANDT"/>
+      <viewAttribute id="COUNT" aggregationType="sum"/>
+      <viewAttribute id="OBJTY"/>
+      <viewAttribute id="OBJID"/>
+      <viewAttribute id="ARBPL"/>
+      <viewAttribute id="WERKS"/>
+      <viewAttribute id="CANUM"/>
+      <viewAttribute id="SPRAS"/>
+      <viewAttribute id="KAPID"/>
+      <viewAttribute id="NAME"/>
+      <viewAttribute hidden="true" id="JOIN$KAPID$KAPID"/>
+    </viewAttributes>
+    <calculatedViewAttributes/>
+    <input node="Join_1_2">
+      <mapping xsi:type="Calculation:AttributeMapping" target="MANDT" source="MANDT"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="COUNT" source="COUNT"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="OBJTY" source="OBJTY"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="OBJID" source="OBJID"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="ARBPL" source="ARBPL"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="WERKS" source="WERKS"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="CANUM" source="CANUM"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="SPRAS" source="SPRAS"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="KAPID" source="KAPID"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="JOIN$KAPID$KAPID" source="KAPID"/>
+    </input>
+    <input node="KAKO">
+      <mapping xsi:type="Calculation:AttributeMapping" target="NAME" source="NAME"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="JOIN$KAPID$KAPID" source="KAPID"/>
+    </input>
+    <joinAttribute name="JOIN$KAPID$KAPID"/>
+  </calculationView>
+</calculationViews>
+
+<logicalModel id="Join_2">
+  <attributes>
+    <attribute id="MANDT" order="1" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Mandante"/>
+      <keyMapping columnObjectName="Join_2" columnName="MANDT"/>
+    </attribute>
+    <attribute id="OBJTY" order="3" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="CIM Tipo de objeto del recurso"/>
+      <keyMapping columnObjectName="Join_2" columnName="OBJTY"/>
+    </attribute>
+    <attribute id="OBJID" order="4" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Recursos empleados identificación de objeto"/>
+      <keyMapping columnObjectName="Join_2" columnName="OBJID"/>
+    </attribute>
+    <attribute id="ARBPL" order="5" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Puesto de trabajo"/>
+      <keyMapping columnObjectName="Join_2" columnName="ARBPL"/>
+    </attribute>
+    <attribute id="WERKS" order="6" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Centro"/>
+      <keyMapping columnObjectName="Join_2" columnName="WERKS"/>
+    </attribute>
+    <attribute id="CANUM" order="7" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Número de asignación de capacidad"/>
+      <keyMapping columnObjectName="Join_2" columnName="CANUM"/>
+    </attribute>
+    <attribute id="SPRAS" order="8" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Clave de idioma"/>
+      <keyMapping columnObjectName="Join_2" columnName="SPRAS"/>
+    </attribute>
+    <attribute id="KAPID" order="9" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="ID de la capacidad"/>
+      <keyMapping columnObjectName="Join_2" columnName="KAPID"/>
+    </attribute>
+    <attribute id="NAME" order="10" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Nombre de la capacidad"/>
+      <keyMapping columnObjectName="Join_2" columnName="NAME"/>
+    </attribute>
+  </attributes>
+  <calculatedAttributes/>
+  <baseMeasures>
+    <measure id="COUNT" order="2" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="COUNT"/>
+      <measureMapping columnObjectName="Join_2" columnName="COUNT"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+  </baseMeasures>
+  <calculatedMeasures/>
+  <restrictedMeasures/>
+  <localDimensions/>
+</logicalModel>
+<layout>
+  <shapes>
+    <shape expanded="true" modelObjectName="Output" modelObjectNameSpace="MeasureGroup">
+      <upperLeftCorner x="40" y="85"/>
+    </shape>
+    
+  
+    <shape expanded="true" modelObjectName="CRHD" modelObjectNameSpace="CalculationView">
+      <upperLeftCorner x="-264" y="492"/>
+      <rectangleSize height="30" width="160"/>
+    </shape>
+    <shape expanded="true" modelObjectName="CRCA" modelObjectNameSpace="CalculationView">
+      <upperLeftCorner x="-68" y="492"/>
+      <rectangleSize height="30" width="160"/>
+    </shape>
+    <shape expanded="true" modelObjectName="KAKO" modelObjectNameSpace="CalculationView">
+      <upperLeftCorner x="180" y="336"/>
+      <rectangleSize height="30" width="160"/>
+    </shape>
+    <shape expanded="true" modelObjectName="CRTX" modelObjectNameSpace="CalculationView">
+      <upperLeftCorner x="111" y="482"/>
+      <rectangleSize height="30" width="160"/>
+    </shape>
+    <shape expanded="true" modelObjectName="Join_1" modelObjectNameSpace="CalculationView">
+      <upperLeftCorner x="-58" y="336"/>
+      <rectangleSize height="30" width="160"/>
+    </shape>
+    <shape modelObjectName="CRHD" modelObjectNameSpace="Join_1" modelObjectType="JoinNodeInput" multiJoinViewNodeName="Join_1">
+      <upperLeftCorner x="20" y="30"/>
+      <rectangleSize width="250"/>
+    </shape>
+    <shape modelObjectName="CRCA" modelObjectNameSpace="Join_1" modelObjectType="JoinNodeInput" multiJoinViewNodeName="Join_1">
+      <upperLeftCorner x="277" y="190"/>
+      <rectangleSize width="146.33154296875"/>
+    </shape>
+    <shape modelObjectName="CRTX" modelObjectNameSpace="Join_1" modelObjectType="JoinNodeInput" multiJoinViewNodeName="Join_1">
+      <upperLeftCorner x="280" y="33"/>
+      <rectangleSize width="145.10693359375"/>
+    </shape>
+    <shape expanded="true" modelObjectName="Join_2" modelObjectNameSpace="CalculationView">
+      <upperLeftCorner x="92" y="192"/>
+      <rectangleSize height="30" width="160"/>
+    </shape>
+    <shape modelObjectName="Join_1_2" modelObjectNameSpace="Join_2" modelObjectType="JoinNodeInput">
+      <upperLeftCorner x="20" y="30"/>
+      <rectangleSize width="250"/>
+    </shape>
+    <shape modelObjectName="KAKO" modelObjectNameSpace="Join_2" modelObjectType="JoinNodeInput">
+      <upperLeftCorner x="320" y="30"/>
+      <rectangleSize width="250"/>
+    </shape>
+  </shapes>
+</layout>
+</Calculation:scenario>

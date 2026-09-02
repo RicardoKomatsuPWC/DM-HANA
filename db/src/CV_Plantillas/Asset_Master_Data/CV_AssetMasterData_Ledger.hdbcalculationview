@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Calculation:scenario xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:Calculation="http://www.sap.com/ndb/BiModelCalculation.ecore" id="DM-Cleasing.CV_Plantillas.Asset_Master_Data::CV_AssetMasterData_Ledger" applyPrivilegeType="NONE" dataCategory="CUBE" schemaVersion="3.0" hierarchyGeneration="SQL" outputViewType="Aggregation" application="BAS" cacheInvalidationPeriod="NONE" enforceSqlExecution="true">
+<descriptions defaultDescription="CV_AssetMasterData_Origin"/>
+<localVariables/>
+<variableMappings/>
+<dataSources>
+  <DataSource id="DM-Cleasing.tablas_sap_qas::CV_ANLA">
+    <resourceUri>DM-Cleasing.tablas_sap_qas::CV_ANLA</resourceUri>
+  </DataSource>
+</dataSources>
+<snapshotProcedures/>
+<calculationViews>
+  <calculationView xsi:type="Calculation:ProjectionView" id="Projection_ANLA">
+    <viewAttributes>
+      <viewAttribute id="MANDT"/>
+      <viewAttribute id="COUNT"/>
+      <viewAttribute id="BUKRS"/>
+      <viewAttribute id="ANLN1"/>
+      <viewAttribute id="ANLN2"/>
+      <viewAttribute id="XSPEB"/>
+      <viewAttribute id="AKTIV"/>
+      <viewAttribute id="DEAKT"/>
+    </viewAttributes>
+    <calculatedViewAttributes/>
+    <input node="DM-Cleasing.tablas_sap_qas::CV_ANLA"/>
+  </calculationView>
+</calculationViews>
+<logicalModel id="Projection_ANLA">
+  <attributes>
+    <attribute id="MANDT" order="1" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Mandante"/>
+      <keyMapping columnObjectName="Projection_ANLA" columnName="MANDT"/>
+    </attribute>
+    <attribute id="BUKRS" order="3" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Sociedad"/>
+      <keyMapping columnObjectName="Projection_ANLA" columnName="BUKRS"/>
+    </attribute>
+    <attribute id="ANLN1" order="4" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Número principal de activo fijo"/>
+      <keyMapping columnObjectName="Projection_ANLA" columnName="ANLN1"/>
+    </attribute>
+    <attribute id="ANLN2" order="5" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Subnúmero de activo fijo"/>
+      <keyMapping columnObjectName="Projection_ANLA" columnName="ANLN2"/>
+    </attribute>
+    <attribute id="XSPEB" order="6" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Indicador: AF bloqueado p.contabilizaciones alta"/>
+      <keyMapping columnObjectName="Projection_ANLA" columnName="XSPEB"/>
+    </attribute>
+    <attribute id="AKTIV" order="7" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Fecha de capitalización del activo fijo"/>
+      <keyMapping columnObjectName="Projection_ANLA" columnName="AKTIV"/>
+    </attribute>
+    <attribute id="DEAKT" order="8" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Fe.descapitalización"/>
+      <keyMapping columnObjectName="Projection_ANLA" columnName="DEAKT"/>
+    </attribute>
+  </attributes>
+  <calculatedAttributes/>
+  <baseMeasures>
+    <measure id="COUNT" order="2" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="COUNT"/>
+      <measureMapping columnObjectName="Projection_ANLA" columnName="COUNT"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+  </baseMeasures>
+  <calculatedMeasures/>
+  <restrictedMeasures/>
+  <localDimensions/>
+</logicalModel>
+<layout>
+  <shapes>
+    <shape expanded="true" modelObjectName="Output" modelObjectNameSpace="MeasureGroup">
+      <upperLeftCorner x="40" y="85"/>
+    </shape>
+  
+    <shape expanded="true" modelObjectName="Projection_ANLA" modelObjectNameSpace="CalculationView">
+      <upperLeftCorner x="100" y="211"/>
+      <rectangleSize height="30" width="160"/>
+    </shape>
+  </shapes>
+</layout>
+</Calculation:scenario>

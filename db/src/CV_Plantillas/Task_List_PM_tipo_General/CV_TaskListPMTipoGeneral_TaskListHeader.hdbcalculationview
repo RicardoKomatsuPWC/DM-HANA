@@ -1,0 +1,115 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Calculation:scenario xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:Calculation="http://www.sap.com/ndb/BiModelCalculation.ecore" id="DM-Cleasing.CV_Plantillas.Task_List_PM_tipo_General::CV_TaskListPMTipoGeneral_TaskListHeader" applyPrivilegeType="NONE" dataCategory="CUBE" schemaVersion="3.0" hierarchyGeneration="SQL" outputViewType="Aggregation" cacheInvalidationPeriod="NONE" enforceSqlExecution="true" application="BAS">
+<descriptions defaultDescription="CV_TaskListPMTipoGeneral_TaskListHeader"/>
+<localVariables/>
+<variableMappings/>
+<dataSources>
+  <DataSource id="DM-Cleasing.tablas_sap_qas::CV_PLKO">
+    <resourceUri>DM-Cleasing.tablas_sap_qas::CV_PLKO</resourceUri>
+  </DataSource>
+</dataSources>
+<snapshotProcedures/>
+<calculationViews>
+  <calculationView xsi:type="Calculation:ProjectionView" id="Projection_PLKO">
+    <viewAttributes>
+      <viewAttribute id="MANDT"/>
+      <viewAttribute id="COUNT"/>
+      <viewAttribute id="PLNNR"/>
+      <viewAttribute id="PLNAL"/>
+      <viewAttribute id="ANDAT"/>
+      <viewAttribute id="DATUV"/>
+      <viewAttribute id="KTEXT"/>
+      <viewAttribute id="WERKS"/>
+      <viewAttribute id="VERWE"/>
+      <viewAttribute id="STATU"/>
+      <viewAttribute id="STRAT"/>
+      <viewAttribute id="VAGRP"/>
+      <viewAttribute id="ANLZU"/>
+      <viewAttribute id="ISTRU"/>
+    </viewAttributes>
+    <calculatedViewAttributes/>
+    <input node="DM-Cleasing.tablas_sap_qas::CV_PLKO"/>
+  </calculationView>
+</calculationViews>
+
+<logicalModel id="Projection_PLKO">
+  <attributes>
+    <attribute id="MANDT" order="1" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Mandante"/>
+      <keyMapping columnObjectName="Projection_PLKO" columnName="MANDT"/>
+    </attribute>
+    <attribute id="PLNNR" order="3" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Clave de grupo hojas de ruta"/>
+      <keyMapping columnObjectName="Projection_PLKO" columnName="PLNNR"/>
+    </attribute>
+    <attribute id="PLNAL" order="4" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Contador grupo hojas ruta"/>
+      <keyMapping columnObjectName="Projection_PLKO" columnName="PLNAL"/>
+    </attribute>
+    <attribute id="ANDAT" order="5" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Fecha de creación registro"/>
+      <keyMapping columnObjectName="Projection_PLKO" columnName="ANDAT"/>
+    </attribute>
+    <attribute id="DATUV" order="6" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Fecha inicio validez"/>
+      <keyMapping columnObjectName="Projection_PLKO" columnName="DATUV"/>
+    </attribute>
+    <attribute id="KTEXT" order="7" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Txt.brv.HRuta"/>
+      <keyMapping columnObjectName="Projection_PLKO" columnName="KTEXT"/>
+    </attribute>
+    <attribute id="WERKS" order="8" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Centro"/>
+      <keyMapping columnObjectName="Projection_PLKO" columnName="WERKS"/>
+    </attribute>
+    <attribute id="VERWE" order="9" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Utilización de hoja de ruta"/>
+      <keyMapping columnObjectName="Projection_PLKO" columnName="VERWE"/>
+    </attribute>
+    <attribute id="STATU" order="10" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Status de hoja de ruta"/>
+      <keyMapping columnObjectName="Projection_PLKO" columnName="STATU"/>
+    </attribute>
+    <attribute id="STRAT" order="11" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Estrategia de mantenimiento"/>
+      <keyMapping columnObjectName="Projection_PLKO" columnName="STRAT"/>
+    </attribute>
+    <attribute id="VAGRP" order="12" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Grupo de planificación/Departamento responsable"/>
+      <keyMapping columnObjectName="Projection_PLKO" columnName="VAGRP"/>
+    </attribute>
+    <attribute id="ANLZU" order="13" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Estado de la instalación"/>
+      <keyMapping columnObjectName="Projection_PLKO" columnName="ANLZU"/>
+    </attribute>
+    <attribute id="ISTRU" order="14" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Conjunto"/>
+      <keyMapping columnObjectName="Projection_PLKO" columnName="ISTRU"/>
+    </attribute>
+  </attributes>
+  <calculatedAttributes/>
+  <baseMeasures>
+    <measure id="COUNT" order="2" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="COUNT"/>
+      <measureMapping columnObjectName="Projection_PLKO" columnName="COUNT"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+  </baseMeasures>
+  <calculatedMeasures/>
+  <restrictedMeasures/>
+  <localDimensions/>
+</logicalModel>
+<layout>
+  <shapes>
+    <shape expanded="true" modelObjectName="Output" modelObjectNameSpace="MeasureGroup">
+      <upperLeftCorner x="40" y="85"/>
+    </shape>
+    
+  
+    <shape expanded="true" modelObjectName="Projection_PLKO" modelObjectNameSpace="CalculationView">
+      <upperLeftCorner x="100" y="202"/>
+      <rectangleSize height="30" width="160"/>
+    </shape>
+  </shapes>
+</layout>
+</Calculation:scenario>

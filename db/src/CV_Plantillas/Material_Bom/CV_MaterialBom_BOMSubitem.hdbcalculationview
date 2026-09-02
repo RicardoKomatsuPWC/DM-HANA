@@ -1,0 +1,226 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Calculation:scenario xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:Calculation="http://www.sap.com/ndb/BiModelCalculation.ecore" id="DM-Cleasing.CV_Plantillas.Material_Bom::CV_MaterialBom_BOMSubitem" applyPrivilegeType="NONE" dataCategory="CUBE" schemaVersion="3.0" hierarchyGeneration="SQL" outputViewType="Aggregation" cacheInvalidationPeriod="NONE" enforceSqlExecution="true" application="BAS">
+<descriptions defaultDescription="CV_MaterialBom_BOMSubitem"/>
+<localVariables/>
+<variableMappings/>
+<dataSources>
+  <DataSource id="DM-Cleasing.tablas_sap_qas::CV_MAST">
+    <resourceUri>DM-Cleasing.tablas_sap_qas::CV_MAST</resourceUri>
+  </DataSource>
+  <DataSource id="DM-Cleasing.tablas_sap_qas::CV_STPU">
+    <resourceUri>DM-Cleasing.tablas_sap_qas::CV_STPU</resourceUri>
+  </DataSource>
+  <DataSource id="DM-Cleasing.tablas_sap_qas::CV_STPO">
+    <resourceUri>DM-Cleasing.tablas_sap_qas::CV_STPO</resourceUri>
+  </DataSource>
+</dataSources>
+<snapshotProcedures/>
+<calculationViews>
+  <calculationView xsi:type="Calculation:ProjectionView" id="Projection_MAST">
+    <viewAttributes>
+      <viewAttribute id="MANDT"/>
+      <viewAttribute id="COUNT"/>
+      <viewAttribute id="MATNR"/>
+      <viewAttribute id="WERKS"/>
+      <viewAttribute id="STLAN"/>
+      <viewAttribute id="STLAL"/>
+      <viewAttribute id="STLNR"/>
+    </viewAttributes>
+    <calculatedViewAttributes/>
+    <input node="DM-Cleasing.tablas_sap_qas::CV_MAST"/>
+  </calculationView>
+  <calculationView xsi:type="Calculation:ProjectionView" id="Projection_STPU">
+    <viewAttributes>
+      <viewAttribute id="UPOSZ"/>
+      <viewAttribute id="EBORT"/>
+      <viewAttribute id="UPMNG"/>
+      <viewAttribute id="UPTXT"/>
+      <viewAttribute id="STLNR"/>
+      <viewAttribute id="STPOZ"/>
+    </viewAttributes>
+    <calculatedViewAttributes/>
+    <input node="DM-Cleasing.tablas_sap_qas::CV_STPU"/>
+  </calculationView>
+  <calculationView xsi:type="Calculation:ProjectionView" id="Projection_STPO">
+    <viewAttributes>
+      <viewAttribute id="ITMID"/>
+      <viewAttribute id="STLNR"/>
+      <viewAttribute id="STPOZ"/>
+    </viewAttributes>
+    <calculatedViewAttributes/>
+    <input node="DM-Cleasing.tablas_sap_qas::CV_STPO"/>
+  </calculationView>
+  <calculationView xsi:type="Calculation:JoinView" id="Join_1_1" cardinality="CN_N" joinType="leftOuter" multiJoinNode="Join_1" multiJoinCentralTable="Projection_MAST" multiJoinOrder="Outside In">
+    <viewAttributes>
+      <viewAttribute id="UPOSZ"/>
+      <viewAttribute id="EBORT"/>
+      <viewAttribute id="UPMNG" aggregationType="sum"/>
+      <viewAttribute id="UPTXT"/>
+      <viewAttribute id="STPOZ"/>
+      <viewAttribute id="ITMID"/>
+      <viewAttribute id="STLNR"/>
+      <viewAttribute hidden="true" id="JOIN$STLNR$STLNR"/>
+      <viewAttribute hidden="true" id="JOIN$STPOZ$STPOZ"/>
+    </viewAttributes>
+    <calculatedViewAttributes/>
+    <input node="Projection_STPU">
+      <mapping xsi:type="Calculation:AttributeMapping" target="UPOSZ" source="UPOSZ"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="EBORT" source="EBORT"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="UPMNG" source="UPMNG"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="UPTXT" source="UPTXT"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="STPOZ" source="STPOZ"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="STLNR" source="STLNR"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="JOIN$STLNR$STLNR" source="STLNR"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="JOIN$STPOZ$STPOZ" source="STPOZ"/>
+    </input>
+    <input node="Projection_STPO">
+      <mapping xsi:type="Calculation:AttributeMapping" target="ITMID" source="ITMID"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="JOIN$STLNR$STLNR" source="STLNR"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="JOIN$STPOZ$STPOZ" source="STPOZ"/>
+    </input>
+    <joinAttribute name="JOIN$STLNR$STLNR"/>
+    <joinAttribute name="JOIN$STPOZ$STPOZ"/>
+  </calculationView>
+  <calculationView xsi:type="Calculation:JoinView" id="Join_1_2" cardinality="CN_N" joinType="leftOuter" multiJoinNode="Join_1" multiJoinCentralTable="Projection_MAST" multiJoinOrder="Outside In">
+    <viewAttributes>
+      <viewAttribute id="UPOSZ"/>
+      <viewAttribute id="EBORT"/>
+      <viewAttribute id="UPMNG" aggregationType="sum"/>
+      <viewAttribute id="UPTXT"/>
+      <viewAttribute id="STPOZ"/>
+      <viewAttribute id="ITMID"/>
+      <viewAttribute id="STLNR"/>
+      <viewAttribute id="MANDT"/>
+      <viewAttribute id="COUNT" aggregationType="sum"/>
+      <viewAttribute id="MATNR"/>
+      <viewAttribute id="WERKS"/>
+      <viewAttribute id="STLAN"/>
+      <viewAttribute id="STLAL"/>
+      <viewAttribute hidden="true" id="JOIN$STLNR$STLNR"/>
+    </viewAttributes>
+    <calculatedViewAttributes/>
+    <input node="Projection_MAST">
+      <mapping xsi:type="Calculation:AttributeMapping" target="MANDT" source="MANDT"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="COUNT" source="COUNT"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="MATNR" source="MATNR"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="WERKS" source="WERKS"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="STLAN" source="STLAN"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="STLAL" source="STLAL"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="STLNR" source="STLNR"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="JOIN$STLNR$STLNR" source="STLNR"/>
+    </input>
+    <input node="Join_1_1">
+      <mapping xsi:type="Calculation:AttributeMapping" target="UPOSZ" source="UPOSZ"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="EBORT" source="EBORT"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="UPMNG" source="UPMNG"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="UPTXT" source="UPTXT"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="STPOZ" source="STPOZ"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="ITMID" source="ITMID"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="JOIN$STLNR$STLNR" source="STLNR"/>
+    </input>
+    <joinAttribute name="JOIN$STLNR$STLNR"/>
+  </calculationView>
+</calculationViews>
+
+<logicalModel id="Join_1_2">
+  <attributes>
+    <attribute id="UPOSZ" order="1" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="UPOSZ"/>
+      <keyMapping columnObjectName="Join_1_2" columnName="UPOSZ"/>
+    </attribute>
+    <attribute id="EBORT" order="2" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="EBORT"/>
+      <keyMapping columnObjectName="Join_1_2" columnName="EBORT"/>
+    </attribute>
+    <attribute id="UPTXT" order="4" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="UPTXT"/>
+      <keyMapping columnObjectName="Join_1_2" columnName="UPTXT"/>
+    </attribute>
+    <attribute id="STPOZ" order="5" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="STPOZ"/>
+      <keyMapping columnObjectName="Join_1_2" columnName="STPOZ"/>
+    </attribute>
+    <attribute id="ITMID" order="6" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="ITMID"/>
+      <keyMapping columnObjectName="Join_1_2" columnName="ITMID"/>
+    </attribute>
+    <attribute id="STLNR" order="7" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="STLNR"/>
+      <keyMapping columnObjectName="Join_1_2" columnName="STLNR"/>
+    </attribute>
+    <attribute id="MANDT" order="8" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="MANDT"/>
+      <keyMapping columnObjectName="Join_1_2" columnName="MANDT"/>
+    </attribute>
+    <attribute id="MATNR" order="10" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="MATNR"/>
+      <keyMapping columnObjectName="Join_1_2" columnName="MATNR"/>
+    </attribute>
+    <attribute id="WERKS" order="11" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="WERKS"/>
+      <keyMapping columnObjectName="Join_1_2" columnName="WERKS"/>
+    </attribute>
+    <attribute id="STLAN" order="12" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="STLAN"/>
+      <keyMapping columnObjectName="Join_1_2" columnName="STLAN"/>
+    </attribute>
+    <attribute id="STLAL" order="13" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="STLAL"/>
+      <keyMapping columnObjectName="Join_1_2" columnName="STLAL"/>
+    </attribute>
+  </attributes>
+  <calculatedAttributes/>
+  <baseMeasures>
+    <measure id="UPMNG" order="3" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="UPMNG"/>
+      <measureMapping columnObjectName="Join_1_2" columnName="UPMNG"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+    <measure id="COUNT" order="9" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="COUNT"/>
+      <measureMapping columnObjectName="Join_1_2" columnName="COUNT"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+  </baseMeasures>
+  <calculatedMeasures/>
+  <restrictedMeasures/>
+  <localDimensions/>
+</logicalModel>
+<layout>
+  <shapes>
+    <shape expanded="true" modelObjectName="Output" modelObjectNameSpace="MeasureGroup">
+      <upperLeftCorner x="40" y="85"/>
+    </shape>
+    <shape expanded="true" modelObjectName="Projection_MAST" modelObjectNameSpace="CalculationView">
+      <upperLeftCorner x="-38" y="291"/>
+      <rectangleSize height="30" width="160"/>
+    </shape>
+    <shape expanded="true" modelObjectName="Projection_STPU" modelObjectNameSpace="CalculationView">
+      <upperLeftCorner x="194" y="301"/>
+      <rectangleSize height="30" width="160"/>
+    </shape>
+    <shape expanded="true" modelObjectName="Projection_STPO" modelObjectNameSpace="CalculationView">
+      <upperLeftCorner x="424" y="301"/>
+      <rectangleSize height="30" width="160"/>
+    </shape>
+  
+    
+  
+    <shape expanded="true" modelObjectName="Join_1" modelObjectNameSpace="CalculationView">
+      <upperLeftCorner x="103" y="188"/>
+      <rectangleSize height="30" width="160"/>
+    </shape>
+    <shape modelObjectName="Projection_MAST" modelObjectNameSpace="Join_1" modelObjectType="JoinNodeInput" multiJoinViewNodeName="Join_1">
+      <upperLeftCorner x="20" y="30"/>
+      <rectangleSize width="163"/>
+    </shape>
+    <shape modelObjectName="Projection_STPU" modelObjectNameSpace="Join_1" modelObjectType="JoinNodeInput" multiJoinViewNodeName="Join_1">
+      <upperLeftCorner x="356" y="24"/>
+      <rectangleSize width="161"/>
+    </shape>
+    <shape modelObjectName="Projection_STPO" modelObjectNameSpace="Join_1" modelObjectType="JoinNodeInput" multiJoinViewNodeName="Join_1">
+      <upperLeftCorner x="614" y="31"/>
+      <rectangleSize width="162"/>
+    </shape></shapes>
+</layout>
+</Calculation:scenario>

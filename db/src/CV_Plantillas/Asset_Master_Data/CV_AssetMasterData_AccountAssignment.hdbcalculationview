@@ -1,0 +1,133 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Calculation:scenario xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:Calculation="http://www.sap.com/ndb/BiModelCalculation.ecore" id="DM-Cleasing.CV_Plantillas.Asset_Master_Data::CV_AssetMasterData_AccountAssignment" applyPrivilegeType="NONE" dataCategory="CUBE" schemaVersion="3.0" hierarchyGeneration="SQL" outputViewType="Aggregation" application="BAS" cacheInvalidationPeriod="NONE" enforceSqlExecution="true">
+<descriptions defaultDescription="CV_AssetMasterData_Origin"/>
+<localVariables/>
+<variableMappings/>
+<dataSources>
+  <DataSource id="DM-Cleasing.tablas_sap_qas::CV_ANLZ">
+    <resourceUri>DM-Cleasing.tablas_sap_qas::CV_ANLZ</resourceUri>
+  </DataSource>
+</dataSources>
+<snapshotProcedures/>
+<calculationViews>
+  <calculationView xsi:type="Calculation:ProjectionView" id="Projection_ANLZ">
+    <viewAttributes>
+      <viewAttribute id="MANDT"/>
+      <viewAttribute id="COUNT"/>
+      <viewAttribute id="BUKRS"/>
+      <viewAttribute id="ANLN1"/>
+      <viewAttribute id="ANLN2"/>
+      <viewAttribute id="KOSTL"/>
+      <viewAttribute id="GEBER"/>
+      <viewAttribute id="GRANT_NBR"/>
+      <viewAttribute id="FKBER"/>
+      <viewAttribute id="IPROJ"/>
+      <viewAttribute id="TXJCD"/>
+      <viewAttribute id="SEGMENT"/>
+      <viewAttribute id="PRCTR"/>
+      <viewAttribute id="RAUMN"/>
+      <viewAttribute id="WERKS"/>
+      <viewAttribute id="STORT"/>
+      <viewAttribute id="KFZKZ"/>
+      <viewAttribute id="GSBER"/>
+    </viewAttributes>
+    <calculatedViewAttributes/>
+    <input node="DM-Cleasing.tablas_sap_qas::CV_ANLZ"/>
+  </calculationView>
+</calculationViews>
+<logicalModel id="Projection_ANLZ">
+  <attributes>
+    <attribute id="MANDT" order="1" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Mandante"/>
+      <keyMapping columnObjectName="Projection_ANLZ" columnName="MANDT"/>
+    </attribute>
+    <attribute id="BUKRS" order="3" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Sociedad"/>
+      <keyMapping columnObjectName="Projection_ANLZ" columnName="BUKRS"/>
+    </attribute>
+    <attribute id="ANLN1" order="4" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Número principal de activo fijo"/>
+      <keyMapping columnObjectName="Projection_ANLZ" columnName="ANLN1"/>
+    </attribute>
+    <attribute id="ANLN2" order="5" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Subnúmero de activo fijo"/>
+      <keyMapping columnObjectName="Projection_ANLZ" columnName="ANLN2"/>
+    </attribute>
+    <attribute id="KOSTL" order="6" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Centro de coste"/>
+      <keyMapping columnObjectName="Projection_ANLZ" columnName="KOSTL"/>
+    </attribute>
+    <attribute id="GEBER" order="7" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Fondo"/>
+      <keyMapping columnObjectName="Projection_ANLZ" columnName="GEBER"/>
+    </attribute>
+    <attribute id="GRANT_NBR" order="8" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Subvención"/>
+      <keyMapping columnObjectName="Projection_ANLZ" columnName="GRANT_NBR"/>
+    </attribute>
+    <attribute id="FKBER" order="9" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Área funcional"/>
+      <keyMapping columnObjectName="Projection_ANLZ" columnName="FKBER"/>
+    </attribute>
+    <attribute id="IPROJ" order="10" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Viejísimo : nº de proyecto: NO utilizar -&gt;PS_POSNR"/>
+      <keyMapping columnObjectName="Projection_ANLZ" columnName="IPROJ"/>
+    </attribute>
+    <attribute id="TXJCD" order="11" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Domicilio fiscal"/>
+      <keyMapping columnObjectName="Projection_ANLZ" columnName="TXJCD"/>
+    </attribute>
+    <attribute id="SEGMENT" order="12" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Segmento para reporting de segmento"/>
+      <keyMapping columnObjectName="Projection_ANLZ" columnName="SEGMENT"/>
+    </attribute>
+    <attribute id="PRCTR" order="13" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Centro de beneficio"/>
+      <keyMapping columnObjectName="Projection_ANLZ" columnName="PRCTR"/>
+    </attribute>
+    <attribute id="RAUMN" order="14" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Local"/>
+      <keyMapping columnObjectName="Projection_ANLZ" columnName="RAUMN"/>
+    </attribute>
+    <attribute id="WERKS" order="15" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Centro"/>
+      <keyMapping columnObjectName="Projection_ANLZ" columnName="WERKS"/>
+    </attribute>
+    <attribute id="STORT" order="16" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Emplazamiento del activo fijo"/>
+      <keyMapping columnObjectName="Projection_ANLZ" columnName="STORT"/>
+    </attribute>
+    <attribute id="KFZKZ" order="17" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Matrícula de vehículo"/>
+      <keyMapping columnObjectName="Projection_ANLZ" columnName="KFZKZ"/>
+    </attribute>
+    <attribute id="GSBER" order="18" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="División"/>
+      <keyMapping columnObjectName="Projection_ANLZ" columnName="GSBER"/>
+    </attribute>
+  </attributes>
+  <calculatedAttributes/>
+  <baseMeasures>
+    <measure id="COUNT" order="2" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="COUNT"/>
+      <measureMapping columnObjectName="Projection_ANLZ" columnName="COUNT"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+  </baseMeasures>
+  <calculatedMeasures/>
+  <restrictedMeasures/>
+  <localDimensions/>
+</logicalModel>
+<layout>
+  <shapes>
+    <shape expanded="true" modelObjectName="Output" modelObjectNameSpace="MeasureGroup">
+      <upperLeftCorner x="40" y="85"/>
+    </shape>
+  
+    <shape expanded="true" modelObjectName="Projection_ANLZ" modelObjectNameSpace="CalculationView">
+      <upperLeftCorner x="100" y="239"/>
+      <rectangleSize height="30" width="160"/>
+    </shape>
+  </shapes>
+</layout>
+</Calculation:scenario>

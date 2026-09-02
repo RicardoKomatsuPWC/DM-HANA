@@ -1,0 +1,229 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Calculation:scenario xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:Calculation="http://www.sap.com/ndb/BiModelCalculation.ecore" id="DM-Cleasing.CV_Plantillas.Work_Center::CV_WorkCenter_WCCostCenter" applyPrivilegeType="NONE" dataCategory="CUBE" schemaVersion="3.0" hierarchyGeneration="SQL" outputViewType="Aggregation" cacheInvalidationPeriod="NONE" enforceSqlExecution="true" application="BAS">
+<descriptions defaultDescription="CV_WorkCenter_WCCostCenter"/>
+<localVariables/>
+<variableMappings/>
+<dataSources>
+  <DataSource id="DM-Cleasing.tablas_sap_qas::CV_CRHD">
+    <resourceUri>DM-Cleasing.tablas_sap_qas::CV_CRHD</resourceUri>
+  </DataSource>
+  <DataSource id="DM-Cleasing.tablas_sap_qas::CV_CRCO">
+    <resourceUri>DM-Cleasing.tablas_sap_qas::CV_CRCO</resourceUri>
+  </DataSource>
+</dataSources>
+<snapshotProcedures/>
+<calculationViews>
+  <calculationView xsi:type="Calculation:ProjectionView" id="crhd">
+    <viewAttributes>
+      <viewAttribute id="MANDT"/>
+      <viewAttribute id="COUNT"/>
+      <viewAttribute id="OBJTY"/>
+      <viewAttribute id="OBJID"/>
+      <viewAttribute id="ARBPL"/>
+      <viewAttribute id="WERKS"/>
+    </viewAttributes>
+    <calculatedViewAttributes/>
+    <input node="DM-Cleasing.tablas_sap_qas::CV_CRHD"/>
+  </calculationView>
+  <calculationView xsi:type="Calculation:ProjectionView" id="CRCO">
+    <viewAttributes>
+      <viewAttribute id="MANDT"/>
+      <viewAttribute id="COUNT"/>
+      <viewAttribute id="OBJTY"/>
+      <viewAttribute id="OBJID"/>
+      <viewAttribute id="ENDDA"/>
+      <viewAttribute id="BEGDA"/>
+      <viewAttribute id="KOSTL"/>
+      <viewAttribute id="ACTXY"/>
+      <viewAttribute id="LSTAR"/>
+      <viewAttribute id="LEINH"/>
+      <viewAttribute id="LSTAR_REF"/>
+      <viewAttribute id="FORML"/>
+      <viewAttribute id="BDE"/>
+      <viewAttribute id="SAKL"/>
+    </viewAttributes>
+    <calculatedViewAttributes/>
+    <input node="DM-Cleasing.tablas_sap_qas::CV_CRCO"/>
+  </calculationView>
+  <calculationView xsi:type="Calculation:JoinView" id="Join_1" cardinality="CN_1" joinType="leftOuter">
+    <viewAttributes>
+      <viewAttribute id="MANDT"/>
+      <viewAttribute id="COUNT" aggregationType="sum"/>
+      <viewAttribute id="OBJTY"/>
+      <viewAttribute id="OBJID"/>
+      <viewAttribute id="ARBPL"/>
+      <viewAttribute id="WERKS"/>
+      <viewAttribute id="MANDT_CRCO"/>
+      <viewAttribute id="COUNT_CRCO" aggregationType="sum"/>
+      <viewAttribute id="OBJTY_CRCO"/>
+      <viewAttribute id="OBJID_CRCO"/>
+      <viewAttribute id="ENDDA_CRCO"/>
+      <viewAttribute id="BEGDA_CRCO"/>
+      <viewAttribute id="KOSTL_CRCO"/>
+      <viewAttribute id="ACTXY_CRCO"/>
+      <viewAttribute id="LSTAR_CRCO"/>
+      <viewAttribute id="LEINH_CRCO"/>
+      <viewAttribute id="LSTAR_REF_CRCO"/>
+      <viewAttribute id="FORML_CRCO"/>
+      <viewAttribute id="BDE_CRCO"/>
+      <viewAttribute id="SAKL_CRCO"/>
+      <viewAttribute hidden="true" id="JOIN$OBJTY$OBJTY"/>
+      <viewAttribute hidden="true" id="JOIN$OBJID$OBJID"/>
+    </viewAttributes>
+    <calculatedViewAttributes/>
+    <input node="crhd">
+      <mapping xsi:type="Calculation:AttributeMapping" target="MANDT" source="MANDT"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="COUNT" source="COUNT"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="OBJTY" source="OBJTY"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="OBJID" source="OBJID"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="ARBPL" source="ARBPL"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="WERKS" source="WERKS"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="JOIN$OBJTY$OBJTY" source="OBJTY"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="JOIN$OBJID$OBJID" source="OBJID"/>
+    </input>
+    <input node="CRCO">
+      <mapping xsi:type="Calculation:AttributeMapping" target="MANDT_CRCO" source="MANDT"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="COUNT_CRCO" source="COUNT"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="OBJTY_CRCO" source="OBJTY"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="OBJID_CRCO" source="OBJID"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="ENDDA_CRCO" source="ENDDA"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="BEGDA_CRCO" source="BEGDA"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="KOSTL_CRCO" source="KOSTL"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="ACTXY_CRCO" source="ACTXY"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="LSTAR_CRCO" source="LSTAR"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="LEINH_CRCO" source="LEINH"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="LSTAR_REF_CRCO" source="LSTAR_REF"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="FORML_CRCO" source="FORML"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="BDE_CRCO" source="BDE"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="SAKL_CRCO" source="SAKL"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="JOIN$OBJTY$OBJTY" source="OBJTY"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="JOIN$OBJID$OBJID" source="OBJID"/>
+    </input>
+    <joinAttribute name="JOIN$OBJTY$OBJTY"/>
+    <joinAttribute name="JOIN$OBJID$OBJID"/>
+  </calculationView>
+</calculationViews>
+
+<logicalModel id="Join_1">
+  <attributes>
+    <attribute id="MANDT" order="1" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="MANDT"/>
+      <keyMapping columnObjectName="Join_1" columnName="MANDT"/>
+    </attribute>
+    <attribute id="OBJTY" order="3" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="OBJTY"/>
+      <keyMapping columnObjectName="Join_1" columnName="OBJTY"/>
+    </attribute>
+    <attribute id="OBJID" order="4" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="OBJID"/>
+      <keyMapping columnObjectName="Join_1" columnName="OBJID"/>
+    </attribute>
+    <attribute id="ARBPL" order="5" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="ARBPL"/>
+      <keyMapping columnObjectName="Join_1" columnName="ARBPL"/>
+    </attribute>
+    <attribute id="WERKS" order="6" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="WERKS"/>
+      <keyMapping columnObjectName="Join_1" columnName="WERKS"/>
+    </attribute>
+    <attribute id="MANDT_CRCO" order="7" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="MANDT_CRCO"/>
+      <keyMapping columnObjectName="Join_1" columnName="MANDT_CRCO"/>
+    </attribute>
+    <attribute id="OBJTY_CRCO" order="9" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="OBJTY_CRCO"/>
+      <keyMapping columnObjectName="Join_1" columnName="OBJTY_CRCO"/>
+    </attribute>
+    <attribute id="OBJID_CRCO" order="10" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="OBJID_CRCO"/>
+      <keyMapping columnObjectName="Join_1" columnName="OBJID_CRCO"/>
+    </attribute>
+    <attribute id="ENDDA_CRCO" order="11" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="ENDDA_CRCO"/>
+      <keyMapping columnObjectName="Join_1" columnName="ENDDA_CRCO"/>
+    </attribute>
+    <attribute id="BEGDA_CRCO" order="12" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="BEGDA_CRCO"/>
+      <keyMapping columnObjectName="Join_1" columnName="BEGDA_CRCO"/>
+    </attribute>
+    <attribute id="KOSTL_CRCO" order="13" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="KOSTL_CRCO"/>
+      <keyMapping columnObjectName="Join_1" columnName="KOSTL_CRCO"/>
+    </attribute>
+    <attribute id="ACTXY_CRCO" order="14" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="ACTXY_CRCO"/>
+      <keyMapping columnObjectName="Join_1" columnName="ACTXY_CRCO"/>
+    </attribute>
+    <attribute id="LSTAR_CRCO" order="15" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="LSTAR_CRCO"/>
+      <keyMapping columnObjectName="Join_1" columnName="LSTAR_CRCO"/>
+    </attribute>
+    <attribute id="LEINH_CRCO" order="16" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="LEINH_CRCO"/>
+      <keyMapping columnObjectName="Join_1" columnName="LEINH_CRCO"/>
+    </attribute>
+    <attribute id="LSTAR_REF_CRCO" order="17" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="LSTAR_REF_CRCO"/>
+      <keyMapping columnObjectName="Join_1" columnName="LSTAR_REF_CRCO"/>
+    </attribute>
+    <attribute id="FORML_CRCO" order="18" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="FORML_CRCO"/>
+      <keyMapping columnObjectName="Join_1" columnName="FORML_CRCO"/>
+    </attribute>
+    <attribute id="BDE_CRCO" order="19" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="BDE_CRCO"/>
+      <keyMapping columnObjectName="Join_1" columnName="BDE_CRCO"/>
+    </attribute>
+    <attribute id="SAKL_CRCO" order="20" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="SAKL_CRCO"/>
+      <keyMapping columnObjectName="Join_1" columnName="SAKL_CRCO"/>
+    </attribute>
+  </attributes>
+  <calculatedAttributes/>
+  <baseMeasures>
+    <measure id="COUNT" order="2" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="COUNT"/>
+      <measureMapping columnObjectName="Join_1" columnName="COUNT"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+    <measure id="COUNT_CRCO" order="8" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="COUNT_CRCO"/>
+      <measureMapping columnObjectName="Join_1" columnName="COUNT_CRCO"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+  </baseMeasures>
+  <calculatedMeasures/>
+  <restrictedMeasures/>
+  <localDimensions/>
+</logicalModel>
+<layout>
+  <shapes>
+    <shape expanded="true" modelObjectName="Output" modelObjectNameSpace="MeasureGroup">
+      <upperLeftCorner x="40" y="85"/>
+    </shape>
+    
+  
+    <shape expanded="true" modelObjectName="crhd" modelObjectNameSpace="CalculationView">
+      <upperLeftCorner x="-111" y="365"/>
+      <rectangleSize height="30" width="160"/>
+    </shape>
+  
+    <shape expanded="true" modelObjectName="CRCO" modelObjectNameSpace="CalculationView">
+      <upperLeftCorner x="180" y="365"/>
+      <rectangleSize height="30" width="160"/>
+    </shape>
+    <shape expanded="true" modelObjectName="Join_1" modelObjectNameSpace="CalculationView">
+      <upperLeftCorner x="25" y="187"/>
+      <rectangleSize height="30" width="160"/>
+    </shape>
+    <shape modelObjectName="crhd" modelObjectNameSpace="Join_1" modelObjectType="JoinNodeInput">
+      <upperLeftCorner x="20" y="30"/>
+      <rectangleSize width="146"/>
+    </shape>
+    <shape modelObjectName="CRCO" modelObjectNameSpace="Join_1" modelObjectType="JoinNodeInput">
+      <upperLeftCorner x="320" y="30"/>
+      <rectangleSize width="168"/>
+    </shape>
+  </shapes>
+</layout>
+</Calculation:scenario>

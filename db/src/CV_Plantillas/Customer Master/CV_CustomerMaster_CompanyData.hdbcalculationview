@@ -1,0 +1,315 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Calculation:scenario xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:Calculation="http://www.sap.com/ndb/BiModelCalculation.ecore" id="DM-Cleasing.CV_Plantillas.Customer Master::CV_CustomerMaster_CompanyData" applyPrivilegeType="NONE" dataCategory="CUBE" schemaVersion="3.0" hierarchyGeneration="SQL" outputViewType="Aggregation" cacheInvalidationPeriod="NONE" enforceSqlExecution="true" application="BAS">
+<descriptions defaultDescription="CV_CustomerMaster_CompanyData"/>
+<localVariables/>
+<variableMappings/>
+<dataSources>
+  <DataSource id="DM-Cleasing.tablas_sap_qas::CV_KNB1">
+    <resourceUri>DM-Cleasing.tablas_sap_qas::CV_KNB1</resourceUri>
+  </DataSource>
+</dataSources>
+<snapshotProcedures/>
+<calculationViews>
+  <calculationView xsi:type="Calculation:ProjectionView" id="Projection_KNB1">
+    <viewAttributes>
+      <viewAttribute id="MANDT"/>
+      <viewAttribute id="COUNT"/>
+      <viewAttribute id="KUNNR"/>
+      <viewAttribute id="BUKRS"/>
+      <viewAttribute id="SPERR"/>
+      <viewAttribute id="ZAHLS"/>
+      <viewAttribute id="ALTKN"/>
+      <viewAttribute id="GMVKZD"/>
+      <viewAttribute id="BUSAB"/>
+      <viewAttribute id="EIKTO"/>
+      <viewAttribute id="ZSABE"/>
+      <viewAttribute id="TLFNS"/>
+      <viewAttribute id="TLFXS"/>
+      <viewAttribute id="INTAD"/>
+      <viewAttribute id="XDEZV"/>
+      <viewAttribute id="KVERM"/>
+      <viewAttribute id="PERKZ"/>
+      <viewAttribute id="VRSNR"/>
+      <viewAttribute id="VRBKZ"/>
+      <viewAttribute id="VLIBB"/>
+      <viewAttribute id="VERDT"/>
+      <viewAttribute id="VRSZL"/>
+      <viewAttribute id="VRSPR"/>
+      <viewAttribute id="ZTERM"/>
+      <viewAttribute id="GUZTE"/>
+      <viewAttribute id="ZWELS"/>
+      <viewAttribute id="HBKID"/>
+      <viewAttribute id="TOGRU"/>
+      <viewAttribute id="XVERR"/>
+      <viewAttribute id="XZVER"/>
+      <viewAttribute id="XPORE"/>
+      <viewAttribute id="XEDIP"/>
+      <viewAttribute id="LOCKB"/>
+      <viewAttribute id="KNRZB"/>
+      <viewAttribute id="AKONT"/>
+      <viewAttribute id="KNRZE"/>
+      <viewAttribute id="ZUAWA"/>
+      <viewAttribute id="FDGRV"/>
+      <viewAttribute id="FRGRP"/>
+      <viewAttribute id="WBRSL"/>
+    </viewAttributes>
+    <calculatedViewAttributes>
+      <calculatedViewAttribute id="ZWELS_01" datatype="NVARCHAR" length="1" expressionLanguage="SQL">
+        <formula>SUBSTRING(&quot;ZWELS&quot;, 1, 1)</formula>
+      </calculatedViewAttribute>
+      <calculatedViewAttribute id="ZWELS_02" datatype="NVARCHAR" length="1" expressionLanguage="SQL">
+        <formula>SUBSTRING(&quot;ZWELS&quot;, 2, 1)</formula>
+      </calculatedViewAttribute>
+      <calculatedViewAttribute id="ZWELS_03" datatype="NVARCHAR" length="1" expressionLanguage="SQL">
+        <formula>SUBSTRING(&quot;ZWELS&quot;, 3, 1)</formula>
+      </calculatedViewAttribute>
+      <calculatedViewAttribute id="ZWELS_04" datatype="NVARCHAR" length="1" expressionLanguage="SQL">
+        <formula>SUBSTRING(&quot;ZWELS&quot;, 4, 1)</formula>
+      </calculatedViewAttribute>
+      <calculatedViewAttribute id="ZWELS_05" datatype="NVARCHAR" length="1" expressionLanguage="SQL">
+        <formula>SUBSTRING(&quot;ZWELS&quot;, 5, 1)</formula>
+      </calculatedViewAttribute>
+      <calculatedViewAttribute id="ZWELS_06" datatype="NVARCHAR" length="1" expressionLanguage="SQL">
+        <formula>SUBSTRING(&quot;ZWELS&quot;, 6, 1)</formula>
+      </calculatedViewAttribute>
+      <calculatedViewAttribute id="ZWELS_07" datatype="NVARCHAR" length="1" expressionLanguage="SQL">
+        <formula>SUBSTRING(&quot;ZWELS&quot;, 7, 1)</formula>
+      </calculatedViewAttribute>
+      <calculatedViewAttribute id="ZWELS_08" datatype="NVARCHAR" length="1" expressionLanguage="SQL">
+        <formula>SUBSTRING(&quot;ZWELS&quot;, 8, 1)</formula>
+      </calculatedViewAttribute>
+      <calculatedViewAttribute id="ZWELS_09" datatype="NVARCHAR" length="1" expressionLanguage="SQL">
+        <formula>SUBSTRING(&quot;ZWELS&quot;, 9, 1)</formula>
+      </calculatedViewAttribute>
+      <calculatedViewAttribute id="ZWELS_10" datatype="NVARCHAR" length="1" expressionLanguage="SQL">
+        <formula>SUBSTRING(&quot;ZWELS&quot;, 10, 1)</formula>
+      </calculatedViewAttribute>
+    </calculatedViewAttributes>
+    <input node="DM-Cleasing.tablas_sap_qas::CV_KNB1"/>
+  </calculationView>
+</calculationViews>
+
+<logicalModel id="Projection_KNB1">
+  <attributes>
+    <attribute id="MANDT" order="1" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Mandante"/>
+      <keyMapping columnObjectName="Projection_KNB1" columnName="MANDT"/>
+    </attribute>
+    <attribute id="KUNNR" order="3" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Nº de cliente 1"/>
+      <keyMapping columnObjectName="Projection_KNB1" columnName="KUNNR"/>
+    </attribute>
+    <attribute id="BUKRS" order="4" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Sociedad"/>
+      <keyMapping columnObjectName="Projection_KNB1" columnName="BUKRS"/>
+    </attribute>
+    <attribute id="SPERR" order="5" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Bloqueo de contabilización para sociedad"/>
+      <keyMapping columnObjectName="Projection_KNB1" columnName="SPERR"/>
+    </attribute>
+    <attribute id="ZAHLS" order="6" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Clave de bloqueo para el pago"/>
+      <keyMapping columnObjectName="Projection_KNB1" columnName="ZAHLS"/>
+    </attribute>
+    <attribute id="ALTKN" order="7" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Número de registro maestro anterior"/>
+      <keyMapping columnObjectName="Projection_KNB1" columnName="ALTKN"/>
+    </attribute>
+    <attribute id="GMVKZD" order="8" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Deudor en ejecución"/>
+      <keyMapping columnObjectName="Projection_KNB1" columnName="GMVKZD"/>
+    </attribute>
+    <attribute id="BUSAB" order="9" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Responsable"/>
+      <keyMapping columnObjectName="Projection_KNB1" columnName="BUSAB"/>
+    </attribute>
+    <attribute id="EIKTO" order="10" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Nuestro número de cuenta con el deudor"/>
+      <keyMapping columnObjectName="Projection_KNB1" columnName="EIKTO"/>
+    </attribute>
+    <attribute id="ZSABE" order="11" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Responsable en el deudor"/>
+      <keyMapping columnObjectName="Projection_KNB1" columnName="ZSABE"/>
+    </attribute>
+    <attribute id="TLFNS" order="12" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Número de teléfono del responsable en interlocutor comercial"/>
+      <keyMapping columnObjectName="Projection_KNB1" columnName="TLFNS"/>
+    </attribute>
+    <attribute id="TLFXS" order="13" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Telefax del encargado en el interlocutor comercial"/>
+      <keyMapping columnObjectName="Projection_KNB1" columnName="TLFXS"/>
+    </attribute>
+    <attribute id="INTAD" order="14" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Dirección Internet del responsable del interlocutor comerc."/>
+      <keyMapping columnObjectName="Projection_KNB1" columnName="INTAD"/>
+    </attribute>
+    <attribute id="XDEZV" order="15" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Indicador: Tratamiento no centralizado"/>
+      <keyMapping columnObjectName="Projection_KNB1" columnName="XDEZV"/>
+    </attribute>
+    <attribute id="KVERM" order="16" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Nota"/>
+      <keyMapping columnObjectName="Projection_KNB1" columnName="KVERM"/>
+    </attribute>
+    <attribute id="PERKZ" order="17" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Variante de facturación colectiva"/>
+      <keyMapping columnObjectName="Projection_KNB1" columnName="PERKZ"/>
+    </attribute>
+    <attribute id="VRSNR" order="18" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Número de la póliza de seguros"/>
+      <keyMapping columnObjectName="Projection_KNB1" columnName="VRSNR"/>
+    </attribute>
+    <attribute id="VRBKZ" order="19" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Nº de la compañía aseguradora del seguro de crédito export."/>
+      <keyMapping columnObjectName="Projection_KNB1" columnName="VRBKZ"/>
+    </attribute>
+    <attribute id="VERDT" order="21" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Fecha de validez del seguro"/>
+      <keyMapping columnObjectName="Projection_KNB1" columnName="VERDT"/>
+    </attribute>
+    <attribute id="ZTERM" order="24" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Clave de condiciones de pago"/>
+      <keyMapping columnObjectName="Projection_KNB1" columnName="ZTERM"/>
+    </attribute>
+    <attribute id="GUZTE" order="25" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Clave de condiciones de pago para abonos"/>
+      <keyMapping columnObjectName="Projection_KNB1" columnName="GUZTE"/>
+    </attribute>
+    <attribute id="HBKID" order="26" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Clave breve para banco propio"/>
+      <keyMapping columnObjectName="Projection_KNB1" columnName="HBKID"/>
+    </attribute>
+    <attribute id="TOGRU" order="27" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Grupo de tolerancia p.interlocutor comercial/cta.may."/>
+      <keyMapping columnObjectName="Projection_KNB1" columnName="TOGRU"/>
+    </attribute>
+    <attribute id="XVERR" order="28" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Indicador: ¿Compensación entre deudor y acreedor?"/>
+      <keyMapping columnObjectName="Projection_KNB1" columnName="XVERR"/>
+    </attribute>
+    <attribute id="XZVER" order="29" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Indicador: ¿Registrar historial de pagos?"/>
+      <keyMapping columnObjectName="Projection_KNB1" columnName="XZVER"/>
+    </attribute>
+    <attribute id="XPORE" order="30" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Indicador: Pagar todas las partidas individualmente"/>
+      <keyMapping columnObjectName="Projection_KNB1" columnName="XPORE"/>
+    </attribute>
+    <attribute id="XEDIP" order="31" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Indicador: Enviar avisos de pago por EDI"/>
+      <keyMapping columnObjectName="Projection_KNB1" columnName="XEDIP"/>
+    </attribute>
+    <attribute id="LOCKB" order="32" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Clave de lockbox a la cual ha de pagar el deudor"/>
+      <keyMapping columnObjectName="Projection_KNB1" columnName="LOCKB"/>
+    </attribute>
+    <attribute id="KNRZB" order="33" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Número de cuenta del pagador alternativo"/>
+      <keyMapping columnObjectName="Projection_KNB1" columnName="KNRZB"/>
+    </attribute>
+    <attribute id="AKONT" order="34" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Cuenta asociada en la contabilidad principal"/>
+      <keyMapping columnObjectName="Projection_KNB1" columnName="AKONT"/>
+    </attribute>
+    <attribute id="KNRZE" order="35" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Núm.de cuenta de la central (para cuentas de subsidiarias)"/>
+      <keyMapping columnObjectName="Projection_KNB1" columnName="KNRZE"/>
+    </attribute>
+    <attribute id="ZUAWA" order="36" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Clave para clasificar por números de asignación"/>
+      <keyMapping columnObjectName="Projection_KNB1" columnName="ZUAWA"/>
+    </attribute>
+    <attribute id="FDGRV" order="37" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Grupo de tesorería"/>
+      <keyMapping columnObjectName="Projection_KNB1" columnName="FDGRV"/>
+    </attribute>
+    <attribute id="FRGRP" order="38" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Grupo de liberación"/>
+      <keyMapping columnObjectName="Projection_KNB1" columnName="FRGRP"/>
+    </attribute>
+    <attribute id="WBRSL" order="39" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Clave de amortización acumulada"/>
+      <keyMapping columnObjectName="Projection_KNB1" columnName="WBRSL"/>
+    </attribute>
+    <attribute id="ZWELS_01" order="40" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="ZWELS_01"/>
+      <keyMapping columnObjectName="Projection_KNB1" columnName="ZWELS_01"/>
+    </attribute>
+    <attribute id="ZWELS_02" order="41" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="ZWELS_02"/>
+      <keyMapping columnObjectName="Projection_KNB1" columnName="ZWELS_02"/>
+    </attribute>
+    <attribute id="ZWELS_03" order="42" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="ZWELS_03"/>
+      <keyMapping columnObjectName="Projection_KNB1" columnName="ZWELS_03"/>
+    </attribute>
+    <attribute id="ZWELS_04" order="43" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="ZWELS_04"/>
+      <keyMapping columnObjectName="Projection_KNB1" columnName="ZWELS_04"/>
+    </attribute>
+    <attribute id="ZWELS_05" order="44" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="ZWELS_05"/>
+      <keyMapping columnObjectName="Projection_KNB1" columnName="ZWELS_05"/>
+    </attribute>
+    <attribute id="ZWELS_06" order="45" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="ZWELS_06"/>
+      <keyMapping columnObjectName="Projection_KNB1" columnName="ZWELS_06"/>
+    </attribute>
+    <attribute id="ZWELS_07" order="46" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="ZWELS_07"/>
+      <keyMapping columnObjectName="Projection_KNB1" columnName="ZWELS_07"/>
+    </attribute>
+    <attribute id="ZWELS_08" order="47" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="ZWELS_08"/>
+      <keyMapping columnObjectName="Projection_KNB1" columnName="ZWELS_08"/>
+    </attribute>
+    <attribute id="ZWELS_09" order="48" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="ZWELS_09"/>
+      <keyMapping columnObjectName="Projection_KNB1" columnName="ZWELS_09"/>
+    </attribute>
+    <attribute id="ZWELS_10" order="49" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="ZWELS_10"/>
+      <keyMapping columnObjectName="Projection_KNB1" columnName="ZWELS_10"/>
+    </attribute>
+  </attributes>
+  <calculatedAttributes/>
+  <baseMeasures>
+    <measure id="COUNT" order="2" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="COUNT"/>
+      <measureMapping columnObjectName="Projection_KNB1" columnName="COUNT"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+    <measure id="VLIBB" order="20" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="Valor asegurado"/>
+      <measureMapping columnObjectName="Projection_KNB1" columnName="VLIBB"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+    <measure id="VRSZL" order="22" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="Cobertura"/>
+      <measureMapping columnObjectName="Projection_KNB1" columnName="VRSZL"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+    <measure id="VRSPR" order="23" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="Porcentaje de franquicia"/>
+      <measureMapping columnObjectName="Projection_KNB1" columnName="VRSPR"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+  </baseMeasures>
+  <calculatedMeasures/>
+  <restrictedMeasures/>
+  <localDimensions/>
+</logicalModel>
+<layout>
+  <shapes>
+    <shape expanded="true" modelObjectName="Output" modelObjectNameSpace="MeasureGroup">
+      <upperLeftCorner x="40" y="85"/>
+    </shape>
+    
+  
+    <shape expanded="true" modelObjectName="Projection_KNB1" modelObjectNameSpace="CalculationView">
+      <upperLeftCorner x="100" y="241"/>
+      <rectangleSize height="30" width="160"/>
+    </shape>
+  </shapes>
+</layout>
+</Calculation:scenario>

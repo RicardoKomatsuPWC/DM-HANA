@@ -1,0 +1,309 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Calculation:scenario xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:Calculation="http://www.sap.com/ndb/BiModelCalculation.ecore" id="DM-Cleasing.CV_Plantillas.Supplier::CV_Supplier_ContInternAddressVersions" applyPrivilegeType="NONE" dataCategory="CUBE" schemaVersion="3.0" hierarchyGeneration="SQL" outputViewType="Aggregation" cacheInvalidationPeriod="NONE" enforceSqlExecution="true" application="BAS">
+<descriptions defaultDescription="CV_Supplier_ContInternAddressVersions"/>
+<localVariables/>
+<variableMappings/>
+<dataSources>
+  <DataSource id="DM-Cleasing.tablas_sap_qas::CV_ADRC">
+    <resourceUri>DM-Cleasing.tablas_sap_qas::CV_ADRC</resourceUri>
+  </DataSource>
+  <DataSource id="DM-Cleasing.tablas_sap_qas::CV_KNVK">
+    <resourceUri>DM-Cleasing.tablas_sap_qas::CV_KNVK</resourceUri>
+  </DataSource>
+  <DataSource id="DM-Cleasing.tablas_sap_qas::CV_LFA1">
+    <resourceUri>DM-Cleasing.tablas_sap_qas::CV_LFA1</resourceUri>
+  </DataSource>
+</dataSources>
+<snapshotProcedures/>
+<calculationViews>
+  <calculationView xsi:type="Calculation:ProjectionView" id="P_ADRC">
+    <viewAttributes>
+      <viewAttribute id="NATION"/>
+      <viewAttribute id="CITY1"/>
+      <viewAttribute id="STREET"/>
+      <viewAttribute id="HOUSE_NUM1"/>
+      <viewAttribute id="BUILDING"/>
+      <viewAttribute id="ROOMNUMBER"/>
+      <viewAttribute id="FLOOR"/>
+      <viewAttribute id="ADDRNUMBER"/>
+      <viewAttribute id="COUNT"/>
+    </viewAttributes>
+    <calculatedViewAttributes/>
+    <input node="DM-Cleasing.tablas_sap_qas::CV_ADRC"/>
+  </calculationView>
+  <calculationView xsi:type="Calculation:ProjectionView" id="P_KNVK">
+    <viewAttributes>
+      <viewAttribute id="MANDT"/>
+      <viewAttribute id="LIFNR"/>
+      <viewAttribute id="PARNR"/>
+      <viewAttribute id="NAMEV"/>
+      <viewAttribute id="NAME1"/>
+      <viewAttribute id="BRYTH"/>
+      <viewAttribute id="ADRND"/>
+      <viewAttribute id="ADRNP"/>
+      <viewAttribute id="ADRNP_2"/>
+      <viewAttribute id="KUNNR"/>
+    </viewAttributes>
+    <calculatedViewAttributes/>
+    <input node="DM-Cleasing.tablas_sap_qas::CV_KNVK"/>
+  </calculationView>
+  <calculationView xsi:type="Calculation:ProjectionView" id="P_LFA1">
+    <viewAttributes>
+      <viewAttribute id="MANDT"/>
+      <viewAttribute id="LIFNR"/>
+      <viewAttribute id="ADRNR"/>
+      <viewAttribute id="KUNNR"/>
+    </viewAttributes>
+    <calculatedViewAttributes/>
+    <input node="DM-Cleasing.tablas_sap_qas::CV_LFA1"/>
+  </calculationView>
+  <calculationView xsi:type="Calculation:JoinView" id="LFA1_KNVK" cardinality="CN_N" joinType="leftOuter">
+    <viewAttributes>
+      <viewAttribute id="MANDT"/>
+      <viewAttribute id="LIFNR"/>
+      <viewAttribute id="ADRNR"/>
+      <viewAttribute id="KUNNR"/>
+      <viewAttribute id="MANDT_knvk"/>
+      <viewAttribute id="LIFNR_knvk"/>
+      <viewAttribute id="PARNR_knvk"/>
+      <viewAttribute id="NAMEV_knvk"/>
+      <viewAttribute id="NAME1_knvk"/>
+      <viewAttribute id="BRYTH_knvk"/>
+      <viewAttribute id="ADRND_knvk"/>
+      <viewAttribute id="ADRNP_knvk"/>
+      <viewAttribute id="ADRNP_2_knvk"/>
+      <viewAttribute id="KUNNR_knvk"/>
+      <viewAttribute hidden="true" id="JOIN$KUNNR$KUNNR"/>
+    </viewAttributes>
+    <calculatedViewAttributes/>
+    <input node="P_LFA1">
+      <mapping xsi:type="Calculation:AttributeMapping" target="MANDT" source="MANDT"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="LIFNR" source="LIFNR"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="ADRNR" source="ADRNR"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="KUNNR" source="KUNNR"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="JOIN$KUNNR$KUNNR" source="KUNNR"/>
+    </input>
+    <input node="P_KNVK">
+      <mapping xsi:type="Calculation:AttributeMapping" target="MANDT_knvk" source="MANDT"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="LIFNR_knvk" source="LIFNR"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="PARNR_knvk" source="PARNR"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="NAMEV_knvk" source="NAMEV"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="NAME1_knvk" source="NAME1"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="BRYTH_knvk" source="BRYTH"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="ADRND_knvk" source="ADRND"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="ADRNP_knvk" source="ADRNP"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="ADRNP_2_knvk" source="ADRNP_2"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="KUNNR_knvk" source="KUNNR"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="JOIN$KUNNR$KUNNR" source="KUNNR"/>
+    </input>
+    <joinAttribute name="JOIN$KUNNR$KUNNR"/>
+  </calculationView>
+  <calculationView xsi:type="Calculation:JoinView" id="Join1_ADRC" cardinality="CN_N" joinType="leftOuter">
+    <viewAttributes>
+      <viewAttribute id="MANDT"/>
+      <viewAttribute id="LIFNR"/>
+      <viewAttribute id="ADRNR"/>
+      <viewAttribute id="KUNNR"/>
+      <viewAttribute id="MANDT_knvk"/>
+      <viewAttribute id="LIFNR_knvk"/>
+      <viewAttribute id="PARNR_knvk"/>
+      <viewAttribute id="NAMEV_knvk"/>
+      <viewAttribute id="NAME1_knvk"/>
+      <viewAttribute id="BRYTH_knvk"/>
+      <viewAttribute id="ADRND_knvk"/>
+      <viewAttribute id="ADRNP_knvk"/>
+      <viewAttribute id="ADRNP_2_knvk"/>
+      <viewAttribute id="KUNNR_knvk"/>
+      <viewAttribute id="NATION"/>
+      <viewAttribute id="CITY1"/>
+      <viewAttribute id="STREET"/>
+      <viewAttribute id="HOUSE_NUM1"/>
+      <viewAttribute id="BUILDING"/>
+      <viewAttribute id="ROOMNUMBER"/>
+      <viewAttribute id="FLOOR"/>
+      <viewAttribute id="ADDRNUMBER"/>
+      <viewAttribute id="COUNT" aggregationType="sum"/>
+      <viewAttribute hidden="true" id="JOIN$ADRNR$ADDRNUMBER"/>
+    </viewAttributes>
+    <calculatedViewAttributes/>
+    <input node="LFA1_KNVK">
+      <mapping xsi:type="Calculation:AttributeMapping" target="MANDT" source="MANDT"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="LIFNR" source="LIFNR"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="ADRNR" source="ADRNR"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="KUNNR" source="KUNNR"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="MANDT_knvk" source="MANDT_knvk"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="LIFNR_knvk" source="LIFNR_knvk"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="PARNR_knvk" source="PARNR_knvk"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="NAMEV_knvk" source="NAMEV_knvk"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="NAME1_knvk" source="NAME1_knvk"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="BRYTH_knvk" source="BRYTH_knvk"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="ADRND_knvk" source="ADRND_knvk"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="ADRNP_knvk" source="ADRNP_knvk"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="ADRNP_2_knvk" source="ADRNP_2_knvk"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="KUNNR_knvk" source="KUNNR_knvk"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="JOIN$ADRNR$ADDRNUMBER" source="ADRNR"/>
+    </input>
+    <input node="P_ADRC">
+      <mapping xsi:type="Calculation:AttributeMapping" target="NATION" source="NATION"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="CITY1" source="CITY1"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="STREET" source="STREET"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="HOUSE_NUM1" source="HOUSE_NUM1"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="BUILDING" source="BUILDING"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="ROOMNUMBER" source="ROOMNUMBER"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="FLOOR" source="FLOOR"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="ADDRNUMBER" source="ADDRNUMBER"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="COUNT" source="COUNT"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="JOIN$ADRNR$ADDRNUMBER" source="ADDRNUMBER"/>
+    </input>
+    <joinAttribute name="JOIN$ADRNR$ADDRNUMBER"/>
+  </calculationView>
+</calculationViews>
+
+<logicalModel id="Join1_ADRC">
+  <attributes>
+    <attribute id="MANDT" order="2" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Mandante"/>
+      <keyMapping columnObjectName="Join1_ADRC" columnName="MANDT"/>
+    </attribute>
+    <attribute id="MANDT_knvk" order="3" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="MANDT_knvk"/>
+      <keyMapping columnObjectName="Join1_ADRC" columnName="MANDT_knvk"/>
+    </attribute>
+    <attribute id="LIFNR" order="4" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Número de cuenta del proveedor o acreedor"/>
+      <keyMapping columnObjectName="Join1_ADRC" columnName="LIFNR"/>
+    </attribute>
+    <attribute id="LIFNR_knvk" order="5" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="LIFNR_knvk"/>
+      <keyMapping columnObjectName="Join1_ADRC" columnName="LIFNR_knvk"/>
+    </attribute>
+    <attribute id="ADRNR" order="6" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Dirección"/>
+      <keyMapping columnObjectName="Join1_ADRC" columnName="ADRNR"/>
+    </attribute>
+    <attribute id="ADDRNUMBER" order="7" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="ADDRNUMBER"/>
+      <keyMapping columnObjectName="Join1_ADRC" columnName="ADDRNUMBER"/>
+    </attribute>
+    <attribute id="KUNNR" order="8" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Nº de cliente 1"/>
+      <keyMapping columnObjectName="Join1_ADRC" columnName="KUNNR"/>
+    </attribute>
+    <attribute id="KUNNR_knvk" order="9" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="KUNNR_knvk"/>
+      <keyMapping columnObjectName="Join1_ADRC" columnName="KUNNR_knvk"/>
+    </attribute>
+    <attribute id="PARNR_knvk" order="10" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="PARNR_knvk"/>
+      <keyMapping columnObjectName="Join1_ADRC" columnName="PARNR_knvk"/>
+    </attribute>
+    <attribute id="NATION" order="11" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="NATION"/>
+      <keyMapping columnObjectName="Join1_ADRC" columnName="NATION"/>
+    </attribute>
+    <attribute id="NAMEV_knvk" order="12" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="NAMEV_knvk"/>
+      <keyMapping columnObjectName="Join1_ADRC" columnName="NAMEV_knvk"/>
+    </attribute>
+    <attribute id="NAME1_knvk" order="13" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="NAME1_knvk"/>
+      <keyMapping columnObjectName="Join1_ADRC" columnName="NAME1_knvk"/>
+    </attribute>
+    <attribute id="BRYTH_knvk" order="14" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="BRYTH_knvk"/>
+      <keyMapping columnObjectName="Join1_ADRC" columnName="BRYTH_knvk"/>
+    </attribute>
+    <attribute id="BUILDING" order="15" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="BUILDING"/>
+      <keyMapping columnObjectName="Join1_ADRC" columnName="BUILDING"/>
+    </attribute>
+    <attribute id="ROOMNUMBER" order="16" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="ROOMNUMBER"/>
+      <keyMapping columnObjectName="Join1_ADRC" columnName="ROOMNUMBER"/>
+    </attribute>
+    <attribute id="FLOOR" order="17" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="FLOOR"/>
+      <keyMapping columnObjectName="Join1_ADRC" columnName="FLOOR"/>
+    </attribute>
+    <attribute id="CITY1" order="18" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="CITY1"/>
+      <keyMapping columnObjectName="Join1_ADRC" columnName="CITY1"/>
+    </attribute>
+    <attribute id="STREET" order="19" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="STREET"/>
+      <keyMapping columnObjectName="Join1_ADRC" columnName="STREET"/>
+    </attribute>
+    <attribute id="HOUSE_NUM1" order="20" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="HOUSE_NUM1"/>
+      <keyMapping columnObjectName="Join1_ADRC" columnName="HOUSE_NUM1"/>
+    </attribute>
+    <attribute id="ADRND_knvk" order="21" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="ADRND_knvk"/>
+      <keyMapping columnObjectName="Join1_ADRC" columnName="ADRND_knvk"/>
+    </attribute>
+    <attribute id="ADRNP_knvk" order="22" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="ADRNP_knvk"/>
+      <keyMapping columnObjectName="Join1_ADRC" columnName="ADRNP_knvk"/>
+    </attribute>
+    <attribute id="ADRNP_2_knvk" order="23" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="ADRNP_2_knvk"/>
+      <keyMapping columnObjectName="Join1_ADRC" columnName="ADRNP_2_knvk"/>
+    </attribute>
+  </attributes>
+  <calculatedAttributes/>
+  <baseMeasures>
+    <measure id="COUNT" order="1" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="COUNT"/>
+      <measureMapping columnObjectName="Join1_ADRC" columnName="COUNT"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+  </baseMeasures>
+  <calculatedMeasures/>
+  <restrictedMeasures/>
+  <localDimensions/>
+</logicalModel>
+<layout>
+  <shapes>
+    <shape expanded="true" modelObjectName="Output" modelObjectNameSpace="MeasureGroup">
+      <upperLeftCorner x="40" y="85"/>
+    </shape>
+    <shape expanded="true" modelObjectName="P_ADRC" modelObjectNameSpace="CalculationView">
+      <upperLeftCorner x="160" y="351"/>
+      <rectangleSize height="30" width="275"/>
+    </shape>
+    <shape expanded="true" modelObjectName="P_KNVK" modelObjectNameSpace="CalculationView">
+      <upperLeftCorner x="-166" y="487"/>
+      <rectangleSize height="30" width="227"/>
+    </shape>
+    <shape expanded="true" modelObjectName="P_LFA1" modelObjectNameSpace="CalculationView">
+      <upperLeftCorner x="-378" y="487"/>
+      <rectangleSize height="30" width="160"/>
+    </shape>
+    <shape expanded="true" modelObjectName="LFA1_KNVK" modelObjectNameSpace="CalculationView">
+      <upperLeftCorner x="-253" y="336"/>
+      <rectangleSize height="30" width="160"/>
+    </shape>
+    <shape modelObjectName="P_LFA1" modelObjectNameSpace="LFA1_KNVK" modelObjectType="JoinNodeInput">
+      <upperLeftCorner x="20" y="30"/>
+      <rectangleSize width="145"/>
+    </shape>
+    <shape modelObjectName="P_KNVK" modelObjectNameSpace="LFA1_KNVK" modelObjectType="JoinNodeInput">
+      <upperLeftCorner x="320" y="30"/>
+      <rectangleSize width="156"/>
+    </shape>
+  
+  
+    <shape expanded="true" modelObjectName="Join1_ADRC" modelObjectNameSpace="CalculationView">
+      <upperLeftCorner x="32" y="223"/>
+      <rectangleSize height="30" width="160"/>
+    </shape>
+    <shape modelObjectName="LFA1_KNVK" modelObjectNameSpace="Join1_ADRC" modelObjectType="JoinNodeInput">
+      <upperLeftCorner x="20" y="30"/>
+      <rectangleSize width="250"/>
+    </shape>
+    <shape modelObjectName="P_ADRC" modelObjectNameSpace="Join1_ADRC" modelObjectType="JoinNodeInput">
+      <upperLeftCorner x="320" y="30"/>
+      <rectangleSize width="250"/>
+    </shape></shapes>
+</layout>
+</Calculation:scenario>

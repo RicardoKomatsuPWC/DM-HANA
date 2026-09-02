@@ -1,0 +1,224 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Calculation:scenario xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:Calculation="http://www.sap.com/ndb/BiModelCalculation.ecore" id="DM-Cleasing.CV_Plantillas.Task_List_PM_tipo_Equipo::CV_TaskListPMTipoEquipo_Operation" applyPrivilegeType="NONE" dataCategory="CUBE" schemaVersion="3.0" hierarchyGeneration="SQL" outputViewType="Aggregation" cacheInvalidationPeriod="NONE" enforceSqlExecution="true" application="BAS">
+<descriptions defaultDescription="CV_TaskListPMTipoEquipo_Operation"/>
+<localVariables/>
+<variableMappings/>
+<dataSources>
+  <DataSource id="DM-Cleasing.tablas_sap_qas::CV_PLPO">
+    <resourceUri>DM-Cleasing.tablas_sap_qas::CV_PLPO</resourceUri>
+  </DataSource>
+</dataSources>
+<snapshotProcedures/>
+<calculationViews>
+  <calculationView xsi:type="Calculation:ProjectionView" id="Projection_PLPO">
+    <viewAttributes>
+      <viewAttribute id="MANDT"/>
+      <viewAttribute id="COUNT"/>
+      <viewAttribute id="EQUNR"/>
+      <viewAttribute id="VORNR"/>
+      <viewAttribute id="ARBID"/>
+      <viewAttribute id="WERKS"/>
+      <viewAttribute id="STEUS"/>
+      <viewAttribute id="LTXA1"/>
+      <viewAttribute id="AUFKT"/>
+      <viewAttribute id="TPLNR"/>
+      <viewAttribute id="INDET"/>
+      <viewAttribute id="ARBEI"/>
+      <viewAttribute id="ARBEH"/>
+      <viewAttribute id="LARNT"/>
+      <viewAttribute id="ANZZL"/>
+      <viewAttribute id="DAUNO"/>
+      <viewAttribute id="DAUNE"/>
+      <viewAttribute id="PRZNT"/>
+      <viewAttribute id="ISTRU"/>
+      <viewAttribute id="BMVRG"/>
+      <viewAttribute id="BMEIH"/>
+      <viewAttribute id="SORTL"/>
+      <viewAttribute id="PREIS"/>
+      <viewAttribute id="WAERS"/>
+      <viewAttribute id="PEINH"/>
+      <viewAttribute id="INFNR"/>
+      <viewAttribute id="LIFNR"/>
+      <viewAttribute id="PLIFZ"/>
+      <viewAttribute id="EBELN"/>
+      <viewAttribute id="EBELP"/>
+      <viewAttribute id="SAKTO"/>
+      <viewAttribute id="MATKL"/>
+      <viewAttribute id="EKGRP"/>
+      <viewAttribute id="EKORG"/>
+    </viewAttributes>
+    <calculatedViewAttributes/>
+    <input node="DM-Cleasing.tablas_sap_qas::CV_PLPO"/>
+  </calculationView>
+</calculationViews>
+
+<logicalModel id="Projection_PLPO">
+  <attributes>
+    <attribute id="MANDT" order="1" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="MANDT"/>
+      <keyMapping columnObjectName="Projection_PLPO" columnName="MANDT"/>
+    </attribute>
+    <attribute id="EQUNR" order="3" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="EQUNR"/>
+      <keyMapping columnObjectName="Projection_PLPO" columnName="EQUNR"/>
+    </attribute>
+    <attribute id="VORNR" order="4" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="VORNR"/>
+      <keyMapping columnObjectName="Projection_PLPO" columnName="VORNR"/>
+    </attribute>
+    <attribute id="ARBID" order="5" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="ARBID"/>
+      <keyMapping columnObjectName="Projection_PLPO" columnName="ARBID"/>
+    </attribute>
+    <attribute id="WERKS" order="6" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="WERKS"/>
+      <keyMapping columnObjectName="Projection_PLPO" columnName="WERKS"/>
+    </attribute>
+    <attribute id="STEUS" order="7" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="STEUS"/>
+      <keyMapping columnObjectName="Projection_PLPO" columnName="STEUS"/>
+    </attribute>
+    <attribute id="LTXA1" order="8" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="LTXA1"/>
+      <keyMapping columnObjectName="Projection_PLPO" columnName="LTXA1"/>
+    </attribute>
+    <attribute id="TPLNR" order="10" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="TPLNR"/>
+      <keyMapping columnObjectName="Projection_PLPO" columnName="TPLNR"/>
+    </attribute>
+    <attribute id="INDET" order="11" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="INDET"/>
+      <keyMapping columnObjectName="Projection_PLPO" columnName="INDET"/>
+    </attribute>
+    <attribute id="ARBEH" order="13" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="ARBEH"/>
+      <keyMapping columnObjectName="Projection_PLPO" columnName="ARBEH"/>
+    </attribute>
+    <attribute id="LARNT" order="14" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="LARNT"/>
+      <keyMapping columnObjectName="Projection_PLPO" columnName="LARNT"/>
+    </attribute>
+    <attribute id="DAUNE" order="17" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="DAUNE"/>
+      <keyMapping columnObjectName="Projection_PLPO" columnName="DAUNE"/>
+    </attribute>
+    <attribute id="ISTRU" order="19" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="ISTRU"/>
+      <keyMapping columnObjectName="Projection_PLPO" columnName="ISTRU"/>
+    </attribute>
+    <attribute id="BMEIH" order="21" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="BMEIH"/>
+      <keyMapping columnObjectName="Projection_PLPO" columnName="BMEIH"/>
+    </attribute>
+    <attribute id="SORTL" order="22" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="SORTL"/>
+      <keyMapping columnObjectName="Projection_PLPO" columnName="SORTL"/>
+    </attribute>
+    <attribute id="WAERS" order="24" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="WAERS"/>
+      <keyMapping columnObjectName="Projection_PLPO" columnName="WAERS"/>
+    </attribute>
+    <attribute id="INFNR" order="26" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="INFNR"/>
+      <keyMapping columnObjectName="Projection_PLPO" columnName="INFNR"/>
+    </attribute>
+    <attribute id="LIFNR" order="27" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="LIFNR"/>
+      <keyMapping columnObjectName="Projection_PLPO" columnName="LIFNR"/>
+    </attribute>
+    <attribute id="EBELN" order="29" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="EBELN"/>
+      <keyMapping columnObjectName="Projection_PLPO" columnName="EBELN"/>
+    </attribute>
+    <attribute id="EBELP" order="30" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="EBELP"/>
+      <keyMapping columnObjectName="Projection_PLPO" columnName="EBELP"/>
+    </attribute>
+    <attribute id="SAKTO" order="31" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="SAKTO"/>
+      <keyMapping columnObjectName="Projection_PLPO" columnName="SAKTO"/>
+    </attribute>
+    <attribute id="MATKL" order="32" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="MATKL"/>
+      <keyMapping columnObjectName="Projection_PLPO" columnName="MATKL"/>
+    </attribute>
+    <attribute id="EKGRP" order="33" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="EKGRP"/>
+      <keyMapping columnObjectName="Projection_PLPO" columnName="EKGRP"/>
+    </attribute>
+    <attribute id="EKORG" order="34" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="EKORG"/>
+      <keyMapping columnObjectName="Projection_PLPO" columnName="EKORG"/>
+    </attribute>
+  </attributes>
+  <calculatedAttributes/>
+  <baseMeasures>
+    <measure id="COUNT" order="2" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="COUNT"/>
+      <measureMapping columnObjectName="Projection_PLPO" columnName="COUNT"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+    <measure id="AUFKT" order="9" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="AUFKT"/>
+      <measureMapping columnObjectName="Projection_PLPO" columnName="AUFKT"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+    <measure id="ARBEI" order="12" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="ARBEI"/>
+      <measureMapping columnObjectName="Projection_PLPO" columnName="ARBEI"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+    <measure id="ANZZL" order="15" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="ANZZL"/>
+      <measureMapping columnObjectName="Projection_PLPO" columnName="ANZZL"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+    <measure id="DAUNO" order="16" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="DAUNO"/>
+      <measureMapping columnObjectName="Projection_PLPO" columnName="DAUNO"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+    <measure id="PRZNT" order="18" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="PRZNT"/>
+      <measureMapping columnObjectName="Projection_PLPO" columnName="PRZNT"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+    <measure id="BMVRG" order="20" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="BMVRG"/>
+      <measureMapping columnObjectName="Projection_PLPO" columnName="BMVRG"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+    <measure id="PREIS" order="23" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="PREIS"/>
+      <measureMapping columnObjectName="Projection_PLPO" columnName="PREIS"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+    <measure id="PEINH" order="25" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="PEINH"/>
+      <measureMapping columnObjectName="Projection_PLPO" columnName="PEINH"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+    <measure id="PLIFZ" order="28" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="PLIFZ"/>
+      <measureMapping columnObjectName="Projection_PLPO" columnName="PLIFZ"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+  </baseMeasures>
+  <calculatedMeasures/>
+  <restrictedMeasures/>
+  <localDimensions/>
+</logicalModel>
+<layout>
+  <shapes>
+    <shape expanded="true" modelObjectName="Output" modelObjectNameSpace="MeasureGroup">
+      <upperLeftCorner x="40" y="85"/>
+    </shape>
+    
+  
+    <shape expanded="true" modelObjectName="Projection_PLPO" modelObjectNameSpace="CalculationView">
+      <upperLeftCorner x="100" y="226"/>
+      <rectangleSize height="30" width="160"/>
+    </shape>
+  </shapes>
+</layout>
+</Calculation:scenario>

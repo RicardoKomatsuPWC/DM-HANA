@@ -57,7 +57,7 @@
     
   
     <shape expanded="true" modelObjectName="Projection_CompanyCodes" modelObjectNameSpace="CalculationView">
-      <upperLeftCorner x="30" y="206"/>
+      <upperLeftCorner x="-40" y="212"/>
       <rectangleSize height="30" width="299"/>
     </shape>
   </shapes>

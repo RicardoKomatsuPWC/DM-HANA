@@ -1,0 +1,185 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Calculation:scenario xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:Calculation="http://www.sap.com/ndb/BiModelCalculation.ecore" id="DM-Cleasing.CV_Plantillas.Purchasing_info_record::CV_PurchasingInfoRecord_GeneralData" applyPrivilegeType="NONE" dataCategory="CUBE" schemaVersion="3.0" hierarchyGeneration="SQL" outputViewType="Aggregation" cacheInvalidationPeriod="NONE" enforceSqlExecution="true" application="BAS">
+<descriptions defaultDescription="CV_PurchasingInfoRecord_GeneralData"/>
+<localVariables/>
+<variableMappings/>
+<dataSources>
+  <DataSource id="DM-Cleasing.tablas_sap_qas::CV_EINA">
+    <resourceUri>DM-Cleasing.tablas_sap_qas::CV_EINA</resourceUri>
+  </DataSource>
+</dataSources>
+<snapshotProcedures/>
+<calculationViews>
+  <calculationView xsi:type="Calculation:ProjectionView" id="Projection_EINA">
+    <viewAttributes>
+      <viewAttribute id="MANDT"/>
+      <viewAttribute id="COUNT"/>
+      <viewAttribute id="INFNR"/>
+      <viewAttribute id="MATNR"/>
+      <viewAttribute id="MATKL"/>
+      <viewAttribute id="LIFNR"/>
+      <viewAttribute id="TXZ01"/>
+      <viewAttribute id="SORTL"/>
+      <viewAttribute id="MEINS"/>
+      <viewAttribute id="UMREZ"/>
+      <viewAttribute id="UMREN"/>
+      <viewAttribute id="IDNLF"/>
+      <viewAttribute id="VERKF"/>
+      <viewAttribute id="TELF1"/>
+      <viewAttribute id="MAHN1"/>
+      <viewAttribute id="MAHN2"/>
+      <viewAttribute id="MAHN3"/>
+      <viewAttribute id="LMEIN"/>
+      <viewAttribute id="VABME"/>
+      <viewAttribute id="WGLIF"/>
+      <viewAttribute id="KOLIF"/>
+      <viewAttribute id="URZLA"/>
+      <viewAttribute id="REGIO"/>
+      <viewAttribute id="MFRNR"/>
+      <viewAttribute id="LIFAB"/>
+      <viewAttribute id="LIFBI"/>
+      <viewAttribute id="RELIF"/>
+    </viewAttributes>
+    <calculatedViewAttributes/>
+    <input node="DM-Cleasing.tablas_sap_qas::CV_EINA"/>
+  </calculationView>
+</calculationViews>
+
+<logicalModel id="Projection_EINA">
+  <attributes>
+    <attribute id="MANDT" order="1" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Mandante"/>
+      <keyMapping columnObjectName="Projection_EINA" columnName="MANDT"/>
+    </attribute>
+    <attribute id="INFNR" order="3" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Número del registro info de compras"/>
+      <keyMapping columnObjectName="Projection_EINA" columnName="INFNR"/>
+    </attribute>
+    <attribute id="MATNR" order="4" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Número de material"/>
+      <keyMapping columnObjectName="Projection_EINA" columnName="MATNR"/>
+    </attribute>
+    <attribute id="MATKL" order="5" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Grupo de artículos"/>
+      <keyMapping columnObjectName="Projection_EINA" columnName="MATKL"/>
+    </attribute>
+    <attribute id="LIFNR" order="6" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Número de cuenta del proveedor"/>
+      <keyMapping columnObjectName="Projection_EINA" columnName="LIFNR"/>
+    </attribute>
+    <attribute id="TXZ01" order="7" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Texto breve para info de compras"/>
+      <keyMapping columnObjectName="Projection_EINA" columnName="TXZ01"/>
+    </attribute>
+    <attribute id="SORTL" order="8" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Concepto de clasificación para registros info no de almacén"/>
+      <keyMapping columnObjectName="Projection_EINA" columnName="SORTL"/>
+    </attribute>
+    <attribute id="MEINS" order="9" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Unidad de medida de pedido"/>
+      <keyMapping columnObjectName="Projection_EINA" columnName="MEINS"/>
+    </attribute>
+    <attribute id="IDNLF" order="12" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Número de material del proveedor"/>
+      <keyMapping columnObjectName="Projection_EINA" columnName="IDNLF"/>
+    </attribute>
+    <attribute id="VERKF" order="13" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Vendedor responsable para información aclaratoria"/>
+      <keyMapping columnObjectName="Projection_EINA" columnName="VERKF"/>
+    </attribute>
+    <attribute id="TELF1" order="14" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Número de teléfono del proveedor"/>
+      <keyMapping columnObjectName="Projection_EINA" columnName="TELF1"/>
+    </attribute>
+    <attribute id="LMEIN" order="18" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Unidad de medida base"/>
+      <keyMapping columnObjectName="Projection_EINA" columnName="LMEIN"/>
+    </attribute>
+    <attribute id="VABME" order="19" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Unidad variable de medida de pedido activa"/>
+      <keyMapping columnObjectName="Projection_EINA" columnName="VABME"/>
+    </attribute>
+    <attribute id="WGLIF" order="20" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Grupo de mercancías proveedor"/>
+      <keyMapping columnObjectName="Projection_EINA" columnName="WGLIF"/>
+    </attribute>
+    <attribute id="KOLIF" order="21" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Pre-proveedor"/>
+      <keyMapping columnObjectName="Projection_EINA" columnName="KOLIF"/>
+    </attribute>
+    <attribute id="URZLA" order="22" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="País emisor del certificado de origen"/>
+      <keyMapping columnObjectName="Projection_EINA" columnName="URZLA"/>
+    </attribute>
+    <attribute id="REGIO" order="23" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Región (Estado federal, &quot;land&quot;, provincia, región)"/>
+      <keyMapping columnObjectName="Projection_EINA" columnName="REGIO"/>
+    </attribute>
+    <attribute id="MFRNR" order="24" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Fabricante"/>
+      <keyMapping columnObjectName="Projection_EINA" columnName="MFRNR"/>
+    </attribute>
+    <attribute id="LIFAB" order="25" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Suministrable desde"/>
+      <keyMapping columnObjectName="Projection_EINA" columnName="LIFAB"/>
+    </attribute>
+    <attribute id="LIFBI" order="26" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Suministrable hasta"/>
+      <keyMapping columnObjectName="Projection_EINA" columnName="LIFBI"/>
+    </attribute>
+    <attribute id="RELIF" order="27" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Proveedor regular"/>
+      <keyMapping columnObjectName="Projection_EINA" columnName="RELIF"/>
+    </attribute>
+  </attributes>
+  <calculatedAttributes/>
+  <baseMeasures>
+    <measure id="COUNT" order="2" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="COUNT"/>
+      <measureMapping columnObjectName="Projection_EINA" columnName="COUNT"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+    <measure id="UMREZ" order="10" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="Numerador para la conversión de UM pedido en UM base"/>
+      <measureMapping columnObjectName="Projection_EINA" columnName="UMREZ"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+    <measure id="UMREN" order="11" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="Denominador para la conversión de UM-pedido en UM-base"/>
+      <measureMapping columnObjectName="Projection_EINA" columnName="UMREN"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+    <measure id="MAHN1" order="15" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="Número de días para la primera reclamación"/>
+      <measureMapping columnObjectName="Projection_EINA" columnName="MAHN1"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+    <measure id="MAHN2" order="16" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="Cantidad de días para la segunda reclamación"/>
+      <measureMapping columnObjectName="Projection_EINA" columnName="MAHN2"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+    <measure id="MAHN3" order="17" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="Cantidad de días para la tercera reclamación"/>
+      <measureMapping columnObjectName="Projection_EINA" columnName="MAHN3"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+  </baseMeasures>
+  <calculatedMeasures/>
+  <restrictedMeasures/>
+  <localDimensions/>
+</logicalModel>
+<layout>
+  <shapes>
+    <shape expanded="true" modelObjectName="Output" modelObjectNameSpace="MeasureGroup">
+      <upperLeftCorner x="40" y="85"/>
+    </shape>
+    
+  
+    <shape expanded="true" modelObjectName="Projection_EINA" modelObjectNameSpace="CalculationView">
+      <upperLeftCorner x="100" y="249"/>
+      <rectangleSize height="30" width="160"/>
+    </shape>
+  </shapes>
+</layout>
+</Calculation:scenario>

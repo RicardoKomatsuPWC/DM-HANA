@@ -1,0 +1,157 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Calculation:scenario xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:Calculation="http://www.sap.com/ndb/BiModelCalculation.ecore" id="DM-Cleasing.CV_Plantillas.Supplier::CV_Supplier_PurchasingOrganizationData" applyPrivilegeType="NONE" dataCategory="CUBE" schemaVersion="3.0" hierarchyGeneration="SQL" outputViewType="Aggregation" cacheInvalidationPeriod="NONE" enforceSqlExecution="true" application="BAS">
+<descriptions defaultDescription="CV_Supplier_PurchasingOrganizationData"/>
+<localVariables/>
+<variableMappings/>
+<dataSources>
+  <DataSource id="DM-Cleasing.tablas_sap_qas::CV_LFM1">
+    <resourceUri>DM-Cleasing.tablas_sap_qas::CV_LFM1</resourceUri>
+  </DataSource>
+</dataSources>
+<snapshotProcedures/>
+<calculationViews>
+  <calculationView xsi:type="Calculation:ProjectionView" id="Projection_LFM1">
+    <viewAttributes>
+      <viewAttribute id="MANDT"/>
+      <viewAttribute id="COUNT"/>
+      <viewAttribute id="LIFNR"/>
+      <viewAttribute id="EKORG"/>
+      <viewAttribute id="EKGRP"/>
+      <viewAttribute id="WAERS"/>
+      <viewAttribute id="VERKF"/>
+      <viewAttribute id="TELF1"/>
+      <viewAttribute id="MINBW"/>
+      <viewAttribute id="ZTERM"/>
+      <viewAttribute id="INCO1"/>
+      <viewAttribute id="INCO2"/>
+      <viewAttribute id="KALSK"/>
+      <viewAttribute id="PLIFZ"/>
+      <viewAttribute id="LFABC"/>
+      <viewAttribute id="VSBED"/>
+      <viewAttribute id="WEBRE"/>
+      <viewAttribute id="KZAUT"/>
+      <viewAttribute id="MEPRF"/>
+      <viewAttribute id="BSTAE"/>
+      <viewAttribute id="KZRET"/>
+      <viewAttribute id="KZABS"/>
+    </viewAttributes>
+    <calculatedViewAttributes/>
+    <input node="DM-Cleasing.tablas_sap_qas::CV_LFM1"/>
+  </calculationView>
+</calculationViews>
+
+<logicalModel id="Projection_LFM1">
+  <attributes>
+    <attribute id="MANDT" order="1" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Mandante"/>
+      <keyMapping columnObjectName="Projection_LFM1" columnName="MANDT"/>
+    </attribute>
+    <attribute id="LIFNR" order="3" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Número de cuenta del proveedor"/>
+      <keyMapping columnObjectName="Projection_LFM1" columnName="LIFNR"/>
+    </attribute>
+    <attribute id="EKORG" order="4" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Organización de compras"/>
+      <keyMapping columnObjectName="Projection_LFM1" columnName="EKORG"/>
+    </attribute>
+    <attribute id="EKGRP" order="5" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Grupo de compras"/>
+      <keyMapping columnObjectName="Projection_LFM1" columnName="EKGRP"/>
+    </attribute>
+    <attribute id="WAERS" order="6" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Moneda de pedido"/>
+      <keyMapping columnObjectName="Projection_LFM1" columnName="WAERS"/>
+    </attribute>
+    <attribute id="VERKF" order="7" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Vendedor encargado en el proveedor"/>
+      <keyMapping columnObjectName="Projection_LFM1" columnName="VERKF"/>
+    </attribute>
+    <attribute id="TELF1" order="8" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Número de teléfono del proveedor"/>
+      <keyMapping columnObjectName="Projection_LFM1" columnName="TELF1"/>
+    </attribute>
+    <attribute id="ZTERM" order="10" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Clave de condiciones de pago"/>
+      <keyMapping columnObjectName="Projection_LFM1" columnName="ZTERM"/>
+    </attribute>
+    <attribute id="INCO1" order="11" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Incoterms parte 1"/>
+      <keyMapping columnObjectName="Projection_LFM1" columnName="INCO1"/>
+    </attribute>
+    <attribute id="INCO2" order="12" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Incoterms, parte 2"/>
+      <keyMapping columnObjectName="Projection_LFM1" columnName="INCO2"/>
+    </attribute>
+    <attribute id="KALSK" order="13" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Grupo para esquema de cálculo (Proveedor)"/>
+      <keyMapping columnObjectName="Projection_LFM1" columnName="KALSK"/>
+    </attribute>
+    <attribute id="LFABC" order="15" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Indicador ABC"/>
+      <keyMapping columnObjectName="Projection_LFM1" columnName="LFABC"/>
+    </attribute>
+    <attribute id="VSBED" order="16" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Condición de expedición"/>
+      <keyMapping columnObjectName="Projection_LFM1" columnName="VSBED"/>
+    </attribute>
+    <attribute id="WEBRE" order="17" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Indicador p.verificación de facturas sobre la base de la EM"/>
+      <keyMapping columnObjectName="Projection_LFM1" columnName="WEBRE"/>
+    </attribute>
+    <attribute id="KZAUT" order="18" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Pedido automático permitido"/>
+      <keyMapping columnObjectName="Projection_LFM1" columnName="KZAUT"/>
+    </attribute>
+    <attribute id="MEPRF" order="19" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Control fecha determinación del precio"/>
+      <keyMapping columnObjectName="Projection_LFM1" columnName="MEPRF"/>
+    </attribute>
+    <attribute id="BSTAE" order="20" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Clave de control de confirmaciones"/>
+      <keyMapping columnObjectName="Projection_LFM1" columnName="BSTAE"/>
+    </attribute>
+    <attribute id="KZRET" order="21" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Indicador: se trata de devolución con gestión de expedición"/>
+      <keyMapping columnObjectName="Projection_LFM1" columnName="KZRET"/>
+    </attribute>
+    <attribute id="KZABS" order="22" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Indicador de obligación de confirmación de pedido"/>
+      <keyMapping columnObjectName="Projection_LFM1" columnName="KZABS"/>
+    </attribute>
+  </attributes>
+  <calculatedAttributes/>
+  <baseMeasures>
+    <measure id="COUNT" order="2" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="COUNT"/>
+      <measureMapping columnObjectName="Projection_LFM1" columnName="COUNT"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+    <measure id="MINBW" order="9" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="Valor mínimo de pedido"/>
+      <measureMapping columnObjectName="Projection_LFM1" columnName="MINBW"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+    <measure id="PLIFZ" order="14" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="Plazo de entrega previsto en días"/>
+      <measureMapping columnObjectName="Projection_LFM1" columnName="PLIFZ"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+  </baseMeasures>
+  <calculatedMeasures/>
+  <restrictedMeasures/>
+  <localDimensions/>
+</logicalModel>
+<layout>
+  <shapes>
+    <shape expanded="true" modelObjectName="Output" modelObjectNameSpace="MeasureGroup">
+      <upperLeftCorner x="40" y="85"/>
+    </shape>
+    
+  
+    <shape expanded="true" modelObjectName="Projection_LFM1" modelObjectNameSpace="CalculationView">
+      <upperLeftCorner x="100" y="207"/>
+      <rectangleSize height="30" width="160"/>
+    </shape>
+  </shapes>
+</layout>
+</Calculation:scenario>

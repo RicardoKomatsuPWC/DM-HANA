@@ -1,0 +1,172 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Calculation:scenario xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:Calculation="http://www.sap.com/ndb/BiModelCalculation.ecore" id="DM-Cleasing.CV_Plantillas.Work_Center::CV_WorkCenter_WCDescription" applyPrivilegeType="NONE" dataCategory="CUBE" schemaVersion="3.0" hierarchyGeneration="SQL" outputViewType="Aggregation" cacheInvalidationPeriod="NONE" enforceSqlExecution="true" application="BAS">
+<descriptions defaultDescription="CV_WorkCenter_WCDescription"/>
+<localVariables/>
+<variableMappings/>
+<dataSources>
+  <DataSource id="DM-Cleasing.tablas_sap_qas::CV_CRHD">
+    <resourceUri>DM-Cleasing.tablas_sap_qas::CV_CRHD</resourceUri>
+  </DataSource>
+  <DataSource id="DM-Cleasing.tablas_sap_qas::CV_CRTX">
+    <resourceUri>DM-Cleasing.tablas_sap_qas::CV_CRTX</resourceUri>
+  </DataSource>
+</dataSources>
+<snapshotProcedures/>
+<calculationViews>
+  <calculationView xsi:type="Calculation:ProjectionView" id="CRHD">
+    <viewAttributes>
+      <viewAttribute id="MANDT"/>
+      <viewAttribute id="COUNT"/>
+      <viewAttribute id="ARBPL"/>
+      <viewAttribute id="WERKS"/>
+      <viewAttribute id="OBJTY"/>
+      <viewAttribute id="OBJID"/>
+    </viewAttributes>
+    <calculatedViewAttributes/>
+    <input node="DM-Cleasing.tablas_sap_qas::CV_CRHD"/>
+  </calculationView>
+  <calculationView xsi:type="Calculation:ProjectionView" id="CRTX">
+    <viewAttributes>
+      <viewAttribute id="MANDT"/>
+      <viewAttribute id="COUNT"/>
+      <viewAttribute id="SPRAS"/>
+      <viewAttribute id="KTEXT"/>
+      <viewAttribute id="OBJTY"/>
+      <viewAttribute id="OBJID"/>
+    </viewAttributes>
+    <calculatedViewAttributes/>
+    <input node="DM-Cleasing.tablas_sap_qas::CV_CRTX"/>
+  </calculationView>
+  <calculationView xsi:type="Calculation:JoinView" id="Join_1" cardinality="C1_N" joinType="leftOuter">
+    <viewAttributes>
+      <viewAttribute id="MANDT"/>
+      <viewAttribute id="COUNT" aggregationType="sum"/>
+      <viewAttribute id="ARBPL"/>
+      <viewAttribute id="WERKS"/>
+      <viewAttribute id="OBJTY"/>
+      <viewAttribute id="OBJID"/>
+      <viewAttribute id="MANDT_crtx"/>
+      <viewAttribute id="COUNT_crtx" aggregationType="sum"/>
+      <viewAttribute id="SPRAS_crtx"/>
+      <viewAttribute id="KTEXT_crtx"/>
+      <viewAttribute id="OBJTY_crtx"/>
+      <viewAttribute id="OBJID_crtx"/>
+      <viewAttribute hidden="true" id="JOIN$OBJTY$OBJTY"/>
+      <viewAttribute hidden="true" id="JOIN$OBJID$OBJID"/>
+    </viewAttributes>
+    <calculatedViewAttributes/>
+    <input node="CRHD">
+      <mapping xsi:type="Calculation:AttributeMapping" target="MANDT" source="MANDT"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="COUNT" source="COUNT"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="ARBPL" source="ARBPL"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="WERKS" source="WERKS"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="OBJTY" source="OBJTY"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="OBJID" source="OBJID"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="JOIN$OBJTY$OBJTY" source="OBJTY"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="JOIN$OBJID$OBJID" source="OBJID"/>
+    </input>
+    <input node="CRTX">
+      <mapping xsi:type="Calculation:AttributeMapping" target="MANDT_crtx" source="MANDT"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="COUNT_crtx" source="COUNT"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="SPRAS_crtx" source="SPRAS"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="KTEXT_crtx" source="KTEXT"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="OBJTY_crtx" source="OBJTY"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="OBJID_crtx" source="OBJID"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="JOIN$OBJTY$OBJTY" source="OBJTY"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="JOIN$OBJID$OBJID" source="OBJID"/>
+    </input>
+    <joinAttribute name="JOIN$OBJTY$OBJTY"/>
+    <joinAttribute name="JOIN$OBJID$OBJID"/>
+  </calculationView>
+</calculationViews>
+
+<logicalModel id="Join_1">
+  <attributes>
+    <attribute id="MANDT" order="1" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Mandante"/>
+      <keyMapping columnObjectName="Join_1" columnName="MANDT"/>
+    </attribute>
+    <attribute id="ARBPL" order="3" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Puesto de trabajo"/>
+      <keyMapping columnObjectName="Join_1" columnName="ARBPL"/>
+    </attribute>
+    <attribute id="WERKS" order="4" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Centro"/>
+      <keyMapping columnObjectName="Join_1" columnName="WERKS"/>
+    </attribute>
+    <attribute id="OBJTY" order="5" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="CIM Tipo de objeto del recurso"/>
+      <keyMapping columnObjectName="Join_1" columnName="OBJTY"/>
+    </attribute>
+    <attribute id="OBJID" order="6" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Recursos empleados identificación de objeto"/>
+      <keyMapping columnObjectName="Join_1" columnName="OBJID"/>
+    </attribute>
+    <attribute id="MANDT_crtx" order="7" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="MANDT_crtx"/>
+      <keyMapping columnObjectName="Join_1" columnName="MANDT_crtx"/>
+    </attribute>
+    <attribute id="SPRAS_crtx" order="9" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="SPRAS_crtx"/>
+      <keyMapping columnObjectName="Join_1" columnName="SPRAS_crtx"/>
+    </attribute>
+    <attribute id="KTEXT_crtx" order="10" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="KTEXT_crtx"/>
+      <keyMapping columnObjectName="Join_1" columnName="KTEXT_crtx"/>
+    </attribute>
+    <attribute id="OBJTY_crtx" order="11" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="OBJTY_crtx"/>
+      <keyMapping columnObjectName="Join_1" columnName="OBJTY_crtx"/>
+    </attribute>
+    <attribute id="OBJID_crtx" order="12" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="OBJID_crtx"/>
+      <keyMapping columnObjectName="Join_1" columnName="OBJID_crtx"/>
+    </attribute>
+  </attributes>
+  <calculatedAttributes/>
+  <baseMeasures>
+    <measure id="COUNT" order="2" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="COUNT"/>
+      <measureMapping columnObjectName="Join_1" columnName="COUNT"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+    <measure id="COUNT_crtx" order="8" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="COUNT_crtx"/>
+      <measureMapping columnObjectName="Join_1" columnName="COUNT_crtx"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+  </baseMeasures>
+  <calculatedMeasures/>
+  <restrictedMeasures/>
+  <localDimensions/>
+</logicalModel>
+<layout>
+  <shapes>
+    <shape expanded="true" modelObjectName="Output" modelObjectNameSpace="MeasureGroup">
+      <upperLeftCorner x="40" y="85"/>
+    </shape>
+    
+  
+    <shape expanded="true" modelObjectName="CRHD" modelObjectNameSpace="CalculationView">
+      <upperLeftCorner x="-136" y="359"/>
+      <rectangleSize height="30" width="160"/>
+    </shape>
+    <shape expanded="true" modelObjectName="CRTX" modelObjectNameSpace="CalculationView">
+      <upperLeftCorner x="180" y="342"/>
+      <rectangleSize height="30" width="160"/>
+    </shape>
+    <shape expanded="true" modelObjectName="Join_1" modelObjectNameSpace="CalculationView">
+      <upperLeftCorner x="6" y="209"/>
+      <rectangleSize height="30" width="160"/>
+    </shape>
+    <shape modelObjectName="CRHD" modelObjectNameSpace="Join_1" modelObjectType="JoinNodeInput">
+      <upperLeftCorner x="20" y="30"/>
+      <rectangleSize width="146.3369140625"/>
+    </shape>
+    <shape modelObjectName="CRTX" modelObjectNameSpace="Join_1" modelObjectType="JoinNodeInput">
+      <upperLeftCorner x="320" y="30"/>
+      <rectangleSize width="145.10693359375"/>
+    </shape>
+  </shapes>
+</layout>
+</Calculation:scenario>

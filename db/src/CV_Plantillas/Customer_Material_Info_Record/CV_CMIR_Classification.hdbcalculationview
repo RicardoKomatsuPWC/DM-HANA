@@ -45,9 +45,9 @@
       <viewAttribute id="STDCL"/>
       <viewAttribute id="COUNT" aggregationType="sum"/>
       <viewAttribute id="CLINT"/>
+      <viewAttribute id="OBJEK"/>
       <viewAttribute id="KNOBJ"/>
       <viewAttribute id="CLASS"/>
-      <viewAttribute id="OBJEK"/>
       <viewAttribute hidden="true" id="JOIN$CLINT$CLINT"/>
     </viewAttributes>
     <calculatedViewAttributes/>
@@ -84,21 +84,20 @@
       <keyMapping columnObjectName="Join_1" columnName="STDCL"/>
     </attribute>
     <attribute id="CLINT" order="5" displayAttribute="false" attributeHierarchyActive="false">
-      <descriptions defaultDescription="Número de clase interno"/>
+      <descriptions defaultDescription="CLINT"/>
       <keyMapping columnObjectName="Join_1" columnName="CLINT"/>
     </attribute>
-    <attribute id="KNOBJ" order="6" displayAttribute="false" attributeHierarchyActive="false">
+    <attribute id="OBJEK" order="6" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="OBJEK"/>
+      <keyMapping columnObjectName="Join_1" columnName="OBJEK"/>
+    </attribute>
+    <attribute id="KNOBJ" order="7" displayAttribute="false" attributeHierarchyActive="false">
       <descriptions defaultDescription="KNOBJ"/>
       <keyMapping columnObjectName="Join_1" columnName="KNOBJ"/>
     </attribute>
-    <attribute id="CLASS" order="7" displayAttribute="false" attributeHierarchyActive="false">
-      <descriptions defaultDescription="N° de clase"/>
+    <attribute id="CLASS" order="8" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="CLASS"/>
       <keyMapping columnObjectName="Join_1" columnName="CLASS"/>
-    </attribute>
-  
-    <attribute id="OBJEK" order="8" displayAttribute="false" attributeHierarchyActive="false">
-      <descriptions defaultDescription="Clave del objeto a clasificar"/>
-      <keyMapping columnObjectName="Join_1" columnName="OBJEK"/>
     </attribute>
   </attributes>
   <calculatedAttributes/>
@@ -119,26 +118,23 @@
       <upperLeftCorner x="40" y="85"/>
     </shape>
     <shape expanded="true" modelObjectName="Projection_KSSK" modelObjectNameSpace="CalculationView">
-      <upperLeftCorner x="-29" y="331"/>
+      <upperLeftCorner x="147" y="367"/>
       <rectangleSize height="30" width="160"/>
     </shape>
     <shape expanded="true" modelObjectName="Projection_KLAH" modelObjectNameSpace="CalculationView">
-      <upperLeftCorner x="221" y="329"/>
+      <upperLeftCorner x="350" y="367"/>
       <rectangleSize height="30" width="160"/>
     </shape>
-  
-    
-  
     <shape expanded="true" modelObjectName="Join_1" modelObjectNameSpace="CalculationView">
-      <upperLeftCorner x="100" y="192"/>
+      <upperLeftCorner x="105" y="190"/>
       <rectangleSize height="30" width="160"/>
     </shape>
     <shape modelObjectName="Projection_KSSK" modelObjectNameSpace="Join_1" modelObjectType="JoinNodeInput">
-      <upperLeftCorner x="18" y="30"/>
-      <rectangleSize width="162"/>
+      <upperLeftCorner x="20" y="30"/>
+      <rectangleSize width="250"/>
     </shape>
     <shape modelObjectName="Projection_KLAH" modelObjectNameSpace="Join_1" modelObjectType="JoinNodeInput">
-      <upperLeftCorner x="320" y="30"/>
+      <upperLeftCorner x="285" y="30"/>
       <rectangleSize width="162"/>
     </shape></shapes>
 </layout>

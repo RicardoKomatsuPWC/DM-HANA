@@ -1,0 +1,136 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Calculation:scenario xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:Calculation="http://www.sap.com/ndb/BiModelCalculation.ecore" id="DM-Cleasing.CV_Plantillas.Inspection_Plan::CV_InspectionPlan_GeneralData" applyPrivilegeType="NONE" dataCategory="CUBE" schemaVersion="3.0" hierarchyGeneration="SQL" outputViewType="Aggregation" cacheInvalidationPeriod="NONE" enforceSqlExecution="true" application="BAS">
+<descriptions defaultDescription="CV_InspectionPlan_GeneralData"/>
+<localVariables/>
+<variableMappings/>
+<dataSources>
+  <DataSource id="DM-Cleasing.tablas_sap_qas::CV_PLKO">
+    <resourceUri>DM-Cleasing.tablas_sap_qas::CV_PLKO</resourceUri>
+  </DataSource>
+</dataSources>
+<snapshotProcedures/>
+<calculationViews>
+  <calculationView xsi:type="Calculation:ProjectionView" id="P_PLKO">
+    <viewAttributes>
+      <viewAttribute id="MANDT"/>
+      <viewAttribute id="PLNNR"/>
+      <viewAttribute id="PLNAL"/>
+      <viewAttribute id="KTEXT"/>
+      <viewAttribute id="WERKS"/>
+      <viewAttribute id="DATUV"/>
+      <viewAttribute id="VERWE"/>
+      <viewAttribute id="STATU"/>
+      <viewAttribute id="VAGRP"/>
+      <viewAttribute id="ARBID"/>
+      <viewAttribute id="FLG_CAPO"/>
+      <viewAttribute id="LOSVN"/>
+      <viewAttribute id="LOSBS"/>
+      <viewAttribute id="PLNME"/>
+      <viewAttribute id="PLNNR_ALT"/>
+      <viewAttribute id="SLWBEZ"/>
+      <viewAttribute id="QDYNHEAD"/>
+      <viewAttribute id="QDYNREGEL"/>
+    </viewAttributes>
+    <calculatedViewAttributes/>
+    <input node="DM-Cleasing.tablas_sap_qas::CV_PLKO"/>
+  </calculationView>
+</calculationViews>
+
+<logicalModel id="P_PLKO">
+  <attributes>
+    <attribute id="MANDT" order="1" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Mandante"/>
+      <keyMapping columnObjectName="P_PLKO" columnName="MANDT"/>
+    </attribute>
+    <attribute id="PLNNR" order="2" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Clave de grupo hojas de ruta"/>
+      <keyMapping columnObjectName="P_PLKO" columnName="PLNNR"/>
+    </attribute>
+    <attribute id="PLNAL" order="3" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Contador grupo hojas ruta"/>
+      <keyMapping columnObjectName="P_PLKO" columnName="PLNAL"/>
+    </attribute>
+    <attribute id="KTEXT" order="4" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Txt.brv.HRuta"/>
+      <keyMapping columnObjectName="P_PLKO" columnName="KTEXT"/>
+    </attribute>
+    <attribute id="WERKS" order="5" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Centro"/>
+      <keyMapping columnObjectName="P_PLKO" columnName="WERKS"/>
+    </attribute>
+    <attribute id="DATUV" order="6" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Fecha inicio validez"/>
+      <keyMapping columnObjectName="P_PLKO" columnName="DATUV"/>
+    </attribute>
+    <attribute id="VERWE" order="7" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Utilización de hoja de ruta"/>
+      <keyMapping columnObjectName="P_PLKO" columnName="VERWE"/>
+    </attribute>
+    <attribute id="STATU" order="8" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Status de hoja de ruta"/>
+      <keyMapping columnObjectName="P_PLKO" columnName="STATU"/>
+    </attribute>
+    <attribute id="VAGRP" order="9" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Grupo de planificación/Departamento responsable"/>
+      <keyMapping columnObjectName="P_PLKO" columnName="VAGRP"/>
+    </attribute>
+    <attribute id="ARBID" order="10" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Grupo de puestos de trabajo con función de planificación"/>
+      <keyMapping columnObjectName="P_PLKO" columnName="ARBID"/>
+    </attribute>
+    <attribute id="FLG_CAPO" order="11" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Calcular nuevamente val.prefijados en apertura orden vía CAP"/>
+      <keyMapping columnObjectName="P_PLKO" columnName="FLG_CAPO"/>
+    </attribute>
+    <attribute id="PLNME" order="14" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Unidad de medida de hoja de ruta"/>
+      <keyMapping columnObjectName="P_PLKO" columnName="PLNME"/>
+    </attribute>
+    <attribute id="PLNNR_ALT" order="15" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Nº hoja ruta anterior"/>
+      <keyMapping columnObjectName="P_PLKO" columnName="PLNNR_ALT"/>
+    </attribute>
+    <attribute id="SLWBEZ" order="16" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Denominación p.combinación de campo y punto inspección"/>
+      <keyMapping columnObjectName="P_PLKO" columnName="SLWBEZ"/>
+    </attribute>
+    <attribute id="QDYNHEAD" order="17" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Nivel en el cual se deben definir parámetros de dinamización"/>
+      <keyMapping columnObjectName="P_PLKO" columnName="QDYNHEAD"/>
+    </attribute>
+    <attribute id="QDYNREGEL" order="18" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Regla de dinamización"/>
+      <keyMapping columnObjectName="P_PLKO" columnName="QDYNREGEL"/>
+    </attribute>
+  </attributes>
+  <calculatedAttributes/>
+  <baseMeasures>
+    <measure id="LOSVN" order="12" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="Tamaño lote de"/>
+      <measureMapping columnObjectName="P_PLKO" columnName="LOSVN"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+    <measure id="LOSBS" order="13" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="Tamaño lote a"/>
+      <measureMapping columnObjectName="P_PLKO" columnName="LOSBS"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+  </baseMeasures>
+  <calculatedMeasures/>
+  <restrictedMeasures/>
+  <localDimensions/>
+</logicalModel>
+<layout>
+  <shapes>
+    <shape expanded="true" modelObjectName="Output" modelObjectNameSpace="MeasureGroup">
+      <upperLeftCorner x="40" y="85"/>
+    </shape>
+    
+  
+    <shape expanded="true" modelObjectName="P_PLKO" modelObjectNameSpace="CalculationView">
+      <upperLeftCorner x="100" y="229"/>
+      <rectangleSize height="30" width="160"/>
+    </shape>
+  </shapes>
+</layout>
+</Calculation:scenario>

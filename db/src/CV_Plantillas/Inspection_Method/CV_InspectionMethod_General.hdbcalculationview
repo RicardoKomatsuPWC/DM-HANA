@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Calculation:scenario xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:Calculation="http://www.sap.com/ndb/BiModelCalculation.ecore" id="DM-Cleasing.CV_Plantillas.Inspection_Method::CV_InspectionMethod_General" applyPrivilegeType="NONE" dataCategory="CUBE" schemaVersion="3.0" hierarchyGeneration="SQL" outputViewType="Aggregation" cacheInvalidationPeriod="NONE" enforceSqlExecution="true" application="BAS">
+<descriptions defaultDescription="CV_InspectionMethod_General"/>
+<localVariables/>
+<variableMappings/>
+<dataSources>
+  <DataSource id="DM-Cleasing.tablas_sap_qas::CV_QMTB">
+    <resourceUri>DM-Cleasing.tablas_sap_qas::CV_QMTB</resourceUri>
+  </DataSource>
+</dataSources>
+<snapshotProcedures/>
+<calculationViews>
+  <calculationView xsi:type="Calculation:ProjectionView" id="P_QMTB">
+    <viewAttributes>
+      <viewAttribute id="COUNT"/>
+      <viewAttribute id="WERKS"/>
+      <viewAttribute id="PMTNR"/>
+      <viewAttribute id="GUELTIGAB"/>
+      <viewAttribute id="LOEKZ"/>
+      <viewAttribute id="SORTFELD"/>
+      <viewAttribute id="QAUTH"/>
+      <viewAttribute id="PRFQL"/>
+      <viewAttribute id="DUMMY10"/>
+      <viewAttribute id="DUMMY20"/>
+      <viewAttribute id="DUMMY40"/>
+    </viewAttributes>
+    <calculatedViewAttributes/>
+    <input node="DM-Cleasing.tablas_sap_qas::CV_QMTB"/>
+  </calculationView>
+</calculationViews>
+
+<logicalModel id="P_QMTB">
+  <attributes>
+    <attribute id="WERKS" order="2" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Centro para método inspección"/>
+      <keyMapping columnObjectName="P_QMTB" columnName="WERKS"/>
+    </attribute>
+    <attribute id="PMTNR" order="3" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Método de inspección"/>
+      <keyMapping columnObjectName="P_QMTB" columnName="PMTNR"/>
+    </attribute>
+    <attribute id="GUELTIGAB" order="4" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Fecha inicio validez"/>
+      <keyMapping columnObjectName="P_QMTB" columnName="GUELTIGAB"/>
+    </attribute>
+    <attribute id="LOEKZ" order="5" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Status del registro maestro"/>
+      <keyMapping columnObjectName="P_QMTB" columnName="LOEKZ"/>
+    </attribute>
+    <attribute id="SORTFELD" order="6" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Campo de búsqueda"/>
+      <keyMapping columnObjectName="P_QMTB" columnName="SORTFELD"/>
+    </attribute>
+    <attribute id="QAUTH" order="7" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Gru.autorizaciones p.datos maestros QM"/>
+      <keyMapping columnObjectName="P_QMTB" columnName="QAUTH"/>
+    </attribute>
+    <attribute id="PRFQL" order="8" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Cualificación del inspector"/>
+      <keyMapping columnObjectName="P_QMTB" columnName="PRFQL"/>
+    </attribute>
+    <attribute id="DUMMY10" order="9" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Textos para informaciones adicionales"/>
+      <keyMapping columnObjectName="P_QMTB" columnName="DUMMY10"/>
+    </attribute>
+    <attribute id="DUMMY20" order="10" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Textos para informaciones adicionales"/>
+      <keyMapping columnObjectName="P_QMTB" columnName="DUMMY20"/>
+    </attribute>
+    <attribute id="DUMMY40" order="11" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Textos para informaciones adicionales"/>
+      <keyMapping columnObjectName="P_QMTB" columnName="DUMMY40"/>
+    </attribute>
+  </attributes>
+  <calculatedAttributes/>
+  <baseMeasures>
+    <measure id="COUNT" order="1" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="COUNT"/>
+      <measureMapping columnObjectName="P_QMTB" columnName="COUNT"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+  </baseMeasures>
+  <calculatedMeasures/>
+  <restrictedMeasures/>
+  <localDimensions/>
+</logicalModel>
+<layout>
+  <shapes>
+    <shape expanded="true" modelObjectName="Output" modelObjectNameSpace="MeasureGroup">
+      <upperLeftCorner x="40" y="85"/>
+    </shape>
+    
+  
+    <shape expanded="true" modelObjectName="P_QMTB" modelObjectNameSpace="CalculationView">
+      <upperLeftCorner x="100" y="233"/>
+      <rectangleSize height="30" width="160"/>
+    </shape>
+  </shapes>
+</layout>
+</Calculation:scenario>

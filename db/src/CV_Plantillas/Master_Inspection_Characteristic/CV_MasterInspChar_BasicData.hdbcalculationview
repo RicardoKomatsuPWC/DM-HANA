@@ -299,7 +299,7 @@
     
   
     <shape expanded="true" modelObjectName="Projection_BasicData" modelObjectNameSpace="CalculationView">
-      <upperLeftCorner x="-130" y="263"/>
+      <upperLeftCorner x="-186" y="278"/>
       <rectangleSize height="30" width="272"/>
     </shape>
   </shapes>

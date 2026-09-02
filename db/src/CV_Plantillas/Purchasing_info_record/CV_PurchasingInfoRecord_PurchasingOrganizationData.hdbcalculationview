@@ -1,0 +1,222 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Calculation:scenario xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:Calculation="http://www.sap.com/ndb/BiModelCalculation.ecore" id="DM-Cleasing.CV_Plantillas.Purchasing_info_record::CV_PurchasingInfoRecord_PurchasingOrganizationData" applyPrivilegeType="NONE" dataCategory="CUBE" schemaVersion="3.0" hierarchyGeneration="SQL" outputViewType="Aggregation" cacheInvalidationPeriod="NONE" enforceSqlExecution="true" application="BAS">
+<descriptions defaultDescription="CV_PurchasingInfoRecord_PurchasingOrganizationData"/>
+<localVariables/>
+<variableMappings/>
+<dataSources>
+  <DataSource id="DM-Cleasing.tablas_sap_qas::CV_EINE">
+    <resourceUri>DM-Cleasing.tablas_sap_qas::CV_EINE</resourceUri>
+  </DataSource>
+</dataSources>
+<snapshotProcedures/>
+<calculationViews>
+  <calculationView xsi:type="Calculation:ProjectionView" id="Projection_1">
+    <viewAttributes>
+      <viewAttribute id="MANDT"/>
+      <viewAttribute id="COUNT"/>
+      <viewAttribute id="INFNR"/>
+      <viewAttribute id="EKORG"/>
+      <viewAttribute id="ESOKZ"/>
+      <viewAttribute id="WERKS"/>
+      <viewAttribute id="EKGRP"/>
+      <viewAttribute id="WAERS"/>
+      <viewAttribute id="MINBM"/>
+      <viewAttribute id="NORBM"/>
+      <viewAttribute id="APLFZ"/>
+      <viewAttribute id="UEBTO"/>
+      <viewAttribute id="UEBTK"/>
+      <viewAttribute id="UNTTO"/>
+      <viewAttribute id="BWTAR"/>
+      <viewAttribute id="MTXNO"/>
+      <viewAttribute id="WEBRE"/>
+      <viewAttribute id="KZABS"/>
+      <viewAttribute id="MWSKZ"/>
+      <viewAttribute id="EVERS"/>
+      <viewAttribute id="BSTAE"/>
+      <viewAttribute id="VERID"/>
+      <viewAttribute id="XERSN"/>
+      <viewAttribute id="MHDRZ"/>
+      <viewAttribute id="IPRKZ"/>
+      <viewAttribute id="BSTMA"/>
+      <viewAttribute id="EXPRF"/>
+      <viewAttribute id="RDPRF"/>
+      <viewAttribute id="VENDOR_RMA_REQ"/>
+      <viewAttribute id="SKTOF"/>
+      <viewAttribute id="INCOV"/>
+      <viewAttribute id="INCO1"/>
+      <viewAttribute id="INCO2_L"/>
+      <viewAttribute id="INCO3_L"/>
+    </viewAttributes>
+    <calculatedViewAttributes/>
+    <input node="DM-Cleasing.tablas_sap_qas::CV_EINE"/>
+  </calculationView>
+</calculationViews>
+
+<logicalModel id="Projection_1">
+  <attributes>
+    <attribute id="MANDT" order="1" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="MANDT"/>
+      <keyMapping columnObjectName="Projection_1" columnName="MANDT"/>
+    </attribute>
+    <attribute id="INFNR" order="3" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="INFNR"/>
+      <keyMapping columnObjectName="Projection_1" columnName="INFNR"/>
+    </attribute>
+    <attribute id="EKORG" order="4" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="EKORG"/>
+      <keyMapping columnObjectName="Projection_1" columnName="EKORG"/>
+    </attribute>
+    <attribute id="ESOKZ" order="5" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="ESOKZ"/>
+      <keyMapping columnObjectName="Projection_1" columnName="ESOKZ"/>
+    </attribute>
+    <attribute id="WERKS" order="6" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="WERKS"/>
+      <keyMapping columnObjectName="Projection_1" columnName="WERKS"/>
+    </attribute>
+    <attribute id="EKGRP" order="7" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="EKGRP"/>
+      <keyMapping columnObjectName="Projection_1" columnName="EKGRP"/>
+    </attribute>
+    <attribute id="WAERS" order="8" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="WAERS"/>
+      <keyMapping columnObjectName="Projection_1" columnName="WAERS"/>
+    </attribute>
+    <attribute id="UEBTK" order="13" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="UEBTK"/>
+      <keyMapping columnObjectName="Projection_1" columnName="UEBTK"/>
+    </attribute>
+    <attribute id="BWTAR" order="15" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="BWTAR"/>
+      <keyMapping columnObjectName="Projection_1" columnName="BWTAR"/>
+    </attribute>
+    <attribute id="MTXNO" order="16" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="MTXNO"/>
+      <keyMapping columnObjectName="Projection_1" columnName="MTXNO"/>
+    </attribute>
+    <attribute id="WEBRE" order="17" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="WEBRE"/>
+      <keyMapping columnObjectName="Projection_1" columnName="WEBRE"/>
+    </attribute>
+    <attribute id="KZABS" order="18" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="KZABS"/>
+      <keyMapping columnObjectName="Projection_1" columnName="KZABS"/>
+    </attribute>
+    <attribute id="MWSKZ" order="19" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="MWSKZ"/>
+      <keyMapping columnObjectName="Projection_1" columnName="MWSKZ"/>
+    </attribute>
+    <attribute id="EVERS" order="20" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="EVERS"/>
+      <keyMapping columnObjectName="Projection_1" columnName="EVERS"/>
+    </attribute>
+    <attribute id="BSTAE" order="21" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="BSTAE"/>
+      <keyMapping columnObjectName="Projection_1" columnName="BSTAE"/>
+    </attribute>
+    <attribute id="VERID" order="22" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="VERID"/>
+      <keyMapping columnObjectName="Projection_1" columnName="VERID"/>
+    </attribute>
+    <attribute id="XERSN" order="23" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="XERSN"/>
+      <keyMapping columnObjectName="Projection_1" columnName="XERSN"/>
+    </attribute>
+    <attribute id="IPRKZ" order="25" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="IPRKZ"/>
+      <keyMapping columnObjectName="Projection_1" columnName="IPRKZ"/>
+    </attribute>
+    <attribute id="EXPRF" order="27" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="EXPRF"/>
+      <keyMapping columnObjectName="Projection_1" columnName="EXPRF"/>
+    </attribute>
+    <attribute id="RDPRF" order="28" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="RDPRF"/>
+      <keyMapping columnObjectName="Projection_1" columnName="RDPRF"/>
+    </attribute>
+    <attribute id="VENDOR_RMA_REQ" order="29" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="VENDOR_RMA_REQ"/>
+      <keyMapping columnObjectName="Projection_1" columnName="VENDOR_RMA_REQ"/>
+    </attribute>
+    <attribute id="SKTOF" order="30" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="SKTOF"/>
+      <keyMapping columnObjectName="Projection_1" columnName="SKTOF"/>
+    </attribute>
+    <attribute id="INCOV" order="31" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="INCOV"/>
+      <keyMapping columnObjectName="Projection_1" columnName="INCOV"/>
+    </attribute>
+    <attribute id="INCO1" order="32" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="INCO1"/>
+      <keyMapping columnObjectName="Projection_1" columnName="INCO1"/>
+    </attribute>
+    <attribute id="INCO2_L" order="33" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="INCO2_L"/>
+      <keyMapping columnObjectName="Projection_1" columnName="INCO2_L"/>
+    </attribute>
+    <attribute id="INCO3_L" order="34" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="INCO3_L"/>
+      <keyMapping columnObjectName="Projection_1" columnName="INCO3_L"/>
+    </attribute>
+  </attributes>
+  <calculatedAttributes/>
+  <baseMeasures>
+    <measure id="COUNT" order="2" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="COUNT"/>
+      <measureMapping columnObjectName="Projection_1" columnName="COUNT"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+    <measure id="MINBM" order="9" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="MINBM"/>
+      <measureMapping columnObjectName="Projection_1" columnName="MINBM"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+    <measure id="NORBM" order="10" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="NORBM"/>
+      <measureMapping columnObjectName="Projection_1" columnName="NORBM"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+    <measure id="APLFZ" order="11" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="APLFZ"/>
+      <measureMapping columnObjectName="Projection_1" columnName="APLFZ"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+    <measure id="UEBTO" order="12" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="UEBTO"/>
+      <measureMapping columnObjectName="Projection_1" columnName="UEBTO"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+    <measure id="UNTTO" order="14" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="UNTTO"/>
+      <measureMapping columnObjectName="Projection_1" columnName="UNTTO"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+    <measure id="MHDRZ" order="24" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="MHDRZ"/>
+      <measureMapping columnObjectName="Projection_1" columnName="MHDRZ"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+    <measure id="BSTMA" order="26" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="BSTMA"/>
+      <measureMapping columnObjectName="Projection_1" columnName="BSTMA"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+  </baseMeasures>
+  <calculatedMeasures/>
+  <restrictedMeasures/>
+  <localDimensions/>
+</logicalModel>
+<layout>
+  <shapes>
+    <shape expanded="true" modelObjectName="Output" modelObjectNameSpace="MeasureGroup">
+      <upperLeftCorner x="40" y="85"/>
+    </shape>
+    
+  
+    <shape expanded="true" modelObjectName="Projection_1" modelObjectNameSpace="CalculationView">
+      <upperLeftCorner x="100" y="220"/>
+      <rectangleSize height="30" width="160"/>
+    </shape>
+  </shapes>
+</layout>
+</Calculation:scenario>

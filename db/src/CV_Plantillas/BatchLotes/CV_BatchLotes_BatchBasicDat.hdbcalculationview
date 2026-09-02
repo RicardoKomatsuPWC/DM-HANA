@@ -1,0 +1,145 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Calculation:scenario xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:Calculation="http://www.sap.com/ndb/BiModelCalculation.ecore" id="DM-Cleasing.CV_Plantillas.BatchLotes::CV_BatchLotes_BatchBasicDat" applyPrivilegeType="NONE" dataCategory="CUBE" schemaVersion="3.0" hierarchyGeneration="SQL" outputViewType="Aggregation" cacheInvalidationPeriod="NONE" enforceSqlExecution="true" application="BAS">
+<descriptions defaultDescription="CV_BatchLotes_BatchBasicDat"/>
+<localVariables/>
+<variableMappings/>
+<dataSources>
+  <DataSource id="DM-Cleasing.tablas_sap_qas::CV_MCH1">
+    <resourceUri>DM-Cleasing.tablas_sap_qas::CV_MCH1</resourceUri>
+  </DataSource>
+</dataSources>
+<snapshotProcedures/>
+<calculationViews>
+  <calculationView xsi:type="Calculation:ProjectionView" id="Projection_MCH1">
+    <viewAttributes>
+      <viewAttribute id="MANDT"/>
+      <viewAttribute id="COUNT"/>
+      <viewAttribute id="MATNR"/>
+      <viewAttribute id="CHARG"/>
+      <viewAttribute id="HSDAT"/>
+      <viewAttribute id="VFDAT"/>
+      <viewAttribute id="VERAB"/>
+      <viewAttribute id="QNDAT"/>
+      <viewAttribute id="LIFNR"/>
+      <viewAttribute id="LICHA"/>
+      <viewAttribute id="LWEDT"/>
+      <viewAttribute id="HERKL"/>
+      <viewAttribute id="HERKR"/>
+      <viewAttribute id="MTVER"/>
+      <viewAttribute id="FVDT1"/>
+      <viewAttribute id="FVDT2"/>
+      <viewAttribute id="FVDT3"/>
+      <viewAttribute id="FVDT6"/>
+      <viewAttribute id="FVDT5"/>
+      <viewAttribute id="FVDT4"/>
+    </viewAttributes>
+    <calculatedViewAttributes/>
+    <input node="DM-Cleasing.tablas_sap_qas::CV_MCH1"/>
+  </calculationView>
+</calculationViews>
+
+<logicalModel id="Projection_MCH1">
+  <attributes>
+    <attribute id="MANDT" order="1" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Mandante"/>
+      <keyMapping columnObjectName="Projection_MCH1" columnName="MANDT"/>
+    </attribute>
+    <attribute id="MATNR" order="3" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Número de material"/>
+      <keyMapping columnObjectName="Projection_MCH1" columnName="MATNR"/>
+    </attribute>
+    <attribute id="CHARG" order="4" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Número de lote"/>
+      <keyMapping columnObjectName="Projection_MCH1" columnName="CHARG"/>
+    </attribute>
+    <attribute id="HSDAT" order="5" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Fecha de producción/fabricación"/>
+      <keyMapping columnObjectName="Projection_MCH1" columnName="HSDAT"/>
+    </attribute>
+    <attribute id="VFDAT" order="6" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Fecha de caducidad o fecha preferente de consumo"/>
+      <keyMapping columnObjectName="Projection_MCH1" columnName="VFDAT"/>
+    </attribute>
+    <attribute id="VERAB" order="7" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Fecha de disponibilidad"/>
+      <keyMapping columnObjectName="Projection_MCH1" columnName="VERAB"/>
+    </attribute>
+    <attribute id="QNDAT" order="8" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Próxima fecha inspección"/>
+      <keyMapping columnObjectName="Projection_MCH1" columnName="QNDAT"/>
+    </attribute>
+    <attribute id="LIFNR" order="9" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Número de cuenta del proveedor"/>
+      <keyMapping columnObjectName="Projection_MCH1" columnName="LIFNR"/>
+    </attribute>
+    <attribute id="LICHA" order="10" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Número de lote de proveedor"/>
+      <keyMapping columnObjectName="Projection_MCH1" columnName="LICHA"/>
+    </attribute>
+    <attribute id="LWEDT" order="11" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Fecha de la última entrada de mercancía"/>
+      <keyMapping columnObjectName="Projection_MCH1" columnName="LWEDT"/>
+    </attribute>
+    <attribute id="HERKL" order="12" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="País de origen del material (origen CCI)"/>
+      <keyMapping columnObjectName="Projection_MCH1" columnName="HERKL"/>
+    </attribute>
+    <attribute id="HERKR" order="13" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Región de origen del material (origen Cámara de Comercio)"/>
+      <keyMapping columnObjectName="Projection_MCH1" columnName="HERKR"/>
+    </attribute>
+    <attribute id="MTVER" order="14" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Grupo de materiales exportación p.comercio exterior"/>
+      <keyMapping columnObjectName="Projection_MCH1" columnName="MTVER"/>
+    </attribute>
+    <attribute id="FVDT1" order="15" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Fecha de libre utilización"/>
+      <keyMapping columnObjectName="Projection_MCH1" columnName="FVDT1"/>
+    </attribute>
+    <attribute id="FVDT2" order="16" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Fecha de libre utilización"/>
+      <keyMapping columnObjectName="Projection_MCH1" columnName="FVDT2"/>
+    </attribute>
+    <attribute id="FVDT3" order="17" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Fecha de libre utilización"/>
+      <keyMapping columnObjectName="Projection_MCH1" columnName="FVDT3"/>
+    </attribute>
+    <attribute id="FVDT6" order="18" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Fecha de libre utilización"/>
+      <keyMapping columnObjectName="Projection_MCH1" columnName="FVDT6"/>
+    </attribute>
+    <attribute id="FVDT5" order="19" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Fecha de libre utilización"/>
+      <keyMapping columnObjectName="Projection_MCH1" columnName="FVDT5"/>
+    </attribute>
+    <attribute id="FVDT4" order="20" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Fecha de libre utilización"/>
+      <keyMapping columnObjectName="Projection_MCH1" columnName="FVDT4"/>
+    </attribute>
+  </attributes>
+  <calculatedAttributes/>
+  <baseMeasures>
+    <measure id="COUNT" order="2" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="COUNT"/>
+      <measureMapping columnObjectName="Projection_MCH1" columnName="COUNT"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+  </baseMeasures>
+  <calculatedMeasures/>
+  <restrictedMeasures/>
+  <localDimensions/>
+</logicalModel>
+<layout>
+  <shapes>
+    <shape expanded="true" modelObjectName="Output" modelObjectNameSpace="MeasureGroup">
+      <upperLeftCorner x="40" y="85"/>
+    </shape>
+    
+  
+    <shape expanded="true" modelObjectName="Projection_MCH1" modelObjectNameSpace="CalculationView">
+      <upperLeftCorner x="194" y="234"/>
+      <rectangleSize height="30" width="160"/>
+    </shape>
+  </shapes>
+</layout>
+</Calculation:scenario>

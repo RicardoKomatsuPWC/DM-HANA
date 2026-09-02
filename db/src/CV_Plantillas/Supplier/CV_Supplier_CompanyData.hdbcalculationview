@@ -1,0 +1,165 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Calculation:scenario xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:Calculation="http://www.sap.com/ndb/BiModelCalculation.ecore" id="DM-Cleasing.CV_Plantillas.Supplier::CV_Supplier_CompanyData" applyPrivilegeType="NONE" dataCategory="CUBE" schemaVersion="3.0" hierarchyGeneration="SQL" outputViewType="Aggregation" cacheInvalidationPeriod="NONE" enforceSqlExecution="true" application="BAS">
+<descriptions defaultDescription="CV_Supplier_CompanyData"/>
+<localVariables/>
+<variableMappings/>
+<dataSources>
+  <DataSource id="DM-Cleasing.tablas_sap_qas::CV_LFB1">
+    <resourceUri>DM-Cleasing.tablas_sap_qas::CV_LFB1</resourceUri>
+  </DataSource>
+</dataSources>
+<snapshotProcedures/>
+<calculationViews>
+  <calculationView xsi:type="Calculation:ProjectionView" id="Projection_LFB1">
+    <viewAttributes>
+      <viewAttribute id="MANDT"/>
+      <viewAttribute id="COUNT"/>
+      <viewAttribute id="LIFNR"/>
+      <viewAttribute id="BUKRS"/>
+      <viewAttribute id="ZUAWA"/>
+      <viewAttribute id="AKONT"/>
+      <viewAttribute id="FDGRV"/>
+      <viewAttribute id="FRGRP"/>
+      <viewAttribute id="HBKID"/>
+      <viewAttribute id="LNRZB"/>
+      <viewAttribute id="XVERR"/>
+      <viewAttribute id="ZAHLS"/>
+      <viewAttribute id="ZTERM"/>
+      <viewAttribute id="GUZTE"/>
+      <viewAttribute id="TOGRU"/>
+      <viewAttribute id="REPRF"/>
+      <viewAttribute id="ALTKN"/>
+      <viewAttribute id="TOGRR"/>
+      <viewAttribute id="EIKTO"/>
+      <viewAttribute id="BUSAB"/>
+      <viewAttribute id="ZSABE"/>
+      <viewAttribute id="TLFNS"/>
+      <viewAttribute id="TLFXS"/>
+      <viewAttribute id="INTAD"/>
+    </viewAttributes>
+    <calculatedViewAttributes/>
+    <input node="DM-Cleasing.tablas_sap_qas::CV_LFB1"/>
+  </calculationView>
+</calculationViews>
+
+<logicalModel id="Projection_LFB1">
+  <attributes>
+    <attribute id="MANDT" order="1" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="MANDT"/>
+      <keyMapping columnObjectName="Projection_LFB1" columnName="MANDT"/>
+    </attribute>
+    <attribute id="LIFNR" order="3" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="LIFNR"/>
+      <keyMapping columnObjectName="Projection_LFB1" columnName="LIFNR"/>
+    </attribute>
+    <attribute id="BUKRS" order="4" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="BUKRS"/>
+      <keyMapping columnObjectName="Projection_LFB1" columnName="BUKRS"/>
+    </attribute>
+    <attribute id="ZUAWA" order="5" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="ZUAWA"/>
+      <keyMapping columnObjectName="Projection_LFB1" columnName="ZUAWA"/>
+    </attribute>
+    <attribute id="AKONT" order="6" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="AKONT"/>
+      <keyMapping columnObjectName="Projection_LFB1" columnName="AKONT"/>
+    </attribute>
+    <attribute id="FDGRV" order="7" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="FDGRV"/>
+      <keyMapping columnObjectName="Projection_LFB1" columnName="FDGRV"/>
+    </attribute>
+    <attribute id="FRGRP" order="8" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="FRGRP"/>
+      <keyMapping columnObjectName="Projection_LFB1" columnName="FRGRP"/>
+    </attribute>
+    <attribute id="HBKID" order="9" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="HBKID"/>
+      <keyMapping columnObjectName="Projection_LFB1" columnName="HBKID"/>
+    </attribute>
+    <attribute id="LNRZB" order="10" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="LNRZB"/>
+      <keyMapping columnObjectName="Projection_LFB1" columnName="LNRZB"/>
+    </attribute>
+    <attribute id="XVERR" order="11" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="XVERR"/>
+      <keyMapping columnObjectName="Projection_LFB1" columnName="XVERR"/>
+    </attribute>
+    <attribute id="ZAHLS" order="12" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="ZAHLS"/>
+      <keyMapping columnObjectName="Projection_LFB1" columnName="ZAHLS"/>
+    </attribute>
+    <attribute id="ZTERM" order="13" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="ZTERM"/>
+      <keyMapping columnObjectName="Projection_LFB1" columnName="ZTERM"/>
+    </attribute>
+    <attribute id="GUZTE" order="14" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="GUZTE"/>
+      <keyMapping columnObjectName="Projection_LFB1" columnName="GUZTE"/>
+    </attribute>
+    <attribute id="TOGRU" order="15" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="TOGRU"/>
+      <keyMapping columnObjectName="Projection_LFB1" columnName="TOGRU"/>
+    </attribute>
+    <attribute id="REPRF" order="16" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="REPRF"/>
+      <keyMapping columnObjectName="Projection_LFB1" columnName="REPRF"/>
+    </attribute>
+    <attribute id="ALTKN" order="17" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="ALTKN"/>
+      <keyMapping columnObjectName="Projection_LFB1" columnName="ALTKN"/>
+    </attribute>
+    <attribute id="TOGRR" order="18" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="TOGRR"/>
+      <keyMapping columnObjectName="Projection_LFB1" columnName="TOGRR"/>
+    </attribute>
+    <attribute id="EIKTO" order="19" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="EIKTO"/>
+      <keyMapping columnObjectName="Projection_LFB1" columnName="EIKTO"/>
+    </attribute>
+    <attribute id="BUSAB" order="20" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="BUSAB"/>
+      <keyMapping columnObjectName="Projection_LFB1" columnName="BUSAB"/>
+    </attribute>
+    <attribute id="ZSABE" order="21" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="ZSABE"/>
+      <keyMapping columnObjectName="Projection_LFB1" columnName="ZSABE"/>
+    </attribute>
+    <attribute id="TLFNS" order="22" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="TLFNS"/>
+      <keyMapping columnObjectName="Projection_LFB1" columnName="TLFNS"/>
+    </attribute>
+    <attribute id="TLFXS" order="23" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="TLFXS"/>
+      <keyMapping columnObjectName="Projection_LFB1" columnName="TLFXS"/>
+    </attribute>
+    <attribute id="INTAD" order="24" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="INTAD"/>
+      <keyMapping columnObjectName="Projection_LFB1" columnName="INTAD"/>
+    </attribute>
+  </attributes>
+  <calculatedAttributes/>
+  <baseMeasures>
+    <measure id="COUNT" order="2" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="COUNT"/>
+      <measureMapping columnObjectName="Projection_LFB1" columnName="COUNT"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+  </baseMeasures>
+  <calculatedMeasures/>
+  <restrictedMeasures/>
+  <localDimensions/>
+</logicalModel>
+<layout>
+  <shapes>
+    <shape expanded="true" modelObjectName="Output" modelObjectNameSpace="MeasureGroup">
+      <upperLeftCorner x="40" y="85"/>
+    </shape>
+    
+  
+    <shape expanded="true" modelObjectName="Projection_LFB1" modelObjectNameSpace="CalculationView">
+      <upperLeftCorner x="100" y="204"/>
+      <rectangleSize height="30" width="160"/>
+    </shape>
+  </shapes>
+</layout>
+</Calculation:scenario>

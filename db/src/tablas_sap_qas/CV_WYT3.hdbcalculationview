@@ -110,7 +110,7 @@
     
   
     <shape expanded="true" modelObjectName="Projection_1" modelObjectNameSpace="CalculationView">
-      <upperLeftCorner x="77" y="195"/>
+      <upperLeftCorner x="61" y="205"/>
       <rectangleSize height="30" width="206"/>
     </shape>
   </shapes>

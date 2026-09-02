@@ -1,0 +1,354 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Calculation:scenario xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:Calculation="http://www.sap.com/ndb/BiModelCalculation.ecore" id="DM-Cleasing.CV_Plantillas.Inspection_Plan::CV_InspectionPlan_Operations" applyPrivilegeType="NONE" dataCategory="CUBE" schemaVersion="3.0" hierarchyGeneration="SQL" outputViewType="Aggregation" cacheInvalidationPeriod="NONE" enforceSqlExecution="true" application="BAS">
+<descriptions defaultDescription="CV_InspectionPlan_Operations"/>
+<localVariables/>
+<variableMappings/>
+<dataSources>
+  <DataSource id="DM-Cleasing.tablas_sap_qas::CV_PLPO">
+    <resourceUri>DM-Cleasing.tablas_sap_qas::CV_PLPO</resourceUri>
+  </DataSource>
+  <DataSource id="DM-Cleasing.tablas_sap_qas::CV_PLKO">
+    <resourceUri>DM-Cleasing.tablas_sap_qas::CV_PLKO</resourceUri>
+  </DataSource>
+  <DataSource id="DM-Cleasing.tablas_sap_qas::CV_CRHD">
+    <resourceUri>DM-Cleasing.tablas_sap_qas::CV_CRHD</resourceUri>
+  </DataSource>
+</dataSources>
+<snapshotProcedures/>
+<calculationViews>
+  <calculationView xsi:type="Calculation:ProjectionView" id="P_PLPO">
+    <viewAttributes>
+      <viewAttribute id="MANDT"/>
+      <viewAttribute id="PLNNR"/>
+      <viewAttribute id="VORNR"/>
+      <viewAttribute id="WERKS"/>
+      <viewAttribute id="STEUS"/>
+      <viewAttribute id="LTXA1"/>
+      <viewAttribute id="BMSCH"/>
+      <viewAttribute id="MEINH"/>
+      <viewAttribute id="UMREZ"/>
+      <viewAttribute id="UMREN"/>
+      <viewAttribute id="QPPKTABS"/>
+      <viewAttribute id="DATUV"/>
+      <viewAttribute id="ARBID"/>
+      <viewAttribute id="PLNTY"/>
+      <viewAttribute id="ZAEHL"/>
+    </viewAttributes>
+    <calculatedViewAttributes/>
+    <input node="DM-Cleasing.tablas_sap_qas::CV_PLPO"/>
+  </calculationView>
+  <calculationView xsi:type="Calculation:ProjectionView" id="P_PLKO">
+    <viewAttributes>
+      <viewAttribute id="PLNAL"/>
+      <viewAttribute id="MANDT"/>
+      <viewAttribute id="COUNT"/>
+      <viewAttribute id="ZAEHL"/>
+      <viewAttribute id="PLNTY"/>
+      <viewAttribute id="PLNNR"/>
+    </viewAttributes>
+    <calculatedViewAttributes/>
+    <input node="DM-Cleasing.tablas_sap_qas::CV_PLKO"/>
+  </calculationView>
+  <calculationView xsi:type="Calculation:ProjectionView" id="P_CRHD">
+    <viewAttributes>
+      <viewAttribute id="MANDT"/>
+      <viewAttribute id="COUNT"/>
+      <viewAttribute id="ARBPL"/>
+      <viewAttribute id="OBJID"/>
+    </viewAttributes>
+    <calculatedViewAttributes/>
+    <input node="DM-Cleasing.tablas_sap_qas::CV_CRHD"/>
+  </calculationView>
+  <calculationView xsi:type="Calculation:JoinView" id="Join_1" cardinality="CN_N" joinType="leftOuter">
+    <viewAttributes>
+      <viewAttribute id="MANDT"/>
+      <viewAttribute id="PLNNR"/>
+      <viewAttribute id="VORNR"/>
+      <viewAttribute id="WERKS"/>
+      <viewAttribute id="STEUS"/>
+      <viewAttribute id="LTXA1"/>
+      <viewAttribute id="BMSCH" aggregationType="sum"/>
+      <viewAttribute id="MEINH"/>
+      <viewAttribute id="UMREZ" aggregationType="sum"/>
+      <viewAttribute id="UMREN" aggregationType="sum"/>
+      <viewAttribute id="QPPKTABS"/>
+      <viewAttribute id="DATUV"/>
+      <viewAttribute id="ARBID"/>
+      <viewAttribute id="PLNTY"/>
+      <viewAttribute id="ZAEHL"/>
+      <viewAttribute id="PLNAL_PLKO"/>
+      <viewAttribute id="MANDT_PLKO"/>
+      <viewAttribute id="COUNT_PLKO" aggregationType="sum"/>
+      <viewAttribute id="ZAEHL_PLKO"/>
+      <viewAttribute id="PLNTY_PLKO"/>
+      <viewAttribute id="PLNNR_PLKO"/>
+      <viewAttribute hidden="true" id="JOIN$PLNTY$PLNTY"/>
+      <viewAttribute hidden="true" id="JOIN$PLNNR$PLNNR"/>
+      <viewAttribute hidden="true" id="JOIN$ZAEHL$ZAEHL"/>
+    </viewAttributes>
+    <calculatedViewAttributes/>
+    <input node="P_PLPO">
+      <mapping xsi:type="Calculation:AttributeMapping" target="MANDT" source="MANDT"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="PLNNR" source="PLNNR"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="VORNR" source="VORNR"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="WERKS" source="WERKS"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="STEUS" source="STEUS"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="LTXA1" source="LTXA1"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="BMSCH" source="BMSCH"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="MEINH" source="MEINH"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="UMREZ" source="UMREZ"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="UMREN" source="UMREN"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="QPPKTABS" source="QPPKTABS"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="DATUV" source="DATUV"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="ARBID" source="ARBID"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="PLNTY" source="PLNTY"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="ZAEHL" source="ZAEHL"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="JOIN$PLNTY$PLNTY" source="PLNTY"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="JOIN$PLNNR$PLNNR" source="PLNNR"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="JOIN$ZAEHL$ZAEHL" source="ZAEHL"/>
+    </input>
+    <input node="P_PLKO">
+      <mapping xsi:type="Calculation:AttributeMapping" target="PLNAL_PLKO" source="PLNAL"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="MANDT_PLKO" source="MANDT"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="COUNT_PLKO" source="COUNT"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="ZAEHL_PLKO" source="ZAEHL"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="PLNTY_PLKO" source="PLNTY"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="PLNNR_PLKO" source="PLNNR"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="JOIN$PLNTY$PLNTY" source="PLNTY"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="JOIN$PLNNR$PLNNR" source="PLNNR"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="JOIN$ZAEHL$ZAEHL" source="ZAEHL"/>
+    </input>
+    <joinAttribute name="JOIN$PLNTY$PLNTY"/>
+    <joinAttribute name="JOIN$PLNNR$PLNNR"/>
+    <joinAttribute name="JOIN$ZAEHL$ZAEHL"/>
+  </calculationView>
+  <calculationView xsi:type="Calculation:JoinView" id="Join_2" cardinality="CN_N" joinType="leftOuter">
+    <viewAttributes>
+      <viewAttribute id="MANDT"/>
+      <viewAttribute id="PLNNR"/>
+      <viewAttribute id="VORNR"/>
+      <viewAttribute id="WERKS"/>
+      <viewAttribute id="STEUS"/>
+      <viewAttribute id="LTXA1"/>
+      <viewAttribute id="BMSCH" aggregationType="sum"/>
+      <viewAttribute id="MEINH"/>
+      <viewAttribute id="UMREZ" aggregationType="sum"/>
+      <viewAttribute id="UMREN" aggregationType="sum"/>
+      <viewAttribute id="QPPKTABS"/>
+      <viewAttribute id="DATUV"/>
+      <viewAttribute id="ARBID"/>
+      <viewAttribute id="PLNTY"/>
+      <viewAttribute id="ZAEHL"/>
+      <viewAttribute id="PLNAL_PLKO"/>
+      <viewAttribute id="MANDT_PLKO"/>
+      <viewAttribute id="COUNT_PLKO" aggregationType="sum"/>
+      <viewAttribute id="ZAEHL_PLKO"/>
+      <viewAttribute id="PLNTY_PLKO"/>
+      <viewAttribute id="PLNNR_PLKO"/>
+      <viewAttribute id="MANDT_CRHD"/>
+      <viewAttribute id="COUNT_CRHD" aggregationType="sum"/>
+      <viewAttribute id="ARBPL_CRHD"/>
+      <viewAttribute id="OBJID_CRHD"/>
+      <viewAttribute hidden="true" id="JOIN$OBJID$ARBID"/>
+    </viewAttributes>
+    <calculatedViewAttributes/>
+    <input node="P_CRHD">
+      <mapping xsi:type="Calculation:AttributeMapping" target="MANDT_CRHD" source="MANDT"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="COUNT_CRHD" source="COUNT"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="ARBPL_CRHD" source="ARBPL"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="OBJID_CRHD" source="OBJID"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="JOIN$OBJID$ARBID" source="OBJID"/>
+    </input>
+    <input node="Join_1">
+      <mapping xsi:type="Calculation:AttributeMapping" target="MANDT" source="MANDT"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="PLNNR" source="PLNNR"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="VORNR" source="VORNR"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="WERKS" source="WERKS"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="STEUS" source="STEUS"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="LTXA1" source="LTXA1"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="BMSCH" source="BMSCH"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="MEINH" source="MEINH"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="UMREZ" source="UMREZ"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="UMREN" source="UMREN"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="QPPKTABS" source="QPPKTABS"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="DATUV" source="DATUV"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="ARBID" source="ARBID"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="PLNTY" source="PLNTY"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="ZAEHL" source="ZAEHL"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="PLNAL_PLKO" source="PLNAL_PLKO"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="MANDT_PLKO" source="MANDT_PLKO"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="COUNT_PLKO" source="COUNT_PLKO"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="ZAEHL_PLKO" source="ZAEHL_PLKO"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="PLNTY_PLKO" source="PLNTY_PLKO"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="PLNNR_PLKO" source="PLNNR_PLKO"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="JOIN$OBJID$ARBID" source="ARBID"/>
+    </input>
+    <joinAttribute name="JOIN$OBJID$ARBID"/>
+  </calculationView>
+</calculationViews>
+
+<logicalModel id="Join_2">
+  <attributes>
+    <attribute id="MANDT" order="1" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="MANDT"/>
+      <keyMapping columnObjectName="Join_2" columnName="MANDT"/>
+    </attribute>
+    <attribute id="PLNNR" order="2" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="PLNNR"/>
+      <keyMapping columnObjectName="Join_2" columnName="PLNNR"/>
+    </attribute>
+    <attribute id="PLNAL_PLKO" order="3" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="PLNAL_PLKO"/>
+      <keyMapping columnObjectName="Join_2" columnName="PLNAL_PLKO"/>
+    </attribute>
+    <attribute id="VORNR" order="4" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="VORNR"/>
+      <keyMapping columnObjectName="Join_2" columnName="VORNR"/>
+    </attribute>
+    <attribute id="ARBPL_CRHD" order="5" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="ARBPL_CRHD"/>
+      <keyMapping columnObjectName="Join_2" columnName="ARBPL_CRHD"/>
+    </attribute>
+    <attribute id="WERKS" order="6" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="WERKS"/>
+      <keyMapping columnObjectName="Join_2" columnName="WERKS"/>
+    </attribute>
+    <attribute id="STEUS" order="7" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="STEUS"/>
+      <keyMapping columnObjectName="Join_2" columnName="STEUS"/>
+    </attribute>
+    <attribute id="LTXA1" order="8" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="LTXA1"/>
+      <keyMapping columnObjectName="Join_2" columnName="LTXA1"/>
+    </attribute>
+    <attribute id="MEINH" order="10" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="MEINH"/>
+      <keyMapping columnObjectName="Join_2" columnName="MEINH"/>
+    </attribute>
+    <attribute id="QPPKTABS" order="13" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="QPPKTABS"/>
+      <keyMapping columnObjectName="Join_2" columnName="QPPKTABS"/>
+    </attribute>
+    <attribute id="DATUV" order="14" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="DATUV"/>
+      <keyMapping columnObjectName="Join_2" columnName="DATUV"/>
+    </attribute>
+    <attribute id="ARBID" order="15" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="ARBID"/>
+      <keyMapping columnObjectName="Join_2" columnName="ARBID"/>
+    </attribute>
+    <attribute id="OBJID_CRHD" order="16" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="OBJID_CRHD"/>
+      <keyMapping columnObjectName="Join_2" columnName="OBJID_CRHD"/>
+    </attribute>
+  
+    <attribute id="PLNTY" order="17" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="PLNTY"/>
+  
+      <keyMapping columnObjectName="Join_2" columnName="PLNTY"/>
+  
+    </attribute>
+    <attribute id="PLNTY_PLKO" order="18" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="PLNTY_PLKO"/>
+      <keyMapping columnObjectName="Join_2" columnName="PLNTY_PLKO"/>
+    </attribute>
+    <attribute id="PLNNR_PLKO" order="19" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="PLNNR_PLKO"/>
+      <keyMapping columnObjectName="Join_2" columnName="PLNNR_PLKO"/>
+    </attribute>
+    <attribute id="ZAEHL" order="20" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="ZAEHL"/>
+      <keyMapping columnObjectName="Join_2" columnName="ZAEHL"/>
+    </attribute>
+    <attribute id="ZAEHL_PLKO" order="21" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="ZAEHL_PLKO"/>
+      <keyMapping columnObjectName="Join_2" columnName="ZAEHL_PLKO"/>
+    </attribute>
+    <attribute id="MANDT_PLKO" order="22" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="MANDT_PLKO"/>
+      <keyMapping columnObjectName="Join_2" columnName="MANDT_PLKO"/>
+    </attribute>
+    <attribute id="MANDT_CRHD" order="23" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="MANDT_CRHD"/>
+      <keyMapping columnObjectName="Join_2" columnName="MANDT_CRHD"/>
+    </attribute></attributes>
+  <calculatedAttributes/>
+  <baseMeasures>
+    <measure id="BMSCH" order="9" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="BMSCH"/>
+      <measureMapping columnObjectName="Join_2" columnName="BMSCH"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+    <measure id="UMREZ" order="11" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="UMREZ"/>
+      <measureMapping columnObjectName="Join_2" columnName="UMREZ"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+    <measure id="UMREN" order="12" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="UMREN"/>
+      <measureMapping columnObjectName="Join_2" columnName="UMREN"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+    <measure id="COUNT_PLKO" order="24" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="COUNT_PLKO"/>
+      <measureMapping columnObjectName="Join_2" columnName="COUNT_PLKO"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+    <measure id="COUNT_CRHD" order="25" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="COUNT_CRHD"/>
+      <measureMapping columnObjectName="Join_2" columnName="COUNT_CRHD"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+  </baseMeasures>
+  <calculatedMeasures/>
+  <restrictedMeasures/>
+  <localDimensions/>
+</logicalModel>
+<layout>
+  <shapes>
+    <shape expanded="true" modelObjectName="Output" modelObjectNameSpace="MeasureGroup">
+      <upperLeftCorner x="130" y="105"/>
+    
+      <rectangleSize width="160"/>
+    </shape>
+    
+  
+    <shape expanded="true" modelObjectName="P_PLPO" modelObjectNameSpace="CalculationView">
+      <upperLeftCorner x="-158" y="433"/>
+      <rectangleSize height="30" width="160"/>
+    </shape>
+    <shape expanded="true" modelObjectName="P_PLKO" modelObjectNameSpace="CalculationView">
+      <upperLeftCorner x="106" y="443"/>
+      <rectangleSize height="30" width="160"/>
+    </shape>
+    <shape expanded="true" modelObjectName="P_CRHD" modelObjectNameSpace="CalculationView">
+      <upperLeftCorner x="309" y="284"/>
+      <rectangleSize height="30" width="160"/>
+    </shape>
+    <shape expanded="true" modelObjectName="Join_1" modelObjectNameSpace="CalculationView">
+      <upperLeftCorner x="-1" y="284"/>
+      <rectangleSize height="30" width="160"/>
+    </shape>
+    <shape modelObjectName="P_PLPO" modelObjectNameSpace="Join_1" modelObjectType="JoinNodeInput">
+      <upperLeftCorner x="16" y="16"/>
+      <rectangleSize width="164"/>
+    </shape>
+    <shape modelObjectName="P_PLKO" modelObjectNameSpace="Join_1" modelObjectType="JoinNodeInput">
+      <upperLeftCorner x="244" y="96"/>
+      <rectangleSize width="145"/>
+    </shape>
+    <shape expanded="true" modelObjectName="Join_2" modelObjectNameSpace="CalculationView">
+      <upperLeftCorner x="130" y="177"/>
+      <rectangleSize height="30" width="160"/>
+    </shape>
+    <shape modelObjectName="P_CRHD" modelObjectNameSpace="Join_2" modelObjectType="JoinNodeInput">
+      <upperLeftCorner x="16" y="176"/>
+      <rectangleSize width="145"/>
+    </shape>
+    <shape modelObjectName="Join_1" modelObjectNameSpace="Join_2" modelObjectType="JoinNodeInput">
+      <upperLeftCorner x="225" y="16"/>
+      <rectangleSize width="180"/>
+    </shape>
+  </shapes>
+</layout>
+</Calculation:scenario>

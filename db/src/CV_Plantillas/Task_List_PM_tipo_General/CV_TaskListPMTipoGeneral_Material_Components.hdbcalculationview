@@ -1,0 +1,172 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Calculation:scenario xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:Calculation="http://www.sap.com/ndb/BiModelCalculation.ecore" id="DM-Cleasing.CV_Plantillas.Task_List_PM_tipo_General::CV_TaskListPMTipoGeneral_Material_Components" applyPrivilegeType="NONE" dataCategory="CUBE" schemaVersion="3.0" hierarchyGeneration="SQL" outputViewType="Aggregation" cacheInvalidationPeriod="NONE" enforceSqlExecution="true" application="BAS">
+<descriptions defaultDescription="CV_TaskListPMTipoGeneral_Material_Components"/>
+<localVariables/>
+<variableMappings/>
+<dataSources>
+  <DataSource id="DM-Cleasing.tablas_sap_qas::CV_PLPO">
+    <resourceUri>DM-Cleasing.tablas_sap_qas::CV_PLPO</resourceUri>
+  </DataSource>
+  <DataSource id="DM-Cleasing.tablas_sap_qas::CV_PLMZ">
+    <resourceUri>DM-Cleasing.tablas_sap_qas::CV_PLMZ</resourceUri>
+  </DataSource>
+</dataSources>
+<snapshotProcedures/>
+<calculationViews>
+  <calculationView xsi:type="Calculation:ProjectionView" id="Projection_PLPO">
+    <viewAttributes>
+      <viewAttribute id="MANDT"/>
+      <viewAttribute id="COUNT"/>
+      <viewAttribute id="PLNNR"/>
+      <viewAttribute id="VORNR"/>
+      <viewAttribute id="PLNTY"/>
+      <viewAttribute id="PLNKN"/>
+    </viewAttributes>
+    <calculatedViewAttributes/>
+    <input node="DM-Cleasing.tablas_sap_qas::CV_PLPO"/>
+  </calculationView>
+  <calculationView xsi:type="Calculation:ProjectionView" id="Projection_PLMZ">
+    <viewAttributes>
+      <viewAttribute id="PLNAL"/>
+      <viewAttribute id="GP_MATNR"/>
+      <viewAttribute id="IMENG"/>
+      <viewAttribute id="IMEIN"/>
+      <viewAttribute id="RGEKZ"/>
+      <viewAttribute id="PLNTY"/>
+      <viewAttribute id="PLNNR"/>
+      <viewAttribute id="PLNKN"/>
+    </viewAttributes>
+    <calculatedViewAttributes/>
+    <input node="DM-Cleasing.tablas_sap_qas::CV_PLMZ"/>
+  </calculationView>
+  <calculationView xsi:type="Calculation:JoinView" id="Join_1" cardinality="CN_N" joinType="leftOuter">
+    <viewAttributes>
+      <viewAttribute id="MANDT"/>
+      <viewAttribute id="COUNT" aggregationType="sum"/>
+      <viewAttribute id="PLNNR"/>
+      <viewAttribute id="VORNR"/>
+      <viewAttribute id="PLNTY"/>
+      <viewAttribute id="PLNKN"/>
+      <viewAttribute id="PLNAL"/>
+      <viewAttribute id="GP_MATNR"/>
+      <viewAttribute id="IMENG" aggregationType="sum"/>
+      <viewAttribute id="IMEIN"/>
+      <viewAttribute id="RGEKZ"/>
+      <viewAttribute hidden="true" id="JOIN$PLNTY$PLNTY"/>
+      <viewAttribute hidden="true" id="JOIN$PLNNR$PLNNR"/>
+      <viewAttribute hidden="true" id="JOIN$PLNKN$PLNKN"/>
+    </viewAttributes>
+    <calculatedViewAttributes/>
+    <input node="Projection_PLPO">
+      <mapping xsi:type="Calculation:AttributeMapping" target="MANDT" source="MANDT"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="COUNT" source="COUNT"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="PLNNR" source="PLNNR"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="VORNR" source="VORNR"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="PLNTY" source="PLNTY"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="PLNKN" source="PLNKN"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="JOIN$PLNTY$PLNTY" source="PLNTY"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="JOIN$PLNNR$PLNNR" source="PLNNR"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="JOIN$PLNKN$PLNKN" source="PLNKN"/>
+    </input>
+    <input node="Projection_PLMZ">
+      <mapping xsi:type="Calculation:AttributeMapping" target="PLNAL" source="PLNAL"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="GP_MATNR" source="GP_MATNR"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="IMENG" source="IMENG"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="IMEIN" source="IMEIN"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="RGEKZ" source="RGEKZ"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="JOIN$PLNTY$PLNTY" source="PLNTY"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="JOIN$PLNNR$PLNNR" source="PLNNR"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="JOIN$PLNKN$PLNKN" source="PLNKN"/>
+    </input>
+    <joinAttribute name="JOIN$PLNTY$PLNTY"/>
+    <joinAttribute name="JOIN$PLNNR$PLNNR"/>
+    <joinAttribute name="JOIN$PLNKN$PLNKN"/>
+  </calculationView>
+</calculationViews>
+
+<logicalModel id="Join_1">
+  <attributes>
+    <attribute id="MANDT" order="1" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="MANDT"/>
+      <keyMapping columnObjectName="Join_1" columnName="MANDT"/>
+    </attribute>
+    <attribute id="PLNNR" order="3" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="PLNNR"/>
+      <keyMapping columnObjectName="Join_1" columnName="PLNNR"/>
+    </attribute>
+    <attribute id="VORNR" order="4" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="VORNR"/>
+      <keyMapping columnObjectName="Join_1" columnName="VORNR"/>
+    </attribute>
+    <attribute id="PLNTY" order="5" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="PLNTY"/>
+      <keyMapping columnObjectName="Join_1" columnName="PLNTY"/>
+    </attribute>
+    <attribute id="PLNKN" order="6" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="PLNKN"/>
+      <keyMapping columnObjectName="Join_1" columnName="PLNKN"/>
+    </attribute>
+    <attribute id="PLNAL" order="7" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="PLNAL"/>
+      <keyMapping columnObjectName="Join_1" columnName="PLNAL"/>
+    </attribute>
+    <attribute id="GP_MATNR" order="8" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="GP_MATNR"/>
+      <keyMapping columnObjectName="Join_1" columnName="GP_MATNR"/>
+    </attribute>
+    <attribute id="IMEIN" order="10" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="IMEIN"/>
+      <keyMapping columnObjectName="Join_1" columnName="IMEIN"/>
+    </attribute>
+    <attribute id="RGEKZ" order="11" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="RGEKZ"/>
+      <keyMapping columnObjectName="Join_1" columnName="RGEKZ"/>
+    </attribute>
+  </attributes>
+  <calculatedAttributes/>
+  <baseMeasures>
+    <measure id="COUNT" order="2" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="COUNT"/>
+      <measureMapping columnObjectName="Join_1" columnName="COUNT"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+    <measure id="IMENG" order="9" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="IMENG"/>
+      <measureMapping columnObjectName="Join_1" columnName="IMENG"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+  </baseMeasures>
+  <calculatedMeasures/>
+  <restrictedMeasures/>
+  <localDimensions/>
+</logicalModel>
+<layout>
+  <shapes>
+    <shape expanded="true" modelObjectName="Output" modelObjectNameSpace="MeasureGroup">
+      <upperLeftCorner x="40" y="85"/>
+    </shape>
+    
+  
+    <shape expanded="true" modelObjectName="Projection_PLPO" modelObjectNameSpace="CalculationView">
+      <upperLeftCorner x="2" y="297"/>
+      <rectangleSize height="30" width="160"/>
+    </shape>
+    <shape expanded="true" modelObjectName="Projection_PLMZ" modelObjectNameSpace="CalculationView">
+      <upperLeftCorner x="75" y="293"/>
+      <rectangleSize height="30" width="160"/>
+    </shape>
+    <shape expanded="true" modelObjectName="Join_1" modelObjectNameSpace="CalculationView">
+      <upperLeftCorner x="100" y="188"/>
+      <rectangleSize height="30" width="160"/>
+    </shape>
+    <shape modelObjectName="Projection_PLPO" modelObjectNameSpace="Join_1" modelObjectType="JoinNodeInput">
+      <upperLeftCorner x="20" y="30"/>
+      <rectangleSize width="162.021484375"/>
+    </shape>
+    <shape modelObjectName="Projection_PLMZ" modelObjectNameSpace="Join_1" modelObjectType="JoinNodeInput">
+      <upperLeftCorner x="320" y="30"/>
+      <rectangleSize width="166.30126953125"/>
+    </shape>
+  </shapes>
+</layout>
+</Calculation:scenario>

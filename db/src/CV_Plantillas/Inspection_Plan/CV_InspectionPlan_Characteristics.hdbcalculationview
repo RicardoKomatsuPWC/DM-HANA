@@ -1,0 +1,655 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Calculation:scenario xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:Calculation="http://www.sap.com/ndb/BiModelCalculation.ecore" id="DM-Cleasing.CV_Plantillas.Inspection_Plan::CV_InspectionPlan_Characteristics" applyPrivilegeType="NONE" dataCategory="CUBE" schemaVersion="3.0" hierarchyGeneration="SQL" outputViewType="Aggregation" cacheInvalidationPeriod="NONE" enforceSqlExecution="true" application="BAS">
+<descriptions defaultDescription="CV_InspectionPlan_Characteris"/>
+<localVariables/>
+<variableMappings/>
+<dataSources>
+  <DataSource id="DM-Cleasing.tablas_sap_qas::CV_PLMK">
+    <resourceUri>DM-Cleasing.tablas_sap_qas::CV_PLMK</resourceUri>
+  </DataSource>
+  <DataSource id="DM-Cleasing.tablas_sap_qas::CV_PLPO">
+    <resourceUri>DM-Cleasing.tablas_sap_qas::CV_PLPO</resourceUri>
+  </DataSource>
+  <DataSource id="DM-Cleasing.tablas_sap_qas::CV_PLKO">
+    <resourceUri>DM-Cleasing.tablas_sap_qas::CV_PLKO</resourceUri>
+  </DataSource>
+</dataSources>
+<snapshotProcedures/>
+<calculationViews>
+  <calculationView xsi:type="Calculation:ProjectionView" id="P_PLMK">
+    <viewAttributes>
+      <viewAttribute id="MANDT"/>
+      <viewAttribute id="PLNNR"/>
+      <viewAttribute id="MERKNR"/>
+      <viewAttribute id="GUELTIGAB"/>
+      <viewAttribute id="PRUEFQUALI"/>
+      <viewAttribute id="PROBENR"/>
+      <viewAttribute id="MERKGEW"/>
+      <viewAttribute id="CHARACT_ID1"/>
+      <viewAttribute id="VERWMERKM"/>
+      <viewAttribute id="QPMK_ZAEHL"/>
+      <viewAttribute id="KURZTEXT"/>
+      <viewAttribute id="PMETHODE"/>
+      <viewAttribute id="QMTB_WERKS"/>
+      <viewAttribute id="DUMMY10"/>
+      <viewAttribute id="DUMMY20"/>
+      <viewAttribute id="DUMMY40"/>
+      <viewAttribute id="STEUERKZ"/>
+      <viewAttribute id="TOLOBNI"/>
+      <viewAttribute id="TOLUNNI"/>
+      <viewAttribute id="SOLLWNI"/>
+      <viewAttribute id="STICHPRVER"/>
+      <viewAttribute id="STELLEN"/>
+      <viewAttribute id="MASSEINHSW"/>
+      <viewAttribute id="SOLLWERT"/>
+      <viewAttribute id="TOLERANZUN"/>
+      <viewAttribute id="TOLERANZOB"/>
+      <viewAttribute id="PLAUSIUNNI"/>
+      <viewAttribute id="PLAUSIUNTE"/>
+      <viewAttribute id="PLAUSIOBNI"/>
+      <viewAttribute id="PLAUSIOBEN"/>
+      <viewAttribute id="KLASANZAHL"/>
+      <viewAttribute id="KLASBRNI"/>
+      <viewAttribute id="KLASBREITE"/>
+      <viewAttribute id="KLASMINI"/>
+      <viewAttribute id="KLASMITTE"/>
+      <viewAttribute id="GRENZUN1NI"/>
+      <viewAttribute id="GRENZEUN1"/>
+      <viewAttribute id="GRENZOB1NI"/>
+      <viewAttribute id="GRENZEOB1"/>
+      <viewAttribute id="GRENZUN2NI"/>
+      <viewAttribute id="GRENZEUN2"/>
+      <viewAttribute id="GRENZOB2NI"/>
+      <viewAttribute id="GRENZEOB2"/>
+      <viewAttribute id="AUSWMENGE1"/>
+      <viewAttribute id="AUSWMGWRK1"/>
+      <viewAttribute id="KATALGART2"/>
+      <viewAttribute id="KATAB2"/>
+      <viewAttribute id="KATALGART3"/>
+      <viewAttribute id="KATAB3"/>
+      <viewAttribute id="KATALGART4"/>
+      <viewAttribute id="KATAB4"/>
+      <viewAttribute id="KATALGART5"/>
+      <viewAttribute id="KATAB5"/>
+      <viewAttribute id="CODEGRQUAL"/>
+      <viewAttribute id="CODEQUAL"/>
+      <viewAttribute id="CODEGR9U"/>
+      <viewAttribute id="CODE9U"/>
+      <viewAttribute id="CODEGR9O"/>
+      <viewAttribute id="CODE9O"/>
+      <viewAttribute id="PROBEMGEH"/>
+      <viewAttribute id="PRUEFEINH"/>
+      <viewAttribute id="SPCKRIT"/>
+      <viewAttribute id="INPPROC"/>
+      <viewAttribute id="DYNMERKREF"/>
+      <viewAttribute id="QDYNREGEL"/>
+      <viewAttribute id="EEANTVERF"/>
+      <viewAttribute id="FORMELSL"/>
+      <viewAttribute id="FORMEL1"/>
+      <viewAttribute id="FORMEL2"/>
+      <viewAttribute id="COUNT"/>
+      <viewAttribute id="PLNKN"/>
+    </viewAttributes>
+    <calculatedViewAttributes/>
+    <input node="DM-Cleasing.tablas_sap_qas::CV_PLMK"/>
+  </calculationView>
+  <calculationView xsi:type="Calculation:ProjectionView" id="P_PLPO">
+    <viewAttributes>
+      <viewAttribute id="PLNNR"/>
+      <viewAttribute id="PLNKN"/>
+      <viewAttribute id="VORNR"/>
+      <viewAttribute id="COUNT"/>
+    </viewAttributes>
+    <calculatedViewAttributes/>
+    <input node="DM-Cleasing.tablas_sap_qas::CV_PLPO"/>
+  </calculationView>
+  <calculationView xsi:type="Calculation:ProjectionView" id="P_PLKO">
+    <viewAttributes>
+      <viewAttribute id="PLNNR"/>
+      <viewAttribute id="PLNAL"/>
+      <viewAttribute id="COUNT"/>
+    </viewAttributes>
+    <calculatedViewAttributes/>
+    <input node="DM-Cleasing.tablas_sap_qas::CV_PLKO"/>
+  </calculationView>
+  <calculationView xsi:type="Calculation:JoinView" id="Join_1_1" cardinality="CN_N" joinType="leftOuter" multiJoinNode="Join_1" multiJoinCentralTable="P_PLMK" multiJoinOrder="Outside In">
+    <viewAttributes>
+      <viewAttribute id="PLNAL"/>
+      <viewAttribute id="VORNR"/>
+      <viewAttribute id="PLNKN"/>
+      <viewAttribute id="PLNNR"/>
+      <viewAttribute hidden="true" id="JOIN$PLNNR$PLNNR"/>
+    </viewAttributes>
+    <calculatedViewAttributes/>
+    <input node="P_PLKO">
+      <mapping xsi:type="Calculation:AttributeMapping" target="PLNAL" source="PLNAL"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="JOIN$PLNNR$PLNNR" source="PLNNR"/>
+    </input>
+    <input node="P_PLPO">
+      <mapping xsi:type="Calculation:AttributeMapping" target="VORNR" source="VORNR"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="PLNKN" source="PLNKN"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="PLNNR" source="PLNNR"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="JOIN$PLNNR$PLNNR" source="PLNNR"/>
+    </input>
+    <joinAttribute name="JOIN$PLNNR$PLNNR"/>
+  </calculationView>
+  <calculationView xsi:type="Calculation:JoinView" id="Join_1_2" cardinality="CN_N" joinType="leftOuter" multiJoinNode="Join_1" multiJoinCentralTable="P_PLMK" multiJoinOrder="Outside In">
+    <viewAttributes>
+      <viewAttribute id="PLNAL"/>
+      <viewAttribute id="VORNR"/>
+      <viewAttribute id="PLNKN"/>
+      <viewAttribute id="PLNNR"/>
+      <viewAttribute id="MANDT"/>
+      <viewAttribute id="MERKNR"/>
+      <viewAttribute id="GUELTIGAB"/>
+      <viewAttribute id="PRUEFQUALI"/>
+      <viewAttribute id="PROBENR"/>
+      <viewAttribute id="MERKGEW"/>
+      <viewAttribute id="CHARACT_ID1"/>
+      <viewAttribute id="VERWMERKM"/>
+      <viewAttribute id="QPMK_ZAEHL"/>
+      <viewAttribute id="KURZTEXT"/>
+      <viewAttribute id="PMETHODE"/>
+      <viewAttribute id="QMTB_WERKS"/>
+      <viewAttribute id="DUMMY10"/>
+      <viewAttribute id="DUMMY20"/>
+      <viewAttribute id="DUMMY40"/>
+      <viewAttribute id="STEUERKZ"/>
+      <viewAttribute id="TOLOBNI"/>
+      <viewAttribute id="TOLUNNI"/>
+      <viewAttribute id="SOLLWNI"/>
+      <viewAttribute id="STICHPRVER"/>
+      <viewAttribute id="STELLEN" aggregationType="sum"/>
+      <viewAttribute id="MASSEINHSW"/>
+      <viewAttribute id="SOLLWERT" aggregationType="sum"/>
+      <viewAttribute id="TOLERANZUN" aggregationType="sum"/>
+      <viewAttribute id="TOLERANZOB" aggregationType="sum"/>
+      <viewAttribute id="PLAUSIUNNI"/>
+      <viewAttribute id="PLAUSIUNTE" aggregationType="sum"/>
+      <viewAttribute id="PLAUSIOBNI"/>
+      <viewAttribute id="PLAUSIOBEN" aggregationType="sum"/>
+      <viewAttribute id="KLASANZAHL" aggregationType="sum"/>
+      <viewAttribute id="KLASBRNI"/>
+      <viewAttribute id="KLASBREITE" aggregationType="sum"/>
+      <viewAttribute id="KLASMINI"/>
+      <viewAttribute id="KLASMITTE" aggregationType="sum"/>
+      <viewAttribute id="GRENZUN1NI"/>
+      <viewAttribute id="GRENZEUN1" aggregationType="sum"/>
+      <viewAttribute id="GRENZOB1NI"/>
+      <viewAttribute id="GRENZEOB1" aggregationType="sum"/>
+      <viewAttribute id="GRENZUN2NI"/>
+      <viewAttribute id="GRENZEUN2" aggregationType="sum"/>
+      <viewAttribute id="GRENZOB2NI"/>
+      <viewAttribute id="GRENZEOB2" aggregationType="sum"/>
+      <viewAttribute id="AUSWMENGE1"/>
+      <viewAttribute id="AUSWMGWRK1"/>
+      <viewAttribute id="KATALGART2"/>
+      <viewAttribute id="KATAB2"/>
+      <viewAttribute id="KATALGART3"/>
+      <viewAttribute id="KATAB3"/>
+      <viewAttribute id="KATALGART4"/>
+      <viewAttribute id="KATAB4"/>
+      <viewAttribute id="KATALGART5"/>
+      <viewAttribute id="KATAB5"/>
+      <viewAttribute id="CODEGRQUAL"/>
+      <viewAttribute id="CODEQUAL"/>
+      <viewAttribute id="CODEGR9U"/>
+      <viewAttribute id="CODE9U"/>
+      <viewAttribute id="CODEGR9O"/>
+      <viewAttribute id="CODE9O"/>
+      <viewAttribute id="PROBEMGEH"/>
+      <viewAttribute id="PRUEFEINH" aggregationType="sum"/>
+      <viewAttribute id="SPCKRIT"/>
+      <viewAttribute id="INPPROC"/>
+      <viewAttribute id="DYNMERKREF"/>
+      <viewAttribute id="QDYNREGEL"/>
+      <viewAttribute id="EEANTVERF"/>
+      <viewAttribute id="FORMELSL"/>
+      <viewAttribute id="FORMEL1"/>
+      <viewAttribute id="FORMEL2"/>
+      <viewAttribute id="COUNT" aggregationType="sum"/>
+      <viewAttribute hidden="true" id="JOIN$PLNKN$PLNKN"/>
+      <viewAttribute hidden="true" id="JOIN$PLNNR$PLNNR"/>
+    </viewAttributes>
+    <calculatedViewAttributes/>
+    <input node="P_PLMK">
+      <mapping xsi:type="Calculation:AttributeMapping" target="MANDT" source="MANDT"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="PLNNR" source="PLNNR"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="MERKNR" source="MERKNR"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="GUELTIGAB" source="GUELTIGAB"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="PRUEFQUALI" source="PRUEFQUALI"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="PROBENR" source="PROBENR"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="MERKGEW" source="MERKGEW"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="CHARACT_ID1" source="CHARACT_ID1"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="VERWMERKM" source="VERWMERKM"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="QPMK_ZAEHL" source="QPMK_ZAEHL"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="KURZTEXT" source="KURZTEXT"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="PMETHODE" source="PMETHODE"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="QMTB_WERKS" source="QMTB_WERKS"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="DUMMY10" source="DUMMY10"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="DUMMY20" source="DUMMY20"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="DUMMY40" source="DUMMY40"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="STEUERKZ" source="STEUERKZ"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="TOLOBNI" source="TOLOBNI"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="TOLUNNI" source="TOLUNNI"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="SOLLWNI" source="SOLLWNI"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="STICHPRVER" source="STICHPRVER"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="STELLEN" source="STELLEN"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="MASSEINHSW" source="MASSEINHSW"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="SOLLWERT" source="SOLLWERT"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="TOLERANZUN" source="TOLERANZUN"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="TOLERANZOB" source="TOLERANZOB"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="PLAUSIUNNI" source="PLAUSIUNNI"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="PLAUSIUNTE" source="PLAUSIUNTE"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="PLAUSIOBNI" source="PLAUSIOBNI"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="PLAUSIOBEN" source="PLAUSIOBEN"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="KLASANZAHL" source="KLASANZAHL"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="KLASBRNI" source="KLASBRNI"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="KLASBREITE" source="KLASBREITE"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="KLASMINI" source="KLASMINI"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="KLASMITTE" source="KLASMITTE"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="GRENZUN1NI" source="GRENZUN1NI"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="GRENZEUN1" source="GRENZEUN1"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="GRENZOB1NI" source="GRENZOB1NI"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="GRENZEOB1" source="GRENZEOB1"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="GRENZUN2NI" source="GRENZUN2NI"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="GRENZEUN2" source="GRENZEUN2"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="GRENZOB2NI" source="GRENZOB2NI"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="GRENZEOB2" source="GRENZEOB2"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="AUSWMENGE1" source="AUSWMENGE1"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="AUSWMGWRK1" source="AUSWMGWRK1"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="KATALGART2" source="KATALGART2"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="KATAB2" source="KATAB2"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="KATALGART3" source="KATALGART3"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="KATAB3" source="KATAB3"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="KATALGART4" source="KATALGART4"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="KATAB4" source="KATAB4"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="KATALGART5" source="KATALGART5"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="KATAB5" source="KATAB5"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="CODEGRQUAL" source="CODEGRQUAL"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="CODEQUAL" source="CODEQUAL"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="CODEGR9U" source="CODEGR9U"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="CODE9U" source="CODE9U"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="CODEGR9O" source="CODEGR9O"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="CODE9O" source="CODE9O"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="PROBEMGEH" source="PROBEMGEH"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="PRUEFEINH" source="PRUEFEINH"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="SPCKRIT" source="SPCKRIT"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="INPPROC" source="INPPROC"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="DYNMERKREF" source="DYNMERKREF"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="QDYNREGEL" source="QDYNREGEL"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="EEANTVERF" source="EEANTVERF"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="FORMELSL" source="FORMELSL"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="FORMEL1" source="FORMEL1"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="FORMEL2" source="FORMEL2"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="COUNT" source="COUNT"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="PLNKN" source="PLNKN"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="JOIN$PLNKN$PLNKN" source="PLNKN"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="JOIN$PLNNR$PLNNR" source="PLNNR"/>
+    </input>
+    <input node="Join_1_1">
+      <mapping xsi:type="Calculation:AttributeMapping" target="PLNAL" source="PLNAL"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="VORNR" source="VORNR"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="JOIN$PLNKN$PLNKN" source="PLNKN"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="JOIN$PLNNR$PLNNR" source="PLNNR"/>
+    </input>
+    <joinAttribute name="JOIN$PLNKN$PLNKN"/>
+    <joinAttribute name="JOIN$PLNNR$PLNNR"/>
+  </calculationView>
+</calculationViews>
+
+<logicalModel id="Join_1_2">
+  <attributes>
+    <attribute id="PLNKN" order="1" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="PLNKN"/>
+      <keyMapping columnObjectName="Join_1_2" columnName="PLNKN"/>
+    </attribute>
+    <attribute id="MANDT" order="2" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="MANDT"/>
+      <keyMapping columnObjectName="Join_1_2" columnName="MANDT"/>
+    </attribute>
+    <attribute id="PLNNR" order="3" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="PLNNR"/>
+      <keyMapping columnObjectName="Join_1_2" columnName="PLNNR"/>
+    </attribute>
+    <attribute id="PLNAL" order="4" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="PLNAL"/>
+      <keyMapping columnObjectName="Join_1_2" columnName="PLNAL"/>
+    </attribute>
+    <attribute id="VORNR" order="5" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="VORNR"/>
+      <keyMapping columnObjectName="Join_1_2" columnName="VORNR"/>
+    </attribute>
+    <attribute id="MERKNR" order="6" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="MERKNR"/>
+      <keyMapping columnObjectName="Join_1_2" columnName="MERKNR"/>
+    </attribute>
+    <attribute id="GUELTIGAB" order="7" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="GUELTIGAB"/>
+      <keyMapping columnObjectName="Join_1_2" columnName="GUELTIGAB"/>
+    </attribute>
+    <attribute id="PRUEFQUALI" order="8" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="PRUEFQUALI"/>
+      <keyMapping columnObjectName="Join_1_2" columnName="PRUEFQUALI"/>
+    </attribute>
+    <attribute id="PROBENR" order="9" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="PROBENR"/>
+      <keyMapping columnObjectName="Join_1_2" columnName="PROBENR"/>
+    </attribute>
+    <attribute id="MERKGEW" order="10" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="MERKGEW"/>
+      <keyMapping columnObjectName="Join_1_2" columnName="MERKGEW"/>
+    </attribute>
+    <attribute id="CHARACT_ID1" order="11" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="CHARACT_ID1"/>
+      <keyMapping columnObjectName="Join_1_2" columnName="CHARACT_ID1"/>
+    </attribute>
+    <attribute id="VERWMERKM" order="12" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="VERWMERKM"/>
+      <keyMapping columnObjectName="Join_1_2" columnName="VERWMERKM"/>
+    </attribute>
+    <attribute id="QPMK_ZAEHL" order="13" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="QPMK_ZAEHL"/>
+      <keyMapping columnObjectName="Join_1_2" columnName="QPMK_ZAEHL"/>
+    </attribute>
+    <attribute id="KURZTEXT" order="14" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="KURZTEXT"/>
+      <keyMapping columnObjectName="Join_1_2" columnName="KURZTEXT"/>
+    </attribute>
+    <attribute id="PMETHODE" order="15" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="PMETHODE"/>
+      <keyMapping columnObjectName="Join_1_2" columnName="PMETHODE"/>
+    </attribute>
+    <attribute id="QMTB_WERKS" order="16" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="QMTB_WERKS"/>
+      <keyMapping columnObjectName="Join_1_2" columnName="QMTB_WERKS"/>
+    </attribute>
+    <attribute id="DUMMY10" order="17" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="DUMMY10"/>
+      <keyMapping columnObjectName="Join_1_2" columnName="DUMMY10"/>
+    </attribute>
+    <attribute id="DUMMY20" order="18" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="DUMMY20"/>
+      <keyMapping columnObjectName="Join_1_2" columnName="DUMMY20"/>
+    </attribute>
+    <attribute id="DUMMY40" order="19" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="DUMMY40"/>
+      <keyMapping columnObjectName="Join_1_2" columnName="DUMMY40"/>
+    </attribute>
+    <attribute id="STEUERKZ" order="20" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="STEUERKZ"/>
+      <keyMapping columnObjectName="Join_1_2" columnName="STEUERKZ"/>
+    </attribute>
+    <attribute id="TOLOBNI" order="21" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="TOLOBNI"/>
+      <keyMapping columnObjectName="Join_1_2" columnName="TOLOBNI"/>
+    </attribute>
+    <attribute id="TOLUNNI" order="22" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="TOLUNNI"/>
+      <keyMapping columnObjectName="Join_1_2" columnName="TOLUNNI"/>
+    </attribute>
+    <attribute id="SOLLWNI" order="23" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="SOLLWNI"/>
+      <keyMapping columnObjectName="Join_1_2" columnName="SOLLWNI"/>
+    </attribute>
+    <attribute id="STICHPRVER" order="24" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="STICHPRVER"/>
+      <keyMapping columnObjectName="Join_1_2" columnName="STICHPRVER"/>
+    </attribute>
+    <attribute id="MASSEINHSW" order="26" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="MASSEINHSW"/>
+      <keyMapping columnObjectName="Join_1_2" columnName="MASSEINHSW"/>
+    </attribute>
+    <attribute id="PLAUSIUNNI" order="30" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="PLAUSIUNNI"/>
+      <keyMapping columnObjectName="Join_1_2" columnName="PLAUSIUNNI"/>
+    </attribute>
+    <attribute id="PLAUSIOBNI" order="32" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="PLAUSIOBNI"/>
+      <keyMapping columnObjectName="Join_1_2" columnName="PLAUSIOBNI"/>
+    </attribute>
+    <attribute id="KLASBRNI" order="35" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="KLASBRNI"/>
+      <keyMapping columnObjectName="Join_1_2" columnName="KLASBRNI"/>
+    </attribute>
+    <attribute id="KLASMINI" order="37" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="KLASMINI"/>
+      <keyMapping columnObjectName="Join_1_2" columnName="KLASMINI"/>
+    </attribute>
+    <attribute id="GRENZUN1NI" order="39" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="GRENZUN1NI"/>
+      <keyMapping columnObjectName="Join_1_2" columnName="GRENZUN1NI"/>
+    </attribute>
+    <attribute id="GRENZOB1NI" order="41" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="GRENZOB1NI"/>
+      <keyMapping columnObjectName="Join_1_2" columnName="GRENZOB1NI"/>
+    </attribute>
+    <attribute id="GRENZUN2NI" order="43" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="GRENZUN2NI"/>
+      <keyMapping columnObjectName="Join_1_2" columnName="GRENZUN2NI"/>
+    </attribute>
+    <attribute id="GRENZOB2NI" order="45" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="GRENZOB2NI"/>
+      <keyMapping columnObjectName="Join_1_2" columnName="GRENZOB2NI"/>
+    </attribute>
+    <attribute id="AUSWMENGE1" order="47" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="AUSWMENGE1"/>
+      <keyMapping columnObjectName="Join_1_2" columnName="AUSWMENGE1"/>
+    </attribute>
+    <attribute id="AUSWMGWRK1" order="48" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="AUSWMGWRK1"/>
+      <keyMapping columnObjectName="Join_1_2" columnName="AUSWMGWRK1"/>
+    </attribute>
+    <attribute id="KATALGART2" order="49" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="KATALGART2"/>
+      <keyMapping columnObjectName="Join_1_2" columnName="KATALGART2"/>
+    </attribute>
+    <attribute id="KATAB2" order="50" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="KATAB2"/>
+      <keyMapping columnObjectName="Join_1_2" columnName="KATAB2"/>
+    </attribute>
+    <attribute id="KATALGART3" order="51" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="KATALGART3"/>
+      <keyMapping columnObjectName="Join_1_2" columnName="KATALGART3"/>
+    </attribute>
+    <attribute id="KATAB3" order="52" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="KATAB3"/>
+      <keyMapping columnObjectName="Join_1_2" columnName="KATAB3"/>
+    </attribute>
+    <attribute id="KATALGART4" order="53" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="KATALGART4"/>
+      <keyMapping columnObjectName="Join_1_2" columnName="KATALGART4"/>
+    </attribute>
+    <attribute id="KATAB4" order="54" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="KATAB4"/>
+      <keyMapping columnObjectName="Join_1_2" columnName="KATAB4"/>
+    </attribute>
+    <attribute id="KATALGART5" order="55" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="KATALGART5"/>
+      <keyMapping columnObjectName="Join_1_2" columnName="KATALGART5"/>
+    </attribute>
+    <attribute id="KATAB5" order="56" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="KATAB5"/>
+      <keyMapping columnObjectName="Join_1_2" columnName="KATAB5"/>
+    </attribute>
+    <attribute id="CODEGRQUAL" order="57" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="CODEGRQUAL"/>
+      <keyMapping columnObjectName="Join_1_2" columnName="CODEGRQUAL"/>
+    </attribute>
+    <attribute id="CODEQUAL" order="58" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="CODEQUAL"/>
+      <keyMapping columnObjectName="Join_1_2" columnName="CODEQUAL"/>
+    </attribute>
+    <attribute id="CODEGR9U" order="59" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="CODEGR9U"/>
+      <keyMapping columnObjectName="Join_1_2" columnName="CODEGR9U"/>
+    </attribute>
+    <attribute id="CODE9U" order="60" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="CODE9U"/>
+      <keyMapping columnObjectName="Join_1_2" columnName="CODE9U"/>
+    </attribute>
+    <attribute id="CODEGR9O" order="61" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="CODEGR9O"/>
+      <keyMapping columnObjectName="Join_1_2" columnName="CODEGR9O"/>
+    </attribute>
+    <attribute id="CODE9O" order="62" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="CODE9O"/>
+      <keyMapping columnObjectName="Join_1_2" columnName="CODE9O"/>
+    </attribute>
+    <attribute id="PROBEMGEH" order="63" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="PROBEMGEH"/>
+      <keyMapping columnObjectName="Join_1_2" columnName="PROBEMGEH"/>
+    </attribute>
+    <attribute id="SPCKRIT" order="65" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="SPCKRIT"/>
+      <keyMapping columnObjectName="Join_1_2" columnName="SPCKRIT"/>
+    </attribute>
+    <attribute id="INPPROC" order="66" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="INPPROC"/>
+      <keyMapping columnObjectName="Join_1_2" columnName="INPPROC"/>
+    </attribute>
+    <attribute id="DYNMERKREF" order="67" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="DYNMERKREF"/>
+      <keyMapping columnObjectName="Join_1_2" columnName="DYNMERKREF"/>
+    </attribute>
+    <attribute id="QDYNREGEL" order="68" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="QDYNREGEL"/>
+      <keyMapping columnObjectName="Join_1_2" columnName="QDYNREGEL"/>
+    </attribute>
+    <attribute id="EEANTVERF" order="69" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="EEANTVERF"/>
+      <keyMapping columnObjectName="Join_1_2" columnName="EEANTVERF"/>
+    </attribute>
+    <attribute id="FORMELSL" order="70" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="FORMELSL"/>
+      <keyMapping columnObjectName="Join_1_2" columnName="FORMELSL"/>
+    </attribute>
+    <attribute id="FORMEL1" order="71" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="FORMEL1"/>
+      <keyMapping columnObjectName="Join_1_2" columnName="FORMEL1"/>
+    </attribute>
+    <attribute id="FORMEL2" order="72" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="FORMEL2"/>
+      <keyMapping columnObjectName="Join_1_2" columnName="FORMEL2"/>
+    </attribute>
+  </attributes>
+  <calculatedAttributes/>
+  <baseMeasures>
+    <measure id="STELLEN" order="25" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="STELLEN"/>
+      <measureMapping columnObjectName="Join_1_2" columnName="STELLEN"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+    <measure id="SOLLWERT" order="27" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="SOLLWERT"/>
+      <measureMapping columnObjectName="Join_1_2" columnName="SOLLWERT"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+    <measure id="TOLERANZUN" order="28" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="TOLERANZUN"/>
+      <measureMapping columnObjectName="Join_1_2" columnName="TOLERANZUN"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+    <measure id="TOLERANZOB" order="29" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="TOLERANZOB"/>
+      <measureMapping columnObjectName="Join_1_2" columnName="TOLERANZOB"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+    <measure id="PLAUSIUNTE" order="31" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="PLAUSIUNTE"/>
+      <measureMapping columnObjectName="Join_1_2" columnName="PLAUSIUNTE"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+    <measure id="PLAUSIOBEN" order="33" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="PLAUSIOBEN"/>
+      <measureMapping columnObjectName="Join_1_2" columnName="PLAUSIOBEN"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+    <measure id="KLASANZAHL" order="34" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="KLASANZAHL"/>
+      <measureMapping columnObjectName="Join_1_2" columnName="KLASANZAHL"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+    <measure id="KLASBREITE" order="36" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="KLASBREITE"/>
+      <measureMapping columnObjectName="Join_1_2" columnName="KLASBREITE"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+    <measure id="KLASMITTE" order="38" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="KLASMITTE"/>
+      <measureMapping columnObjectName="Join_1_2" columnName="KLASMITTE"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+    <measure id="GRENZEUN1" order="40" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="GRENZEUN1"/>
+      <measureMapping columnObjectName="Join_1_2" columnName="GRENZEUN1"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+    <measure id="GRENZEOB1" order="42" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="GRENZEOB1"/>
+      <measureMapping columnObjectName="Join_1_2" columnName="GRENZEOB1"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+    <measure id="GRENZEUN2" order="44" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="GRENZEUN2"/>
+      <measureMapping columnObjectName="Join_1_2" columnName="GRENZEUN2"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+    <measure id="GRENZEOB2" order="46" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="GRENZEOB2"/>
+      <measureMapping columnObjectName="Join_1_2" columnName="GRENZEOB2"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+    <measure id="PRUEFEINH" order="64" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="PRUEFEINH"/>
+      <measureMapping columnObjectName="Join_1_2" columnName="PRUEFEINH"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+    <measure id="COUNT" order="73" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="COUNT"/>
+      <measureMapping columnObjectName="Join_1_2" columnName="COUNT"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+  </baseMeasures>
+  <calculatedMeasures/>
+  <restrictedMeasures/>
+  <localDimensions/>
+</logicalModel>
+<layout>
+  <shapes>
+    <shape expanded="true" modelObjectName="Output" modelObjectNameSpace="MeasureGroup">
+      <upperLeftCorner x="40" y="85"/>
+    </shape>
+    
+  
+    <shape expanded="true" modelObjectName="P_PLMK" modelObjectNameSpace="CalculationView">
+      <upperLeftCorner x="-90" y="276"/>
+      <rectangleSize height="30" width="160"/>
+    </shape>
+    <shape expanded="true" modelObjectName="P_PLPO" modelObjectNameSpace="CalculationView">
+      <upperLeftCorner x="306" y="293"/>
+      <rectangleSize height="30" width="160"/>
+    </shape>
+    <shape expanded="true" modelObjectName="P_PLKO" modelObjectNameSpace="CalculationView">
+      <upperLeftCorner x="107" y="303"/>
+      <rectangleSize height="30" width="160"/>
+    </shape>
+  
+    <shape expanded="true" modelObjectName="Join_1" modelObjectNameSpace="CalculationView">
+      <upperLeftCorner x="92" y="175"/>
+      <rectangleSize height="30" width="160"/>
+    </shape>
+    <shape modelObjectName="P_PLMK" modelObjectNameSpace="Join_1" modelObjectType="JoinNodeInput" multiJoinViewNodeName="Join_1">
+      <upperLeftCorner x="20" y="30"/>
+      <rectangleSize width="188"/>
+    </shape>
+    <shape modelObjectName="P_PLKO" modelObjectNameSpace="Join_1" modelObjectType="JoinNodeInput" multiJoinViewNodeName="Join_1">
+      <upperLeftCorner x="617" y="18"/>
+      <rectangleSize width="145"/>
+    </shape>
+    <shape modelObjectName="P_PLPO" modelObjectNameSpace="Join_1" modelObjectType="JoinNodeInput" multiJoinViewNodeName="Join_1">
+      <upperLeftCorner x="311" y="18"/>
+      <rectangleSize width="145"/>
+    </shape></shapes>
+</layout>
+</Calculation:scenario>

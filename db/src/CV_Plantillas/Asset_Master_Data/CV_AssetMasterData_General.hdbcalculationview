@@ -13,12 +13,19 @@
   <calculationView xsi:type="Calculation:ProjectionView" id="Projection_ANLA">
     <viewAttributes>
       <viewAttribute id="MANDT"/>
+      <viewAttribute id="COUNT"/>
       <viewAttribute id="BUKRS"/>
       <viewAttribute id="ANLN1"/>
       <viewAttribute id="ANLN2"/>
       <viewAttribute id="ANLKL"/>
-    
-      <viewAttribute id="COUNT"/>
+      <viewAttribute id="TXT50"/>
+      <viewAttribute id="TXA50"/>
+      <viewAttribute id="SERNR"/>
+      <viewAttribute id="INVNR"/>
+      <viewAttribute id="AIBDT"/>
+      <viewAttribute id="MEINS"/>
+      <viewAttribute id="AKTIV"/>
+      <viewAttribute id="DEAKT"/>
     </viewAttributes>
     <calculatedViewAttributes/>
     <input node="DM-Cleasing.tablas_sap_qas::CV_ANLA"/>
@@ -31,26 +38,58 @@
       <descriptions defaultDescription="Mandante"/>
       <keyMapping columnObjectName="Projection_ANLA" columnName="MANDT"/>
     </attribute>
-    <attribute id="BUKRS" order="2" displayAttribute="false" attributeHierarchyActive="false">
+    <attribute id="BUKRS" order="3" displayAttribute="false" attributeHierarchyActive="false">
       <descriptions defaultDescription="Sociedad"/>
       <keyMapping columnObjectName="Projection_ANLA" columnName="BUKRS"/>
     </attribute>
-    <attribute id="ANLN1" order="3" displayAttribute="false" attributeHierarchyActive="false">
+    <attribute id="ANLN1" order="4" displayAttribute="false" attributeHierarchyActive="false">
       <descriptions defaultDescription="Número principal de activo fijo"/>
       <keyMapping columnObjectName="Projection_ANLA" columnName="ANLN1"/>
     </attribute>
-    <attribute id="ANLN2" order="4" displayAttribute="false" attributeHierarchyActive="false">
+    <attribute id="ANLN2" order="5" displayAttribute="false" attributeHierarchyActive="false">
       <descriptions defaultDescription="Subnúmero de activo fijo"/>
       <keyMapping columnObjectName="Projection_ANLA" columnName="ANLN2"/>
     </attribute>
-    <attribute id="ANLKL" order="5" displayAttribute="false" attributeHierarchyActive="false">
+    <attribute id="ANLKL" order="6" displayAttribute="false" attributeHierarchyActive="false">
       <descriptions defaultDescription="Clase de activos fijos"/>
       <keyMapping columnObjectName="Projection_ANLA" columnName="ANLKL"/>
+    </attribute>
+    <attribute id="TXT50" order="7" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Denominación del activo fijo"/>
+      <keyMapping columnObjectName="Projection_ANLA" columnName="TXT50"/>
+    </attribute>
+    <attribute id="TXA50" order="8" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Denominación del activo fijo (cont.)"/>
+      <keyMapping columnObjectName="Projection_ANLA" columnName="TXA50"/>
+    </attribute>
+    <attribute id="SERNR" order="9" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Número de serie"/>
+      <keyMapping columnObjectName="Projection_ANLA" columnName="SERNR"/>
+    </attribute>
+    <attribute id="INVNR" order="10" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Número de inventario"/>
+      <keyMapping columnObjectName="Projection_ANLA" columnName="INVNR"/>
+    </attribute>
+    <attribute id="AIBDT" order="11" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Fecha alta original AF en curso/AF trasladado"/>
+      <keyMapping columnObjectName="Projection_ANLA" columnName="AIBDT"/>
+    </attribute>
+    <attribute id="MEINS" order="12" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Unidad de medida base"/>
+      <keyMapping columnObjectName="Projection_ANLA" columnName="MEINS"/>
+    </attribute>
+    <attribute id="AKTIV" order="13" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Fecha de capitalización del activo fijo"/>
+      <keyMapping columnObjectName="Projection_ANLA" columnName="AKTIV"/>
+    </attribute>
+    <attribute id="DEAKT" order="14" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Fe.descapitalización"/>
+      <keyMapping columnObjectName="Projection_ANLA" columnName="DEAKT"/>
     </attribute>
   </attributes>
   <calculatedAttributes/>
   <baseMeasures>
-    <measure id="COUNT" order="6" aggregationType="sum" measureType="simple">
+    <measure id="COUNT" order="2" aggregationType="sum" measureType="simple">
       <descriptions defaultDescription="COUNT"/>
       <measureMapping columnObjectName="Projection_ANLA" columnName="COUNT"/>
       <exceptionAggregationMetadata/>

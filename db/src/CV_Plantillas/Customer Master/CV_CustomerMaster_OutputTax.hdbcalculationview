@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Calculation:scenario xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:Calculation="http://www.sap.com/ndb/BiModelCalculation.ecore" id="DM-Cleasing.CV_Plantillas.Customer Master::CV_CustomerMaster_OutputTax" applyPrivilegeType="NONE" dataCategory="CUBE" schemaVersion="3.0" hierarchyGeneration="SQL" outputViewType="Aggregation" cacheInvalidationPeriod="NONE" enforceSqlExecution="true" application="BAS">
+<descriptions defaultDescription="CV_CustomerMaster_OutputTax"/>
+<localVariables/>
+<variableMappings/>
+<dataSources>
+  <DataSource id="DM-Cleasing.tablas_sap_qas::CV_KNVI">
+    <resourceUri>DM-Cleasing.tablas_sap_qas::CV_KNVI</resourceUri>
+  </DataSource>
+</dataSources>
+<snapshotProcedures/>
+<calculationViews>
+  <calculationView xsi:type="Calculation:ProjectionView" id="P_KNVI">
+    <viewAttributes>
+      <viewAttribute id="MANDT"/>
+      <viewAttribute id="KUNNR"/>
+      <viewAttribute id="ALAND"/>
+      <viewAttribute id="TATYP"/>
+      <viewAttribute id="TAXKD"/>
+      <viewAttribute id="COUNT"/>
+    </viewAttributes>
+    <calculatedViewAttributes/>
+    <input node="DM-Cleasing.tablas_sap_qas::CV_KNVI"/>
+  </calculationView>
+</calculationViews>
+
+<logicalModel id="P_KNVI">
+  <attributes>
+    <attribute id="MANDT" order="1" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Mandante"/>
+      <keyMapping columnObjectName="P_KNVI" columnName="MANDT"/>
+    </attribute>
+    <attribute id="KUNNR" order="2" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Nº de cliente 1"/>
+      <keyMapping columnObjectName="P_KNVI" columnName="KUNNR"/>
+    </attribute>
+    <attribute id="ALAND" order="3" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="País suministrador (país del cual se envía la mercancía)"/>
+      <keyMapping columnObjectName="P_KNVI" columnName="ALAND"/>
+    </attribute>
+    <attribute id="TATYP" order="4" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Tipo de impuesto (IVA, federal, etc.)"/>
+      <keyMapping columnObjectName="P_KNVI" columnName="TATYP"/>
+    </attribute>
+    <attribute id="TAXKD" order="5" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Clasificación fiscal para el deudor"/>
+      <keyMapping columnObjectName="P_KNVI" columnName="TAXKD"/>
+    </attribute>
+  </attributes>
+  <calculatedAttributes/>
+  <baseMeasures>
+    <measure id="COUNT" order="6" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="COUNT"/>
+      <measureMapping columnObjectName="P_KNVI" columnName="COUNT"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+  </baseMeasures>
+  <calculatedMeasures/>
+  <restrictedMeasures/>
+  <localDimensions/>
+</logicalModel>
+<layout>
+  <shapes>
+    <shape expanded="true" modelObjectName="Output" modelObjectNameSpace="MeasureGroup">
+      <upperLeftCorner x="40" y="85"/>
+    </shape>
+    
+  
+    <shape expanded="true" modelObjectName="P_KNVI" modelObjectNameSpace="CalculationView">
+      <upperLeftCorner x="100" y="209"/>
+      <rectangleSize height="30" width="160"/>
+    </shape>
+  </shapes>
+</layout>
+</Calculation:scenario>

@@ -1,0 +1,230 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Calculation:scenario xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:Calculation="http://www.sap.com/ndb/BiModelCalculation.ecore" id="DM-Cleasing.CV_Plantillas.Customer Master::CV_CustomerMaster_ContactPerson" applyPrivilegeType="NONE" dataCategory="CUBE" schemaVersion="3.0" hierarchyGeneration="SQL" outputViewType="Aggregation" cacheInvalidationPeriod="NONE" enforceSqlExecution="true" application="BAS">
+<descriptions defaultDescription="CV_CustomerMaster_ContactPerson"/>
+<localVariables/>
+<variableMappings/>
+<dataSources>
+  <DataSource id="DM-Cleasing.tablas_sap_qas::CV_KNVK">
+    <resourceUri>DM-Cleasing.tablas_sap_qas::CV_KNVK</resourceUri>
+  </DataSource>
+  <DataSource id="DM-Cleasing.tablas_sap_qas::CV_ADRC">
+    <resourceUri>DM-Cleasing.tablas_sap_qas::CV_ADRC</resourceUri>
+  </DataSource>
+</dataSources>
+<snapshotProcedures/>
+<calculationViews>
+  <calculationView xsi:type="Calculation:ProjectionView" id="Projection_KNVK">
+    <viewAttributes>
+      <viewAttribute id="MANDT"/>
+      <viewAttribute id="COUNT"/>
+      <viewAttribute id="KUNNR"/>
+      <viewAttribute id="PARNR"/>
+      <viewAttribute id="ANRED"/>
+      <viewAttribute id="TITEL_AP"/>
+      <viewAttribute id="NAMEV"/>
+      <viewAttribute id="NAME1"/>
+      <viewAttribute id="GBDAT"/>
+      <viewAttribute id="ABTNR"/>
+      <viewAttribute id="PAFKT"/>
+      <viewAttribute id="PAVIP"/>
+      <viewAttribute id="ADRNP"/>
+    </viewAttributes>
+    <calculatedViewAttributes/>
+    <input node="DM-Cleasing.tablas_sap_qas::CV_KNVK"/>
+  </calculationView>
+  <calculationView xsi:type="Calculation:ProjectionView" id="Projection_ADRC">
+    <viewAttributes>
+      <viewAttribute id="BUILDING"/>
+      <viewAttribute id="ROOMNUMBER"/>
+      <viewAttribute id="FLOOR"/>
+      <viewAttribute id="COUNTRY"/>
+      <viewAttribute id="DEFLT_COMM"/>
+      <viewAttribute id="TEL_NUMBER"/>
+      <viewAttribute id="FAX_NUMBER"/>
+      <viewAttribute id="ADDRNUMBER"/>
+    </viewAttributes>
+    <calculatedViewAttributes/>
+    <input node="DM-Cleasing.tablas_sap_qas::CV_ADRC"/>
+  </calculationView>
+  <calculationView xsi:type="Calculation:JoinView" id="Join_1" cardinality="CN_N" joinType="leftOuter">
+    <viewAttributes>
+      <viewAttribute id="MANDT"/>
+      <viewAttribute id="COUNT" aggregationType="sum"/>
+      <viewAttribute id="KUNNR"/>
+      <viewAttribute id="PARNR"/>
+      <viewAttribute id="ANRED"/>
+      <viewAttribute id="TITEL_AP"/>
+      <viewAttribute id="NAMEV"/>
+      <viewAttribute id="NAME1"/>
+      <viewAttribute id="GBDAT"/>
+      <viewAttribute id="ABTNR"/>
+      <viewAttribute id="PAFKT"/>
+      <viewAttribute id="PAVIP"/>
+      <viewAttribute id="ADRNP"/>
+      <viewAttribute id="BUILDING"/>
+      <viewAttribute id="ROOMNUMBER"/>
+      <viewAttribute id="FLOOR"/>
+      <viewAttribute id="COUNTRY"/>
+      <viewAttribute id="DEFLT_COMM"/>
+      <viewAttribute id="TEL_NUMBER"/>
+      <viewAttribute id="FAX_NUMBER"/>
+      <viewAttribute id="ADDRNUMBER"/>
+      <viewAttribute hidden="true" id="JOIN$ADRNP$ADDRNUMBER"/>
+    </viewAttributes>
+    <calculatedViewAttributes/>
+    <input node="Projection_KNVK">
+      <mapping xsi:type="Calculation:AttributeMapping" target="MANDT" source="MANDT"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="COUNT" source="COUNT"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="KUNNR" source="KUNNR"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="PARNR" source="PARNR"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="ANRED" source="ANRED"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="TITEL_AP" source="TITEL_AP"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="NAMEV" source="NAMEV"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="NAME1" source="NAME1"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="GBDAT" source="GBDAT"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="ABTNR" source="ABTNR"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="PAFKT" source="PAFKT"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="PAVIP" source="PAVIP"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="ADRNP" source="ADRNP"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="JOIN$ADRNP$ADDRNUMBER" source="ADRNP"/>
+    </input>
+    <input node="Projection_ADRC">
+      <mapping xsi:type="Calculation:AttributeMapping" target="BUILDING" source="BUILDING"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="ROOMNUMBER" source="ROOMNUMBER"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="FLOOR" source="FLOOR"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="COUNTRY" source="COUNTRY"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="DEFLT_COMM" source="DEFLT_COMM"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="TEL_NUMBER" source="TEL_NUMBER"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="FAX_NUMBER" source="FAX_NUMBER"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="ADDRNUMBER" source="ADDRNUMBER"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="JOIN$ADRNP$ADDRNUMBER" source="ADDRNUMBER"/>
+    </input>
+    <joinAttribute name="JOIN$ADRNP$ADDRNUMBER"/>
+  </calculationView>
+</calculationViews>
+
+<logicalModel id="Join_1">
+  <attributes>
+    <attribute id="MANDT" order="1" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Mandante"/>
+      <keyMapping columnObjectName="Join_1" columnName="MANDT"/>
+    </attribute>
+    <attribute id="KUNNR" order="3" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Nº de cliente 1"/>
+      <keyMapping columnObjectName="Join_1" columnName="KUNNR"/>
+    </attribute>
+    <attribute id="PARNR" order="4" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Número de la persona de contacto"/>
+      <keyMapping columnObjectName="Join_1" columnName="PARNR"/>
+    </attribute>
+    <attribute id="ANRED" order="5" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Tratamiento de la persona de contacto"/>
+      <keyMapping columnObjectName="Join_1" columnName="ANRED"/>
+    </attribute>
+    <attribute id="TITEL_AP" order="6" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Título (Denominación de la función) de persona de contacto"/>
+      <keyMapping columnObjectName="Join_1" columnName="TITEL_AP"/>
+    </attribute>
+    <attribute id="NAMEV" order="7" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Nombre de pila"/>
+      <keyMapping columnObjectName="Join_1" columnName="NAMEV"/>
+    </attribute>
+    <attribute id="NAME1" order="8" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Nombre 1"/>
+      <keyMapping columnObjectName="Join_1" columnName="NAME1"/>
+    </attribute>
+    <attribute id="GBDAT" order="9" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Fecha de nacimiento"/>
+      <keyMapping columnObjectName="Join_1" columnName="GBDAT"/>
+    </attribute>
+    <attribute id="ABTNR" order="10" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Departamento de persona contacto"/>
+      <keyMapping columnObjectName="Join_1" columnName="ABTNR"/>
+    </attribute>
+    <attribute id="PAFKT" order="11" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Función de la persona de contacto"/>
+      <keyMapping columnObjectName="Join_1" columnName="PAFKT"/>
+    </attribute>
+    <attribute id="PAVIP" order="12" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Interlocutor VIP"/>
+      <keyMapping columnObjectName="Join_1" columnName="PAVIP"/>
+    </attribute>
+    <attribute id="ADRNP" order="13" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Dirección particular"/>
+      <keyMapping columnObjectName="Join_1" columnName="ADRNP"/>
+    </attribute>
+    <attribute id="BUILDING" order="14" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Edificio (número o sigla)"/>
+      <keyMapping columnObjectName="Join_1" columnName="BUILDING"/>
+    </attribute>
+    <attribute id="ROOMNUMBER" order="15" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Número del piso, apartamento o habitación"/>
+      <keyMapping columnObjectName="Join_1" columnName="ROOMNUMBER"/>
+    </attribute>
+    <attribute id="FLOOR" order="16" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Planta del edificio"/>
+      <keyMapping columnObjectName="Join_1" columnName="FLOOR"/>
+    </attribute>
+    <attribute id="COUNTRY" order="17" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Clave de país"/>
+      <keyMapping columnObjectName="Join_1" columnName="COUNTRY"/>
+    </attribute>
+    <attribute id="DEFLT_COMM" order="18" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Forma de comunicación (clave) (Business Address Services)"/>
+      <keyMapping columnObjectName="Join_1" columnName="DEFLT_COMM"/>
+    </attribute>
+    <attribute id="TEL_NUMBER" order="19" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Primer número teléfono: Prefijo + número"/>
+      <keyMapping columnObjectName="Join_1" columnName="TEL_NUMBER"/>
+    </attribute>
+    <attribute id="FAX_NUMBER" order="20" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Primer número de fax: Prefijo + número"/>
+      <keyMapping columnObjectName="Join_1" columnName="FAX_NUMBER"/>
+    </attribute>
+    <attribute id="ADDRNUMBER" order="21" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Nº dirección"/>
+      <keyMapping columnObjectName="Join_1" columnName="ADDRNUMBER"/>
+    </attribute>
+  </attributes>
+  <calculatedAttributes/>
+  <baseMeasures>
+    <measure id="COUNT" order="2" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="COUNT"/>
+      <measureMapping columnObjectName="Join_1" columnName="COUNT"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+  </baseMeasures>
+  <calculatedMeasures/>
+  <restrictedMeasures/>
+  <localDimensions/>
+</logicalModel>
+<layout>
+  <shapes>
+    <shape expanded="true" modelObjectName="Output" modelObjectNameSpace="MeasureGroup">
+      <upperLeftCorner x="40" y="85"/>
+    </shape>
+    
+  
+    <shape expanded="true" modelObjectName="Projection_KNVK" modelObjectNameSpace="CalculationView">
+      <upperLeftCorner x="-29" y="279"/>
+      <rectangleSize height="30" width="160"/>
+    </shape>
+    <shape expanded="true" modelObjectName="Projection_ADRC" modelObjectNameSpace="CalculationView">
+      <upperLeftCorner x="245" y="279"/>
+      <rectangleSize height="30" width="160"/>
+    </shape>
+    <shape expanded="true" modelObjectName="Join_1" modelObjectNameSpace="CalculationView">
+      <upperLeftCorner x="100" y="182"/>
+      <rectangleSize height="30" width="160"/>
+    </shape>
+    <shape modelObjectName="Projection_KNVK" modelObjectNameSpace="Join_1" modelObjectType="JoinNodeInput">
+      <upperLeftCorner x="20" y="30"/>
+      <rectangleSize width="163.3515625"/>
+    </shape>
+    <shape modelObjectName="Projection_ADRC" modelObjectNameSpace="Join_1" modelObjectType="JoinNodeInput">
+      <upperLeftCorner x="320" y="30"/>
+      <rectangleSize width="187.8876953125"/>
+    </shape>
+  </shapes>
+</layout>
+</Calculation:scenario>

@@ -1,0 +1,127 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Calculation:scenario xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:Calculation="http://www.sap.com/ndb/BiModelCalculation.ecore" id="DM-Cleasing.CV_Plantillas.Asset_Master_Data::CV_AssetMasterData_TimeBasedValuation" applyPrivilegeType="NONE" dataCategory="CUBE" schemaVersion="3.0" hierarchyGeneration="SQL" outputViewType="Aggregation" application="BAS" cacheInvalidationPeriod="NONE" enforceSqlExecution="true">
+<descriptions defaultDescription="CV_AssetMasterData_Origin"/>
+<localVariables/>
+<variableMappings/>
+<dataSources>
+  <DataSource id="DM-Cleasing.tablas_sap_qas::CV_ANLB">
+    <resourceUri>DM-Cleasing.tablas_sap_qas::CV_ANLB</resourceUri>
+  </DataSource>
+</dataSources>
+<snapshotProcedures/>
+<calculationViews>
+  <calculationView xsi:type="Calculation:ProjectionView" id="Projection_ANLB">
+    <viewAttributes>
+      <viewAttribute id="MANDT"/>
+      <viewAttribute id="COUNT"/>
+      <viewAttribute id="BUKRS"/>
+      <viewAttribute id="ANLN1"/>
+      <viewAttribute id="ANLN2"/>
+      <viewAttribute id="AFABE"/>
+      <viewAttribute id="AFASL"/>
+      <viewAttribute id="NDJAR"/>
+      <viewAttribute id="NDPER"/>
+      <viewAttribute id="NAPRZ"/>
+      <viewAttribute id="SAPRZ"/>
+      <viewAttribute id="INVSL"/>
+      <viewAttribute id="ANLGR"/>
+      <viewAttribute id="ANLGR2"/>
+      <viewAttribute id="SCHRW"/>
+      <viewAttribute id="SCHRW_PROZ"/>
+    </viewAttributes>
+    <calculatedViewAttributes/>
+    <input node="DM-Cleasing.tablas_sap_qas::CV_ANLB"/>
+  </calculationView>
+</calculationViews>
+<logicalModel id="Projection_ANLB">
+  <attributes>
+    <attribute id="MANDT" order="1" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Mandante"/>
+      <keyMapping columnObjectName="Projection_ANLB" columnName="MANDT"/>
+    </attribute>
+    <attribute id="BUKRS" order="3" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Sociedad"/>
+      <keyMapping columnObjectName="Projection_ANLB" columnName="BUKRS"/>
+    </attribute>
+    <attribute id="ANLN1" order="4" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Número principal de activo fijo"/>
+      <keyMapping columnObjectName="Projection_ANLB" columnName="ANLN1"/>
+    </attribute>
+    <attribute id="ANLN2" order="5" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Subnúmero de activo fijo"/>
+      <keyMapping columnObjectName="Projection_ANLB" columnName="ANLN2"/>
+    </attribute>
+    <attribute id="AFABE" order="6" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Área de valoración real"/>
+      <keyMapping columnObjectName="Projection_ANLB" columnName="AFABE"/>
+    </attribute>
+    <attribute id="AFASL" order="7" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Clave de amortización"/>
+      <keyMapping columnObjectName="Projection_ANLB" columnName="AFASL"/>
+    </attribute>
+    <attribute id="NDJAR" order="8" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Vida útil prevista en años"/>
+      <keyMapping columnObjectName="Projection_ANLB" columnName="NDJAR"/>
+    </attribute>
+    <attribute id="NDPER" order="9" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Vida útil planificada en períodos"/>
+      <keyMapping columnObjectName="Projection_ANLB" columnName="NDPER"/>
+    </attribute>
+    <attribute id="INVSL" order="12" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Clave para el fomento de la inversión"/>
+      <keyMapping columnObjectName="Projection_ANLB" columnName="INVSL"/>
+    </attribute>
+    <attribute id="ANLGR" order="13" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Complejo act.fijos"/>
+      <keyMapping columnObjectName="Projection_ANLB" columnName="ANLGR"/>
+    </attribute>
+    <attribute id="ANLGR2" order="14" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Subnúmero de un complejo de activos fijos"/>
+      <keyMapping columnObjectName="Projection_ANLB" columnName="ANLGR2"/>
+    </attribute>
+  </attributes>
+  <calculatedAttributes/>
+  <baseMeasures>
+    <measure id="COUNT" order="2" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="COUNT"/>
+      <measureMapping columnObjectName="Projection_ANLB" columnName="COUNT"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+    <measure id="NAPRZ" order="10" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="Porcentaje de amortización normal"/>
+      <measureMapping columnObjectName="Projection_ANLB" columnName="NAPRZ"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+    <measure id="SAPRZ" order="11" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="Porcentaje de amortización especial"/>
+      <measureMapping columnObjectName="Projection_ANLB" columnName="SAPRZ"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+    <measure id="SCHRW" order="15" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="Valor residual del activo fijo"/>
+      <measureMapping columnObjectName="Projection_ANLB" columnName="SCHRW"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+    <measure id="SCHRW_PROZ" order="16" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="Valor residual como porcentaje de CAP"/>
+      <measureMapping columnObjectName="Projection_ANLB" columnName="SCHRW_PROZ"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+  </baseMeasures>
+  <calculatedMeasures/>
+  <restrictedMeasures/>
+  <localDimensions/>
+</logicalModel>
+<layout>
+  <shapes>
+    <shape expanded="true" modelObjectName="Output" modelObjectNameSpace="MeasureGroup">
+      <upperLeftCorner x="40" y="85"/>
+    </shape>
+  
+    <shape expanded="true" modelObjectName="Projection_ANLB" modelObjectNameSpace="CalculationView">
+      <upperLeftCorner x="100" y="217"/>
+      <rectangleSize height="30" width="160"/>
+    </shape>
+  </shapes>
+</layout>
+</Calculation:scenario>

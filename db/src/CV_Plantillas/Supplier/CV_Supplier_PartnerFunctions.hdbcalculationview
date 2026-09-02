@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Calculation:scenario xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:Calculation="http://www.sap.com/ndb/BiModelCalculation.ecore" id="DM-Cleasing.CV_Plantillas.Supplier::CV_Supplier_PartnerFunctions" applyPrivilegeType="NONE" dataCategory="CUBE" schemaVersion="3.0" hierarchyGeneration="SQL" outputViewType="Aggregation" cacheInvalidationPeriod="NONE" enforceSqlExecution="true" application="BAS">
+<descriptions defaultDescription="CV_Supplier_Partner Functions"/>
+<localVariables/>
+<variableMappings/>
+<dataSources>
+  <DataSource id="DM-Cleasing.tablas_sap_qas::CV_WYT3">
+    <resourceUri>DM-Cleasing.tablas_sap_qas::CV_WYT3</resourceUri>
+  </DataSource>
+</dataSources>
+<snapshotProcedures/>
+<calculationViews>
+  <calculationView xsi:type="Calculation:ProjectionView" id="P_WYT3">
+    <viewAttributes>
+      <viewAttribute id="MANDT"/>
+      <viewAttribute id="COUNT"/>
+      <viewAttribute id="LIFNR"/>
+      <viewAttribute id="EKORG"/>
+      <viewAttribute id="PARVW"/>
+      <viewAttribute id="LIFN2"/>
+      <viewAttribute id="PERNR"/>
+      <viewAttribute id="PARNR"/>
+      <viewAttribute id="DEFPA"/>
+    </viewAttributes>
+    <calculatedViewAttributes/>
+    <input node="DM-Cleasing.tablas_sap_qas::CV_WYT3"/>
+  </calculationView>
+</calculationViews>
+
+<logicalModel id="P_WYT3">
+  <attributes>
+    <attribute id="MANDT" order="1" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Mandante"/>
+      <keyMapping columnObjectName="P_WYT3" columnName="MANDT"/>
+    </attribute>
+    <attribute id="LIFNR" order="3" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Número de cuenta del proveedor o acreedor"/>
+      <keyMapping columnObjectName="P_WYT3" columnName="LIFNR"/>
+    </attribute>
+    <attribute id="EKORG" order="4" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Organización de compras"/>
+      <keyMapping columnObjectName="P_WYT3" columnName="EKORG"/>
+    </attribute>
+    <attribute id="PARVW" order="5" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Función de interlocutor"/>
+      <keyMapping columnObjectName="P_WYT3" columnName="PARVW"/>
+    </attribute>
+    <attribute id="LIFN2" order="6" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Referencia a otro proveedor"/>
+      <keyMapping columnObjectName="P_WYT3" columnName="LIFN2"/>
+    </attribute>
+    <attribute id="PERNR" order="7" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Número de personal"/>
+      <keyMapping columnObjectName="P_WYT3" columnName="PERNR"/>
+    </attribute>
+    <attribute id="PARNR" order="8" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Número de la persona de contacto"/>
+      <keyMapping columnObjectName="P_WYT3" columnName="PARNR"/>
+    </attribute>
+    <attribute id="DEFPA" order="9" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Interlocutor por defecto"/>
+      <keyMapping columnObjectName="P_WYT3" columnName="DEFPA"/>
+    </attribute>
+  </attributes>
+  <calculatedAttributes/>
+  <baseMeasures>
+    <measure id="COUNT" order="2" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="COUNT"/>
+      <measureMapping columnObjectName="P_WYT3" columnName="COUNT"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+  </baseMeasures>
+  <calculatedMeasures/>
+  <restrictedMeasures/>
+  <localDimensions/>
+</logicalModel>
+<layout>
+  <shapes>
+    <shape expanded="true" modelObjectName="Output" modelObjectNameSpace="MeasureGroup">
+      <upperLeftCorner x="40" y="85"/>
+    </shape>
+    
+  
+    <shape expanded="true" modelObjectName="P_WYT3" modelObjectNameSpace="CalculationView">
+      <upperLeftCorner x="100" y="266"/>
+      <rectangleSize height="30" width="160"/>
+    </shape>
+  </shapes>
+</layout>
+</Calculation:scenario>

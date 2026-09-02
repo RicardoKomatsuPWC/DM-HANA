@@ -1,0 +1,117 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Calculation:scenario xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:Calculation="http://www.sap.com/ndb/BiModelCalculation.ecore" id="DM-Cleasing.CV_Plantillas.Routing::CV_Routing_Sequences" applyPrivilegeType="NONE" dataCategory="CUBE" schemaVersion="3.0" hierarchyGeneration="SQL" outputViewType="Aggregation" cacheInvalidationPeriod="NONE" enforceSqlExecution="true" application="BAS">
+<descriptions defaultDescription="CV_Routing_Sequences"/>
+<localVariables/>
+<variableMappings/>
+<dataSources>
+  <DataSource id="DM-Cleasing.tablas_sap_qas::CV_PLFL">
+    <resourceUri>DM-Cleasing.tablas_sap_qas::CV_PLFL</resourceUri>
+  </DataSource>
+</dataSources>
+<snapshotProcedures/>
+<calculationViews>
+  <calculationView xsi:type="Calculation:ProjectionView" id="P_PLFL">
+    <viewAttributes>
+      <viewAttribute id="COUNT"/>
+      <viewAttribute id="MANDT"/>
+      <viewAttribute id="PLNNR"/>
+      <viewAttribute id="PLNAL"/>
+      <viewAttribute id="PLNFL"/>
+      <viewAttribute id="DATUV"/>
+      <viewAttribute id="FLGAT"/>
+      <viewAttribute id="BEZFL"/>
+      <viewAttribute id="AUSCHL"/>
+      <viewAttribute id="BKNT1"/>
+      <viewAttribute id="BKNT2"/>
+      <viewAttribute id="LTXA1"/>
+      <viewAttribute id="LOSVN"/>
+      <viewAttribute id="LOSBS"/>
+    </viewAttributes>
+    <calculatedViewAttributes/>
+    <input node="DM-Cleasing.tablas_sap_qas::CV_PLFL"/>
+  </calculationView>
+</calculationViews>
+
+<logicalModel id="P_PLFL">
+  <attributes>
+    <attribute id="MANDT" order="2" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Mandante"/>
+      <keyMapping columnObjectName="P_PLFL" columnName="MANDT"/>
+    </attribute>
+    <attribute id="PLNNR" order="3" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Clave de grupo hojas de ruta"/>
+      <keyMapping columnObjectName="P_PLFL" columnName="PLNNR"/>
+    </attribute>
+    <attribute id="PLNAL" order="4" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Contador grupo hojas ruta"/>
+      <keyMapping columnObjectName="P_PLFL" columnName="PLNAL"/>
+    </attribute>
+    <attribute id="PLNFL" order="5" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Secuencia"/>
+      <keyMapping columnObjectName="P_PLFL" columnName="PLNFL"/>
+    </attribute>
+    <attribute id="DATUV" order="6" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Fecha inicio validez"/>
+      <keyMapping columnObjectName="P_PLFL" columnName="DATUV"/>
+    </attribute>
+    <attribute id="FLGAT" order="7" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Clase de secuencia"/>
+      <keyMapping columnObjectName="P_PLFL" columnName="FLGAT"/>
+    </attribute>
+    <attribute id="BEZFL" order="8" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Secuencia de referencia"/>
+      <keyMapping columnObjectName="P_PLFL" columnName="BEZFL"/>
+    </attribute>
+    <attribute id="AUSCHL" order="9" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Clave de alineación programación"/>
+      <keyMapping columnObjectName="P_PLFL" columnName="AUSCHL"/>
+    </attribute>
+    <attribute id="BKNT1" order="10" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Nodo de referencia de inicio de una secuencia"/>
+      <keyMapping columnObjectName="P_PLFL" columnName="BKNT1"/>
+    </attribute>
+    <attribute id="BKNT2" order="11" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Nodo de referencia de fin en una secuencia"/>
+      <keyMapping columnObjectName="P_PLFL" columnName="BKNT2"/>
+    </attribute>
+    <attribute id="LTXA1" order="12" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Texto breve de la secuencia"/>
+      <keyMapping columnObjectName="P_PLFL" columnName="LTXA1"/>
+    </attribute>
+  </attributes>
+  <calculatedAttributes/>
+  <baseMeasures>
+    <measure id="COUNT" order="1" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="COUNT"/>
+      <measureMapping columnObjectName="P_PLFL" columnName="COUNT"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+    <measure id="LOSVN" order="13" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="Tamaño lote de"/>
+      <measureMapping columnObjectName="P_PLFL" columnName="LOSVN"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+    <measure id="LOSBS" order="14" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="Tamaño lote a"/>
+      <measureMapping columnObjectName="P_PLFL" columnName="LOSBS"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+  </baseMeasures>
+  <calculatedMeasures/>
+  <restrictedMeasures/>
+  <localDimensions/>
+</logicalModel>
+<layout>
+  <shapes>
+    <shape expanded="true" modelObjectName="Output" modelObjectNameSpace="MeasureGroup">
+      <upperLeftCorner x="40" y="85"/>
+    </shape>
+    
+  
+    <shape expanded="true" modelObjectName="P_PLFL" modelObjectNameSpace="CalculationView">
+      <upperLeftCorner x="32" y="249"/>
+      <rectangleSize height="30" width="280"/>
+    </shape>
+  </shapes>
+</layout>
+</Calculation:scenario>

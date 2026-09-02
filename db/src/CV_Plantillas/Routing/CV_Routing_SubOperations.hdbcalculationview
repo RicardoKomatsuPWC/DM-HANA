@@ -1,0 +1,257 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Calculation:scenario xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:Calculation="http://www.sap.com/ndb/BiModelCalculation.ecore" id="DM-Cleasing.CV_Plantillas.Routing::CV_Routing_SubOperations" applyPrivilegeType="NONE" dataCategory="CUBE" schemaVersion="3.0" hierarchyGeneration="SQL" outputViewType="Aggregation" cacheInvalidationPeriod="NONE" enforceSqlExecution="true" application="BAS">
+<descriptions defaultDescription="CV_Routing_SubOperations"/>
+<localVariables/>
+<variableMappings/>
+<dataSources>
+  <DataSource id="DM-Cleasing.tablas_sap_qas::CV_PLPO">
+    <resourceUri>DM-Cleasing.tablas_sap_qas::CV_PLPO</resourceUri>
+  </DataSource>
+</dataSources>
+<snapshotProcedures/>
+<calculationViews>
+  <calculationView xsi:type="Calculation:ProjectionView" id="P_PLPO">
+    <viewAttributes>
+      <viewAttribute id="MANDT"/>
+      <viewAttribute id="COUNT"/>
+      <viewAttribute id="PLNNR"/>
+      <viewAttribute id="VPLFL"/>
+      <viewAttribute id="SUMNR"/>
+      <viewAttribute id="VORNR"/>
+      <viewAttribute id="DATUV"/>
+      <viewAttribute id="ARBID"/>
+      <viewAttribute id="WERKS"/>
+      <viewAttribute id="STEUS"/>
+      <viewAttribute id="LTXA1"/>
+      <viewAttribute id="BMSCH"/>
+      <viewAttribute id="MEINH"/>
+      <viewAttribute id="UMREN"/>
+      <viewAttribute id="UMREZ"/>
+      <viewAttribute id="VGW01"/>
+      <viewAttribute id="VGE01"/>
+      <viewAttribute id="VGW02"/>
+      <viewAttribute id="VGE02"/>
+      <viewAttribute id="VGW03"/>
+      <viewAttribute id="VGE03"/>
+      <viewAttribute id="VGW04"/>
+      <viewAttribute id="VGE04"/>
+      <viewAttribute id="VGW05"/>
+      <viewAttribute id="VGE05"/>
+      <viewAttribute id="VGW06"/>
+      <viewAttribute id="VGE06"/>
+      <viewAttribute id="CKSELKZ"/>
+      <viewAttribute id="FRDLB"/>
+      <viewAttribute id="INFNR"/>
+      <viewAttribute id="EKORG"/>
+      <viewAttribute id="EKGRP"/>
+      <viewAttribute id="SORTL"/>
+      <viewAttribute id="MATKL"/>
+      <viewAttribute id="LIFNR"/>
+      <viewAttribute id="PLIFZ"/>
+      <viewAttribute id="PEINH"/>
+      <viewAttribute id="SAKTO"/>
+      <viewAttribute id="PREIS"/>
+      <viewAttribute id="WAERS"/>
+    </viewAttributes>
+    <calculatedViewAttributes/>
+    <input node="DM-Cleasing.tablas_sap_qas::CV_PLPO"/>
+  </calculationView>
+</calculationViews>
+
+<logicalModel id="P_PLPO">
+  <attributes>
+    <attribute id="MANDT" order="1" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="MANDT"/>
+      <keyMapping columnObjectName="P_PLPO" columnName="MANDT"/>
+    </attribute>
+    <attribute id="PLNNR" order="3" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="PLNNR"/>
+      <keyMapping columnObjectName="P_PLPO" columnName="PLNNR"/>
+    </attribute>
+    <attribute id="VPLFL" order="4" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="VPLFL"/>
+      <keyMapping columnObjectName="P_PLPO" columnName="VPLFL"/>
+    </attribute>
+    <attribute id="SUMNR" order="5" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="SUMNR"/>
+      <keyMapping columnObjectName="P_PLPO" columnName="SUMNR"/>
+    </attribute>
+    <attribute id="VORNR" order="6" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="VORNR"/>
+      <keyMapping columnObjectName="P_PLPO" columnName="VORNR"/>
+    </attribute>
+    <attribute id="DATUV" order="7" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="DATUV"/>
+      <keyMapping columnObjectName="P_PLPO" columnName="DATUV"/>
+    </attribute>
+    <attribute id="ARBID" order="8" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="ARBID"/>
+      <keyMapping columnObjectName="P_PLPO" columnName="ARBID"/>
+    </attribute>
+    <attribute id="WERKS" order="9" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="WERKS"/>
+      <keyMapping columnObjectName="P_PLPO" columnName="WERKS"/>
+    </attribute>
+    <attribute id="STEUS" order="10" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="STEUS"/>
+      <keyMapping columnObjectName="P_PLPO" columnName="STEUS"/>
+    </attribute>
+    <attribute id="LTXA1" order="11" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="LTXA1"/>
+      <keyMapping columnObjectName="P_PLPO" columnName="LTXA1"/>
+    </attribute>
+    <attribute id="MEINH" order="13" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="MEINH"/>
+      <keyMapping columnObjectName="P_PLPO" columnName="MEINH"/>
+    </attribute>
+    <attribute id="VGE01" order="17" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="VGE01"/>
+      <keyMapping columnObjectName="P_PLPO" columnName="VGE01"/>
+    </attribute>
+    <attribute id="VGE02" order="19" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="VGE02"/>
+      <keyMapping columnObjectName="P_PLPO" columnName="VGE02"/>
+    </attribute>
+    <attribute id="VGE03" order="21" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="VGE03"/>
+      <keyMapping columnObjectName="P_PLPO" columnName="VGE03"/>
+    </attribute>
+    <attribute id="VGE04" order="23" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="VGE04"/>
+      <keyMapping columnObjectName="P_PLPO" columnName="VGE04"/>
+    </attribute>
+    <attribute id="VGE05" order="25" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="VGE05"/>
+      <keyMapping columnObjectName="P_PLPO" columnName="VGE05"/>
+    </attribute>
+    <attribute id="VGE06" order="27" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="VGE06"/>
+      <keyMapping columnObjectName="P_PLPO" columnName="VGE06"/>
+    </attribute>
+    <attribute id="CKSELKZ" order="28" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="CKSELKZ"/>
+      <keyMapping columnObjectName="P_PLPO" columnName="CKSELKZ"/>
+    </attribute>
+    <attribute id="FRDLB" order="29" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="FRDLB"/>
+      <keyMapping columnObjectName="P_PLPO" columnName="FRDLB"/>
+    </attribute>
+    <attribute id="INFNR" order="30" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="INFNR"/>
+      <keyMapping columnObjectName="P_PLPO" columnName="INFNR"/>
+    </attribute>
+    <attribute id="EKORG" order="31" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="EKORG"/>
+      <keyMapping columnObjectName="P_PLPO" columnName="EKORG"/>
+    </attribute>
+    <attribute id="EKGRP" order="32" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="EKGRP"/>
+      <keyMapping columnObjectName="P_PLPO" columnName="EKGRP"/>
+    </attribute>
+    <attribute id="SORTL" order="33" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="SORTL"/>
+      <keyMapping columnObjectName="P_PLPO" columnName="SORTL"/>
+    </attribute>
+    <attribute id="MATKL" order="34" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="MATKL"/>
+      <keyMapping columnObjectName="P_PLPO" columnName="MATKL"/>
+    </attribute>
+    <attribute id="LIFNR" order="35" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="LIFNR"/>
+      <keyMapping columnObjectName="P_PLPO" columnName="LIFNR"/>
+    </attribute>
+    <attribute id="SAKTO" order="38" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="SAKTO"/>
+      <keyMapping columnObjectName="P_PLPO" columnName="SAKTO"/>
+    </attribute>
+    <attribute id="WAERS" order="40" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="WAERS"/>
+      <keyMapping columnObjectName="P_PLPO" columnName="WAERS"/>
+    </attribute>
+  </attributes>
+  <calculatedAttributes/>
+  <baseMeasures>
+    <measure id="COUNT" order="2" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="COUNT"/>
+      <measureMapping columnObjectName="P_PLPO" columnName="COUNT"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+    <measure id="BMSCH" order="12" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="BMSCH"/>
+      <measureMapping columnObjectName="P_PLPO" columnName="BMSCH"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+    <measure id="UMREN" order="14" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="UMREN"/>
+      <measureMapping columnObjectName="P_PLPO" columnName="UMREN"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+    <measure id="UMREZ" order="15" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="UMREZ"/>
+      <measureMapping columnObjectName="P_PLPO" columnName="UMREZ"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+    <measure id="VGW01" order="16" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="VGW01"/>
+      <measureMapping columnObjectName="P_PLPO" columnName="VGW01"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+    <measure id="VGW02" order="18" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="VGW02"/>
+      <measureMapping columnObjectName="P_PLPO" columnName="VGW02"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+    <measure id="VGW03" order="20" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="VGW03"/>
+      <measureMapping columnObjectName="P_PLPO" columnName="VGW03"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+    <measure id="VGW04" order="22" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="VGW04"/>
+      <measureMapping columnObjectName="P_PLPO" columnName="VGW04"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+    <measure id="VGW05" order="24" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="VGW05"/>
+      <measureMapping columnObjectName="P_PLPO" columnName="VGW05"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+    <measure id="VGW06" order="26" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="VGW06"/>
+      <measureMapping columnObjectName="P_PLPO" columnName="VGW06"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+    <measure id="PLIFZ" order="36" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="PLIFZ"/>
+      <measureMapping columnObjectName="P_PLPO" columnName="PLIFZ"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+    <measure id="PEINH" order="37" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="PEINH"/>
+      <measureMapping columnObjectName="P_PLPO" columnName="PEINH"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+    <measure id="PREIS" order="39" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="PREIS"/>
+      <measureMapping columnObjectName="P_PLPO" columnName="PREIS"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+  </baseMeasures>
+  <calculatedMeasures/>
+  <restrictedMeasures/>
+  <localDimensions/>
+</logicalModel>
+<layout>
+  <shapes>
+    <shape expanded="true" modelObjectName="Output" modelObjectNameSpace="MeasureGroup">
+      <upperLeftCorner x="40" y="85"/>
+    </shape>
+    
+  
+    <shape expanded="true" modelObjectName="P_PLPO" modelObjectNameSpace="CalculationView">
+      <upperLeftCorner x="100" y="215"/>
+      <rectangleSize height="30" width="160"/>
+    </shape>
+  </shapes>
+</layout>
+</Calculation:scenario>

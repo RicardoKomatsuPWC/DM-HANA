@@ -1,0 +1,157 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Calculation:scenario xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:Calculation="http://www.sap.com/ndb/BiModelCalculation.ecore" id="DM-Cleasing.CV_Plantillas.Maintenance_Plan::CV_MaintenancePlan_ObjectList" applyPrivilegeType="NONE" dataCategory="CUBE" schemaVersion="3.0" hierarchyGeneration="SQL" outputViewType="Aggregation" cacheInvalidationPeriod="NONE" enforceSqlExecution="true" application="BAS">
+<descriptions defaultDescription="CV_MaintenancePlan_ObjectList"/>
+<localVariables/>
+<variableMappings/>
+<dataSources>
+  <DataSource id="DM-Cleasing.tablas_sap_qas::CV_MPOS">
+    <resourceUri>DM-Cleasing.tablas_sap_qas::CV_MPOS</resourceUri>
+  </DataSource>
+  <DataSource id="DM-Cleasing.tablas_sap_qas::CV_MPLA">
+    <resourceUri>DM-Cleasing.tablas_sap_qas::CV_MPLA</resourceUri>
+  </DataSource>
+</dataSources>
+<snapshotProcedures/>
+<calculationViews>
+  <calculationView xsi:type="Calculation:ProjectionView" id="P_MPOS">
+    <viewAttributes>
+      <viewAttribute id="MANDT"/>
+      <viewAttribute id="COUNT"/>
+      <viewAttribute id="WARPL"/>
+      <viewAttribute id="WPPOS"/>
+      <viewAttribute id="OBKNR"/>
+      <viewAttribute id="SERIALNR"/>
+      <viewAttribute id="SERMAT"/>
+      <viewAttribute id="EQUNR"/>
+      <viewAttribute id="BAUTL"/>
+    </viewAttributes>
+    <calculatedViewAttributes/>
+    <input node="DM-Cleasing.tablas_sap_qas::CV_MPOS"/>
+  </calculationView>
+  <calculationView xsi:type="Calculation:ProjectionView" id="P_MPLA">
+    <viewAttributes>
+      <viewAttribute id="WARPL"/>
+      <viewAttribute id="MANDT"/>
+      <viewAttribute id="COUNT"/>
+      <viewAttribute id="TPLNR"/>
+    </viewAttributes>
+    <calculatedViewAttributes/>
+    <input node="DM-Cleasing.tablas_sap_qas::CV_MPLA"/>
+  </calculationView>
+  <calculationView xsi:type="Calculation:JoinView" id="Join_1" cardinality="CN_N" joinType="leftOuter">
+    <viewAttributes>
+      <viewAttribute id="MANDT"/>
+      <viewAttribute id="COUNT" aggregationType="sum"/>
+      <viewAttribute id="WARPL"/>
+      <viewAttribute id="WPPOS"/>
+      <viewAttribute id="OBKNR" aggregationType="sum"/>
+      <viewAttribute id="SERIALNR"/>
+      <viewAttribute id="SERMAT"/>
+      <viewAttribute id="EQUNR"/>
+      <viewAttribute id="TPLNR"/>
+      <viewAttribute id="BAUTL"/>
+      <viewAttribute hidden="true" id="JOIN$WARPL$WARPL"/>
+    </viewAttributes>
+    <calculatedViewAttributes/>
+    <input node="P_MPOS">
+      <mapping xsi:type="Calculation:AttributeMapping" target="MANDT" source="MANDT"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="COUNT" source="COUNT"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="WARPL" source="WARPL"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="WPPOS" source="WPPOS"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="OBKNR" source="OBKNR"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="SERIALNR" source="SERIALNR"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="SERMAT" source="SERMAT"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="EQUNR" source="EQUNR"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="BAUTL" source="BAUTL"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="JOIN$WARPL$WARPL" source="WARPL"/>
+    </input>
+    <input node="P_MPLA">
+      <mapping xsi:type="Calculation:AttributeMapping" target="TPLNR" source="TPLNR"/>
+      <mapping xsi:type="Calculation:AttributeMapping" target="JOIN$WARPL$WARPL" source="WARPL"/>
+    </input>
+    <joinAttribute name="JOIN$WARPL$WARPL"/>
+  </calculationView>
+</calculationViews>
+
+<logicalModel id="Join_1">
+  <attributes>
+    <attribute id="MANDT" order="1" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="MANDT"/>
+      <keyMapping columnObjectName="Join_1" columnName="MANDT"/>
+    </attribute>
+    <attribute id="WARPL" order="3" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="WARPL"/>
+      <keyMapping columnObjectName="Join_1" columnName="WARPL"/>
+    </attribute>
+    <attribute id="WPPOS" order="4" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="WPPOS"/>
+      <keyMapping columnObjectName="Join_1" columnName="WPPOS"/>
+    </attribute>
+    <attribute id="SERIALNR" order="6" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="SERIALNR"/>
+      <keyMapping columnObjectName="Join_1" columnName="SERIALNR"/>
+    </attribute>
+    <attribute id="SERMAT" order="7" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="SERMAT"/>
+      <keyMapping columnObjectName="Join_1" columnName="SERMAT"/>
+    </attribute>
+    <attribute id="EQUNR" order="8" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="EQUNR"/>
+      <keyMapping columnObjectName="Join_1" columnName="EQUNR"/>
+    </attribute>
+    <attribute id="TPLNR" order="9" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="TPLNR"/>
+      <keyMapping columnObjectName="Join_1" columnName="TPLNR"/>
+    </attribute>
+    <attribute id="BAUTL" order="10" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="BAUTL"/>
+      <keyMapping columnObjectName="Join_1" columnName="BAUTL"/>
+    </attribute>
+  </attributes>
+  <calculatedAttributes/>
+  <baseMeasures>
+    <measure id="COUNT" order="2" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="COUNT"/>
+      <measureMapping columnObjectName="Join_1" columnName="COUNT"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+    <measure id="OBKNR" order="5" aggregationType="sum" measureType="simple">
+      <descriptions defaultDescription="OBKNR"/>
+      <measureMapping columnObjectName="Join_1" columnName="OBKNR"/>
+      <exceptionAggregationMetadata/>
+    </measure>
+  </baseMeasures>
+  <calculatedMeasures/>
+  <restrictedMeasures/>
+  <localDimensions/>
+</logicalModel>
+<layout>
+  <shapes>
+    <shape expanded="true" modelObjectName="Output" modelObjectNameSpace="MeasureGroup">
+      <upperLeftCorner x="40" y="85"/>
+    </shape>
+    
+  
+    <shape expanded="true" modelObjectName="P_MPOS" modelObjectNameSpace="CalculationView">
+      <upperLeftCorner x="-75" y="291"/>
+      <rectangleSize height="30" width="160"/>
+    </shape>
+    <shape expanded="true" modelObjectName="P_MPLA" modelObjectNameSpace="CalculationView">
+      <upperLeftCorner x="193" y="289"/>
+      <rectangleSize height="30" width="160"/>
+    </shape>
+    <shape expanded="true" modelObjectName="Join_1" modelObjectNameSpace="CalculationView">
+      <upperLeftCorner x="92" y="188"/>
+      <rectangleSize height="30" width="160"/>
+    </shape>
+    <shape modelObjectName="P_MPOS" modelObjectNameSpace="Join_1" modelObjectType="JoinNodeInput">
+      <upperLeftCorner x="20" y="30"/>
+      <rectangleSize width="161"/>
+    </shape>
+    <shape modelObjectName="P_MPLA" modelObjectNameSpace="Join_1" modelObjectType="JoinNodeInput">
+      <upperLeftCorner x="320" y="30"/>
+      <rectangleSize width="145"/>
+    </shape>
+  </shapes>
+</layout>
+</Calculation:scenario>
